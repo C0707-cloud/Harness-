@@ -1,0 +1,35 @@
+{
+  "checked_at_local": "2026-12-13T20:44:59+08:00",
+  "provider": "DeepSeek",
+  "official_sources": [
+    {
+      "title": "Models & Pricing",
+      "url": "https://api-docs.deepseek.com/quick_start/pricing/",
+      "documented_api_model_id": "deepseek-flash",
+      "documented_model_version": "DeepSeek-V4.1-Flash-1017",
+      "relevant_note": "The official page identifies deepseek-flash as the model name and states that requests for the retired deepseek-v4-flash aliases are served by DeepSeek-V4.1-Flash-1017."
+    },
+    {
+      "title": "Lists Models API",
+      "url": "https://api-docs.deepseek.com/api/list-models/",
+      "relevant_note": "The API model catalog exposes an identifier and capability metadata; the documented schema does not include a per-request deployed weight/version field."
+    },
+    {
+      "title": "Chat Completions API",
+      "url": "https://api-docs.deepseek.com/api/create-chat-completion/",
+      "relevant_note": "The response model field identifies the model used for the completion; system_fingerprint identifies backend configuration."
+    },
+    {
+      "title": "Integrate with WorkBuddy/CodeBuddy",
+      "url": "https://api-docs.deepseek.com/quick_start/agent_integrations/workbuddy/",
+      "relevant_note": "DeepSeek's integration guide documents WorkBuddy/CodeBuddy custom models using the OpenAI-compatible Chat Completions API, model ID deepseek-flash, a local models.json file, and selection in the model selector after restart. Its example path is .codebuddy\\models.json."
+    }
+  ],
+  "project_evidence_mapping": {
+    "codex_vm": "Existing isolated actual response model=deepseek-flash; official date-checked version mapping applies as a candidate for that request.",
+    "dsh_vm": "Existing isolated actual response model=deepseek-flash; official date-checked version mapping applies as a candidate for that request.",
+    "workbuddy_vm": "Existing settings connection test returned model=deepseek-flash and matching fingerprint with DSH; no ordinary task response has been read back, so the task route remains unverified."
+  },
+  "interpretation": "This provider documentation closes the public model-ID-to-version mapping gap for requests that actually use the documented DeepSeek API alias at the checked date and documents a WorkBuddy custom-model integration path. It does not prove WorkBuddy VM 5.12.3 task routing or that the integration guide's .codebuddy\\models.json path matches this desktop version's app-specific configuration; it also does not prove a per-request immutable deployment, identical API parameters, or identical system/tool context.",
+  "not_a_run": true
+}

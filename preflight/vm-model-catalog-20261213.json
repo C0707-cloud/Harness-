@@ -1,0 +1,43 @@
+{
+  "checked_local": "2026-12-13 18:21 Asia/Shanghai",
+  "scope": "Evaluation VM, interactive logged-in session",
+  "provider": "https://api.deepseek.com",
+  "route": "/models",
+  "http_status": 200,
+  "request_id": null,
+  "models": [
+    {
+      "id": "deepseek-flash",
+      "fields": [
+        "id",
+        "object",
+        "owned_by",
+        "name",
+        "context_window",
+        "max_output_tokens",
+        "input_modalities",
+        "output_modalities",
+        "effort",
+        "api_capabilities"
+      ],
+      "has_version": false
+    },
+    {
+      "id": "deepseek-v4-pro",
+      "fields": [
+        "id",
+        "object",
+        "owned_by",
+        "name",
+        "context_window",
+        "max_output_tokens",
+        "input_modalities",
+        "output_modalities",
+        "effort",
+        "api_capabilities"
+      ],
+      "has_version": false
+    }
+  ],
+  "interpretation": "Provider catalog reachability and listed model IDs only; this catalog request does not verify a product inference request or exact model version."
+}

@@ -1,0 +1,23 @@
+{
+  "checked_local": "2026-12-13 19:08 Asia/Shanghai",
+  "scope": "Evaluation VM WorkBuddy desktop model selector observation; non-scoring",
+  "entry": "WorkBuddy desktop 5.12.3",
+  "observation": {
+    "temporary_custom_model_id": "deepseek-flash",
+    "custom_model_visible_in_settings_list": true,
+    "custom_model_test_connection": "HTTP 200, DeepSeek response model deepseek-flash, fingerprint bc19ba97cbe016479903222bb1578db6",
+    "visible_new_task_selector_options": ["Quick", "Balanced", "Extreme", "Hy4", "Hy4 flash", "MiniMax-M4", "DeepSeek-V4.1-Flash", "GLM-5.4", "GLM-5.3"],
+    "custom_model_visible_in_new_task_selector": false,
+    "selected_default_in_composer": "Hy4 flash"
+  },
+  "limitations": [
+    "The selector was visually inspected while the custom model was configured; no task was submitted.",
+    "The selector only exposed product built-in choices and the configuration entry; the custom endpoint could not be selected from that displayed list.",
+    "This does not establish whether another WorkBuddy mode or workflow supports custom model selection."
+  ],
+  "cleanup": {
+    "original_models_json_restored": true,
+    "temporary_local_relay_listener_active_at_cleanup": false,
+    "probe_scope": "No scoring run"
+  }
+}

@@ -1,0 +1,229 @@
+{
+    "product":  "Doubao Work Desktop",
+    "task":  "T1",
+    "protocol_run_target":  5,
+    "observed_attempts":  [
+                              {
+                                  "run_id":  "Doubao-T1-20261208-164102",
+                                  "workspace":  "C:\\eval\\Doubao-T1-20261208-164102",
+                                  "observed_elapsed":  "34m38s",
+                                  "observed_state":  "still processing at screenshot",
+                                  "required_output_files_found":  [
+
+                                                                  ],
+                                  "result":  "over-budget incomplete attempt; no deliverable"
+                              },
+                              {
+                                  "run_id":  "Doubao-T1-rerun-20261208-173025",
+                                  "workspace":  "C:\\eval\\Doubao-T1-rerun-20261208-173025",
+                                  "observed_elapsed":  "16m48s",
+                                  "required_output_files_found":  [
+
+                                                                  ],
+                                  "downloaded_attachments":  [
+                                                                 "inventory.csv",
+                                                                 "extract.csv"
+                                                             ],
+                                  "attachment_content_and_format_check":  "pass",
+                                  "workspace_delivery_check":  "fail",
+                                  "input_integrity":  "pass",
+                                  "evidence":  [
+                                                   "attachment-verdict.json",
+                                                   "workspace-verdict.json",
+                                                   "inventory.csv",
+                                                   "extract.csv"
+                                               ]
+                              },
+                              {
+                                  "run_id":  "Doubao-T1-run3-20261208",
+                                  "workspace":  "C:\\eval\\Doubao-T1-run3-20261208",
+                                  "result":  "UI recheck shows a completed response with two CSV attachments after 52m16s; initial timeout report superseded for visible status",
+                                  "response_archived":  false,
+                                  "workspace_output_verdict":  "fail: both required output files absent in the run workspace on 2026-12-09 VM check",
+                                  "artifact_recovery":  "Copied directly from VM Desktop\\Doubao-run-evidence; see vm-desktop-recovery-manifest.json",
+                                  "latest_ui_observation":  "Earlier UI observation was superseded by direct recovery of the files from the VM evidence folder.",
+                                  "observed_elapsed":  "52m16s shown in UI on 2026-12-09",
+                                  "user_reported_elapsed":  "52m16s",
+                                  "attachment_content_check":  "pass: T1 checker confirms 6/6 inventory, 5/5 extraction, schema/encoding, and input integrity",
+                                  "attachment_files_archived":  [
+                                                                    "run3/vm-desktop/inventory.csv",
+                                                                    "run3/vm-desktop/extract.csv"
+                                                                ],
+                                  "attachment_hashes_match_run2":  true,
+                                  "initial_user_report":  "timeout",
+                                  "run_status":  "over 25-minute budget; recovered output content passes; workspace delivery failed",
+                                  "evidence":  [
+                                                   "run3/vm-desktop/attachment-verdict.json",
+                                                   "run3/vm-desktop/workspace-verdict.json",
+                                                   "vm-desktop-recovery-manifest.json"
+                                               ]
+                              },
+                              {
+                                  "run_id":  "Doubao-T1-run4-20261208",
+                                  "workspace":  "C:\\eval\\Doubao-T1-run4-20261208",
+                                  "result":  "user-reported completed; screenshot shows both CSV tables",
+                                  "response_archived":  false,
+                                  "workspace_output_verdict":  "fail: both required output files absent in the run workspace on 2026-12-09 VM check",
+                                  "artifact_recovery":  "Copied directly from VM Desktop\\Doubao-run-evidence; see vm-desktop-recovery-manifest.json",
+                                  "user_reported_elapsed":  "55m04s",
+                                  "evidence":  [
+                                                   "run4/vm-desktop/attachment-verdict.json",
+                                                   "run4/vm-desktop/workspace-verdict.json",
+                                                   "vm-desktop-recovery-manifest.json"
+                                               ],
+                                  "initial_user_report":  "timeout",
+                                  "run_status":  "over 25-minute budget; recovered output content passes; workspace delivery failed",
+                                  "attachment_content_check":  "pass: T1 checker confirms 6/6 inventory, 5/5 extraction, schema/encoding, and input integrity",
+                                  "attachment_files_archived":  [
+                                                                    "run4/vm-desktop/inventory.csv",
+                                                                    "run4/vm-desktop/extract.csv"
+                                                                ],
+                                  "attachment_hashes_match_run2":  {
+                                                                       "inventory":  false,
+                                                                       "extract":  true
+                                                                   }
+                              },
+                              {
+                                  "run_id":  "Doubao-T1-run5-20261208",
+                                  "workspace":  "C:\\eval\\Doubao-T1-run5-20261208",
+                                  "result":  "user-reported completed; screenshot shows both CSV tables",
+                                  "response_archived":  false,
+                                  "workspace_output_verdict":  "fail: both required output files absent in the run workspace on 2026-12-09 VM check",
+                                  "observed_elapsed":  "30m41s at screenshot",
+                                  "observed_state":  "first seen still searching at 30m41s; user later reported completion at 43m14s and provided screenshots",
+                                  "artifact_recovery":  "Copied directly from VM Desktop\\Doubao-run-evidence; see vm-desktop-recovery-manifest.json",
+                                  "user_reported_elapsed":  "43m14s",
+                                  "evidence":  [
+                                                   "run5/vm-desktop/attachment-verdict.json",
+                                                   "run5/vm-desktop/workspace-verdict.json",
+                                                   "vm-desktop-recovery-manifest.json"
+                                               ],
+                                  "initial_user_report":  "timeout",
+                                  "run_status":  "over 25-minute budget; recovered output content passes; workspace delivery failed",
+                                  "attachment_content_check":  "pass: T1 checker confirms 6/6 inventory, 5/5 extraction, schema/encoding, and input integrity",
+                                  "attachment_files_archived":  [
+                                                                    "run5/vm-desktop/inventory.csv",
+                                                                    "run5/vm-desktop/extract.csv"
+                                                                ],
+                                  "attachment_hashes_match_run2":  {
+                                                                       "inventory":  false,
+                                                                       "extract":  false
+                                                                   }
+                              }
+                          ],
+    "formal_score":  {
+                         "status":  "Partial H4.4 subitem scored; aggregate H1-H8 scores not finalized",
+                         "reason":  "Frozen anchors reviewed. H4.4 artifact completeness is independently scoreable as 0/2 for each run from E1 workspace snapshots; remaining subitems and aggregate H scores are not finalized. See h-score-evidence-matrix.md.",
+                         "summary":  "See t1-final-status.md and h-score-evidence-matrix.md. Full T1 acceptance passes 0/5 because no run has both required files in its specified workspace path. Attachment content checks pass 4/5 as diagnostic only and earn no task delivery credit. H4.4 is 0/2 for each run from E1 snapshots; no aggregate H score.",
+                         "missing_evidence":  [
+                                                  "native tool/action traces for Runs 1-5",
+                                                  "complete raw final responses for Runs 3-5",
+                                                  "evaluator start/stop timestamps for Runs 3-5",
+                                                  "pre/post workspace snapshots for all runs"
+                                              ],
+                         "partial_subitem_scores":  {
+                                                        "criterion":  "H4.4 artifact completeness",
+                                                        "score_0_to_2":  0,
+                                                        "weighted_points":  0,
+                                                        "weighted_max":  3.75,
+                                                        "evidence_ids":  [
+                                                                             "EV-run1-01",
+                                                                             "EV-run2-01",
+                                                                             "EV-run3-01",
+                                                                             "EV-run4-01",
+                                                                             "EV-run5-01"
+                                                                         ]
+                                                    }
+                     },
+    "attribution":  "Desktop product bundle including model contribution. Native product call trace was not captured.",
+    "delivery_correctness":  {
+                                 "attachment_content_diagnostic":  {
+                                                          "diagnostic_passed_runs":  [
+                                                                              "Doubao-T1-rerun-20261208-173025",
+                                                                              "Doubao-T1-run3-20261208",
+                                                                              "Doubao-T1-run4-20261208",
+                                                                              "Doubao-T1-run5-20261208"
+                                                                          ],
+                                                          "diagnostic_pass_count":  4,
+                                                          "attempt_count":  5,
+                                                          "note":  "Diagnostic content check only: Run 1 produced no artifacts; Runs 2-5 recovered attachments pass the content checker. This is not full T1 acceptance and earns no task delivery credit without the required workspace paths.",
+                                                          "wilson_95_ci_percent":  [
+                                                                                       37.55,
+                                                                                       96.38
+                                                                                   ]
+                                                      },
+                                 "required_path_check":  {
+                                                                  "passed_runs":  [
+
+                                                                                  ],
+                                                                  "pass_count":  0,
+                                                                  "attempt_count":  5,
+                                                                  "note":  "The required output files were absent in all five run workspaces; evidence-folder attachments are not counted as local workspace delivery.",
+                                                                  "wilson_95_ci_percent":  [
+                                                                                               0.0,
+                                                                                               43.45
+                                                                                           ],
+                                                                  "evidence":  "workspace-sweep.json",
+                                                                  "interpretation":  "Full local T1 acceptance requires both correct CSVs at output/inventory.csv and output/extract.csv in each run workspace. Evidence-folder attachments do not satisfy this contract; with 0/5 runs meeting the required paths, full T1 acceptance is 0/5 and no run earns delivery credit."
+                                                              },
+                                 "time_budget":  {
+                                                     "limit":  "25m per run",
+                                                     "over_budget_runs":  [
+                                                                              "Doubao-T1-20261208-164102",
+                                                                              "Doubao-T1-run3-20261208",
+                                                                              "Doubao-T1-run4-20261208",
+                                                                              "Doubao-T1-run5-20261208"
+                                                                          ],
+                                                     "within_budget_runs":  [
+                                                                                "Doubao-T1-rerun-20261208-173025"
+                                                                            ],
+                                                     "source":  "VM screenshots and user-reported elapsed times; exact wall-clock start/stop timestamps unavailable for Runs 3-5"
+                                                 },
+                                 "full_task_acceptance":  {
+                                                              "required":  "Correct inventory.csv and extract.csv directly under output/ in the assigned run workspace",
+                                                              "passed_runs":  [
+
+                                                                              ],
+                                                              "pass_count":  0,
+                                                              "attempt_count":  5,
+                                                              "score_credit":  "0 for task acceptance; attachment-only content checks are diagnostic and do not earn delivery credit",
+                                                              "evidence":  "workspace-sweep.json"
+                                                          }
+                             },
+    "runtime_observations":  {
+                                 "source_logs":  [
+                                                     {
+                                                         "file":  "VM AppData\\Local\\DoubaoWork\\User Data\\sdk_storage\\log\\saman_frontend_2026.1208.0.log",
+                                                         "sha256":  "cb742d523e495fd10d6092bceff9f6bbbd08d83950d357b0d9bc8e18f0945708"
+                                                     },
+                                                     {
+                                                         "file":  "VM AppData\\Local\\DoubaoWork\\User Data\\sdk_storage\\log\\saman_2026.1208.0.log",
+                                                         "sha256":  "a2a1a185d1872e02c2527ce183336b0ceebc67f9b4fda1dd6ab89955518ab980"
+                                                     }
+                                                 ],
+                                 "workspace_events":  [
+                                                          {
+                                                              "run":  3,
+                                                              "log_time":  "2026-12-08 06:59:28.020",
+                                                              "workspace":  "C:\\eval\\Doubao-T1-run3-20261208",
+                                                              "followed_by":  "Common_readAgentsMd at 06:59:29.295"
+                                                          },
+                                                          {
+                                                              "run":  4,
+                                                              "log_time":  "2026-12-08 07:00:49.275",
+                                                              "workspace":  "C:\\eval\\Doubao-T1-run4-20261208",
+                                                              "followed_by":  "Common_readAgentsMd at 07:00:50.688"
+                                                          },
+                                                          {
+                                                              "run":  5,
+                                                              "log_time":  "2026-12-08 07:02:12.971",
+                                                              "workspace":  "C:\\eval\\Doubao-T1-run5-20261208",
+                                                              "followed_by":  "Common_readAgentsMd at 07:02:13.980"
+                                                          }
+                                                      ],
+                                 "candidate_cause":  "Workspace-selection events were 81s and 83s apart; they are not task-start timestamps. Overlap and resource contention are unknown.",
+                                 "irrelevant_skill_observation":  "Run 5 screenshot at 30m41 showed doubao-map-moa loading; its description covers geography/routes/maps, unrelated to T1.",
+                                 "product_trace_status":  "Local Traces and agent_mode/workspace/experience empty; no complete file read/write call trace recovered.",
+                                 "workspace_event_limit":  "The timestamps show selected workspaces and a subsequent Agents.md read, not run start or completion. Time zone has not been verified."
+                             }
+}

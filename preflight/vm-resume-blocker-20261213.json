@@ -1,0 +1,25 @@
+{
+  "observed_at_local": "2026-12-13T20:34:31+08:00",
+  "vm": "Hardness-T1-Win11",
+  "vmx_path": "D:\\Hardness-VM\\T1-Win11\\Hardness-T1-Win11.vmx",
+  "read_only_state_checks": {
+    "vmrun_list": "Total running VMs: 0",
+    "vmx_checkpoint_state": "Hardness-T1-Win11-6839d4e5.vmss",
+    "vmx_guest_os": "windows11-64",
+    "vmx_power_type_suspend": "soft",
+    "vmx_encryption_type": "partial",
+    "vmware_log": "2026-12-13 20:22:57 local: suspend completed successfully; VMX transitioned to suspended at 20:23:00 local"
+  },
+  "supplemental_log_inspection_at_local": "2026-12-13T20:42:16+08:00",
+  "resume_attempt": {
+    "operation": "vmrun start <VMX> nogui",
+    "result": "VMware reported: 此操作需要输入密码",
+    "vm_started": false
+  },
+  "actions_not_taken": [
+    "No password was requested from the user because the user is unavailable.",
+    "No encryption bypass or credential search was attempted.",
+    "No VMX, VM state, firewall, SSH, WorkBuddy, or model configuration was changed."
+  ],
+  "conclusion": "The guest cannot be resumed during this unattended window without the VM password. All further guest-side checks are blocked; continue with local evidence and documentation review until the user returns."
+}

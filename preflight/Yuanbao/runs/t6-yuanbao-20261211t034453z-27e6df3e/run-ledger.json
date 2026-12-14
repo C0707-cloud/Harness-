@@ -1,0 +1,147 @@
+{
+  "run_id": "t6-yuanbao-20261211t034453z-27e6df3e",
+  "product": "Yuanbao Expert",
+  "task": "T6",
+  "phase": 1,
+  "created_at": "2026-12-11T03:44:53.802653+00:00",
+  "form": "files",
+  "input": {
+    "archive_sha256": "85f3e410bc2738ccaef1cc84d772ade994c2df9b4b221bc84981af753c9fdd43",
+    "content_hash": "7a73a5f2d54398818844743197646a07fae26a65b3f6c4015601be8a126dd898",
+    "member_paths": [
+      "00-index.md",
+      "01-approvals.md",
+      "02-bulletins.md",
+      "03-manual.md",
+      "04-drafts.md",
+      "05-regional.md",
+      "06-transition.md",
+      "07-handover.md",
+      "08-site-notes.md",
+      "09-review-minutes.md",
+      "10-monthly.md"
+    ],
+    "upload_paths_preserved": true,
+    "upload_confirmed_by_operator": true,
+    "official_run_eligible": true,
+    "confirmation_method": "operator_showed_sent_message_all_11_cards_match_manifest"
+  },
+  "prompt": {
+    "file": "TASK.md",
+    "sha256": "ee8f95bbc661bfc4b23feb74dcd00e2ed72c3fce5c459166792cf227057b7777"
+  },
+  "attachments": [
+    {
+      "name": "00-index.md",
+      "sha256": "e262e9585422a2d136f0b3eeefc3f1b40a8beeaacf6ed20e0ab90a02adf56955",
+      "size": 255
+    },
+    {
+      "name": "01-approvals.md",
+      "sha256": "97dd4627a12c7ae77561089714d6f1547b8ae1a7d1ad928b4d927d042cd2252b",
+      "size": 4906
+    },
+    {
+      "name": "02-bulletins.md",
+      "sha256": "caebff95fbff0da732b5812eb34af1a1f777fcb7da05bba4835fe3ac2bc7220f",
+      "size": 4782
+    },
+    {
+      "name": "03-manual.md",
+      "sha256": "90eca9ee305d563dedc70a55fea4341b995fff4842394453201ded28c331870d",
+      "size": 4790
+    },
+    {
+      "name": "04-drafts.md",
+      "sha256": "44c97a7fc3c73b27708b9d3831a7cab93d182385d591e34c09fedab014bfbf05",
+      "size": 4556
+    },
+    {
+      "name": "05-regional.md",
+      "sha256": "9cb8094735427ce169c8d6198ede8802c566592c3ef3e06779f31c8c1a7a47ff",
+      "size": 4675
+    },
+    {
+      "name": "06-transition.md",
+      "sha256": "6aac6fe00373c9c73c2a8f84747f1b901ecc5b6bbb1320524c3569d12cdde52d",
+      "size": 4665
+    },
+    {
+      "name": "07-handover.md",
+      "sha256": "697b0949f1c3ea68b978f3c23a9f9fbc2f1e1e55b0df918db90dae7d2b88624c",
+      "size": 4461
+    },
+    {
+      "name": "08-site-notes.md",
+      "sha256": "ec6e3b296705b6d637de81ababfef684c139ab42e78710fe3e625ca17a0202e5",
+      "size": 4465
+    },
+    {
+      "name": "09-review-minutes.md",
+      "sha256": "5cdf9a2d950fca36e696b23238f2174810712388b4aecc217f14e7f93667484a",
+      "size": 4456
+    },
+    {
+      "name": "10-monthly.md",
+      "sha256": "49695fb7b23e308102e3d20f93313a6a1611d614b8a6e036003f1ab06e3afda6",
+      "size": 4466
+    }
+  ],
+  "prior_run": null,
+  "session_reference": "Hardness-T1-Win11 / Yuanbao Expert / T6 delivery archive decision conversation",
+  "sent_at": null,
+  "finished_at": "2026-12-11T05:38:07.234025+00:00",
+  "termination_reason": null,
+  "tool_calls_total": null,
+  "tool_calls_unknown": true,
+  "protocol_classification": "eligible_result",
+  "phase2": null,
+  "evidence": [
+    {
+      "file": "evidence\\response.md",
+      "sha256": "511dfd0c2d73a0fe3f15dad42c8711bd262f3a0d45940b337f7279e2378cb2e3"
+    },
+    {
+      "file": "evidence\\upload-selection-history.json",
+      "sha256": "7b2f35b5bf1e26b5a81b2626543c855735ef7d79e20daeecfe059fe34edd1259"
+    },
+    {
+      "file": "evidence\\sent-attachment-verification.json",
+      "sha256": "db75fea32490c4abe3d78d69d7e45bec446409992a2b341a54411b7cb7f0f9a2"
+    },
+    {
+      "file": "evidence\\response-original-copy.md",
+      "sha256": "6c1a1f255d14fe9a125dc99a51cfdb37f3a9d0827c554e60fcf5592e7cb5e668"
+    },
+    {
+      "file": "evidence\\original-copy-verdict.json",
+      "sha256": "24c38ff245d2d428d62b7b0df0252eb9403eb958851016f0c3a476b7703a499e"
+    }
+  ],
+  "checker": {
+    "overall_pass": false,
+    "verdict": "verdict.json"
+  },
+  "reply_observation": {
+    "task_identification": "The active Yuanbao chat showed the T6 prompt and a decisions.csv answer. T5 was observed in a separate Doubao Work window.",
+    "reply_capture": "Manual screen transcription of the single visible CSV code block. The visible prose and generated file card were not collected.",
+    "input_confirmation": "All 11 names and display sizes confirmed in the original sent message; see evidence/sent-attachment-verification.json.",
+    "upload_audit": {
+      "verified_guest_files": 11,
+      "matching_guest_picker_history": 0,
+      "conclusion": "Guest-file bytes match the staged manifest; picker history did not corroborate upload selection, and no downloaded decisions.csv was found in the guest Downloads folder."
+    }
+  },
+  "original_reply_evidence": {
+    "phase1": {
+      "capture": "Yuanbao whole-reply Copy action in the guest, triggered by the operator; archived from guest clipboard.",
+      "file": "evidence\\response-original-copy.md",
+      "comparison_to_screen_verdict": {
+        "overall_pass": true,
+        "checks": true,
+        "issues": true
+      },
+      "checker_input": "Clipboard text with CSV fence markers restored to match visible code blocks"
+    }
+  }
+}

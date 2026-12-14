@@ -1,0 +1,11 @@
+{
+    "schema":  "yuanbao-uia-probe-v1",
+    "observed_utc":  "2026-12-09T12:21:35.9151493Z",
+    "probe_mode":  "read-only; no message text or screenshots captured",
+    "stage":  "complete",
+    "candidates":  [
+
+                   ],
+    "error":  "System.Management.Automation.MethodInvocationException",
+    "error_message":  "使用“2”个参数调用“FindAll”时发生异常:“无法识别的错误。”"
+}

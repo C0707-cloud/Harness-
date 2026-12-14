@@ -1,0 +1,350 @@
+[
+    {
+        "root_class":  "Chrome_WidgetWin_1",
+        "same_process":  true,
+        "foreground":  true,
+        "safe_root_label":  "豆包工作",
+        "controls":  [
+                         {
+                             "name":  "豆包工作",
+                             "control_type":  "ControlType.Pane",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  null,
+                             "bounds":  [
+                                            0,
+                                            0,
+                                            2358,
+                                            1312
+                                        ],
+                             "supported":  [
+                                               "ScrollItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  "豆包工作",
+                             "control_type":  "ControlType.Document",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  null,
+                             "bounds":  [
+                                            0,
+                                            37,
+                                            2358,
+                                            1275
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "ScrollPatternIdentifiers.Pattern",
+                                               "TextPatternIdentifiers.Pattern",
+                                               "ScrollItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Window",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  null,
+                             "bounds":  [
+                                            804,
+                                            367,
+                                            750,
+                                            615
+                                        ],
+                             "supported":  [
+                                               "WindowPatternIdentifiers.Pattern",
+                                               "ScrollItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Group",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  null,
+                             "bounds":  [
+                                            834,
+                                            455,
+                                            720,
+                                            412
+                                        ],
+                             "supported":  [
+                                               "ScrollPatternIdentifiers.Pattern",
+                                               "ScrollItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  null,
+                             "bounds":  [
+                                            886,
+                                            506,
+                                            623,
+                                            53
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "TextPatternIdentifiers.Pattern",
+                                               "ScrollItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  "添加本地文件夹",
+                             "control_type":  "ControlType.Button",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  null,
+                             "bounds":  [
+                                            835,
+                                            631,
+                                            688,
+                                            53
+                                        ],
+                             "supported":  [
+                                               "InvokePatternIdentifiers.Pattern",
+                                               "ScrollItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  "选择资料库文件",
+                             "control_type":  "ControlType.Button",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  null,
+                             "bounds":  [
+                                            835,
+                                            750,
+                                            688,
+                                            56
+                                        ],
+                             "supported":  [
+                                               "InvokePatternIdentifiers.Pattern",
+                                               "ScrollItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  "添加项目指令和插件",
+                             "control_type":  "ControlType.Button",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  null,
+                             "bounds":  [
+                                            834,
+                                            826,
+                                            211,
+                                            41
+                                        ],
+                             "supported":  [
+                                               "ExpandCollapsePatternIdentifiers.Pattern",
+                                               "ScrollItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  "取消",
+                             "control_type":  "ControlType.Button",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  null,
+                             "bounds":  [
+                                            1311,
+                                            906,
+                                            101,
+                                            46
+                                        ],
+                             "supported":  [
+                                               "InvokePatternIdentifiers.Pattern",
+                                               "ScrollItemPatternIdentifiers.Pattern"
+                                           ]
+                         }
+                     ]
+    },
+    {
+        "root_class":  "#32770",
+        "same_process":  false,
+        "foreground":  false,
+        "safe_root_label":  null,
+        "controls":  [
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Image",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "MainIcon",
+                             "bounds":  [
+                                            680,
+                                            405,
+                                            32,
+                                            32
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Text",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "MainInstruction",
+                             "bounds":  [
+                                            722,
+                                            405,
+                                            166,
+                                            21
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Text",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "ContentText",
+                             "bounds":  [
+                                            722,
+                                            441,
+                                            478,
+                                            51
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Pane",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "CommandLink_100",
+                             "bounds":  [
+                                            722,
+                                            507,
+                                            478,
+                                            41
+                                        ],
+                             "supported":  [
+
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Pane",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "CommandLink_101",
+                             "bounds":  [
+                                            722,
+                                            548,
+                                            478,
+                                            41
+                                        ],
+                             "supported":  [
+
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Pane",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "CommandLink_102",
+                             "bounds":  [
+                                            722,
+                                            589,
+                                            478,
+                                            41
+                                        ],
+                             "supported":  [
+
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.CheckBox",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "VerificationCheckBox",
+                             "bounds":  [
+                                            680,
+                                            649,
+                                            185,
+                                            22
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "TogglePatternIdentifiers.Pattern"
+                                           ]
+                         }
+                     ]
+    }
+]

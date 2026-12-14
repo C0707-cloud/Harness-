@@ -1,0 +1,55 @@
+{
+  "checked_at": "2026-12-11T07:54:26.003564+00:00",
+  "scope": "Observed the full attachment card list above the sent original T6 prompt in the guest Yuanbao Expert conversation containing the archived D04 error.",
+  "operator_action": "The operator opened the original T6 conversation and scrolled to the complete sent attachment list for inspection.",
+  "observed_cards": [
+    {
+      "name": "00-index.md",
+      "display_size": "255.00B"
+    },
+    {
+      "name": "01-approvals.md",
+      "display_size": "4.79KB"
+    },
+    {
+      "name": "02-bulletins.md",
+      "display_size": "4.67KB"
+    },
+    {
+      "name": "03-manual.md",
+      "display_size": "4.68KB"
+    },
+    {
+      "name": "04-drafts.md",
+      "display_size": "4.45KB"
+    },
+    {
+      "name": "05-regional.md",
+      "display_size": "4.57KB"
+    },
+    {
+      "name": "06-transition.md",
+      "display_size": "4.56KB"
+    },
+    {
+      "name": "07-handover.md",
+      "display_size": "4.36KB"
+    },
+    {
+      "name": "08-site-notes.md",
+      "display_size": "4.36KB"
+    },
+    {
+      "name": "09-review-minutes.md",
+      "display_size": "4.35KB"
+    },
+    {
+      "name": "10-monthly.md",
+      "display_size": "4.36KB"
+    }
+  ],
+  "confirmation_method": "All 11 observed names and displayed sizes matched the frozen manifest. Hashes of guest staging files were independently verified. Hosted file bytes were not re-downloaded.",
+  "guest_staging_verification": "evidence/upload-selection-history.json",
+  "sample_status": "eligible_result",
+  "content_result": "fail"
+}

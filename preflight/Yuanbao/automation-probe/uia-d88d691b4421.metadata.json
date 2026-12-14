@@ -1,0 +1,19 @@
+{
+  "probe_id": "d88d691b4421",
+  "started_utc": "2026-12-09T12:08:24.990288+00:00",
+  "finished_utc": "2026-12-09T12:08:56.242797+00:00",
+  "elapsed_seconds": 31.253,
+  "guest_script_sha256": "c32b09250a0980972650f6ef5be8c3aabfedeb4f8b14b1413c59dc4431e9e4fa",
+  "result_sha256": "5f654203af781738287c03ee780f99bcf9f7c602cbc4d71c6da9acf15d3c84f2",
+  "result_file": "preflight/Yuanbao/automation-probe/uia-d88d691b4421.json",
+  "read_only": true,
+  "action": "SelectExpert",
+  "candidate_count": 1,
+  "yuanbao_title_count": 1,
+  "foreground": false,
+  "mode_options": [
+    "probe_error:RuntimeException"
+  ],
+  "expert_selected": false,
+  "error": null
+}

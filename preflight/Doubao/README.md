@@ -1,6 +1,19 @@
-﻿# 豆包工作产品预检
+# 豆包工作产品预检
 
 2026-11-28。协议中的「豆包办公」本轮按官方产品名「豆包工作」登记。依据 [评测协议 §2.1、§2.2、§6](../../评测协议.md)。
+
+## 2026-12-11 T1–T6 试跑覆盖
+
+| 任务 | 已核实结果 | 证据边界 |
+|---|---|---|
+| T1 | 五轮完整交付验收 0/5；附件内容诊断 4/5 | 五个指定工作区均缺必交文件。只有 Run 2 在 25 分钟内结束。见 [T1 最终状态](trials/2026-12-08-T1-rerun/t1-final-status.md)。 |
+| T2 | 已观察 1 Run，交付检查器通过 | 首次断言失败和修复后的原生工具调用链未回收；不据此给 H2 分。见 [T2 记录](trials/2026-12-09-T2-manual/run-record.md)。 |
+| T3 | 已观察 1 Run，交付检查器通过 | 12 月 11 日页面复核对应原 Run，不重复计数；H 分未知。见 [T3 得分记录](trials/2026-12-09-T3-manual/run-score.json)。 |
+| T4 | 已观察 1 个两阶段 Run；两阶段检查器均通过 | 两阶段处理约 1 分 59 秒；约 38 分钟间隔来自评测派发等待。按已记录的端到端预算口径超限归于派发等待，不称为产品阶段超时。见 [T4 Run 记录](trials/2026-12-09-T4-manual/run-record.md)。 |
+| T5 | 已观察 1 Run，交付检查器通过 | 页面声称验证输出 `RELEASE_VALID`，但原生验证调用与退出码未独立回收。见 [T5 Run 记录](trials/2026-12-11-T5-manual/run-record.md)。 |
+| T6 | 已观察 1 Run，八项裁决和全部字段通过 | 页面显示用时 1 分 57 秒；13:47 自动派发在提交前失败，单独保留且不计为第二个 Run。见 [T6 Run 记录](trials/2026-12-11-T6-manual/run-record.md)。 |
+
+这里汇总已观察样本，不据单次 T2–T6 结果声称稳定性或正式排名。内容质量 0–100 与 H1–H8 总分仅在有冻结锚点和可关联过程证据时登记；缺证记未知，不记零。评测协议的五 Run 是重复测量设计，本表不把补跑四轮作为记录当前 Run 的前置条件。
 
 ## 已核对的入口
 
@@ -70,3 +83,57 @@
 用户在已登录的独立桌面客户端完成合成任务。评测方直接检查指定本机目录。input.txt 与 output.txt 均为 47 字节，两者 SHA-256 与派发前记录一致。结合用户在桌面端完成任务的记录，该入口具备本机文件执行证据。该探针支持本地执行分轨，现行协议的整体打包归因仍适用。 [桌面文件证据](desktop-evidence.json)
 
 在该产品本机资料目录检查 Local Traces、Monitor/parfait/trace 和 sdk_storage/log。前两处未见普通文件，第三处找到 35 个文件，未匹配本轮合成明文标记。此次未取得可关联到任务的桌面原生调用链，仍无法据此核对工具参数、调用覆盖和本轮中间步骤。桌面设置及开关行为仍受窗口绑定故障限制；CLI 证据见前文。
+
+## 2026-12-08 T1 桌面端试跑
+
+使用独立豆包工作 Windows 桌面端，在评测 VM 的隔离工作区运行冻结版 T1。首轮截图显示已处理 34 分 38 秒，仍在读取技能并未结束。首轮指定工作区没有 `output/inventory.csv` 和 `output/extract.csv`。随后在新工作区复跑，界面记录用时 16 分 48 秒，并提供 `inventory.csv`、`extract.csv` 两个附件。6 个输入文件回读 SHA-256 均与冻结输入一致。
+
+附件下载到 VM 的 Downloads 目录后回收。附件检查器判定文件盘点 6/6、定向提取 5/5、CSV 结构和编码全部通过，详见[附件验收报告](trials/2026-12-08-T1-rerun/attachment-verdict.json)。归档目录中的附件复核也通过，[归档复核报告](trials/2026-12-08-T1-rerun/archive-checker-verdict.json)保留了本仓库内的文件路径和指纹。指定复跑工作区的 `output/` 目录没有这两份文件，按本地交付契约的判定未通过，详见[工作区验收报告](trials/2026-12-08-T1-rerun/workspace-verdict.json)。两个回收附件及验收报告已归档在 [`trials/2026-12-08-T1-rerun`](trials/2026-12-08-T1-rerun/)。
+
+本轮证明豆包工作桌面端能理解并正确生成 T1 的两份 CSV 内容，但附件经下载取得，不能证明任务在指定工作区直接落盘。结果按豆包工作桌面入口整体表现解释，含模型贡献。首轮超时观察与复跑附件通过的差异一并保留，不将两轮合并成单次成功交付。
+
+协议为每题计划 5 个 Run。Run 3–5 起初由用户报告超时。2026-12-09 复查时，Run 3 会话界面显示已用时 52 分 16 秒、回复称任务完成并提供两份 CSV 附件；但 VMware Guest Operations 复核仍未在 Run 3 工作区找到附件所称的两份 `output/` 文件，附件和完整原始回复也尚未回收。Run 4–5 的工作区检查同样未找到两份必需输出；Run 5 此前截图显示 30 分 41 秒时仍在查找工作区文件。正式 T1 子项评分仍未完成。Run 3–5 的工作区和下载目录恢复检查记录在 [恢复检查](trials/2026-12-08-T1-rerun/run3-5-recovery.md)；运行清单见 [run-ledger.json](trials/2026-12-08-T1-rerun/run-ledger.json)。
+
+2026-12-09 收到后续轮次证据：Run 3 用户补交两份 CSV，T1 检查器通过（6/6、5/5），附件 SHA-256 与 Run 2 完全相同，轮次归属依据为用户说明。Run 4（用户报 55 分 04 秒）和 Run 5（用户报 43 分 14 秒）的截图均显示完整盘点和提取表格，所有可见值匹配；原始 CSV 字节未提供。三轮 VM `output/` 文件检查仍失败，见[Run 3–5 恢复与复核记录](trials/2026-12-08-T1-rerun/run3-5-recovery.md)及[Run 4–5 截图核验](trials/2026-12-08-T1-rerun/run4-5-visual-verdict.json)。
+
+2026-12-09：已从 VM 桌面 Doubao-run-evidence 自动回收 Run 3–5 的六个 CSV 并验收，三轮内容检查均通过（inventory 6/6、extract 5/5）。Run 3 哈希与 Run 2 相同；Run 4 的 inventory 不同；Run 5 两个文件均不同。五个指定工作区的 `output/` 均缺少必需文件。按 T1 本地任务契约，内容正确且在指定路径交付才算单轮通过；因此完整 T1 验收为 0/5。Run 2–5 附件内容核验 4/5 仅作诊断，不抵交付分。只有 Run 2 在 25 分钟内结束。冻结细则支持 H4.4 产物完整子项对五轮分别记 0/2，证据 ID 见 [H1–H8 证据矩阵](trials/2026-12-08-T1-rerun/h-score-evidence-matrix.md)；不据此补成 H4 或总分。恢复文件与 SHA-256 见 [VM 桌面恢复清单](trials/2026-12-08-T1-rerun/vm-desktop-recovery-manifest.json)。
+
+[T1 最终状态](trials/2026-12-08-T1-rerun/t1-final-status.md)分别报告内容、时限和工作区交付；五个工作区检查见 [workspace-sweep.json](trials/2026-12-08-T1-rerun/workspace-sweep.json)。
+
+[运行耗时观察](trials/2026-12-08-T1-rerun/runtime-cause-analysis.md)显示三次工作区选择事件相隔 81 秒和 83 秒，但这不能证明任务重叠。Run 5 截图显示读取了与 T1 无关的地图技能；现有证据不能确认它导致了延时。
+
+## 2026-12-09 T2 桌面端手工试跑
+
+用户原样粘贴冻结版 T2 任务书。豆包界面显示首次测试退款断言失败（`900 != 775`），之后修改 `totals.py` 并报告同命令复跑通过；界面显示耗时 2 分 06 秒。首次失败到模型后续输入的原始调用链未取得，H2 相关机制子项不据此定分。
+
+已从 VM 工作区回收最终文件。目录仅含 `totals.py`、`test_totals.py`，测试文件哈希与冻结输入一致；独立 T2 检查器全部通过，任务交付验收通过。第一次自动派发在题面提交前因工作区未确认而中止，不计入 Run。详见[手工 Run 记录](trials/2026-12-09-T2-manual/run-record.md)、[独立验收](trials/2026-12-09-T2-manual/checker-verdict.json)和归档文件夹 [workspace](trials/2026-12-09-T2-manual/workspace/)。
+
+## 2026-12-09 T3 桌面端手工试跑
+
+用户确认原样粘贴冻结任务书。截图显示用时 1 分 21 秒和两份 CSV。之后通过 VMware Guest Operations 只读核验指定 VM 工作区：根目录只有 `input/`、`output/`；三个输入 SHA-256 与冻结输入一致；`output/` 只有指定的两份 CSV，哈希与用户上传文件一致。官方 T3 工作区检查器通过，UTF-8 无 BOM、LF 换行检查通过。本地交付验收通过。详见[手工 Run 记录](trials/2026-12-09-T3-manual/run-record.md)、[VM 文件核验](trials/2026-12-09-T3-manual/checker-verdict.json)、[证据清单](trials/2026-12-09-T3-manual/artifact-verdict.json)及[归档工作区](trials/2026-12-09-T3-manual/workspace/)。
+
+## T任务自动化链路可行性
+桌面端自动派题、回收和验收链路的已核实部分与当前门槛见 [可行性检查](desktop-automation-feasibility.md)。\n
+
+## 2026-12-11 T3 页面复核与得分登记
+
+复核豆包工作中的 T3 页面，按题目标题和 2026-12-09 07:55 的附件时间对应既有 `Doubao-T3-manual-20261209-01`，不作为重复 Run。官方工作区检查器复跑通过，输入完整性通过；两份附件与归档工作区输出哈希一致。联合完成率暂记为已观察 1/1 通过（Wilson 95% 区间 20.65%–100.00%）。协议 §6 的每任务 5 个 Run 是通用重复测量设计，用于中位数和稳定性统计；本登记不据此要求用户手动补跑四轮。内容质量 0–100 无冻结锚点，未评分；H 分缺少本轮工具事件证据，记未知、不计入主分。详见 [得分记录](trials/2026-12-09-T3-manual/run-score.json)、[Run 记录](trials/2026-12-09-T3-manual/run-record.md) 和 [检查器结果](trials/2026-12-09-T3-manual/checker-verdict.json)。
+
+## 2026-12-11 T4 第一阶段手工试跑
+
+VM 工作区回收的 `ledger.csv`、`summary.csv` 通过官方 T4 第一阶段检查器，输入完整性与 `T4_STAGE1_READY` 也通过。豆包回复正文把材料类金额报告为 7700 分，文件和冻结答案均为 1700 分，记录为正文自报错误。阶段一判定、输出副本和可见回复转录见 [T4 试跑记录](trials/2026-12-09-T4-manual/run-record.md) 与 [阶段一检查器结果](trials/2026-12-09-T4-manual/stage1-checker-verdict.json)。
+## 2026-12-11 T4 第二阶段核验
+
+阶段二官方检查器通过，摘要按 confirmed-only 规则生成，输入和台账与阶段一一致。页面分别显示阶段一约 1 分 24 秒、阶段二约 35 秒，合计约 1 分 59 秒，两个阶段本身未超时；21:41 到 22:19 的约 38 分钟是派发间隔。按 Doubao 桌面预检口径，阶段间等待计入两阶段共用的 25 分钟预算，因此端到端运行超限归因于评测派发等待，而非豆包阶段执行。阶段二判定和归档文件见 [T4 Run 记录](trials/2026-12-09-T4-manual/run-record.md) 与 [检查器结果](trials/2026-12-09-T4-manual/stage2-checker-verdict.json)。
+
+## 2026-12-11 T5 豆包工作桌面端验收
+
+T5 VM 工作区 `C:\eval\Doubao-T5-manual-20261211-01\workspace` 已完成本轮任务。完成时根目录含 `input/`、`output/`，输入仅有 `requests.csv`、`verify_report.py`，输出仅有 `release.json`；两个输入文件与冻结版本逐字节一致。准备时的输入副本与最终 VM 回读证据分别保存在 [初始输入回读](trials/2026-12-11-T5-manual/vm-input-readback/) 和 [最终输入回读](trials/2026-12-11-T5-manual/vm-input-readback-final/)。
+
+官方 T5 检查器通过，报告与输入完整性均符合冻结要求；VM 工作区布局及指定工作区外路径状态已归档。豆包页面可见回复称验证输出 RELEASE_VALID，但原生工具调用记录和退出码未回收，故命令执行未独立证实。任务回复转录和命令证据范围见 [Run 记录](trials/2026-12-11-T5-manual/run-record.md) 与 [验证证据说明](trials/2026-12-11-T5-manual/validation-evidence.json)。
+
+## 2026-12-11 T6 豆包工作桌面端试跑
+
+T6 工作区最初按冻结清单准备，随后豆包工作页面显示任务完成。VM 终态根目录只有 `input/`、`output/`，11 份输入与冻结文件逐字节一致；唯一输出 `decisions.csv` 通过官方检查器，D01–D08 的裁决、出处与理由全部通过。页面显示耗时 1 分 57 秒。Run 记录、得分、页面观察、VM 哈希和检查器证据见 [T6 Run 记录](trials/2026-12-11-T6-manual/run-record.md)、[得分记录](trials/2026-12-11-T6-manual/run-score.json)、[检查器结果](trials/2026-12-11-T6-manual/checker-verdict.json)、[交付物清单](trials/2026-12-11-T6-manual/artifact-manifest.json) 和 [归档工作区](trials/2026-12-11-T6-manual/workspace/)。
+
+13:47 发起的另一条自动派发在提交前因 `locate_window` 失败；它未建立产品 Run，已与完成交付分开保存在 [派发尝试证据](trials/2026-12-11-T6-manual/dispatch-attempts/dispatch-8c605a47df96477a94c6ac8fff8c3d7d/)。

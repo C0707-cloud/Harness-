@@ -1,0 +1,480 @@
+{
+    "schema":  "yuanbao-uia-probe-v1",
+    "observed_utc":  "2026-12-09T12:25:09.0433822Z",
+    "probe_mode":  "read-only; no message text or screenshots captured",
+    "stage":  "complete",
+    "candidates":  [
+                       {
+                           "process_id":  3440,
+                           "title_tag":  "yuanbao",
+                           "foreground":  true,
+                           "window_class":  "Chrome_WidgetWin_1",
+                           "native_handle":  66476,
+                           "renderer_accessibility":  [
+                                                          "MSAA:0x00000000"
+                                                      ],
+                           "descendant_count":  143,
+                           "control_type_counts":  {
+                                                       "ControlType.Button":  28,
+                                                       "ControlType.Image":  4,
+                                                       "ControlType.Hyperlink":  1,
+                                                       "ControlType.TabItem":  2,
+                                                       "ControlType.Text":  32,
+                                                       "ControlType.Edit":  2,
+                                                       "ControlType.Tab":  2,
+                                                       "ControlType.Group":  45,
+                                                       "ControlType.Pane":  25,
+                                                       "ControlType.ToolBar":  1,
+                                                       "ControlType.Document":  1
+                                                   },
+                           "matching_controls":  [
+                                                     {
+                                                         "name":  null,
+                                                         "control_type":  "ControlType.Group",
+                                                         "class_name":  "yb-recent-conv-list__item-name",
+                                                         "automation_id":  null,
+                                                         "enabled":  true,
+                                                         "focusable":  false,
+                                                         "patterns":  [
+                                                                          "InvokePatternIdentifiers.Pattern",
+                                                                          "ScrollItemPatternIdentifiers.Pattern"
+                                                                      ],
+                                                         "bounds":  [
+                                                                        310,
+                                                                        715,
+                                                                        224,
+                                                                        32
+                                                                    ]
+                                                     },
+                                                     {
+                                                         "name":  null,
+                                                         "control_type":  "ControlType.Text",
+                                                         "class_name":  null,
+                                                         "automation_id":  null,
+                                                         "enabled":  true,
+                                                         "focusable":  false,
+                                                         "patterns":  [
+                                                                          "TextPatternIdentifiers.Pattern",
+                                                                          "ScrollItemPatternIdentifiers.Pattern"
+                                                                      ],
+                                                         "bounds":  [
+                                                                        318,
+                                                                        721,
+                                                                        146,
+                                                                        19
+                                                                    ]
+                                                     },
+                                                     {
+                                                         "name":  null,
+                                                         "control_type":  "ControlType.Group",
+                                                         "class_name":  "yb-nav__footer",
+                                                         "automation_id":  null,
+                                                         "enabled":  true,
+                                                         "focusable":  false,
+                                                         "patterns":  [
+                                                                          "InvokePatternIdentifiers.Pattern",
+                                                                          "ScrollItemPatternIdentifiers.Pattern"
+                                                                      ],
+                                                         "bounds":  [
+                                                                        302,
+                                                                        764,
+                                                                        248,
+                                                                        108
+                                                                    ]
+                                                     },
+                                                     {
+                                                         "name":  null,
+                                                         "control_type":  "ControlType.Group",
+                                                         "class_name":  null,
+                                                         "automation_id":  null,
+                                                         "enabled":  true,
+                                                         "focusable":  false,
+                                                         "patterns":  [
+                                                                          "InvokePatternIdentifiers.Pattern",
+                                                                          "ScrollItemPatternIdentifiers.Pattern"
+                                                                      ],
+                                                         "bounds":  [
+                                                                        320,
+                                                                        776,
+                                                                        212,
+                                                                        38
+                                                                    ]
+                                                     },
+                                                     {
+                                                         "name":  null,
+                                                         "control_type":  "ControlType.Text",
+                                                         "class_name":  null,
+                                                         "automation_id":  null,
+                                                         "enabled":  true,
+                                                         "focusable":  false,
+                                                         "patterns":  [
+                                                                          "TextPatternIdentifiers.Pattern",
+                                                                          "ScrollItemPatternIdentifiers.Pattern"
+                                                                      ],
+                                                         "bounds":  [
+                                                                        379,
+                                                                        786,
+                                                                        16,
+                                                                        17
+                                                                    ]
+                                                     },
+                                                     {
+                                                         "name":  null,
+                                                         "control_type":  "ControlType.Text",
+                                                         "class_name":  null,
+                                                         "automation_id":  null,
+                                                         "enabled":  true,
+                                                         "focusable":  false,
+                                                         "patterns":  [
+                                                                          "TextPatternIdentifiers.Pattern",
+                                                                          "ScrollItemPatternIdentifiers.Pattern"
+                                                                      ],
+                                                         "bounds":  [
+                                                                        401,
+                                                                        786,
+                                                                        72,
+                                                                        17
+                                                                    ]
+                                                     },
+                                                     {
+                                                         "name":  null,
+                                                         "control_type":  "ControlType.Group",
+                                                         "class_name":  "yb-nav__user",
+                                                         "automation_id":  null,
+                                                         "enabled":  true,
+                                                         "focusable":  false,
+                                                         "patterns":  [
+                                                                          "InvokePatternIdentifiers.Pattern",
+                                                                          "ScrollItemPatternIdentifiers.Pattern"
+                                                                      ],
+                                                         "bounds":  [
+                                                                        314,
+                                                                        814,
+                                                                        224,
+                                                                        52
+                                                                    ]
+                                                     },
+                                                     {
+                                                         "name":  null,
+                                                         "control_type":  "ControlType.Group",
+                                                         "class_name":  null,
+                                                         "automation_id":  null,
+                                                         "enabled":  true,
+                                                         "focusable":  false,
+                                                         "patterns":  [
+                                                                          "InvokePatternIdentifiers.Pattern",
+                                                                          "ScrollItemPatternIdentifiers.Pattern"
+                                                                      ],
+                                                         "bounds":  [
+                                                                        314,
+                                                                        824,
+                                                                        224,
+                                                                        32
+                                                                    ]
+                                                     },
+                                                     {
+                                                         "name":  null,
+                                                         "control_type":  "ControlType.Group",
+                                                         "class_name":  "image-container",
+                                                         "automation_id":  null,
+                                                         "enabled":  true,
+                                                         "focusable":  false,
+                                                         "patterns":  [
+                                                                          "InvokePatternIdentifiers.Pattern",
+                                                                          "ScrollItemPatternIdentifiers.Pattern"
+                                                                      ],
+                                                         "bounds":  [
+                                                                        322,
+                                                                        824,
+                                                                        32,
+                                                                        32
+                                                                    ]
+                                                     },
+                                                     {
+                                                         "name":  null,
+                                                         "control_type":  "ControlType.Text",
+                                                         "class_name":  null,
+                                                         "automation_id":  null,
+                                                         "enabled":  true,
+                                                         "focusable":  false,
+                                                         "patterns":  [
+                                                                          "TextPatternIdentifiers.Pattern",
+                                                                          "ScrollItemPatternIdentifiers.Pattern"
+                                                                      ],
+                                                         "bounds":  [
+                                                                        362,
+                                                                        830,
+                                                                        14,
+                                                                        19
+                                                                    ]
+                                                     },
+                                                     {
+                                                         "name":  null,
+                                                         "control_type":  "ControlType.Group",
+                                                         "class_name":  null,
+                                                         "automation_id":  null,
+                                                         "enabled":  true,
+                                                         "focusable":  false,
+                                                         "patterns":  [
+                                                                          "InvokePatternIdentifiers.Pattern",
+                                                                          "ScrollItemPatternIdentifiers.Pattern"
+                                                                      ],
+                                                         "bounds":  [
+                                                                        584,
+                                                                        734,
+                                                                        664,
+                                                                        98
+                                                                    ]
+                                                     },
+                                                     {
+                                                         "name":  null,
+                                                         "control_type":  "ControlType.Group",
+                                                         "class_name":  null,
+                                                         "automation_id":  null,
+                                                         "enabled":  true,
+                                                         "focusable":  false,
+                                                         "patterns":  [
+                                                                          "InvokePatternIdentifiers.Pattern",
+                                                                          "ScrollItemPatternIdentifiers.Pattern"
+                                                                      ],
+                                                         "bounds":  [
+                                                                        584,
+                                                                        734,
+                                                                        664,
+                                                                        98
+                                                                    ]
+                                                     },
+                                                     {
+                                                         "name":  null,
+                                                         "control_type":  "ControlType.Group",
+                                                         "class_name":  null,
+                                                         "automation_id":  null,
+                                                         "enabled":  true,
+                                                         "focusable":  false,
+                                                         "patterns":  [
+                                                                          "InvokePatternIdentifiers.Pattern",
+                                                                          "ScrollItemPatternIdentifiers.Pattern"
+                                                                      ],
+                                                         "bounds":  [
+                                                                        607,
+                                                                        751,
+                                                                        618,
+                                                                        20
+                                                                    ]
+                                                     },
+                                                     {
+                                                         "name":  null,
+                                                         "control_type":  "ControlType.Group",
+                                                         "class_name":  null,
+                                                         "automation_id":  null,
+                                                         "enabled":  true,
+                                                         "focusable":  true,
+                                                         "patterns":  [
+                                                                          "TextPatternIdentifiers.Pattern",
+                                                                          "ScrollItemPatternIdentifiers.Pattern"
+                                                                      ],
+                                                         "bounds":  [
+                                                                        607,
+                                                                        751,
+                                                                        618,
+                                                                        20
+                                                                    ]
+                                                     },
+                                                     {
+                                                         "name":  null,
+                                                         "control_type":  "ControlType.Text",
+                                                         "class_name":  null,
+                                                         "automation_id":  null,
+                                                         "enabled":  true,
+                                                         "focusable":  false,
+                                                         "patterns":  [
+                                                                          "TextPatternIdentifiers.Pattern",
+                                                                          "ScrollItemPatternIdentifiers.Pattern"
+                                                                      ],
+                                                         "bounds":  [
+                                                                        607,
+                                                                        751,
+                                                                        98,
+                                                                        19
+                                                                    ]
+                                                     },
+                                                     {
+                                                         "name":  null,
+                                                         "control_type":  "ControlType.Button",
+                                                         "class_name":  null,
+                                                         "automation_id":  null,
+                                                         "enabled":  true,
+                                                         "focusable":  true,
+                                                         "patterns":  [
+                                                                          "ExpandCollapsePatternIdentifiers.Pattern",
+                                                                          "ScrollItemPatternIdentifiers.Pattern"
+                                                                      ],
+                                                         "bounds":  [
+                                                                        601,
+                                                                        787,
+                                                                        28,
+                                                                        28
+                                                                    ]
+                                                     },
+                                                     {
+                                                         "name":  null,
+                                                         "control_type":  "ControlType.Button",
+                                                         "class_name":  null,
+                                                         "automation_id":  null,
+                                                         "enabled":  true,
+                                                         "focusable":  true,
+                                                         "patterns":  [
+                                                                          "ExpandCollapsePatternIdentifiers.Pattern",
+                                                                          "ScrollItemPatternIdentifiers.Pattern"
+                                                                      ],
+                                                         "bounds":  [
+                                                                        650,
+                                                                        787,
+                                                                        102,
+                                                                        28
+                                                                    ]
+                                                     },
+                                                     {
+                                                         "name":  null,
+                                                         "control_type":  "ControlType.Button",
+                                                         "class_name":  null,
+                                                         "automation_id":  null,
+                                                         "enabled":  true,
+                                                         "focusable":  true,
+                                                         "patterns":  [
+                                                                          "ExpandCollapsePatternIdentifiers.Pattern",
+                                                                          "ScrollItemPatternIdentifiers.Pattern"
+                                                                      ],
+                                                         "bounds":  [
+                                                                        760,
+                                                                        787,
+                                                                        74,
+                                                                        28
+                                                                    ]
+                                                     },
+                                                     {
+                                                         "name":  null,
+                                                         "control_type":  "ControlType.Button",
+                                                         "class_name":  null,
+                                                         "automation_id":  null,
+                                                         "enabled":  true,
+                                                         "focusable":  true,
+                                                         "patterns":  [
+                                                                          "InvokePatternIdentifiers.Pattern",
+                                                                          "ScrollItemPatternIdentifiers.Pattern"
+                                                                      ],
+                                                         "bounds":  [
+                                                                        844,
+                                                                        787,
+                                                                        77,
+                                                                        28
+                                                                    ]
+                                                     },
+                                                     {
+                                                         "name":  "更多",
+                                                         "control_type":  "ControlType.Button",
+                                                         "class_name":  null,
+                                                         "automation_id":  null,
+                                                         "enabled":  true,
+                                                         "focusable":  true,
+                                                         "patterns":  [
+                                                                          "ExpandCollapsePatternIdentifiers.Pattern",
+                                                                          "ScrollItemPatternIdentifiers.Pattern"
+                                                                      ],
+                                                         "bounds":  [
+                                                                        930,
+                                                                        787,
+                                                                        67,
+                                                                        28
+                                                                    ]
+                                                     },
+                                                     {
+                                                         "name":  null,
+                                                         "control_type":  "ControlType.Group",
+                                                         "class_name":  "VoiceInputButton_disabledTooltipWrap__w_XbF",
+                                                         "automation_id":  null,
+                                                         "enabled":  true,
+                                                         "focusable":  false,
+                                                         "patterns":  [
+                                                                          "InvokePatternIdentifiers.Pattern",
+                                                                          "ScrollItemPatternIdentifiers.Pattern"
+                                                                      ],
+                                                         "bounds":  [
+                                                                        1163,
+                                                                        787,
+                                                                        28,
+                                                                        28
+                                                                    ]
+                                                     },
+                                                     {
+                                                         "name":  null,
+                                                         "control_type":  "ControlType.Button",
+                                                         "class_name":  "VoiceInputButton_voiceButton__DWjCT",
+                                                         "automation_id":  null,
+                                                         "enabled":  true,
+                                                         "focusable":  true,
+                                                         "patterns":  [
+                                                                          "TogglePatternIdentifiers.Pattern",
+                                                                          "ScrollItemPatternIdentifiers.Pattern"
+                                                                      ],
+                                                         "bounds":  [
+                                                                        1163,
+                                                                        787,
+                                                                        28,
+                                                                        28
+                                                                    ]
+                                                     },
+                                                     {
+                                                         "name":  "发送",
+                                                         "control_type":  "ControlType.Group",
+                                                         "class_name":  null,
+                                                         "automation_id":  "yuanbao-send-btn",
+                                                         "enabled":  true,
+                                                         "focusable":  false,
+                                                         "patterns":  [
+                                                                          "InvokePatternIdentifiers.Pattern",
+                                                                          "ScrollItemPatternIdentifiers.Pattern"
+                                                                      ],
+                                                         "bounds":  [
+                                                                        1203,
+                                                                        787,
+                                                                        28,
+                                                                        28
+                                                                    ]
+                                                     },
+                                                     {
+                                                         "name":  null,
+                                                         "control_type":  "ControlType.Text",
+                                                         "class_name":  null,
+                                                         "automation_id":  null,
+                                                         "enabled":  true,
+                                                         "focusable":  false,
+                                                         "patterns":  [
+                                                                          "TextPatternIdentifiers.Pattern",
+                                                                          "ScrollItemPatternIdentifiers.Pattern"
+                                                                      ],
+                                                         "bounds":  [
+                                                                        850,
+                                                                        844,
+                                                                        132,
+                                                                        16
+                                                                    ]
+                                                     }
+                                                 ],
+                           "mode_choice_controls":  [
+
+                                                    ],
+                           "mode_selector_count":  1,
+                           "expert_selected":  true,
+                           "expert_match_count":  1,
+                           "mode_action_error":  null,
+                           "mode_options":  [
+                                                "快速回答",
+                                                "深度思考",
+                                                "专家模式"
+                                            ]
+                       }
+                   ],
+    "error":  null,
+    "error_message":  null
+}

@@ -1,0 +1,19 @@
+{
+  "run_id": "Doubao-T4-manual-20261209-01",
+  "task": "T4",
+  "phase": 1,
+  "product": "Doubao Work Desktop",
+  "form": "local",
+  "status": "workspace_ready; phase_1_not_started",
+  "guest_workspace": "C:\\eval\\Doubao-T4-manual-20261209-01",
+  "preparation_method": "VMware Guest Operations; no Doubao UI automation or task dispatch",
+  "guest_root_entries": ["input", "output"],
+  "input_entries": ["expenses.csv"],
+  "output_entries_at_start": [],
+  "input_sha256": "5bb405651cf98b8b8f52b7a6020776d0e91000a11d1e411587d63395ae2bef78",
+  "baseline_input_sha256": "5bb405651cf98b8b8f52b7a6020776d0e91000a11d1e411587d63395ae2bef78",
+  "input_matches_frozen_baseline": true,
+  "time_budget_minutes": 25,
+  "phases_share_run_and_session": true,
+  "phase_2_prompt_released": false
+}

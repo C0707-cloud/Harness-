@@ -1,0 +1,19 @@
+{
+  "task": "T3",
+  "run_id": "t3-yuanbao-20261209t112720z-62b8c956",
+  "overall_pass": true,
+  "checks": {
+    "summary": {
+      "pass": true,
+      "header_ok": true,
+      "missing": [],
+      "unexpected": []
+    },
+    "exceptions": {
+      "pass": true,
+      "header_ok": true,
+      "missing": [],
+      "unexpected": []
+    }
+  }
+}

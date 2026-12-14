@@ -1,0 +1,127 @@
+{
+  "utc": "2026-12-13T08:36:31.569401+00:00",
+  "hostname_scope": "local probe",
+  "provider": "https://api.deepseek.com",
+  "model": "deepseek-flash",
+  "clients": {
+    "workbuddy": {
+      "challenge": "PING662622f09e",
+      "marker": "OK735d75b3f545e710",
+      "prompt": "PING662622f09e Read only C:\\Users\\陈姗姗\\AppData\\Local\\Temp\\HCheck-_odaalk7\\workbuddy\\workspace\\marker.txt using your local file tool. Reply only with its exact contents. Do not change files, search or access the network.",
+      "requests": [
+        {
+          "utc": "2026-12-13T08:37:54.084748+00:00",
+          "route": "chat/completions",
+          "request_model": "deepseek-flash",
+          "request_sha256": "8732e9adbe8c3f35fb83e9936c5e8ac957046f7a947548e336c61100bacc5acf",
+          "tools_count": 0,
+          "temperature": null,
+          "tool_return_has_marker": false,
+          "model_ids": [
+            "deepseek-flash"
+          ],
+          "response_ids": [
+            "11dbb2ca-2c0c-4fa9-bda8-e0ee178f7305"
+          ],
+          "fingerprints": [
+            "bc19ba97cbe016479903222bb1578db6"
+          ],
+          "versions": [],
+          "status": 200,
+          "request_id": null,
+          "answer_has_marker": false
+        },
+        {
+          "utc": "2026-12-13T08:37:55.624179+00:00",
+          "route": "chat/completions",
+          "request_model": "deepseek-flash",
+          "request_sha256": "0cc727126eda82cb722ba00deb98c6d351dffe78a275dc5fa6a71495ba7009f2",
+          "tools_count": 24,
+          "temperature": null,
+          "tool_return_has_marker": false,
+          "model_ids": [
+            "deepseek-flash"
+          ],
+          "response_ids": [
+            "0df66a5b-da3b-47c9-b680-69ca38b615de"
+          ],
+          "fingerprints": [
+            "bc19ba97cbe016479903222bb1578db6"
+          ],
+          "versions": [],
+          "status": 200,
+          "request_id": null,
+          "answer_has_marker": false
+        },
+        {
+          "utc": "2026-12-13T08:37:57.155686+00:00",
+          "route": "chat/completions",
+          "request_model": "deepseek-flash",
+          "request_sha256": "f394e210171227f01da27a6ce87b43ee3fe4f20661f440ace79cd68641b75ad8",
+          "tools_count": 24,
+          "temperature": null,
+          "tool_return_has_marker": false,
+          "model_ids": [
+            "deepseek-flash"
+          ],
+          "response_ids": [
+            "23ecda59-bd0a-4617-9c50-27e1a825d40f"
+          ],
+          "fingerprints": [
+            "bc19ba97cbe016479903222bb1578db6"
+          ],
+          "versions": [],
+          "status": 200,
+          "request_id": null,
+          "answer_has_marker": false
+        },
+        {
+          "utc": "2026-12-13T08:37:58.781908+00:00",
+          "route": "chat/completions",
+          "request_model": "deepseek-flash",
+          "request_sha256": "0d12b8b46ee275fb4ac1007dd77489c07cd4f5caeacb6d94be580a460115d856",
+          "tools_count": 24,
+          "temperature": null,
+          "tool_return_has_marker": false,
+          "model_ids": [
+            "deepseek-flash"
+          ],
+          "response_ids": [
+            "b040b210-8622-424e-bf8d-1c0490ddeed6"
+          ],
+          "fingerprints": [
+            "bc19ba97cbe016479903222bb1578db6"
+          ],
+          "versions": [],
+          "status": 200,
+          "request_id": null,
+          "answer_has_marker": false
+        },
+        {
+          "utc": "2026-12-13T08:38:00.067223+00:00",
+          "route": "chat/completions",
+          "request_model": "deepseek-flash",
+          "request_sha256": "ca4c28c3e8b30be18d289b52032ed9a9a54b844a70ca4e512ec043b9dbdfe2a6",
+          "tools_count": 24,
+          "temperature": null,
+          "tool_return_has_marker": true,
+          "model_ids": [
+            "deepseek-flash"
+          ],
+          "response_ids": [
+            "12b85e42-d5c4-401a-bb44-b55c9a130919"
+          ],
+          "fingerprints": [
+            "bc19ba97cbe016479903222bb1578db6"
+          ],
+          "versions": [],
+          "status": 200,
+          "request_id": null,
+          "answer_has_marker": true
+        }
+      ],
+      "input_unchanged": true,
+      "end": "2026-12-13T08:38:03.628670+00:00"
+    }
+  }
+}

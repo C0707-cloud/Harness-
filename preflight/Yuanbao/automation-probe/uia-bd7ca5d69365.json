@@ -1,0 +1,10 @@
+{
+    "schema":  "yuanbao-uia-probe-v1",
+    "observed_utc":  "2026-12-09T12:20:14.6865550Z",
+    "probe_mode":  "read-only; no message text or screenshots captured",
+    "stage":  "complete",
+    "candidates":  [
+
+                   ],
+    "error":  "System.Management.Automation.RuntimeException"
+}

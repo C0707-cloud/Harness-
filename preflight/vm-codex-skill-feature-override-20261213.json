@@ -1,0 +1,16 @@
+{
+  "checked_at_local": "2026-12-13T20:00:00+08:00",
+  "scope": "Codex CLI feature override availability; config readback only, non-scoring",
+  "entry": "C:\\eval\\runtime\\codex\\codex.exe",
+  "version": "0.171.0-alpha.13.2",
+  "command": "codex features list --disable skill_search --enable omit_skill_descriptions --disable plugins",
+  "effective_features": {
+    "skill_search": {"stage": "stable", "enabled": false},
+    "omit_skill_descriptions": {"stage": "under development", "enabled": true},
+    "plugins": {"stage": "stable", "enabled": false}
+  },
+  "system_skill_directories_remaining": 6,
+  "model_request_sent": false,
+  "model_visible_tool_set_verified": false,
+  "interpretation": "The CLI accepts and reports these feature overrides. This command does not establish which tools or skill descriptions reach the model, and omit_skill_descriptions remains under development. It is configuration feasibility evidence only, not a completed skill-off probe and not scoring evidence."
+}

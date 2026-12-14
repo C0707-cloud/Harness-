@@ -1,0 +1,20 @@
+{
+  "checked_at_local": "2026-12-13T20:12:00+08:00",
+  "scope": "Attempt to establish a temporary host-to-VM WorkBuddy model relay; no model request was sent",
+  "entry": "WorkBuddy VM desktop 5.12.3",
+  "vm_source": "192.168.180.130",
+  "host_target": "192.168.180.1:60577",
+  "findings": {
+    "host_deepseek_api_key_available_to_relay_process": true,
+    "host_interface_is_vmware_vmnet8": true,
+    "temporary_firewall_rule_creation": "Access denied; no rule created",
+    "vm_to_host_tcp_test": false,
+    "relay_pid": 35256,
+    "relay_stopped": true,
+    "port_60577_listening_after_cleanup": false,
+    "workbuddy_models_json_before_and_after": [],
+    "workbuddy_task_request_sent": false
+  },
+  "interpretation": "The VM cannot reach a temporary relay on the host under current network permissions. The attempt stopped before changing WorkBuddy configuration or sending an upstream model request. Do not infer that WorkBuddy lacks custom-model support; the remaining blocker is a permitted network path for the isolated relay.",
+  "temporary_script": "preflight/vm-workbuddy-relay-probe-20261213.py"
+}

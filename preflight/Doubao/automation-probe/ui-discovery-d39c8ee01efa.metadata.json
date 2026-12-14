@@ -1,0 +1,21 @@
+{
+  "probe_id": "d39c8ee01efa",
+  "started_utc": "2026-12-09T05:34:44.476163+00:00",
+  "recovered_utc": "2026-12-09T05:35:09.202576+00:00",
+  "elapsed_seconds": 24.726,
+  "host_script_sha256": "84e40fb682698b42b9e36e2efa223cc3c8c1be274c556cb7bd4eda2e4713d6ed",
+  "guest_script_sha256": "bbbcc6754c3f13a085412670c4285b165b4c0ef225d445d33d6827b417ea5f3a",
+  "result_sha256": "1fde08fb9a16b9005967aa5dc9a934221339de54de0b82baef7b56b912ab3de8",
+  "result_path": "preflight/Doubao/automation-probe/ui-discovery-d39c8ee01efa.json",
+  "probe_mode": "read-only; no task submitted",
+  "candidate_window_count": 2,
+  "requested_renderer_accessibility": true,
+  "top_level_process_names": [
+    "DoubaoWork",
+    "explorer",
+    "msedge",
+    "WorkBuddy-app",
+    "yuanbao"
+  ],
+  "guest_error": null
+}

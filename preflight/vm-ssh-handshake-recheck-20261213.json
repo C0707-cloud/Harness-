@@ -1,0 +1,20 @@
+{
+  "observed_at_local": "2026-12-13T20:32:45+08:00",
+  "scope": "Read-only host-side SSH transport check for the evaluation VM; no guest command or configuration change was performed.",
+  "target": "hardness-eval@192.168.180.130:22",
+  "method": "Windows OpenSSH 9.5p2, using the existing pinned SSH config and identity; ran the remote no-op command `exit`.",
+  "host_key_verification": "Not reached; the remote closed the connection before SSH key exchange and authentication.",
+  "host_side_key_check": {
+    "key_file_acl": "Protected DACL; current user has FullControl, no other access rule was listed.",
+    "ssh_keygen_parse": "Valid ED25519 private key; fingerprint was checked locally and is intentionally not repeated here.",
+    "result": "No private-key permission warning in the direct verbose OpenSSH attempt."
+  },
+  "transport_result": "TCP connection established, then kex_exchange_identification: Connection closed by remote host.",
+  "vm_agent_result": "vm_health and vm_exec both reported that the SSH tunnel did not start.",
+  "limitations": [
+    "The guest SSH service state could not be read because authentication and SSH host-key exchange did not begin.",
+    "The existing tunnel.log last-write time remained 2026-12-13 20:22:18 local and contains earlier key-permission and connection errors; it was not treated as current-attempt output.",
+    "No firewall, guest, key, WorkBuddy, or model configuration was changed."
+  ],
+  "conclusion": "Current VM model route, skill controls, and UI state remain unverified. Retry only after the remote SSH service resumes a complete handshake."
+}

@@ -1,0 +1,81 @@
+{
+    "schema":  "yuanbao-uia-probe-v1",
+    "observed_utc":  "2026-12-09T12:38:05.0503635Z",
+    "probe_mode":  "read-only; no message text or screenshots captured",
+    "stage":  "complete",
+    "candidates":  [
+                       {
+                           "process_id":  3440,
+                           "title_tag":  "yuanbao",
+                           "foreground":  true,
+                           "window_class":  "Chrome_WidgetWin_1",
+                           "native_handle":  66476,
+                           "renderer_accessibility":  [
+                                                          "MSAA:0x00000000"
+                                                      ],
+                           "descendant_count":  146,
+                           "control_type_counts":  {
+                                                       "ControlType.Button":  31,
+                                                       "ControlType.Image":  4,
+                                                       "ControlType.Hyperlink":  1,
+                                                       "ControlType.TabItem":  2,
+                                                       "ControlType.Text":  32,
+                                                       "ControlType.Edit":  2,
+                                                       "ControlType.Tab":  2,
+                                                       "ControlType.Group":  45,
+                                                       "ControlType.Pane":  25,
+                                                       "ControlType.ToolBar":  1,
+                                                       "ControlType.Document":  1
+                                                   },
+                           "matching_controls":  [
+                                                     {
+                                                         "name":  null,
+                                                         "control_type":  "ControlType.Text",
+                                                         "class_name":  null,
+                                                         "automation_id":  null,
+                                                         "enabled":  true,
+                                                         "focusable":  false,
+                                                         "patterns":  [
+                                                                          "TextPatternIdentifiers.Pattern",
+                                                                          "ScrollItemPatternIdentifiers.Pattern"
+                                                                      ],
+                                                         "bounds":  [
+                                                                        1198,
+                                                                        705,
+                                                                        216,
+                                                                        21
+                                                                    ]
+                                                     }
+                                                 ],
+                           "mode_choice_controls":  [
+                                                        {
+                                                            "name":  "深度研究",
+                                                            "control_type":  "ControlType.Button",
+                                                            "automation_id":  null,
+                                                            "enabled":  true,
+                                                            "focusable":  true,
+                                                            "selected":  null,
+                                                            "patterns":  [
+                                                                             "InvokePatternIdentifiers.Pattern",
+                                                                             "ScrollItemPatternIdentifiers.Pattern"
+                                                                         ],
+                                                            "bounds":  [
+                                                                           1190,
+                                                                           1221,
+                                                                           89,
+                                                                           28
+                                                                       ]
+                                                        }
+                                                    ],
+                           "mode_selector_count":  null,
+                           "expert_selected":  false,
+                           "expert_match_count":  null,
+                           "mode_action_error":  null,
+                           "mode_options":  [
+
+                                            ]
+                       }
+                   ],
+    "error":  null,
+    "error_message":  null
+}

@@ -1,0 +1,128 @@
+{
+  "utc": "2026-12-13T08:38:36.962817+00:00",
+  "hostname_scope": "local probe",
+  "provider": "https://api.deepseek.com",
+  "model": "deepseek-flash",
+  "clients": {
+    "codex": {
+      "challenge": "PINGb9718cba69",
+      "marker": "OKc685eea922db4e06",
+      "prompt": "PINGb9718cba69 Read only marker.txt in this working directory using your local file tool. Reply only with its exact contents. Do not change files, search or access the network.",
+      "requests": [
+        {
+          "utc": "2026-12-13T08:38:38.721543+00:00",
+          "route": "responses",
+          "request_model": "deepseek-flash",
+          "request_sha256": "1d1bed926b0de55685b9d97354a3de81a95866ab29e372cccdd0aeffe87e5702",
+          "tools_count": 7,
+          "temperature": null,
+          "tool_return_has_marker": false,
+          "model_ids": [
+            "deepseek-flash"
+          ],
+          "response_ids": [
+            "33b9c222-0b1e-4593-a395-c80c88250a78"
+          ],
+          "fingerprints": [],
+          "versions": [],
+          "status": 200,
+          "request_id": null,
+          "answer_has_marker": false
+        },
+        {
+          "utc": "2026-12-13T08:38:39.852573+00:00",
+          "route": "responses",
+          "request_model": "deepseek-flash",
+          "request_sha256": "58aedb8312e7a57f32a4f9d7424285f41c22cfbf8a13d2856cc78917e729839d",
+          "tools_count": 7,
+          "temperature": null,
+          "tool_return_has_marker": false,
+          "model_ids": [
+            "deepseek-flash"
+          ],
+          "response_ids": [
+            "dbb86836-27e2-4245-be2c-02c78677931c"
+          ],
+          "fingerprints": [],
+          "versions": [],
+          "status": 200,
+          "request_id": null,
+          "answer_has_marker": false
+        },
+        {
+          "utc": "2026-12-13T08:38:41.521634+00:00",
+          "route": "responses",
+          "request_model": "deepseek-flash",
+          "request_sha256": "e39894055507bce577918da4c68ae2aa37a7b7aab4a92e7ec963bd1fe560a952",
+          "tools_count": 7,
+          "temperature": null,
+          "tool_return_has_marker": false,
+          "model_ids": [
+            "deepseek-flash"
+          ],
+          "response_ids": [
+            "761fe194-21eb-4d73-9161-3ff91341e147"
+          ],
+          "fingerprints": [],
+          "versions": [],
+          "status": 200,
+          "request_id": null,
+          "answer_has_marker": false
+        },
+        {
+          "utc": "2026-12-13T08:38:43.113642+00:00",
+          "route": "responses",
+          "request_model": "deepseek-flash",
+          "request_sha256": "a21d62c8f71306ec05054a8a4e0370a8e0d3240e75335bd75c059174ba957877",
+          "tools_count": 7,
+          "temperature": null,
+          "tool_return_has_marker": false,
+          "model_ids": [
+            "deepseek-flash"
+          ],
+          "response_ids": [
+            "f3537928-3dcd-4d0c-8969-7426d6c3fc7d"
+          ],
+          "fingerprints": [],
+          "versions": [],
+          "status": 200,
+          "request_id": null,
+          "answer_has_marker": false
+        },
+        {
+          "utc": "2026-12-13T08:38:47.996230+00:00",
+          "route": "responses",
+          "request_model": "deepseek-flash",
+          "request_sha256": "136d1dd99873df4b34e216c62a424e95c65f52ea80cf7a520b178251469817e3",
+          "tools_count": 7,
+          "temperature": null,
+          "tool_return_has_marker": false,
+          "model_ids": [
+            "deepseek-flash"
+          ],
+          "response_ids": [
+            "1593c8d7-738b-4ae0-8059-4d35ca4cf53a"
+          ],
+          "fingerprints": [],
+          "versions": [],
+          "status": 200,
+          "request_id": null,
+          "answer_has_marker": false
+        }
+      ],
+      "executable_hash": "93964f27dbf1e66e88abb933a8dc31e8e8985228ed3a12d001edff8753d082c2",
+      "exit_code": 1,
+      "stdout_sha256": "7eb23ceba2019d344e75422636b96058b3f18ef428023706d92fdff47d88994b",
+      "client_answer_exact": false,
+      "events": [
+        "thread.started",
+        "item.completed",
+        "turn.started",
+        "error",
+        "turn.failed"
+      ],
+      "input_unchanged": true,
+      "end": "2026-12-13T08:38:49.756728+00:00"
+    }
+  }
+}

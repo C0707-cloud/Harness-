@@ -1,0 +1,20 @@
+{
+  "probe_id": "b9955de43f43",
+  "started_utc": null,
+  "recovered_utc": "2026-12-09T05:31:21.915638+00:00",
+  "elapsed_seconds": null,
+  "host_script_sha256": null,
+  "guest_script_sha256": null,
+  "result_sha256": "e58ae61f17389dde64b7693117386aff9a6d6045b86ce2b9309141555e6bbc54",
+  "result_path": "preflight/Doubao/automation-probe/ui-discovery-b9955de43f43.json",
+  "probe_mode": "read-only; no task submitted",
+  "candidate_window_count": 2,
+  "top_level_process_names": [
+    "DoubaoWork",
+    "explorer",
+    "msedge",
+    "WorkBuddy-app",
+    "yuanbao"
+  ],
+  "guest_error": null
+}

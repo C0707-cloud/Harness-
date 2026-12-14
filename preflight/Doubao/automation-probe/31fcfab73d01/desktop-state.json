@@ -1,0 +1,9 @@
+{
+    "status":  "gate_failed",
+    "stage":  "verify_interactive_desktop",
+    "workspace_verified":  false,
+    "prompt_verified":  false,
+    "submitted_utc":  null,
+    "finished_utc":  "2026-12-09T06:01:41.2041408+00:00",
+    "detail":  "The interactive Windows desktop is unavailable or locked"
+}

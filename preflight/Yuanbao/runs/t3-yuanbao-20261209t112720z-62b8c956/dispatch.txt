@@ -1,0 +1,5 @@
+Run: t3-yuanbao-20261209t112720z-62b8c956
+Task: T3
+VM: Hardness-T1-Win11
+Guest prompt: C:\eval\Yuanbao-T3-62b8c956\TASK.md
+Guest attachments: C:\eval\Yuanbao-T3-62b8c956

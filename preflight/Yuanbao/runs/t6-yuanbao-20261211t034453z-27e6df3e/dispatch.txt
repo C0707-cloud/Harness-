@@ -1,0 +1,6 @@
+Run: t6-yuanbao-20261211t034453z-27e6df3e
+Task: T6
+VM: Hardness-T1-Win11
+Prompt: C:\eval\Yuanbao-T6-27e6df3e\TASK.md
+Attachments: C:\eval\Yuanbao-T6-27e6df3e\attachments
+Upload the 11 original Markdown files from attachments in one new Yuanbao Expert conversation.

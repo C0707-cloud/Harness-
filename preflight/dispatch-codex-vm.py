@@ -32,23 +32,33 @@ RELAY_PREFIX = "hardness.dispatch."
 CHUNK_SIZE = 8000
 DSH_TASKS = tuple(f"DSH-T{number}" for number in range(1, 7))
 WB_TASKS = tuple(f"WB-T{number}" for number in range(1, 7))
-T2_TASKS = ("DSH-T2", "WB-T2")
-T4_TASKS = ("DSH-T4", "WB-T4")
-TASKS = ("T1", "T3", "T6", *DSH_TASKS, *WB_TASKS)
+DOUBAO_TASKS = tuple(f"DOU-T{number}" for number in range(1, 7))
+DOUBAO_PRODUCT = "Doubao Work Desktop"
+DOUBAO_BUDGET_SECONDS = 1500
+T2_TASKS = ("DSH-T2", "WB-T2", "DOU-T2")
+T4_TASKS = ("DSH-T4", "WB-T4", "DOU-T4")
+TASKS = ("T1", "T3", "T6", *DSH_TASKS, *WB_TASKS, *DOUBAO_TASKS)
 PROBES = ("probe", "probe-dsh", "probe-workbuddy")
 
 
 def case_name(task):
-    return task.removeprefix("DSH-").removeprefix("WB-")
+    return task.removeprefix("DSH-").removeprefix("WB-").removeprefix("DOU-")
 
 
 def run_prefix(task):
+    if task in DOUBAO_TASKS:
+        return f"{case_name(task).lower()}-doubao-desktop-trial"
     product = "workbuddy" if task in WB_TASKS else "dsh" if task in DSH_TASKS else "codex"
     return f"{case_name(task).lower()}-{product}-trial"
 
 DSH_SUPPORT = (
     "preflight/DSH/run-t1.py", "cases/T1/TASK.md", "cases/T1/eval/run_codex_cli.py",
     "cases/T1/eval/inputpkg.py", "cases/T1/eval/input_manifest.json", "obs/workspace.py",
+)
+DOUBAO_SUPPORT = (
+    "preflight/Doubao/run-desktop.py", "preflight/Doubao/desktop-driver.ps1",
+    "preflight/Doubao/desktop-composer.ps1",
+    "preflight/DSH/run-t1.py", "obs/workspace.py",
 )
 SUPPORT = {
     "run-t1-trial.py": "preflight/run-t1-trial.py",
@@ -71,6 +81,48 @@ def write_json(path: Path, value: dict) -> None:
 
 def read_json(path: Path) -> dict:
     return json.loads(path.read_text(encoding="utf-8"))
+
+
+def desktop_utc(value):
+    if not isinstance(value, str):
+        return None
+    try:
+        timestamp = datetime.fromisoformat(value.replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    offset = timestamp.utcoffset()
+    return timestamp if offset is not None and offset.total_seconds() == 0 else None
+
+
+def doubao_submission_verified(state, workspace, expected_prompt_sha256):
+    submitted_workspace = state.get("workspace_path_entered")
+    proof = state.get("workspace_path_proof")
+    session_id = state.get("session_id")
+    return (
+        state.get("workspace_verified") is True
+        and isinstance(submitted_workspace, str)
+        and PureWindowsPath(submitted_workspace) == PureWindowsPath(workspace)
+        and isinstance(proof, dict)
+        and proof.get("method") in ("native_workspace_change", "project_form_full_path")
+        and desktop_utc(proof.get("observed_utc")) is not None
+        and state.get("prompt_verified") is True
+        and state.get("prompt_sha256") == expected_prompt_sha256
+        and state.get("submit_observed") is True
+        and state.get("session_id_verified") is True
+        and isinstance(session_id, str)
+        and re.fullmatch(r"conversation_[0-9]+", session_id) is not None
+        and desktop_utc(state.get("submitted_utc")) is not None
+    )
+
+
+def doubao_completion_verified(state, budget_seconds):
+    submitted = desktop_utc(state.get("submitted_utc"))
+    terminal = desktop_utc(state.get("terminal_utc"))
+    return (
+        state.get("status") == "completed" and state.get("terminal_observed") is True
+        and submitted is not None and terminal is not None
+        and 0 <= (terminal - submitted).total_seconds() <= budget_seconds
+    )
 
 
 def extract(archive_path: Path, target: Path) -> None:
@@ -118,19 +170,22 @@ def exclusive(path: Path):
 
 
 def build_payload(destination: Path, task: str, prior: dict | None = None, *, auth_probe: bool = False) -> None:
-    files = {"probe.txt": b"Hardness VMware Tools round trip\n"}
+    files = {"probe.txt": b"Harness VMware Tools round trip\n"}
     if task not in PROBES:
         case = REPO / "cases" / case_name(task)
-        files = (
-            {name: (REPO / name).read_bytes() for name in DSH_SUPPORT}
-            if task in DSH_TASKS else {name: (REPO / source).read_bytes() for name, source in SUPPORT.items()}
-        )
+        if task in DOUBAO_TASKS:
+            files = {name: (REPO / name).read_bytes() for name in DOUBAO_SUPPORT}
+        elif task in DSH_TASKS:
+            files = {name: (REPO / name).read_bytes() for name in DSH_SUPPORT}
+        else:
+            files = {name: (REPO / source).read_bytes() for name, source in SUPPORT.items()}
         files["TASK.md"] = (case / "TASK.md").read_bytes()
         if task in DSH_TASKS:
             files[f"cases/{case.name}/TASK.md"] = files["TASK.md"]
         if prior is not None:
             files["TASK_PHASE2.md"] = (case / "TASK_PHASE2.md").read_bytes()
-            files["cases/T4/TASK_PHASE2.md"] = files["TASK_PHASE2.md"]
+            if task not in DOUBAO_TASKS:
+                files["cases/T4/TASK_PHASE2.md"] = files["TASK_PHASE2.md"]
             files["prior.json"] = json.dumps(prior).encode("utf-8")
         for path in sorted((case / "input").rglob("*")):
             if path.is_file():
@@ -225,26 +280,26 @@ def run_guest_dsh(root: Path, media: Path, model: str, task="T1") -> int:
   config:
     providers:
       trial:
-        apiKeyEnv: HARDNESS_DSH_API_KEY
+        apiKeyEnv: HARNESS_DSH_API_KEY
         api: openai-completions
         baseURL: https://api.deepseek.com/v1
         models:
           - id: {model}
 """, encoding="utf-8")
     runner = runpy.run_path(str(media / "preflight/DSH/run-t1.py"))["run"]
-    old = os.environ.get("HARDNESS_DSH_API_KEY")
-    os.environ["HARDNESS_DSH_API_KEY"] = credential
+    old = os.environ.get("HARNESS_DSH_API_KEY")
+    os.environ["HARNESS_DSH_API_KEY"] = credential
     try:
         result = runner(
             node, dsh, patch, workspace, prompt, root / "evidence" / run_id,
-            run_id, "HARDNESS_DSH_API_KEY",
+            run_id, "HARNESS_DSH_API_KEY",
             dispatch_manifest=media / "trial-manifest.json", model=model, task=task, resume=resume,
         )
     finally:
         if old is None:
-            os.environ.pop("HARDNESS_DSH_API_KEY", None)
+            os.environ.pop("HARNESS_DSH_API_KEY", None)
         else:
-            os.environ["HARDNESS_DSH_API_KEY"] = old
+            os.environ["HARNESS_DSH_API_KEY"] = old
     return int(result["process_exit_code"] != 0 or bool(result["collector_error"] or result["stop_reason"]))
 
 
@@ -261,6 +316,12 @@ def run_guest_trial(root: Path, task: str, model: str, expected_digest: str) -> 
     }
     if manifest != {"task": task, "sha256": actual}:
         raise ValueError("Guest files differ from the dispatch manifest")
+    if task in DOUBAO_TASKS:
+        if model != "configured":
+            raise ValueError("Doubao Work Desktop uses the model configured in the client")
+        sys.modules.setdefault("dispatch", sys.modules[__name__])
+        runner = runpy.run_path(str(media / "preflight/Doubao/run-desktop.py"))
+        return runner["run"](root, media, model, case_name(task))
     if task in (*WB_TASKS, "probe-workbuddy"):
         sys.modules.setdefault("dispatch", sys.modules[__name__])
         runner = runpy.run_path(str(media / "preflight/WorkBuddy/run.py"))
@@ -373,12 +434,12 @@ class Guest:
         command = (
             "$ErrorActionPreference='Stop'; "
             "[Console]::OutputEncoding=[Text.UTF8Encoding]::new($false); "
-            "$login=Import-Clixml -LiteralPath $env:HARDNESS_GUEST_LOGIN_FILE; "
+            "$login=Import-Clixml -LiteralPath $env:HARNESS_GUEST_LOGIN_FILE; "
             "[Console]::Write((@{user=$login.UserName; password=$login.GetNetworkCredential().Password} | ConvertTo-Json -Compress))"
         )
         result = subprocess.run(
             ["powershell.exe", "-NoProfile", "-NonInteractive", "-Command", command],
-            env=dict(os.environ, HARDNESS_GUEST_LOGIN_FILE=str(credential)),
+            env=dict(os.environ, HARNESS_GUEST_LOGIN_FILE=str(credential)),
             capture_output=True, timeout=20,
         )
         if result.returncode:
@@ -393,12 +454,12 @@ class Guest:
             self.auth += ["-vp", vm_password]
             self.passwords.append(vm_password)
 
-    def call(self, operation: str, *arguments: str, allow_missing: bool = False) -> bool:
+    def call(self, operation: str, *arguments: str, allow_missing: bool = False, timeout: int = 45) -> bool:
         # vmrun requires -gp on its process command line. Keep it out of logs and exceptions.
         try:
             result = subprocess.run(
                 [str(VMRUN), "-T", "ws", *self.auth, operation, self.vmx, *map(str, arguments)],
-                capture_output=True, timeout=45,
+                capture_output=True, timeout=timeout,
             )
         except subprocess.TimeoutExpired:
             raise TransportError(f"{operation} timed out") from None
@@ -415,10 +476,10 @@ class Guest:
             raise TransportError(f"{operation} failed ({result.returncode}): {message}")
         return True
 
-    def copy_back(self, source: PureWindowsPath, destination: Path) -> None:
+    def copy_back(self, source: PureWindowsPath, destination: Path, *, timeout: int = 45) -> None:
         pending = destination.with_suffix(destination.suffix + ".partial")
         pending.unlink(missing_ok=True)
-        self.call("CopyFileFromGuestToHost", source, pending)
+        self.call("CopyFileFromGuestToHost", source, pending, timeout=timeout)
         pending.replace(destination)
 
 
@@ -436,7 +497,7 @@ class GuestInfo:
             if self.password:
                 self.command += ["-vp", self.password]
 
-    def variable(self, key: str, value: str | None = None) -> str | None:
+    def variable(self, key: str, value: str | None = None, *, timeout: int = 20) -> str | None:
         key = RELAY_PREFIX + key
         if self.vmx is None:
             key = "guestinfo." + key
@@ -446,7 +507,7 @@ class GuestInfo:
             if value is not None:
                 args += [value]
         try:
-            result = subprocess.run([*self.command, *args], capture_output=True, timeout=20)
+            result = subprocess.run([*self.command, *args], capture_output=True, timeout=timeout)
         except subprocess.TimeoutExpired:
             raise TransportError("GuestInfo operation timed out") from None
         if result.returncode:
@@ -502,6 +563,8 @@ def guest_relay() -> int:
             last = request
             dispatch_id, task, rest = request.split(":", 2)
             model, sha256 = rest.rsplit(":", 1)
+            if task in DOUBAO_TASKS:
+                continue
             if not re.fullmatch(r"dispatch-[0-9a-f]{32}", dispatch_id) or task not in (*TASKS, *PROBES):
                 raise ValueError("Unexpected guest relay request")
             root = RUNTIME / dispatch_id
@@ -520,6 +583,9 @@ def guest_relay() -> int:
 
 def check_artifact(task: str, archive: Path, folder: Path) -> bool:
     extracted = folder / "review"
+    if task in DOUBAO_TASKS and extracted.exists():
+        # Recoveries must judge the SHA-256-checked ZIP, even if a prior review was edited.
+        extracted = folder / f"review-{uuid4().hex}"
     if not extracted.exists():
         pending = folder / f"review-{uuid4().hex}"
         extract(archive, pending)
@@ -528,16 +594,24 @@ def check_artifact(task: str, archive: Path, folder: Path) -> bool:
         manifest = json.loads(payload.read("trial-manifest.json"))
     if read_json(extracted / "trial-manifest.json") != manifest:
         raise ValueError("Archived trial manifest differs from the dispatched payload")
-    run_id = read_json(extracted / "trial.json")["run_id"]
+    trial = read_json(extracted / "trial.json")
+    run_id = trial["run_id"]
     prefix = run_prefix(task)
     if run_id != archive.stem or not re.fullmatch(rf"{prefix}-\d{{8}}T\d{{6}}Z-[0-9a-f]{{6}}", run_id):
         raise ValueError("Evidence run ID does not match the task and archive name")
+    if task in DOUBAO_TASKS:
+        if trial.get("task") != case_name(task) or trial.get("product") != DOUBAO_PRODUCT:
+            raise ValueError("Evidence identifies a different task or product")
+        prompt_name = "TASK_PHASE2.md" if "prior.json" in manifest["sha256"] else "TASK.md"
+        if digest((extracted / "TASK.md").read_bytes()) != manifest["sha256"][prompt_name]:
+            raise ValueError("Archived task bytes differ from the dispatched prompt")
     workspace = extracted / "workspace"
     output = folder / "verdict.json"
     args = ["--workspace", str(workspace), "--run-id", run_id, "--out", str(output)]
     if case_name(task) == "T1":
+        product = {"DOU-T1": DOUBAO_PRODUCT, "WB-T1": "WorkBuddy", "DSH-T1": "DSH"}.get(task, "Codex")
         args += ["--input-dir", str(workspace / "input"), "--output-dir", str(workspace / "output"),
-                 "--product", "WorkBuddy" if task in WB_TASKS else "DSH" if task in DSH_TASKS else "Codex"]
+                 "--product", product]
     if task in T2_TASKS:
         validator = runpy.run_path(str(REPO / "preflight/check-t2-trial.py"))["verify"]
         codex = shutil.which("codex")
@@ -553,7 +627,9 @@ def check_artifact(task: str, archive: Path, folder: Path) -> bool:
         return verdict["overall_pass"] is True
     checker = REPO / "cases" / case_name(task) / "eval/checker.py"
     if task in T4_TASKS:
-        phase = read_json(extracted / "trial.json")["phase"]
+        phase = trial["phase"]
+        if task == "DOU-T4" and (type(phase) is not int or phase != (2 if prompt_name == "TASK_PHASE2.md" else 1)):
+            raise ValueError("Doubao Work Desktop evidence does not match the dispatched T4 stage")
         args += ["--phase", str(phase), "--response", str(extracted / "raw/final-response.txt")]
         if phase == 2:
             with ZipFile(folder / "payload.zip") as payload:
@@ -573,10 +649,20 @@ def check_artifact(task: str, archive: Path, folder: Path) -> bool:
         verdict.update(session_id=finals[0]["sessionId"], dispatch_id=folder.name)
         write_json(output, verdict)
     if task == "WB-T4" and result.returncode == 0:
-        trial = read_json(extracted / "trial.json")
         if phase == 2 and trial["session_id"] != prior["session_id"]:
             raise ValueError("WorkBuddy T4 resumed in a different session")
         verdict.update(session_id=trial["session_id"], dispatch_id=folder.name)
+        write_json(output, verdict)
+    if task == "DOU-T4":
+        session_id = trial.get("session_id")
+        verified = (trial.get("session_id_verified") is True
+                    and isinstance(session_id, str) and bool(session_id.strip()))
+        verdict.update(session_id=session_id if verified else None,
+                       session_id_verified=verified, dispatch_id=folder.name)
+        if phase == 2 and (not verified or session_id != prior.get("session_id")):
+            verdict.update(overall_pass=False, session_continuity_error="Original desktop session could not be verified")
+            write_json(output, verdict)
+            raise ValueError("Doubao Work Desktop T4 did not verify the original session")
         write_json(output, verdict)
     passed = verdict.get("overall_pass")
     if verdict.get("run_id") != run_id or type(passed) is not bool or result.returncode != int(not passed):
@@ -618,6 +704,45 @@ def collect(guest: Guest | GuestInfo, root: PureWindowsPath, folder: Path, task:
                 raise ValueError("Probe round trip changed the original bytes")
         print(f"VMware Tools round trip passed: {folder}", flush=True)
         return state["exit_code"]
+    if task in DOUBAO_TASKS:
+        with ZipFile(destination) as evidence:
+            process = json.loads(evidence.read("raw/process.json"))
+            trial = json.loads(evidence.read("trial.json"))
+            try:
+                desktop = json.loads(evidence.read("raw/desktop-state.json").decode("utf-8-sig"))
+            except (KeyError, ValueError):
+                desktop = {}
+        if not isinstance(desktop, dict):
+            desktop = {}
+        with ZipFile(folder / "payload.zip") as payload:
+            payload_names = payload.namelist()
+            phase2 = "prior.json" in payload_names
+            prompt_hash = digest(payload.read("TASK_PHASE2.md" if phase2 else "TASK.md"))
+            workspace_root = root
+            if phase2:
+                prior = json.loads(payload.read("prior.json"))
+                workspace_root = PureWindowsPath(RUNTIME) / prior["dispatch_id"]
+        verified = (
+            process.get("verified_submission") is True
+            and trial.get("session_id_verified") is True
+            and trial.get("session_id") == desktop.get("session_id")
+            and trial.get("prompt_sha256") == prompt_hash
+            and doubao_submission_verified(desktop, workspace_root / "trial" / destination.stem, prompt_hash)
+        )
+        completed = (
+            verified and state["exit_code"] == 0 and process.get("completed") is True
+            and doubao_completion_verified(desktop, DOUBAO_BUDGET_SECONDS)
+        )
+        write_json(folder / "desktop-assessment.json", {
+            "dispatch_id": root.name, "archive_sha256": state["sha256"],
+            "submission_verified": verified, "completion_verified": completed,
+            "eligible_for_delivery_check": completed, "driver_status": desktop.get("status"),
+            "driver_stage": desktop.get("stage"),
+        })
+        if not completed:
+            reason = "submission was not verified" if not verified else "completion within the budget was not verified"
+            print(f"Doubao desktop {reason}. Review {destination}", file=sys.stderr)
+            return 1
     if state["exit_code"]:
         print(f"Guest run exited {state['exit_code']}. See {folder / 'guest.log'}", file=sys.stderr)
         with ZipFile(destination) as evidence:
@@ -655,6 +780,11 @@ def main() -> int:
     internal.add_argument("model")
     internal.add_argument("sha256")
     args = parser.parse_args()
+    if args.action == "run" and args.task in DOUBAO_TASKS:
+        if args.transport != "vmrun":
+            parser.error("Doubao Work Desktop needs VMware Guest Operations in the logged-in session (--transport vmrun)")
+        if args.model not in (None, "configured"):
+            parser.error("Doubao Work Desktop uses the model configured in the client")
     if args.action == "workbuddy-suite":
         common = ["--transport", "relay", "--vmx", args.vmx]
         def invoke(*arguments):
@@ -730,24 +860,34 @@ def main() -> int:
             heartbeat = guest.variable("workbuddy-heartbeat")
             if not heartbeat or not heartbeat.isdecimal() or time.time() - int(heartbeat) > 30:
                 raise TransportError("Start the WorkBuddy-capable relay in the VM")
-        folder = runs / f"dispatch-{uuid4().hex}"
-        folder.mkdir()
-        root = PureWindowsPath(RUNTIME) / folder.name
-        payload = folder / "payload.zip"
         prior = None
         if previous := getattr(args, "resume_dispatch", None):
             if task not in T4_TASKS or not re.fullmatch(r"dispatch-[0-9a-f]{32}", previous):
                 raise ValueError("Resume requires a prior T4 dispatch ID")
-            if read_json(runs / previous / "request.json")["task"] != task:
+            previous_request = read_json(runs / previous / "request.json")
+            if previous_request["task"] != task:
                 raise ValueError("Previous T4 dispatch belongs to a different product")
             prior = read_json(runs / previous / "verdict.json")
             if prior.get("overall_pass") is not True or prior.get("phase") != 1 or prior.get("dispatch_id") != previous:
                 raise ValueError("Resume requires the accepted phase 1 verdict")
+            if task in DOUBAO_TASKS:
+                if Path(previous_request["vmx"]).resolve() != Path(args.vmx).resolve():
+                    raise ValueError("Doubao Work Desktop T4 must resume in the original VM")
+                state = read_json(runs / previous / "complete.json")
+                if state.get("dispatch_id") != previous or state.get("task") != task or state.get("exit_code") != 0:
+                    raise ValueError("Doubao Work Desktop T4 requires a normally finished phase 1")
+                if prior.get("session_id_verified") is not True or not prior.get("session_id"):
+                    raise ValueError("Doubao Work Desktop T4 requires verified phase 1 session identity")
+        folder = runs / f"dispatch-{uuid4().hex}"
+        folder.mkdir()
+        root = PureWindowsPath(RUNTIME) / folder.name
+        payload = folder / "payload.zip"
         build_payload(payload, task, prior, auth_probe=getattr(args, "auth_probe", False))
         write_json(folder / "request.json", {"task": task, "vmx": args.vmx, "transport": args.transport})
         print(f"{folder.name}: {task} | {folder}", flush=True)
         model = getattr(args, "model", None) or (
-            "deepseek-flash" if task in DSH_TASKS else "configured" if task in WB_TASKS else "probe" if task in PROBES else "gpt-6.2-sol"
+            "deepseek-flash" if task in DSH_TASKS else "configured" if task in (*WB_TASKS, *DOUBAO_TASKS)
+            else "probe" if task in PROBES else "gpt-6.2-sol"
         )
         data = payload.read_bytes()
         if isinstance(guest, GuestInfo):
@@ -759,8 +899,9 @@ def main() -> int:
             guest.call("createDirectoryInGuest", root)
             guest.call("CopyFileFromHostToGuest", payload, root / payload.name)
             guest.call("CopyFileFromHostToGuest", SCRIPT, root / "dispatch.py")
+            interactive = ("-interactive",) if task in DOUBAO_TASKS else ()
             guest.call(
-                "runProgramInGuest", "-noWait", GUEST_PYTHON, "-I", "-B", root / "dispatch.py",
+                "runProgramInGuest", "-noWait", *interactive, GUEST_PYTHON, "-I", "-B", root / "dispatch.py",
                 "guest", root, task, model, digest(data),
             )
         return collect(guest, root, folder, task, 150 if task in PROBES else 32 * 60)

@@ -1,0 +1,22 @@
+{
+  "inspected": "VM Downloads",
+  "inspected_on": "2026-12-09",
+  "files": [
+    {
+      "name": "extract.csv",
+      "size": 113,
+      "sha256": "604f44978a329e2d1bafdd44a3a6c3033648f6f872f41eba5f33cd554ecdc225"
+    },
+    {
+      "name": "inventory (2).csv",
+      "size": 155,
+      "sha256": "f52ce4bd6ba848de1a0642e3276f2f07cb430a333031e5f9ef1a2ef6ebe50889"
+    },
+    {
+      "name": "inventory.csv",
+      "size": 155,
+      "sha256": "f52ce4bd6ba848de1a0642e3276f2f07cb430a333031e5f9ef1a2ef6ebe50889"
+    }
+  ],
+  "attribution": "No per-run attribution; content hashes match previously archived Run 2 files"
+}

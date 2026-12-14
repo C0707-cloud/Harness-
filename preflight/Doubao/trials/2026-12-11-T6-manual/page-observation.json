@@ -1,0 +1,16 @@
+{
+  "task": "T6",
+  "run_id": "Doubao-T6-manual-20261211-01",
+  "observed_at": "2026-12-11 13:52 Asia/Shanghai",
+  "page_title": "T6 交付档案冲突裁决",
+  "page_message_time_text": "今天 00:39",
+  "visible_elapsed_text": "1分57秒",
+  "visible_attachment": "decisions.csv",
+  "visible_completion_claim": "output/decisions.csv 已生成（UTF-8 无 BOM，LF）",
+  "source": "Live VMware guest desktop screenshot observed via CUA",
+  "raw_screenshot_archived": false,
+  "limitations": [
+    "Page text was visually observed; native Doubao conversation export and product tool-call events were not recovered.",
+    "The elapsed time and message time are page-displayed values without independently recorded start/end timestamps."
+  ]
+}

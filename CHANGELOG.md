@@ -5,6 +5,23 @@
 
 ---
 
+## 2026-12-13
+
+- **Changed** 继续推进 H1–H8 纯 Harness 主排名的阶段 2 核验。在已有 Codex/DSH VM 响应 `model=deepseek-flash` 的基础上，依据 DeepSeek 官方模型/价格表补记版本映射 `DeepSeek-V4.1-Flash-1017`；WorkBuddy 仍只有设置连接测试回执，普通任务模型路由未证，不据此宣告三端同模型门槛通过。[条件核验](H1-H8五款产品条件核验.md#2026-12-13-deepseek-官方模型版本映射复核) · [映射证据](preflight/deepseek-version-doc-20261213.json)
+- **Added** 归档评测 VM SSH 复连及恢复阻塞证据：SSH TCP 可达但连接在 key exchange 前关闭；VMware 未列出运行实例，VMX 标记部分加密并指向 `.vmss`，恢复命令要求密码。未检索或绕过密码，未改 VM、网络或产品配置。[SSH 记录](preflight/vm-ssh-handshake-recheck-20261213.json) · [VM 状态](preflight/vm-resume-blocker-20261213.json)
+- **Changed** 补充 WorkBuddy 官方插件启停、自定义模型及 DeepSeek 接入文档路径，记录 `.codebuddy\models.json` 示例路径与本项目 WorkBuddy 5.12.3 app-specific 配置记录的差异；这些文档仅指明后续核验路线，不作为 VM 实际启用或任务路由证据。阶段 2.3 技能状态仍未通过，正式 Run 配置未冻结。
+- **Changed** 更新执行计划、五款产品条件核验、运行配置批次清单和旧 Run 初审。明确官方模型版本映射不回填旧 Run，也不改变旧 Run 分类；未启动正式 Run 或主排名。四份核心文档的 68 个相对文件链接均有效，13 份本轮 JSON 均可解析。
+
+## 2026-12-11
+
+- **Added** 完成并归档豆包工作桌面端 T6 单次 Run：VM 终态目录和 11 份输入回读通过哈希核对，D01–D08 全部通过官方检查器，登记联合完成率及缺失 H 过程日志的边界。另存一次未提交的桌面自动派发失败，不把它计作产品 Run。
+- **Changed** 补充豆包 T1–T6 当前试跑覆盖表和元宝 T1–T6 输入证据边界，更新项目当前进度及剩余事项；给元宝 T6 增加 11 份附件逐项核验流程。元宝 T6 补跑材料已准备，但状态保留为 `ready_not_sent`，不在未确认上传时发送。
+- **Changed** 核对元宝 T3、T6 已发送消息上的完整附件清单，同步首轮结果。T3、T4 有效通过，T6 首轮有效失败，T1 原版因输入格式阻断记产品任务未完成。
+
+## 2026-12-09
+
+- **Changed** 统一项目名称为 Harness，更新仓库标题、周报和 GitHub 仓库链接。
+
 
 ## 2026-12-06
 
@@ -87,7 +104,7 @@
 
 ## 2026-11-30
 
-- **Added** 登记 `rubric-v1.0` 冻结版本：[8038f7a](https://github.com/C0707-cloud/Hardness-/commit/8038f7a76d7dc437209aded90217f78f011f05f7)，提交时间 2026-11-30 19:43:56（UTC+8），已推送至 GitHub `main`。
+- **Added** 登记 `rubric-v1.0` 冻结版本：[8038f7a](https://github.com/C0707-cloud/Harness/commit/8038f7a76d7dc437209aded90217f78f011f05f7)，提交时间 2026-11-30 19:43:56（UTC+8），已推送至 GitHub `main`。
 
 - **Changed** 将已确认的 T1 提取表表头容错写入任务书，明确本地和上传形态的列序、大小写、分隔符旁空格和标准 CSV 引号口径。检查器复跑 70/70 通过。
 
@@ -260,7 +277,7 @@
 
 ### 项目上传（GitHub）
 
-- **Added** 项目推送至 GitHub 公共仓库 `C0707-cloud/Hardness-`（默认分支 `main`）。
+- **Added** 项目推送至 GitHub 公共仓库 `C0707-cloud/Harness`（默认分支 `main`）。
 - **Added** `.gitignore`：忽略 `__pycache__/`、`*.pyc`、`.DS_Store`、`Thumbs.db`，不纳入版本库。
 
 ### 编号体系澄清（评测协议.md）

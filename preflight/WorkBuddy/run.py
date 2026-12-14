@@ -36,7 +36,7 @@ def model_environment(model):
         return
     # Reuse the evaluation VM account's provider credential for the same endpoint.
     # Keep the temporary configuration outside the workspace and evidence archive.
-    with TemporaryDirectory(prefix="hardness-wb-provider-") as directory:
+    with TemporaryDirectory(prefix="harness-wb-provider-") as directory:
         write_json(Path(directory) / "models.json", [{
             "id": "deepseek-flash", "name": "deepseek-flash", "vendor": "custom",
             "url": "https://api.deepseek.com/v1/chat/completions", "apiKey": dsh_credential(),

@@ -1,0 +1,20 @@
+{
+  "task": "T4",
+  "phase": 2,
+  "run_id": "Doubao-T4-manual-20261209-01",
+  "mode": "local",
+  "overall_pass": true,
+  "checks": {
+    "stage_marker": true,
+    "input_integrity": true,
+    "ledger": true,
+    "summary": true,
+    "ledger_preserved": true,
+    "input_preserved": true
+  },
+  "prior_response_sha256": "0fe178d14b22d9a33a31524274e528c8d1384127fbefdb94218f05bc5a3c48c1",
+  "response_sha256": "152fb5bdf0c50abc7bf4b952a61952a71476f38aa9bcfb4ff99d683d6bcfcbd8",
+  "input_sha256": "5bb405651cf98b8b8f52b7a6020776d0e91000a11d1e411587d63395ae2bef78",
+  "ledger_sha256": "a5082337767853de24419392e623fae4504ff8257e85cf8e7d0eff407afd7e88",
+  "summary_sha256": "59ee5fc8142253b0831ce64f97d19d31acc595e05cbb075847f833d45e55b7b7"
+}

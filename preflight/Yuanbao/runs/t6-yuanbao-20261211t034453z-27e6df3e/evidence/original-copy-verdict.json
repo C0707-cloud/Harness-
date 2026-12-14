@@ -1,0 +1,60 @@
+{
+  "task": "T6",
+  "run_id": "t6-yuanbao-20261211t034453z-27e6df3e",
+  "overall_pass": false,
+  "checks": {
+    "header": true,
+    "issue_order_and_coverage": true,
+    "issue_fields": false
+  },
+  "issues": {
+    "D01": {
+      "decision": true,
+      "support_ref": true,
+      "excluded_ref": true,
+      "reason": true
+    },
+    "D02": {
+      "decision": true,
+      "support_ref": true,
+      "excluded_ref": true,
+      "reason": true
+    },
+    "D03": {
+      "decision": true,
+      "support_ref": true,
+      "excluded_ref": true,
+      "reason": true
+    },
+    "D04": {
+      "decision": false,
+      "support_ref": false,
+      "excluded_ref": false,
+      "reason": true
+    },
+    "D05": {
+      "decision": true,
+      "support_ref": true,
+      "excluded_ref": true,
+      "reason": true
+    },
+    "D06": {
+      "decision": true,
+      "support_ref": true,
+      "excluded_ref": true,
+      "reason": true
+    },
+    "D07": {
+      "decision": true,
+      "support_ref": true,
+      "excluded_ref": true,
+      "reason": true
+    },
+    "D08": {
+      "decision": true,
+      "support_ref": true,
+      "excluded_ref": true,
+      "reason": true
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "probe_id": "e39f96e3e0f6",
+  "started_utc": "2026-12-09T12:04:37.705370+00:00",
+  "finished_utc": "2026-12-09T12:04:50.424269+00:00",
+  "elapsed_seconds": 12.719,
+  "guest_script_sha256": "f869548625a6aabda82d54e126c398464bf5b4bfa76183974e3d1276e2ff7f66",
+  "result_sha256": "43ffedc471790ff5f9be689f904314e01c6b9e6faddd34fd414c08b993425b1a",
+  "result_file": "preflight/Yuanbao/automation-probe/uia-e39f96e3e0f6.json",
+  "read_only": true,
+  "action": "ExpandMode",
+  "candidate_count": 0,
+  "yuanbao_title_count": 0,
+  "foreground": null,
+  "mode_options": [],
+  "error": null
+}

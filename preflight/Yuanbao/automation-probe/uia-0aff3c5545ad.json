@@ -1,0 +1,35 @@
+{
+    "schema":  "yuanbao-uia-probe-v1",
+    "observed_utc":  "2026-12-09T11:42:49.8779783Z",
+    "probe_mode":  "read-only; no message text or screenshots captured",
+    "stage":  "complete",
+    "candidates":  [
+                       {
+                           "process_id":  3440,
+                           "title_tag":  "other_edge",
+                           "window_class":  "Chrome_WidgetWin_1",
+                           "native_handle":  66476,
+                           "renderer_accessibility":  [
+                                                          "MSAA:0x00000000"
+                                                      ],
+                           "descendant_count":  146,
+                           "control_type_counts":  {
+                                                       "ControlType.Button":  31,
+                                                       "ControlType.Image":  4,
+                                                       "ControlType.Hyperlink":  1,
+                                                       "ControlType.TabItem":  2,
+                                                       "ControlType.Text":  32,
+                                                       "ControlType.Edit":  2,
+                                                       "ControlType.Tab":  2,
+                                                       "ControlType.Group":  45,
+                                                       "ControlType.Pane":  25,
+                                                       "ControlType.ToolBar":  1,
+                                                       "ControlType.Document":  1
+                                                   },
+                           "matching_controls":  [
+
+                                                 ]
+                       }
+                   ],
+    "error":  null
+}

@@ -1,0 +1,30 @@
+{
+  "task": "T6",
+  "run_id": "Doubao-T6-manual-20261211-01",
+  "vm_root": "C:\\eval\\Doubao-T6-manual-20261211-01",
+  "directories": {
+    "task_root": [
+      "workspace"
+    ],
+    "workspace": [
+      "input",
+      "output"
+    ],
+    "input": [
+      "00-index.md",
+      "01-approvals.md",
+      "02-bulletins.md",
+      "03-manual.md",
+      "04-drafts.md",
+      "05-regional.md",
+      "06-transition.md",
+      "07-handover.md",
+      "08-site-notes.md",
+      "09-review-minutes.md",
+      "10-monthly.md"
+    ],
+    "output": [
+      "decisions.csv"
+    ]
+  }
+}

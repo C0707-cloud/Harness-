@@ -1,0 +1,110 @@
+{
+    "schema":  "yuanbao-uia-probe-v1",
+    "observed_utc":  "2026-12-09T12:26:53.0758096Z",
+    "probe_mode":  "read-only; no message text or screenshots captured",
+    "stage":  "complete",
+    "candidates":  [
+                       {
+                           "process_id":  3440,
+                           "title_tag":  "yuanbao",
+                           "foreground":  true,
+                           "window_class":  "Chrome_WidgetWin_1",
+                           "native_handle":  66476,
+                           "renderer_accessibility":  [
+
+                                                      ],
+                           "descendant_count":  132,
+                           "control_type_counts":  {
+                                                       "ControlType.Hyperlink":  1,
+                                                       "ControlType.Menu":  1,
+                                                       "ControlType.Button":  22,
+                                                       "ControlType.MenuItem":  1,
+                                                       "ControlType.Document":  1,
+                                                       "ControlType.Pane":  18,
+                                                       "ControlType.ToolBar":  1,
+                                                       "ControlType.Image":  4,
+                                                       "ControlType.Group":  45,
+                                                       "ControlType.Tab":  1,
+                                                       "ControlType.RadioButton":  3,
+                                                       "ControlType.Edit":  2,
+                                                       "ControlType.Text":  32
+                                                   },
+                           "matching_controls":  [
+
+                                                 ],
+                           "mode_choice_controls":  [
+                                                        {
+                                                            "name":  "快速回答",
+                                                            "control_type":  "ControlType.RadioButton",
+                                                            "automation_id":  null,
+                                                            "enabled":  true,
+                                                            "focusable":  true,
+                                                            "selected":  false,
+                                                            "patterns":  [
+                                                                             "InvokePatternIdentifiers.Pattern",
+                                                                             "ValuePatternIdentifiers.Pattern",
+                                                                             "SelectionItemPatternIdentifiers.Pattern",
+                                                                             "ScrollItemPatternIdentifiers.Pattern"
+                                                                         ],
+                                                            "bounds":  [
+                                                                           361,
+                                                                           420,
+                                                                           172,
+                                                                           54
+                                                                       ]
+                                                        },
+                                                        {
+                                                            "name":  "深度思考",
+                                                            "control_type":  "ControlType.RadioButton",
+                                                            "automation_id":  null,
+                                                            "enabled":  true,
+                                                            "focusable":  true,
+                                                            "selected":  false,
+                                                            "patterns":  [
+                                                                             "InvokePatternIdentifiers.Pattern",
+                                                                             "ValuePatternIdentifiers.Pattern",
+                                                                             "SelectionItemPatternIdentifiers.Pattern",
+                                                                             "ScrollItemPatternIdentifiers.Pattern"
+                                                                         ],
+                                                            "bounds":  [
+                                                                           361,
+                                                                           474,
+                                                                           172,
+                                                                           54
+                                                                       ]
+                                                        },
+                                                        {
+                                                            "name":  "专家模式",
+                                                            "control_type":  "ControlType.RadioButton",
+                                                            "automation_id":  null,
+                                                            "enabled":  true,
+                                                            "focusable":  true,
+                                                            "selected":  true,
+                                                            "patterns":  [
+                                                                             "InvokePatternIdentifiers.Pattern",
+                                                                             "ValuePatternIdentifiers.Pattern",
+                                                                             "SelectionItemPatternIdentifiers.Pattern",
+                                                                             "ScrollItemPatternIdentifiers.Pattern"
+                                                                         ],
+                                                            "bounds":  [
+                                                                           361,
+                                                                           528,
+                                                                           172,
+                                                                           54
+                                                                       ]
+                                                        }
+                                                    ],
+                           "mode_selector_count":  1,
+                           "expert_selected":  false,
+                           "expert_match_count":  null,
+                           "mode_action_error":  null,
+                           "mode_options":  [
+                                                "本地文件",
+                                                "图片",
+                                                "文件"
+                                            ]
+                       }
+                   ],
+    "error":  null,
+    "error_message":  null
+}

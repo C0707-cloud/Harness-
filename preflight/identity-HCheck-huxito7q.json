@@ -1,0 +1,72 @@
+{
+  "utc": "2026-12-13T08:39:31.058845+00:00",
+  "hostname_scope": "local probe",
+  "provider": "https://api.deepseek.com",
+  "model": "deepseek-flash",
+  "clients": {
+    "codex": {
+      "challenge": "PING389eacc98e",
+      "marker": "OK5538270fdde34518",
+      "prompt": "PING389eacc98e Read only marker.txt in this working directory using your local file tool. Reply only with its exact contents. Do not change files, search or access the network.",
+      "requests": [
+        {
+          "utc": "2026-12-13T08:39:32.346935+00:00",
+          "route": "responses",
+          "request_model": "deepseek-flash",
+          "request_sha256": "8e86c5d6a7e09d736fb6d1d9dd1cb02415d59c1196b0d5380785da803a0bf0eb",
+          "tools_count": 7,
+          "temperature": null,
+          "tool_return_has_marker": false,
+          "model_ids": [
+            "deepseek-flash"
+          ],
+          "response_ids": [
+            "86f0e44c-fe96-417c-90e8-4f29b954670a"
+          ],
+          "fingerprints": [],
+          "versions": [],
+          "status": 200,
+          "request_id": null,
+          "answer_has_marker": false
+        },
+        {
+          "utc": "2026-12-13T08:39:34.735661+00:00",
+          "route": "responses",
+          "request_model": "deepseek-flash",
+          "request_sha256": "e67e14070d36974cb9badb10fffc3afe5c2b57a4874a2986869c5cc2560316ab",
+          "tools_count": 7,
+          "temperature": null,
+          "tool_return_has_marker": true,
+          "model_ids": [
+            "deepseek-flash"
+          ],
+          "response_ids": [
+            "d7684220-6b2b-44f9-95da-ecdbf20e40e9"
+          ],
+          "fingerprints": [],
+          "versions": [],
+          "status": 200,
+          "request_id": null,
+          "answer_has_marker": true
+        }
+      ],
+      "probe_sha256": "599f2c1de608aa5870654da49c898a1029047380cef90a805cd4057ee973f7be",
+      "executable_hash": "93964f27dbf1e66e88abb933a8dc31e8e8985228ed3a12d001edff8753d082c2",
+      "exit_code": 0,
+      "stdout_sha256": "0e2fc8d46ecd47659750e51a0e9fdfc2936bf35d2b37bb7b19b79a3493cc6041",
+      "client_answer_exact": true,
+      "events": [
+        "thread.started",
+        "item.completed",
+        "item.completed",
+        "turn.started",
+        "item.started",
+        "item.completed",
+        "item.completed",
+        "turn.completed"
+      ],
+      "input_unchanged": true,
+      "end": "2026-12-13T08:39:37.754644+00:00"
+    }
+  }
+}

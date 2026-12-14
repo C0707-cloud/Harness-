@@ -1,0 +1,35 @@
+{
+    "schema_version":  "joint-completion-v1",
+    "run_id":  "Doubao-T3-manual-20261209-01",
+    "task":  "T3",
+    "metric":  "delivery_correctness_joint_metric",
+    "metric_label":  "model_harness_joint_metric",
+    "protocol_reference":  {
+                               "run_target_per_task":  5,
+                               "source":  "evaluation_protocol.md section 6",
+                               "source_commit":  "380465e",
+                               "source_date":  "2026-11-21"
+                           },
+    "verified_runs_in_this_archive":  1,
+    "passed_runs":  1,
+    "failed_runs":  0,
+    "observed_completion_rate_percent":  100,
+    "confidence_interval_95":  {
+                                   "method":  "Wilson",
+                                   "lower_percent":  20.65,
+                                   "upper_percent":  100
+                               },
+    "t3_series_status":  "only_one_manual_run_confirmed; no additional T3 runs registered",
+    "task_aggregate_status":  "not_established_for_this_manual_trial_series",
+    "content_quality_score_0_100":  null,
+    "content_quality_status":  "not_scored_no_frozen_anchors",
+    "harness_score":  null,
+    "harness_score_status":  "unknown_required_run_level_tool_events_and_scoring_bundle_unavailable",
+    "evidence":  [
+                     "checker-verdict.json",
+                     "artifact-verdict.json",
+                     "run-record.md",
+                     "workspace/output/summary.csv",
+                     "workspace/output/exceptions.csv"
+                 ]
+}

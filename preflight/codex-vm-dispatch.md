@@ -9,7 +9,7 @@
 ```powershell
 $folder = Join-Path $env:LOCALAPPDATA 'HardnessVmDispatch'
 New-Item -ItemType Directory -Path $folder -Force | Out-Null
-$credential = Get-Credential -Message 'Windows account inside the Hardness evaluation VM'
+$credential = Get-Credential -Message 'Windows account inside the Harness evaluation VM'
 if ($credential) {
     $credential | Export-Clixml -LiteralPath (Join-Path $folder 'guest-credential.xml')
 }

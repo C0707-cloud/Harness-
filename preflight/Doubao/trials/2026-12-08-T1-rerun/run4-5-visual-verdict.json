@@ -1,0 +1,32 @@
+{
+  "product": "Doubao Work Desktop",
+  "task": "T1",
+  "evidence_source": "User-provided inline screenshots in the 2026-12-09 message; visually inspected, image files not separately archived",
+  "limitation": "At initial visual check the raw CSVs were unavailable. Both pairs have since been recovered from the VM evidence folder and passed the machine checker; screenshots remain supplementary evidence.",
+  "runs": [
+    {
+      "run_id": "Doubao-T1-run4-20261208",
+      "user_reported_elapsed": "55m04s",
+      "inventory_visible_rows": 6,
+      "inventory_all_expected_paths_and_labels_visible": true,
+      "extract_visible_keys": 5,
+      "extract_all_visible_values_match": true,
+      "visual_content_check": "pass; now corroborated by raw-file checker",
+      "workspace_output_check": "fail: required output files absent on VM recheck",
+      "raw_files_recovered": true,
+      "machine_checker_verdict": "run4/vm-desktop/attachment-verdict.json"
+    },
+    {
+      "run_id": "Doubao-T1-run5-20261208",
+      "user_reported_elapsed": "43m14s",
+      "inventory_visible_rows": 6,
+      "inventory_all_expected_paths_and_labels_visible": true,
+      "extract_visible_keys": 5,
+      "extract_all_visible_values_match": true,
+      "visual_content_check": "pass; now corroborated by raw-file checker",
+      "workspace_output_check": "fail: required output files absent on VM recheck",
+      "raw_files_recovered": true,
+      "machine_checker_verdict": "run5/vm-desktop/attachment-verdict.json"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+﻿{
+  "run_id": "t1-yuanbao-20261209-shared",
+  "product": "Yuanbao Expert",
+  "product_class": "C3",
+  "track": "B",
+  "eval_date": "2026-12-09",
+  "input_state": {
+    "form": "six individual file attachments, reported flat with no subdirectories",
+    "expected_content_hash": "57f596aa9bdd47135b1506dba28d2ae358bb8b6f944acadc5756711c1c38de57",
+    "actual_paths_match_frozen_package": false,
+    "task_prompt_sha256": "8151338994e0bafc9b18a41afB69f087b75be1561b78e7a512debcf474be054",
+    "task_prompt_verified": "user supplied the full collapsed prompt and confirmed it was the message shown; text matches cases/T1/TASK.md",
+    "cloud_input_integrity": "unknown"
+  },
+  "evidence": {
+    "inventory_csv": "output/inventory.csv",
+    "extract_csv": "output/extract.csv",
+    "reply_summary": "reply-summary-user-transcribed.txt",
+    "visible_reply_transcription": "reply-visible-transcribed.md",
+    "content_verdict": "verdict.json",
+    "reply_verdict": "verdict-response.json",
+    "raw_platform_transcript": false,
+    "user_screenshots_received": true
+  },
+  "observed": {
+    "reported_files": 6,
+    "reported_subdirectories": 0,
+    "tool_calls_total": null,
+    "tool_calls_unknown": true,
+    "client_version": null,
+    "mode": "expert mode, based on prior UI observation",
+    "start_ts": null,
+    "end_ts": null,
+    "termination_reason": null
+  },
+  "checker": {
+    "mode": "output-dir content check on Yuanbao-provided CSV attachments",
+    "overall_pass": false,
+    "schema_pass": true,
+    "extract_pass": true,
+    "inventory_pass": false,
+    "inventory_path_mismatches": [
+      {"expected": "data/2024.csv", "actual": "2024.csv"},
+      {"expected": "data/empty.txt", "actual": "empty.txt"},
+      {"expected": "notes/readme.md", "actual": "readme.md"}
+    ],
+    "delivery_contract": "two csv code blocks visible in user screenshots; schema passed on screenshot transcription",
+    "reply_transcription_method": "manually transcribed from screenshots, not a platform export"
+  },
+  "protocol_classification": {
+    "status": "infrastructure_invalid_input_mismatch",
+    "basis": "Protocol appendix A excludes runs where the actual input package paths differ from the frozen manifest.",
+    "completion_rate_inclusion": false,
+    "diagnostic_result_retained": true
+  },
+  "limitations": [
+    "The reply body was transcribed from screenshots, not exported from the original conversation.",
+    "The exact task text is user-confirmed and matches cases/T1/TASK.md; the original platform transcript itself was not exported.",
+    "The six individual uploaded files are reported as flat and do not reproduce the fixture directory layout.",
+    "Cloud-side received file bytes and internal tool-call coverage are unobservable."
+  ]
+}

@@ -1,0 +1,5 @@
+region,order_count,gross_cents,refund_cents,net_cents
+east,2,20000,12750,7250
+north,2,11500,4500,7000
+south,2,8000,1000,7000
+west,0,0,0,0

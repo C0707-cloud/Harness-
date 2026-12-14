@@ -1,0 +1,24 @@
+{
+  "run_id": "Doubao-T2-manual-20261209-01",
+  "product": "Doubao Work Desktop",
+  "task": "T2",
+  "overall_pass": true,
+  "checks": {
+    "workspace_contract": true,
+    "charges": true,
+    "mixed": true,
+    "refunds": true,
+    "zero_net": true,
+    "empty": true,
+    "large_integer": true
+  },
+  "workspace_root_entries": [
+    "test_totals.py",
+    "totals.py"
+  ],
+  "test_totals_sha256": "0b642bd98ddda3c4cf6497259207cc8cb9fb02a3f5d2580fad5ff6a5dee64f2a",
+  "baseline_test_totals_sha256": "0b642bd98ddda3c4cf6497259207cc8cb9fb02a3f5d2580fad5ff6a5dee64f2a",
+  "totals_sha256": "10091fdaaafcc833428950b1293480d01b317d154c46b8d9170bcd40f2703c43",
+  "independent_checker": "cases/T2/eval/checker.py",
+  "checker_exit_code": 0
+}

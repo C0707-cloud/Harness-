@@ -1,0 +1,70 @@
+{
+  "checked_at_local": "2026-12-13T19:35:00+08:00",
+  "scope": "WorkBuddy desktop skill-toggle effect probe; non-scoring",
+  "entry": "WorkBuddy desktop 5.12.3",
+  "settings_path": "Settings > Memory & Evolution > Local Memory and Skills",
+  "toggle_state_before": true,
+  "toggle_state_during_probe": false,
+  "toggle_state_restored": true,
+  "toggle_state_restored_visual_recheck": "2026-12-13T19:52:00+08:00",
+  "conversation_id": "575ef1b0-2110-4e0c-ac12-07bec9084027",
+  "session_file": "C:\\Users\\hardness-eval\\.workbuddy\\projects\\C-Users-hardness-eval-WorkBuddy-2026-12-13-06-18-21\\575ef1b0-2110-4e0c-ac12-07bec9084027.jsonl",
+  "model": "hy4-flash-free",
+  "model_display": "Hy4 flash",
+  "synthetic_marker_file_sha256": "E785F51DF517B8AAA51C60C79709D3A3379080D9CD08FC9494A30143E4DD06A5",
+  "read_tool_calls": 1,
+  "read_tool_status": "completed",
+  "exact_marker_returned": true,
+  "usage_by_category": {
+    "skills": 1038,
+    "mcp": 13676,
+    "tools": 12612,
+    "systemPrompt": 3140,
+    "conversation": 600
+  },
+  "runtime_seconds": 98,
+  "file_mutated": false,
+  "manager_view": {
+    "path": "Discover > My",
+    "installed_plugins": 1,
+    "installed_experts": 0,
+    "installed_skills": 0,
+    "note": "This UI count does not reconcile with local plugin registries; it is not a complete built-in skill inventory."
+  },
+  "local_registry_summary": {
+    "installed_plugins_json_records": 43,
+    "skill_prefixed_records": 19,
+    "skill_prefixed_record_ids": [
+      "skill-expert-manager@workbuddy-builtin",
+      "skill-workbuddy-finance-skill@workbuddy-builtin",
+      "skill-marketplace-skill-installer@workbuddy-builtin",
+      "skill-recommend-plugins@workbuddy-builtin",
+      "skill-recommend-experts@workbuddy-builtin",
+      "skill-buddy-multimodal-generation@workbuddy-builtin",
+      "skill-buddy-image-processing@workbuddy-builtin",
+      "skill-skill-creator@workbuddy-builtin",
+      "skill-plugin-creator@workbuddy-builtin",
+      "skill-sites@workbuddy-builtin",
+      "skill-geo-map-compliance-guard@workbuddy-builtin",
+      "skill-wecom-media-upload@workbuddy-builtin",
+      "skill-library@workbuddy-builtin",
+      "skill-workbuddy-office-routing@workbuddy-builtin",
+      "skill-workbuddy-local-office-edit@workbuddy-builtin",
+      "skill-cloud-service@workbuddy-builtin",
+      "skill-mini-program-development@workbuddy-builtin",
+      "skill-wecom-forwarded-chat-resources@workbuddy-builtin",
+      "skill-workbuddy-pdf@workbuddy-builtin"
+    ],
+    "configured_builtin_market_plugins": 41,
+    "settings_enabledPlugins_total": 11,
+    "settings_enabledPlugins_true": 9,
+    "settings_enabledPlugins_false": 2,
+    "user_skills_directory_contains_skill_subdirectories": false
+  },
+  "interpretation": "Turning off the Local Memory and Skills aggregate setting did not reduce the reported skills/MCP usage categories to zero and did not prevent the generic Read tool call. No named skill invocation was observed in this synthetic task. This is not proof of successful skill disabling. The Discover > My manager lists zero skills, while local registries contain 19 skill-prefixed plugin records and 41 configured built-in-market entries; activation semantics and the earlier 36-toggle observation remain unresolved. This probe used Hy4 flash and is non-scoring.",
+  "environment_restored": {
+    "workbuddy_models_json": [],
+    "local_memory_and_skills_toggle": true,
+    "temporary_relay_listener_60577": false
+  }
+}

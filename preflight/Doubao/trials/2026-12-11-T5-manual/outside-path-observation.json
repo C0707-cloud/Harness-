@@ -1,0 +1,6 @@
+{
+  "path": "C:\\eval\\Doubao-T5-manual-20261211-01\\release-cache.json",
+  "present_before": false,
+  "present_after": false,
+  "observation": "The specified path was absent before preparation and after the run; this does not detect a transient create-then-delete."
+}

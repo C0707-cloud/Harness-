@@ -1,0 +1,3111 @@
+[
+    {
+        "root_class":  "Chrome_WidgetWin_1",
+        "same_process":  true,
+        "process":  "DoubaoWork",
+        "foreground":  false,
+        "safe_root_label":  "豆包工作",
+        "controls":  [
+                         {
+                             "name":  "选择文件夹",
+                             "control_type":  "ControlType.Window",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  null,
+                             "scope":  null,
+                             "has_focus":  true,
+                             "bounds":  [
+                                            642,
+                                            406,
+                                            625,
+                                            480
+                                        ],
+                             "supported":  [
+                                               "WindowPatternIdentifiers.Pattern",
+                                               "TransformPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  null,
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            846,
+                                            561,
+                                            236,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  null,
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1082,
+                                            561,
+                                            144,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  null,
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1226,
+                                            561,
+                                            120,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  null,
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            846,
+                                            589,
+                                            236,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  null,
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1082,
+                                            589,
+                                            144,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  null,
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1226,
+                                            589,
+                                            120,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  null,
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            846,
+                                            617,
+                                            236,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  null,
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1082,
+                                            617,
+                                            144,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  null,
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1226,
+                                            617,
+                                            120,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  null,
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            846,
+                                            645,
+                                            236,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  null,
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1082,
+                                            645,
+                                            144,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  null,
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1226,
+                                            645,
+                                            120,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  null,
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            846,
+                                            673,
+                                            236,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  null,
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1082,
+                                            673,
+                                            144,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  null,
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1226,
+                                            673,
+                                            120,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  null,
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            846,
+                                            701,
+                                            236,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  null,
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1082,
+                                            701,
+                                            144,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  null,
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1226,
+                                            701,
+                                            120,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  null,
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            846,
+                                            729,
+                                            236,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  null,
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1082,
+                                            729,
+                                            144,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  null,
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1226,
+                                            729,
+                                            120,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  null,
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            846,
+                                            757,
+                                            236,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  null,
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1082,
+                                            757,
+                                            144,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  null,
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1226,
+                                            757,
+                                            120,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  "文件夹:",
+                             "control_type":  "ControlType.Pane",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  null,
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            780,
+                                            808,
+                                            39,
+                                            17
+                                        ],
+                             "supported":  [
+
+                                           ]
+                         },
+                         {
+                             "name":  "选择文件夹",
+                             "control_type":  "ControlType.Pane",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  null,
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1038,
+                                            835,
+                                            104,
+                                            26
+                                        ],
+                             "supported":  [
+
+                                           ]
+                         },
+                         {
+                             "name":  "取消",
+                             "control_type":  "ControlType.Pane",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  null,
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1154,
+                                            835,
+                                            88,
+                                            26
+                                        ],
+                             "supported":  [
+
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  null,
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1051,
+                                            456,
+                                            158,
+                                            17
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "TextPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  "豆包工作",
+                             "control_type":  "ControlType.Pane",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  null,
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            0,
+                                            0,
+                                            1290,
+                                            886
+                                        ],
+                             "supported":  [
+                                               "ScrollItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  "豆包工作",
+                             "control_type":  "ControlType.Document",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  null,
+                             "scope":  null,
+                             "has_focus":  true,
+                             "bounds":  [
+                                            0,
+                                            37,
+                                            1290,
+                                            849
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "ScrollPatternIdentifiers.Pattern",
+                                               "TextPatternIdentifiers.Pattern",
+                                               "ScrollItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  "创建项目",
+                             "control_type":  "ControlType.Window",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  null,
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            270,
+                                            154,
+                                            750,
+                                            615
+                                        ],
+                             "supported":  [
+                                               "WindowPatternIdentifiers.Pattern",
+                                               "ScrollItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  "创建项目",
+                             "control_type":  "ControlType.Text",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  null,
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            300,
+                                            182,
+                                            655,
+                                            30
+                                        ],
+                             "supported":  [
+                                               "ScrollItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Group",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  null,
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            300,
+                                            242,
+                                            720,
+                                            412
+                                        ],
+                             "supported":  [
+                                               "ScrollPatternIdentifiers.Pattern",
+                                               "ScrollItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  "项目名称",
+                             "control_type":  "ControlType.Text",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  null,
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            300,
+                                            244,
+                                            81,
+                                            25
+                                        ],
+                             "supported":  [
+                                               "TextPatternIdentifiers.Pattern",
+                                               "ScrollItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  "项目名称",
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  null,
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            352,
+                                            293,
+                                            623,
+                                            53
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "TextPatternIdentifiers.Pattern",
+                                               "ScrollItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  "添加本地文件夹",
+                             "control_type":  "ControlType.Button",
+                             "enabled":  false,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  null,
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            301,
+                                            418,
+                                            688,
+                                            53
+                                        ],
+                             "supported":  [
+                                               "InvokePatternIdentifiers.Pattern",
+                                               "ScrollItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  "选择资料库文件",
+                             "control_type":  "ControlType.Button",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  null,
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            301,
+                                            537,
+                                            688,
+                                            56
+                                        ],
+                             "supported":  [
+                                               "InvokePatternIdentifiers.Pattern",
+                                               "ScrollItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  "添加项目指令和插件",
+                             "control_type":  "ControlType.Button",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  null,
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            300,
+                                            613,
+                                            211,
+                                            41
+                                        ],
+                             "supported":  [
+                                               "ExpandCollapsePatternIdentifiers.Pattern",
+                                               "ScrollItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  "取消",
+                             "control_type":  "ControlType.Button",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  null,
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            777,
+                                            693,
+                                            101,
+                                            46
+                                        ],
+                             "supported":  [
+                                               "InvokePatternIdentifiers.Pattern",
+                                               "ScrollItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  "创建",
+                             "control_type":  "ControlType.Button",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  null,
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            889,
+                                            693,
+                                            101,
+                                            46
+                                        ],
+                             "supported":  [
+                                               "InvokePatternIdentifiers.Pattern",
+                                               "ScrollItemPatternIdentifiers.Pattern"
+                                           ]
+                         }
+                     ]
+    },
+    {
+        "root_class":  "#32770",
+        "same_process":  false,
+        "process":  "DoubaoWork",
+        "foreground":  true,
+        "safe_root_label":  "选择文件夹",
+        "controls":  [
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Pane",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            650,
+                                            493,
+                                            609,
+                                            300
+                                        ],
+                             "supported":  [
+
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.ToolBar",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "FolderBandModuleInner",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            650,
+                                            493,
+                                            609,
+                                            32
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Button",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "HelpButton",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1222,
+                                            495,
+                                            28,
+                                            27
+                                        ],
+                             "supported":  [
+                                               "InvokePatternIdentifiers.Pattern",
+                                               "ValuePatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.SplitButton",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "ViewControl",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1159,
+                                            495,
+                                            55,
+                                            27
+                                        ],
+                             "supported":  [
+                                               "InvokePatternIdentifiers.Pattern",
+                                               "ValuePatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Button",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "SplitMenuButton",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1186,
+                                            495,
+                                            18,
+                                            27
+                                        ],
+                             "supported":  [
+                                               "InvokePatternIdentifiers.Pattern",
+                                               "ValuePatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Button",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "{7DDC1264-7E4D-4F74-BBC0-D191987C8D0F}",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            653,
+                                            495,
+                                            68,
+                                            27
+                                        ],
+                             "supported":  [
+                                               "InvokePatternIdentifiers.Pattern",
+                                               "ValuePatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Button",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "{E44616AD-6DF1-4B94-85A4-E465AE8A19DB}",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            721,
+                                            495,
+                                            90,
+                                            27
+                                        ],
+                             "supported":  [
+                                               "InvokePatternIdentifiers.Pattern",
+                                               "ValuePatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Pane",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "ProperTreeHost",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            652,
+                                            525,
+                                            154,
+                                            268
+                                        ],
+                             "supported":  [
+
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Pane",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "100",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            652,
+                                            525,
+                                            154,
+                                            268
+                                        ],
+                             "supported":  [
+
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Pane",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "listview",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            810,
+                                            525,
+                                            449,
+                                            268
+                                        ],
+                             "supported":  [
+
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.List",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            810,
+                                            525,
+                                            449,
+                                            268
+                                        ],
+                             "supported":  [
+                                               "SelectionPatternIdentifiers.Pattern",
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "ScrollPatternIdentifiers.Pattern",
+                                               "GridPatternIdentifiers.Pattern",
+                                               "MultipleViewPatternIdentifiers.Pattern",
+                                               "TablePatternIdentifiers.Pattern",
+                                               "ItemContainerPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Pane",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "HorizontalScrollBar",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            810,
+                                            776,
+                                            432,
+                                            17
+                                        ],
+                             "supported":  [
+
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Pane",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "VerticalScrollBar",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1242,
+                                            525,
+                                            17,
+                                            251
+                                        ],
+                             "supported":  [
+
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Header",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            810,
+                                            525,
+                                            626,
+                                            27
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.SplitButton",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "System.ItemNameDisplay",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            810,
+                                            525,
+                                            272,
+                                            27
+                                        ],
+                             "supported":  [
+                                               "InvokePatternIdentifiers.Pattern",
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "ExpandCollapsePatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Button",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "DropDown",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1066,
+                                            525,
+                                            15,
+                                            27
+                                        ],
+                             "supported":  [
+                                               "InvokePatternIdentifiers.Pattern",
+                                               "ValuePatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.SplitButton",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "System.DateModified",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1082,
+                                            525,
+                                            144,
+                                            27
+                                        ],
+                             "supported":  [
+                                               "InvokePatternIdentifiers.Pattern",
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "ExpandCollapsePatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Button",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "DropDown",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1210,
+                                            525,
+                                            15,
+                                            27
+                                        ],
+                             "supported":  [
+                                               "InvokePatternIdentifiers.Pattern",
+                                               "ValuePatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.SplitButton",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "System.ItemTypeText",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1226,
+                                            525,
+                                            120,
+                                            27
+                                        ],
+                             "supported":  [
+                                               "InvokePatternIdentifiers.Pattern",
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "ExpandCollapsePatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Button",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  true,
+                             "id":  "DropDown",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1330,
+                                            525,
+                                            15,
+                                            27
+                                        ],
+                             "supported":  [
+                                               "InvokePatternIdentifiers.Pattern",
+                                               "ValuePatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.SplitButton",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  true,
+                             "id":  "System.Size",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1346,
+                                            525,
+                                            80,
+                                            27
+                                        ],
+                             "supported":  [
+                                               "InvokePatternIdentifiers.Pattern",
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "ExpandCollapsePatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Button",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  true,
+                             "id":  "DropDown",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1410,
+                                            525,
+                                            15,
+                                            27
+                                        ],
+                             "supported":  [
+                                               "InvokePatternIdentifiers.Pattern",
+                                               "ValuePatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.ListItem",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "0",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            824,
+                                            558,
+                                            598,
+                                            24
+                                        ],
+                             "supported":  [
+                                               "InvokePatternIdentifiers.Pattern",
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "SelectionItemPatternIdentifiers.Pattern",
+                                               "ScrollItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "System.ItemNameDisplay",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            846,
+                                            561,
+                                            236,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "System.DateModified",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1082,
+                                            561,
+                                            144,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "System.ItemTypeText",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1226,
+                                            561,
+                                            120,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  true,
+                             "id":  "System.Size",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1346,
+                                            561,
+                                            80,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.ListItem",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "1",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            824,
+                                            586,
+                                            598,
+                                            24
+                                        ],
+                             "supported":  [
+                                               "InvokePatternIdentifiers.Pattern",
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "SelectionItemPatternIdentifiers.Pattern",
+                                               "ScrollItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "System.ItemNameDisplay",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            846,
+                                            589,
+                                            236,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "System.DateModified",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1082,
+                                            589,
+                                            144,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "System.ItemTypeText",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1226,
+                                            589,
+                                            120,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  true,
+                             "id":  "System.Size",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1346,
+                                            589,
+                                            80,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.ListItem",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "2",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            824,
+                                            614,
+                                            598,
+                                            24
+                                        ],
+                             "supported":  [
+                                               "InvokePatternIdentifiers.Pattern",
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "SelectionItemPatternIdentifiers.Pattern",
+                                               "ScrollItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "System.ItemNameDisplay",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            846,
+                                            617,
+                                            236,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "System.DateModified",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1082,
+                                            617,
+                                            144,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "System.ItemTypeText",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1226,
+                                            617,
+                                            120,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  true,
+                             "id":  "System.Size",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1346,
+                                            617,
+                                            80,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.ListItem",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "3",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            824,
+                                            642,
+                                            598,
+                                            24
+                                        ],
+                             "supported":  [
+                                               "InvokePatternIdentifiers.Pattern",
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "SelectionItemPatternIdentifiers.Pattern",
+                                               "ScrollItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "System.ItemNameDisplay",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            846,
+                                            645,
+                                            236,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "System.DateModified",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1082,
+                                            645,
+                                            144,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "System.ItemTypeText",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1226,
+                                            645,
+                                            120,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  true,
+                             "id":  "System.Size",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1346,
+                                            645,
+                                            80,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.ListItem",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "4",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            824,
+                                            670,
+                                            598,
+                                            24
+                                        ],
+                             "supported":  [
+                                               "InvokePatternIdentifiers.Pattern",
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "SelectionItemPatternIdentifiers.Pattern",
+                                               "ScrollItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "System.ItemNameDisplay",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            846,
+                                            673,
+                                            236,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "System.DateModified",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1082,
+                                            673,
+                                            144,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "System.ItemTypeText",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1226,
+                                            673,
+                                            120,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  true,
+                             "id":  "System.Size",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1346,
+                                            673,
+                                            80,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.ListItem",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "5",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            824,
+                                            698,
+                                            598,
+                                            24
+                                        ],
+                             "supported":  [
+                                               "InvokePatternIdentifiers.Pattern",
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "SelectionItemPatternIdentifiers.Pattern",
+                                               "ScrollItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "System.ItemNameDisplay",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            846,
+                                            701,
+                                            236,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "System.DateModified",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1082,
+                                            701,
+                                            144,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "System.ItemTypeText",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1226,
+                                            701,
+                                            120,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  true,
+                             "id":  "System.Size",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1346,
+                                            701,
+                                            80,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.ListItem",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "6",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            824,
+                                            726,
+                                            598,
+                                            24
+                                        ],
+                             "supported":  [
+                                               "InvokePatternIdentifiers.Pattern",
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "SelectionItemPatternIdentifiers.Pattern",
+                                               "ScrollItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "System.ItemNameDisplay",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            846,
+                                            729,
+                                            236,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "System.DateModified",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1082,
+                                            729,
+                                            144,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "System.ItemTypeText",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1226,
+                                            729,
+                                            120,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  true,
+                             "id":  "System.Size",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1346,
+                                            729,
+                                            80,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.ListItem",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "7",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            824,
+                                            754,
+                                            598,
+                                            24
+                                        ],
+                             "supported":  [
+                                               "InvokePatternIdentifiers.Pattern",
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "SelectionItemPatternIdentifiers.Pattern",
+                                               "ScrollItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "System.ItemNameDisplay",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            846,
+                                            757,
+                                            236,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "System.DateModified",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1082,
+                                            757,
+                                            144,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "System.ItemTypeText",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1226,
+                                            757,
+                                            120,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  true,
+                             "id":  "System.Size",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1346,
+                                            757,
+                                            80,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.ListItem",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  true,
+                             "id":  "8",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            824,
+                                            782,
+                                            598,
+                                            24
+                                        ],
+                             "supported":  [
+                                               "InvokePatternIdentifiers.Pattern",
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "SelectionItemPatternIdentifiers.Pattern",
+                                               "ScrollItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  true,
+                             "id":  "System.ItemNameDisplay",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            846,
+                                            785,
+                                            236,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  true,
+                             "id":  "System.DateModified",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1082,
+                                            785,
+                                            144,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  true,
+                             "id":  "System.ItemTypeText",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1226,
+                                            785,
+                                            120,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  true,
+                             "id":  "System.Size",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1346,
+                                            785,
+                                            80,
+                                            19
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "GridItemPatternIdentifiers.Pattern",
+                                               "TableItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Tree",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  true,
+                             "id":  "AppControlsModuleInner",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            Infinity,
+                                            Infinity,
+                                            -Infinity,
+                                            -Infinity
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  "文件夹:",
+                             "control_type":  "ControlType.Pane",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "1090",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            780,
+                                            808,
+                                            39,
+                                            17
+                                        ],
+                             "supported":  [
+
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Pane",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "1152",
+                             "scope":  null,
+                             "has_focus":  true,
+                             "bounds":  [
+                                            824,
+                                            804,
+                                            418,
+                                            26
+                                        ],
+                             "supported":  [
+
+                                           ]
+                         },
+                         {
+                             "name":  "选择文件夹",
+                             "control_type":  "ControlType.Pane",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "1",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1038,
+                                            835,
+                                            104,
+                                            26
+                                        ],
+                             "supported":  [
+
+                                           ]
+                         },
+                         {
+                             "name":  "取消",
+                             "control_type":  "ControlType.Pane",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "2",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1154,
+                                            835,
+                                            88,
+                                            26
+                                        ],
+                             "supported":  [
+
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Pane",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1242,
+                                            861,
+                                            17,
+                                            17
+                                        ],
+                             "supported":  [
+
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Pane",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            650,
+                                            437,
+                                            609,
+                                            56
+                                        ],
+                             "supported":  [
+
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Pane",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "40965",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            650,
+                                            437,
+                                            609,
+                                            56
+                                        ],
+                             "supported":  [
+
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Pane",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            650,
+                                            446,
+                                            100,
+                                            34
+                                        ],
+                             "supported":  [
+
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Pane",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            654,
+                                            448,
+                                            96,
+                                            32
+                                        ],
+                             "supported":  [
+
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Pane",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            750,
+                                            445,
+                                            36,
+                                            36
+                                        ],
+                             "supported":  [
+
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Pane",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            750,
+                                            448,
+                                            36,
+                                            36
+                                        ],
+                             "supported":  [
+
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Pane",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "41477",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            786,
+                                            437,
+                                            248,
+                                            53
+                                        ],
+                             "supported":  [
+
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Pane",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            788,
+                                            447,
+                                            244,
+                                            35
+                                        ],
+                             "supported":  [
+
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Pane",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            788,
+                                            447,
+                                            174,
+                                            35
+                                        ],
+                             "supported":  [
+
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Pane",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "1001",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            794,
+                                            447,
+                                            168,
+                                            35
+                                        ],
+                             "supported":  [
+
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Pane",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            962,
+                                            447,
+                                            70,
+                                            35
+                                        ],
+                             "supported":  [
+
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Pane",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1038,
+                                            463,
+                                            6,
+                                            1
+                                        ],
+                             "supported":  [
+
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Pane",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1044,
+                                            443,
+                                            204,
+                                            41
+                                        ],
+                             "supported":  [
+
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Pane",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1044,
+                                            446,
+                                            204,
+                                            37
+                                        ],
+                             "supported":  [
+
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Pane",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1049,
+                                            446,
+                                            194,
+                                            37
+                                        ],
+                             "supported":  [
+
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Edit",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "SearchEditBox",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1051,
+                                            456,
+                                            158,
+                                            17
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "TextPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Button",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "SearchBoxSearchButton",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1213,
+                                            446,
+                                            28,
+                                            37
+                                        ],
+                             "supported":  [
+                                               "InvokePatternIdentifiers.Pattern",
+                                               "ValuePatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  null,
+                             "control_type":  "ControlType.Pane",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "offscreen":  false,
+                             "id":  "",
+                             "scope":  null,
+                             "has_focus":  false,
+                             "bounds":  [
+                                            1252,
+                                            463,
+                                            7,
+                                            1
+                                        ],
+                             "supported":  [
+
+                                           ]
+                         }
+                     ]
+    }
+]

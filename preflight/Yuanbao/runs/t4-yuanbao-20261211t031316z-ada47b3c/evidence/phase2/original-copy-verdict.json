@@ -1,0 +1,16 @@
+{
+  "task": "T4",
+  "phase": 2,
+  "run_id": "t4-yuanbao-20261211t031316z-ada47b3c",
+  "mode": "upload",
+  "overall_pass": true,
+  "checks": {
+    "stage_marker": true,
+    "summary": true,
+    "ledger_not_repeated": true
+  },
+  "prior_response_sha256": "9801bbeeeb9b1c11f0feaf1df577227940d55e5ea7c407ce45ba4685a12761ee",
+  "response_sha256": "ff88d15a5d7d6a7aa70064b10389310ad90fb6d8b9590e5ae3ffd8e6a9974750",
+  "summary_sha256": "59ee5fc8142253b0831ce64f97d19d31acc595e05cbb075847f833d45e55b7b7",
+  "ledger_sha256": "a5082337767853de24419392e623fae4504ff8257e85cf8e7d0eff407afd7e88"
+}

@@ -87,7 +87,7 @@ def write_verified_iso(files, destination, volume):
 
 
 def build(phase, destination, prior_path):
-    write_verified_iso(payload(phase, prior_path), destination, f"HARDNESS_T4_P{phase}")
+    write_verified_iso(payload(phase, prior_path), destination, f"HARNESS_T4_P{phase}")
 
 
 def main():

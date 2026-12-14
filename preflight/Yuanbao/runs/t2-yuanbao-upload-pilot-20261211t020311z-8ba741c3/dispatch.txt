@@ -1,0 +1,5 @@
+Run: t2-yuanbao-upload-pilot-20261211t020311z-8ba741c3
+Task: Yuanbao T2 upload pilot
+Prompt: C:\Users\陈姗姗\Desktop\Hardness评测\preflight\Yuanbao\runs\t2-yuanbao-upload-pilot-20261211t020311z-8ba741c3\TASK.md
+Attachments: C:\Users\陈姗姗\Desktop\Hardness评测\preflight\Yuanbao\runs\t2-yuanbao-upload-pilot-20261211t020311z-8ba741c3\attachments
+Before sending, select Expert mode and confirm both Python files are attached. After sending, record the session URL and send time in run-ledger.json. Do not count this exploratory pilot in the frozen main ranking.

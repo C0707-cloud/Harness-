@@ -1,0 +1,19 @@
+{
+  "checked_local": "2026-12-13 18:28 Asia/Shanghai",
+  "entry": "Codex CLI in evaluation VM",
+  "client_version": "0.171.0-alpha.13.2",
+  "temporary_config_home": "C:\\eval\\model-id-readback\\codex\\home",
+  "requested_model": "deepseek-flash",
+  "provider": "https://api.deepseek.com/v1",
+  "sandbox": "read-only",
+  "prompt": "Reply with exactly VM-CODEX-ID-4F93A2C7",
+  "exit_code": 0,
+  "returned_marker": true,
+  "client_events": 5,
+  "client_reported_model_id": null,
+  "response_id": null,
+  "system_fingerprint": null,
+  "model_version": null,
+  "client_warning": "Model metadata for deepseek-flash not found; using fallback metadata.",
+  "interpretation": "A temporary Codex configuration successfully completed an inference through the configured endpoint. Codex event output did not expose the server response model ID or version; this does not satisfy server-side identity verification."
+}

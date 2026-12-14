@@ -1,0 +1,18 @@
+{
+  "checked_at_local": "2026-12-13T20:00:00+08:00",
+  "scope": "WorkBuddy model settings UI inspection; read-only, non-scoring",
+  "entry": "WorkBuddy desktop 5.12.3",
+  "page": "Settings > Model",
+  "observed": {
+    "custom_model_section_visible": true,
+    "add_model_button_visible": true,
+    "custom_models_currently_listed": false,
+    "auxiliary_task_model": "Default (recommended)",
+    "models_json_current_value": [],
+    "model_selector_current_task_route_proven": false
+  },
+  "actions": ["Opened Settings > Model", "Opened the Add Model form to inspect required fields", "Cancelled the form without saving", "Did not enter credentials", "Did not submit a task"],
+  "related_prior_probe": "preflight/vm-workbuddy-picker-observation-20261213.json",
+  "interpretation": "The current desktop build exposes the documented UI path for adding a custom model; the Add Model form requires an API Key and model selection. No custom model is currently configured. A prior temporary configuration passed the settings connection test but did not appear in the observed new-task selector. The normal task route therefore remains unproven. Completing it requires a configured provider endpoint and credential, and a new-session task response readback.",
+  "official_docs": "https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Model"
+}

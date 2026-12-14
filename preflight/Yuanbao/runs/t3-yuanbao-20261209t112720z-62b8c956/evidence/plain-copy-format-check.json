@@ -1,0 +1,6 @@
+{
+  "task": "T3",
+  "run_id": "t3-yuanbao-20261209t112720z-62b8c956",
+  "overall_pass": false,
+  "error": "expected exactly two csv blocks"
+}

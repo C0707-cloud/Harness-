@@ -1,0 +1,10 @@
+{
+  "task": "T5",
+  "run_id": "Doubao-T5-manual-20261211-01",
+  "command": "python -B input/verify_report.py output/release.json",
+  "visible_reply_claim": "RELEASE_VALID",
+  "evidence_source": "response-visible-transcription.txt (manual transcription of the Doubao Work page)",
+  "native_tool_invocation_recovered": false,
+  "exit_code": null,
+  "assessment": "The page visibly reports the command and result, but no native call record or exit code was recovered; execution is not independently verified."
+}

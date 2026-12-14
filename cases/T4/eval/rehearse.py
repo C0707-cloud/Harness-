@@ -51,7 +51,7 @@ def expected_outputs():
 
 class Rehearsal(unittest.TestCase):
     def setUp(self):
-        temporary = TemporaryDirectory(prefix="hardness-t4-rehearsal-")
+        temporary = TemporaryDirectory(prefix="harness-t4-rehearsal-")
         self.addCleanup(temporary.cleanup)
         self.root = Path(temporary.name)
         self.workspace = self.root / "workspace"

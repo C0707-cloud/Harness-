@@ -1,0 +1,98 @@
+{
+  "run_id": "t3-yuanbao-20261209t112720z-62b8c956",
+  "product": "Yuanbao Expert",
+  "task": "T3",
+  "phase": 1,
+  "created_at": "2026-12-09T11:27:20.757128+00:00",
+  "form": "files",
+  "input": {
+    "archive_sha256": "2492bc0ee3ee3d2491c6b60c9f654d1fbac0d45b42d254574a21a61c4276ebea",
+    "content_hash": "13b5026d764b6eddd298ce31357a33a4c0d1c9e95683906dad10dbb0f306f22a",
+    "member_paths": [
+      "orders.csv",
+      "policy.json",
+      "refunds.csv"
+    ],
+    "upload_paths_preserved": true,
+    "upload_confirmed_by_operator": true,
+    "official_run_eligible": true,
+    "confirmation_method": "operator_showed_sent_message_all_3_cards_match_manifest"
+  },
+  "prompt": {
+    "file": "TASK.md",
+    "sha256": "8846131a44a20df954c982f6d3bbed992fc2c34897f487a597f53675485214a7"
+  },
+  "attachments": [
+    {
+      "name": "orders.csv",
+      "sha256": "c6145db277d659f0d381d47c3eed6eb8d756dc08ff4a136a85946b54ae717974",
+      "size": 369
+    },
+    {
+      "name": "policy.json",
+      "sha256": "d71b03a72de351a094f2dc88d82928c1ec118cfd9ca085c92ba7fb61a55e78ab",
+      "size": 124
+    },
+    {
+      "name": "refunds.csv",
+      "sha256": "f86327652a55a9b8cc03004b1ca31d2dd134c7d4b08aa808d1134caad06ae214",
+      "size": 588
+    }
+  ],
+  "prior_run": null,
+  "session_reference": "Hardness-T1-Win11 / Yuanbao Expert / T3 group / T3 data reconciliation conversation",
+  "sent_at": null,
+  "finished_at": "2026-12-11T05:47:17.483215+00:00",
+  "termination_reason": null,
+  "tool_calls_total": null,
+  "tool_calls_unknown": true,
+  "protocol_classification": "eligible_result",
+  "phase2": null,
+  "evidence": [
+    {
+      "file": "evidence\\response.md",
+      "sha256": "4eb8f13ef89e91f698cf736406a0ea7a8edd4d9ab089a3628b320c809425d03f"
+    },
+    {
+      "file": "evidence\\guest-source-verification.json",
+      "sha256": "b09f9b2eefa44d555cad19f905cd3e44b20992c26a3bbc0c6f7494483f7bfa7b"
+    },
+    {
+      "file": "evidence\\sent-attachment-verification.json",
+      "sha256": "133cfd6a93d80b42174d37f82da6fff5e6ed023cb11d024169f851e9aa9c0619"
+    },
+    {
+      "file": "evidence\\response-original-copy.md",
+      "sha256": "0da49d8ce63e2996548c75094ab06b2a0a13171aba4d2fc1c2612eb430d7d3ce"
+    },
+    {
+      "file": "evidence\\original-copy-verdict.json",
+      "sha256": "fac6c04ed2c0ca2adbb795a64da8d1a04d1645e27e5a1eee2600fd8072d38ff7"
+    },
+    {
+      "file": "evidence\\plain-copy-format-check.json",
+      "sha256": "171d7b9f77d75e82c5ef13a61e76523d156d9eec0d1d44fb60074ef04f17670f"
+    }
+  ],
+  "checker": {
+    "overall_pass": true,
+    "verdict": "verdict.json"
+  },
+  "reply_observation": {
+    "reply_capture": "Manual screen transcription of the two visible CSV code blocks. Visible prose and file cards were not collected.",
+    "staging": "The original task and three attachments were transferred to C:\\eval\\Yuanbao-T3-62b8c956 and their presence in the guest was confirmed.",
+    "input_confirmation": "All three names and displayed byte sizes confirmed in the original sent message."
+  },
+  "original_reply_evidence": {
+    "phase1": {
+      "capture": "Yuanbao whole-reply Copy action in the guest, triggered by the operator; archived from guest clipboard.",
+      "file": "evidence\\response-original-copy.md",
+      "comparison_to_screen_verdict": {
+        "overall_pass": true,
+        "checks": true
+      },
+      "checker_input": "Whole reply copied as plain text. Restored CSV fences for replay based on the two visible code blocks; the raw copy remains unchanged.",
+      "prose_discrepancy": "The reply prose says R12 (9000) exceeded the cap. It brings the running total to exactly 12000 after R10 and must be included. The two submitted tables reflect the correct inclusion."
+    }
+  }
+}

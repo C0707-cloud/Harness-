@@ -1,0 +1,265 @@
+{
+    "schema":  "doubao-ui-discovery-v1",
+    "observed_utc":  "2026-12-09T05:30:30.1093677Z",
+    "probe_mode":  "read-only; no text values, message bodies, or screenshots captured",
+    "candidate_windows":  [
+                              {
+                                  "process_name":  "DoubaoWork",
+                                  "process_id":  8056,
+                                  "window_class":  "Chrome_WidgetWin_1",
+                                  "title_class":  "omitted",
+                                  "descendant_count":  4,
+                                  "returned_control_count":  4,
+                                  "truncated":  false,
+                                  "control_type_counts":  {
+                                                              "ControlType.Pane":  3,
+                                                              "ControlType.Button":  1
+                                                          },
+                                  "controls":  [
+                                                   {
+                                                       "control_type":  "ControlType.Pane",
+                                                       "automation_id":  null,
+                                                       "class_name":  "[omitted]",
+                                                       "safe_label":  null,
+                                                       "enabled":  false,
+                                                       "keyboard_focusable":  false,
+                                                       "offscreen":  false,
+                                                       "supported_pattern_types":  [
+
+                                                                                   ]
+                                                   },
+                                                   {
+                                                       "control_type":  "ControlType.Pane",
+                                                       "automation_id":  null,
+                                                       "class_name":  "RootView",
+                                                       "safe_label":  null,
+                                                       "enabled":  true,
+                                                       "keyboard_focusable":  false,
+                                                       "offscreen":  false,
+                                                       "supported_pattern_types":  [
+                                                                                       "ScrollItemPatternIdentifiers.Pattern"
+                                                                                   ]
+                                                   },
+                                                   {
+                                                       "control_type":  "ControlType.Pane",
+                                                       "automation_id":  null,
+                                                       "class_name":  "AssistantViewV2",
+                                                       "safe_label":  null,
+                                                       "enabled":  true,
+                                                       "keyboard_focusable":  false,
+                                                       "offscreen":  false,
+                                                       "supported_pattern_types":  [
+                                                                                       "ScrollItemPatternIdentifiers.Pattern"
+                                                                                   ]
+                                                   },
+                                                   {
+                                                       "control_type":  "ControlType.Button",
+                                                       "automation_id":  null,
+                                                       "class_name":  "AssistantButtonV2",
+                                                       "safe_label":  null,
+                                                       "enabled":  true,
+                                                       "keyboard_focusable":  true,
+                                                       "offscreen":  false,
+                                                       "supported_pattern_types":  [
+                                                                                       "InvokePatternIdentifiers.Pattern",
+                                                                                       "ScrollItemPatternIdentifiers.Pattern"
+                                                                                   ]
+                                                   }
+                                               ]
+                              },
+                              {
+                                  "process_name":  "DoubaoWork",
+                                  "process_id":  8056,
+                                  "window_class":  "Chrome_WidgetWin_1",
+                                  "title_class":  "product-title",
+                                  "descendant_count":  14,
+                                  "returned_control_count":  14,
+                                  "truncated":  false,
+                                  "control_type_counts":  {
+                                                              "ControlType.Pane":  11,
+                                                              "ControlType.Button":  3
+                                                          },
+                                  "controls":  [
+                                                   {
+                                                       "control_type":  "ControlType.Pane",
+                                                       "automation_id":  null,
+                                                       "class_name":  "[omitted]",
+                                                       "safe_label":  null,
+                                                       "enabled":  false,
+                                                       "keyboard_focusable":  false,
+                                                       "offscreen":  false,
+                                                       "supported_pattern_types":  [
+
+                                                                                   ]
+                                                   },
+                                                   {
+                                                       "control_type":  "ControlType.Pane",
+                                                       "automation_id":  null,
+                                                       "class_name":  "RootView",
+                                                       "safe_label":  "豆包工作",
+                                                       "enabled":  true,
+                                                       "keyboard_focusable":  false,
+                                                       "offscreen":  false,
+                                                       "supported_pattern_types":  [
+                                                                                       "ScrollItemPatternIdentifiers.Pattern"
+                                                                                   ]
+                                                   },
+                                                   {
+                                                       "control_type":  "ControlType.Pane",
+                                                       "automation_id":  null,
+                                                       "class_name":  "NonClientView",
+                                                       "safe_label":  null,
+                                                       "enabled":  true,
+                                                       "keyboard_focusable":  false,
+                                                       "offscreen":  false,
+                                                       "supported_pattern_types":  [
+                                                                                       "ScrollItemPatternIdentifiers.Pattern"
+                                                                                   ]
+                                                   },
+                                                   {
+                                                       "control_type":  "ControlType.Pane",
+                                                       "automation_id":  null,
+                                                       "class_name":  "FrameView",
+                                                       "safe_label":  null,
+                                                       "enabled":  true,
+                                                       "keyboard_focusable":  false,
+                                                       "offscreen":  false,
+                                                       "supported_pattern_types":  [
+                                                                                       "ScrollItemPatternIdentifiers.Pattern"
+                                                                                   ]
+                                                   },
+                                                   {
+                                                       "control_type":  "ControlType.Pane",
+                                                       "automation_id":  null,
+                                                       "class_name":  "ChatCaptionButtonContainer",
+                                                       "safe_label":  null,
+                                                       "enabled":  true,
+                                                       "keyboard_focusable":  false,
+                                                       "offscreen":  false,
+                                                       "supported_pattern_types":  [
+                                                                                       "ScrollItemPatternIdentifiers.Pattern"
+                                                                                   ]
+                                                   },
+                                                   {
+                                                       "control_type":  "ControlType.Button",
+                                                       "automation_id":  "view_1",
+                                                       "class_name":  "ChatWindowsCaptionButtonWin",
+                                                       "safe_label":  null,
+                                                       "enabled":  true,
+                                                       "keyboard_focusable":  true,
+                                                       "offscreen":  false,
+                                                       "supported_pattern_types":  [
+                                                                                       "InvokePatternIdentifiers.Pattern",
+                                                                                       "ScrollItemPatternIdentifiers.Pattern"
+                                                                                   ]
+                                                   },
+                                                   {
+                                                       "control_type":  "ControlType.Button",
+                                                       "automation_id":  "view_3",
+                                                       "class_name":  "ChatWindowsCaptionButtonWin",
+                                                       "safe_label":  null,
+                                                       "enabled":  true,
+                                                       "keyboard_focusable":  true,
+                                                       "offscreen":  false,
+                                                       "supported_pattern_types":  [
+                                                                                       "InvokePatternIdentifiers.Pattern",
+                                                                                       "ScrollItemPatternIdentifiers.Pattern"
+                                                                                   ]
+                                                   },
+                                                   {
+                                                       "control_type":  "ControlType.Button",
+                                                       "automation_id":  "view_4",
+                                                       "class_name":  "ChatWindowsCaptionButtonWin",
+                                                       "safe_label":  null,
+                                                       "enabled":  true,
+                                                       "keyboard_focusable":  true,
+                                                       "offscreen":  false,
+                                                       "supported_pattern_types":  [
+                                                                                       "InvokePatternIdentifiers.Pattern",
+                                                                                       "ScrollItemPatternIdentifiers.Pattern"
+                                                                                   ]
+                                                   },
+                                                   {
+                                                       "control_type":  "ControlType.Pane",
+                                                       "automation_id":  null,
+                                                       "class_name":  "ChatTitlebarViewWin",
+                                                       "safe_label":  null,
+                                                       "enabled":  true,
+                                                       "keyboard_focusable":  false,
+                                                       "offscreen":  false,
+                                                       "supported_pattern_types":  [
+                                                                                       "ScrollItemPatternIdentifiers.Pattern"
+                                                                                   ]
+                                                   },
+                                                   {
+                                                       "control_type":  "ControlType.Pane",
+                                                       "automation_id":  null,
+                                                       "class_name":  "Separator",
+                                                       "safe_label":  null,
+                                                       "enabled":  true,
+                                                       "keyboard_focusable":  false,
+                                                       "offscreen":  false,
+                                                       "supported_pattern_types":  [
+                                                                                       "ScrollItemPatternIdentifiers.Pattern"
+                                                                                   ]
+                                                   },
+                                                   {
+                                                       "control_type":  "ControlType.Pane",
+                                                       "automation_id":  null,
+                                                       "class_name":  "ChatView",
+                                                       "safe_label":  null,
+                                                       "enabled":  true,
+                                                       "keyboard_focusable":  false,
+                                                       "offscreen":  false,
+                                                       "supported_pattern_types":  [
+                                                                                       "ScrollItemPatternIdentifiers.Pattern"
+                                                                                   ]
+                                                   },
+                                                   {
+                                                       "control_type":  "ControlType.Pane",
+                                                       "automation_id":  null,
+                                                       "class_name":  "ChatContentView",
+                                                       "safe_label":  null,
+                                                       "enabled":  true,
+                                                       "keyboard_focusable":  false,
+                                                       "offscreen":  false,
+                                                       "supported_pattern_types":  [
+                                                                                       "ScrollItemPatternIdentifiers.Pattern"
+                                                                                   ]
+                                                   },
+                                                   {
+                                                       "control_type":  "ControlType.Pane",
+                                                       "automation_id":  null,
+                                                       "class_name":  "ChatPageContainerView",
+                                                       "safe_label":  null,
+                                                       "enabled":  true,
+                                                       "keyboard_focusable":  false,
+                                                       "offscreen":  false,
+                                                       "supported_pattern_types":  [
+                                                                                       "ScrollItemPatternIdentifiers.Pattern"
+                                                                                   ]
+                                                   },
+                                                   {
+                                                       "control_type":  "ControlType.Pane",
+                                                       "automation_id":  null,
+                                                       "class_name":  "ChatPage",
+                                                       "safe_label":  null,
+                                                       "enabled":  true,
+                                                       "keyboard_focusable":  false,
+                                                       "offscreen":  false,
+                                                       "supported_pattern_types":  [
+                                                                                       "ScrollItemPatternIdentifiers.Pattern"
+                                                                                   ]
+                                                   }
+                                               ]
+                              }
+                          ],
+    "top_level_process_names":  [
+                                    "DoubaoWork",
+                                    "explorer",
+                                    "msedge",
+                                    "WorkBuddy-app",
+                                    "yuanbao"
+                                ],
+    "error":  null
+}

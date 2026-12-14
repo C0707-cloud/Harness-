@@ -1,0 +1,10 @@
+{
+  "workspace_root": [
+    "input"
+  ],
+  "input_files": [
+    "requests.csv",
+    "verify_report.py"
+  ],
+  "output_directory": "absent"
+}

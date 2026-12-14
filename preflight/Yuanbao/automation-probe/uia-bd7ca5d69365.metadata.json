@@ -1,0 +1,17 @@
+{
+  "probe_id": "bd7ca5d69365",
+  "started_utc": "2026-12-09T12:19:39.010149+00:00",
+  "finished_utc": "2026-12-09T12:20:33.451218+00:00",
+  "elapsed_seconds": 54.441,
+  "guest_script_sha256": "797a5ed80b1b14618cd40bc37e8a8cd601c207ab91ebba6f6b156cc5f9e828ce",
+  "result_sha256": "fa0a47adf49edbeab6852d6eee11f689bab745ede2918f09d9eda096958a973d",
+  "result_file": "preflight/Yuanbao/automation-probe/uia-bd7ca5d69365.json",
+  "read_only": true,
+  "action": "SelectExpert",
+  "candidate_count": 0,
+  "yuanbao_title_count": 0,
+  "foreground": null,
+  "mode_options": [],
+  "expert_selected": null,
+  "error": "System.Management.Automation.RuntimeException"
+}

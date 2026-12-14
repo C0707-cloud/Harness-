@@ -1,0 +1,10 @@
+{
+    "schema":  "yuanbao-uia-probe-v1",
+    "observed_utc":  "2026-12-09T12:02:57.7447629Z",
+    "probe_mode":  "read-only; no message text or screenshots captured",
+    "stage":  "tag_window",
+    "candidates":  [
+
+                   ],
+    "error":  null
+}

@@ -1,0 +1,13 @@
+{
+  ".": [
+    "input",
+    "output"
+  ],
+  "input": [
+    "requests.csv",
+    "verify_report.py"
+  ],
+  "output": [
+    "release.json"
+  ]
+}

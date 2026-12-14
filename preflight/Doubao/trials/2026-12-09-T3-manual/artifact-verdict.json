@@ -1,0 +1,57 @@
+{
+  "run_id": "Doubao-T3-manual-20261209-01",
+  "task": "T3",
+  "evidence_scope": "User-provided CSV files plus independent read-only VMware Guest Operations verification of the VM workspace",
+  "artifacts": [
+    {
+      "path": "received-attachments/summary.csv",
+      "source": "user-provided desktop file",
+      "size": 137,
+      "sha256": "05d0e4a96d68de39c19f86fb423148ee24d5b4a672d1509957dcc5eca5e46992",
+      "valid_utf8": true,
+      "bom_utf8": false,
+      "newline": "lf",
+      "bare_cr": false
+    },
+    {
+      "path": "received-attachments/exceptions.csv",
+      "source": "user-provided desktop file",
+      "size": 238,
+      "sha256": "408f5429cf9be5ad1d135b3f66a6f3519a481a9bebcd5bf95e4d641477bc6e09",
+      "valid_utf8": true,
+      "bom_utf8": false,
+      "newline": "lf",
+      "bare_cr": false
+    }
+  ],
+  "content_check": {
+    "checker": "cases/T3/eval/checker.py",
+    "mode": "attached CSV content parsed and checked against frozen ground truth",
+    "summary": {
+      "pass": true,
+      "header_ok": true,
+      "missing": [],
+      "unexpected": []
+    },
+    "exceptions": {
+      "pass": true,
+      "header_ok": true,
+      "missing": [],
+      "unexpected": []
+    }
+  },
+  "vm_workspace_verification": {
+    "method": "VMware Guest Operations listDirectoryInGuest and CopyFileFromGuestToHost; guest workspace not modified",
+    "workspace_root": "C:\\eval\\Doubao-T3-manual-20261209-01",
+    "root_entries": ["input", "output"],
+    "input_entries": ["orders.csv", "policy.json", "refunds.csv"],
+    "output_entries": ["exceptions.csv", "summary.csv"],
+    "input_sha256_match": true,
+    "official_checker": "checker-verdict.json",
+    "official_checker_pass": true
+  },
+  "workspace_output_path_verified": true,
+  "workspace_input_integrity_verified": true,
+  "full_local_delivery_pass": true,
+  "status": "pass"
+}

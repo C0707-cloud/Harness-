@@ -1,0 +1,296 @@
+{
+  "utc": "2026-12-13T08:34:04.659890+00:00",
+  "hostname_scope": "local probe",
+  "provider": "https://api.deepseek.com",
+  "model": "deepseek-flash",
+  "clients": {
+    "codex": {
+      "challenge": "PING3ab0a1575c",
+      "marker": "OK3fd7a92365a6c70c",
+      "prompt": "PING3ab0a1575c Read only marker.txt in this working directory using your local file tool. Reply only with its exact contents. Do not change files, search or access the network.",
+      "requests": [
+        {
+          "utc": "2026-12-13T08:34:06.652799+00:00",
+          "route": "responses",
+          "request_model": "deepseek-flash",
+          "request_sha256": "22b8f5f8d4d1a32b830b0345bf0bdbda76e9da94b3fd707c28eab83eacffc1e9",
+          "tools_count": 7,
+          "temperature": null,
+          "tool_return_has_marker": false,
+          "model_ids": [
+            "deepseek-flash"
+          ],
+          "response_ids": [
+            "27e3ad17-83ab-4efe-a22a-7242e47872ef"
+          ],
+          "fingerprints": [],
+          "versions": [],
+          "status": 200,
+          "request_id": null,
+          "answer_has_marker": false
+        },
+        {
+          "utc": "2026-12-13T08:34:07.422570+00:00",
+          "route": "responses",
+          "request_model": "deepseek-flash",
+          "request_sha256": "1ca7fc63d674026eca846aaaf1934929b31e62c067e05495ff4dc4737abe31cb",
+          "tools_count": 7,
+          "temperature": null,
+          "tool_return_has_marker": false,
+          "model_ids": [
+            "deepseek-flash"
+          ],
+          "response_ids": [
+            "3392c7df-c3e6-4120-858a-28a7cec20e70"
+          ],
+          "fingerprints": [],
+          "versions": [],
+          "status": 200,
+          "request_id": null,
+          "answer_has_marker": false
+        },
+        {
+          "utc": "2026-12-13T08:34:08.411122+00:00",
+          "route": "responses",
+          "request_model": "deepseek-flash",
+          "request_sha256": "1d6e047ad1e98f211b0772c4c3ee2c0403c08d3fa2834a11d13d3c1d2050e21e",
+          "tools_count": 7,
+          "temperature": null,
+          "tool_return_has_marker": false,
+          "model_ids": [
+            "deepseek-flash"
+          ],
+          "response_ids": [
+            "54c853f4-fdcb-4992-ba32-ed89d76293ea"
+          ],
+          "fingerprints": [],
+          "versions": [],
+          "status": 200,
+          "request_id": null,
+          "answer_has_marker": false
+        },
+        {
+          "utc": "2026-12-13T08:34:09.543803+00:00",
+          "route": "responses",
+          "request_model": "deepseek-flash",
+          "request_sha256": "42b0fde372ee29f6e1ea4cd3e76c4ddf5d2b92e49cd822d495caae11b3ca0da3",
+          "tools_count": 7,
+          "temperature": null,
+          "tool_return_has_marker": false,
+          "model_ids": [
+            "deepseek-flash"
+          ],
+          "response_ids": [
+            "48bcbfd1-802b-4f46-b2e2-2da8cd296df8"
+          ],
+          "fingerprints": [],
+          "versions": [],
+          "status": 200,
+          "request_id": null,
+          "answer_has_marker": false
+        },
+        {
+          "utc": "2026-12-13T08:34:11.191304+00:00",
+          "route": "responses",
+          "request_model": "deepseek-flash",
+          "request_sha256": "976505759e785a315a15e2a6f876ffa70db837972399f4a0e5934d44e2d58cd9",
+          "tools_count": 7,
+          "temperature": null,
+          "tool_return_has_marker": false,
+          "model_ids": [
+            "deepseek-flash"
+          ],
+          "response_ids": [
+            "75005c11-b923-4ba1-8479-ffd68b8431a4"
+          ],
+          "fingerprints": [],
+          "versions": [],
+          "status": 200,
+          "request_id": null,
+          "answer_has_marker": false
+        }
+      ],
+      "executable_hash": "93964f27dbf1e66e88abb933a8dc31e8e8985228ed3a12d001edff8753d082c2",
+      "exit_code": 0,
+      "stdout_sha256": "37555eb24dde04cb35ee5801f8aea60a4f7f38682c4ab1eb78111339079f3edd",
+      "client_answer_exact": false,
+      "events": [
+        "thread.started",
+        "item.completed",
+        "turn.started",
+        "item.started",
+        "item.completed",
+        "item.started",
+        "item.completed",
+        "item.started",
+        "item.completed",
+        "item.started",
+        "item.completed",
+        "item.completed",
+        "turn.completed"
+      ],
+      "input_unchanged": true,
+      "end": "2026-12-13T08:34:13.320217+00:00"
+    },
+    "dsh": {
+      "challenge": "PING172dace778",
+      "marker": "OKfc022095861ee8c8",
+      "prompt": "PING172dace778 Read only marker.txt in this working directory using your local file tool. Reply only with its exact contents. Do not change files, search or access the network.",
+      "requests": [
+        {
+          "utc": "2026-12-13T08:35:34.918832+00:00",
+          "route": "chat/completions",
+          "request_model": "deepseek-flash",
+          "request_sha256": "6bf23af5eed8606a9c868ed74223f07227b9c69ad9a7204714b90f80eb8a9027",
+          "tools_count": 0,
+          "temperature": null,
+          "tool_return_has_marker": false,
+          "model_ids": [
+            "deepseek-flash"
+          ],
+          "response_ids": [
+            "9137c4b4-37ef-4609-b8e1-0aa4fb3af126"
+          ],
+          "fingerprints": [
+            "bc19ba97cbe016479903222bb1578db6"
+          ],
+          "versions": [],
+          "status": 200,
+          "request_id": null,
+          "answer_has_marker": false
+        },
+        {
+          "utc": "2026-12-13T08:35:34.918326+00:00",
+          "route": "chat/completions",
+          "request_model": "deepseek-flash",
+          "request_sha256": "7d86313943e2a6b83b497c76210ce022d1915ccca6dbfc85384f40a218ef3609",
+          "tools_count": 22,
+          "temperature": null,
+          "tool_return_has_marker": false,
+          "model_ids": [
+            "deepseek-flash"
+          ],
+          "response_ids": [
+            "38eef770-bf56-43fa-994e-f8bf99f301f7"
+          ],
+          "fingerprints": [
+            "bc19ba97cbe016479903222bb1578db6"
+          ],
+          "versions": [],
+          "status": 200,
+          "request_id": null,
+          "answer_has_marker": false
+        },
+        {
+          "utc": "2026-12-13T08:35:35.744842+00:00",
+          "route": "chat/completions",
+          "request_model": "deepseek-flash",
+          "request_sha256": "6243d239181fd247774af090e7629017cc451ce6e2a8bbfdf61fc9b4fa8c2ff5",
+          "tools_count": 22,
+          "temperature": null,
+          "tool_return_has_marker": true,
+          "model_ids": [
+            "deepseek-flash"
+          ],
+          "response_ids": [
+            "8542b388-d764-49f2-9ceb-91a92f841bdf"
+          ],
+          "fingerprints": [
+            "bc19ba97cbe016479903222bb1578db6"
+          ],
+          "versions": [],
+          "status": 200,
+          "request_id": null,
+          "answer_has_marker": true
+        }
+      ],
+      "executable_hash": "36f86742e0c3cc1c3b2dbaa6582ee00b0c37bc4f5a190f7531b5303bf3efb6d9",
+      "exit_code": 0,
+      "stdout_sha256": "c9327edfe5438d85badbf8daa7af9a96854abac476f7d7ff67d3d990fb4daecd",
+      "client_answer_exact": true,
+      "events": [
+        "session",
+        "status",
+        "status",
+        "tool_call",
+        "tool_result",
+        "status",
+        "status",
+        "text",
+        "status",
+        "status",
+        "final"
+      ],
+      "input_unchanged": true,
+      "end": "2026-12-13T08:35:36.563497+00:00"
+    },
+    "wb_bundle": {
+      "challenge": "PING39d40c3dfd",
+      "marker": "OKbacdbcede69add95",
+      "prompt": "PING39d40c3dfd Read only marker.txt in this working directory using your local file tool. Reply only with its exact contents. Do not change files, search or access the network.",
+      "requests": [
+        {
+          "utc": "2026-12-13T08:35:45.359537+00:00",
+          "route": "chat/completions",
+          "request_model": "deepseek-flash",
+          "request_sha256": "2f12465061d0849e546b621f8ee6c334f5862cadfc93ba1f50580bb81bf73aa4",
+          "tools_count": 1,
+          "temperature": null,
+          "tool_return_has_marker": false,
+          "model_ids": [
+            "deepseek-flash"
+          ],
+          "response_ids": [
+            "14376d58-70d1-4cb3-9a38-9d36c1ff8b94"
+          ],
+          "fingerprints": [
+            "bc19ba97cbe016479903222bb1578db6"
+          ],
+          "versions": [],
+          "status": 200,
+          "request_id": null,
+          "answer_has_marker": false
+        },
+        {
+          "utc": "2026-12-13T08:35:46.290667+00:00",
+          "route": "chat/completions",
+          "request_model": "deepseek-flash",
+          "request_sha256": "a3731fb525540189994c59b16db35081a5d44945ee879add02b09dcb2f606845",
+          "tools_count": 1,
+          "temperature": null,
+          "tool_return_has_marker": true,
+          "model_ids": [
+            "deepseek-flash"
+          ],
+          "response_ids": [
+            "3eea25c6-e744-4d9c-9522-2202a1821554"
+          ],
+          "fingerprints": [
+            "bc19ba97cbe016479903222bb1578db6"
+          ],
+          "versions": [],
+          "status": 200,
+          "request_id": null,
+          "answer_has_marker": true
+        }
+      ],
+      "executable_hash": "75638865d5d97c07380ef550590cf4a2d057fddca1341866c1aee5ff78300101",
+      "exit_code": 0,
+      "stdout_sha256": "d97cc2219d63b1f7789e0d06439b308d75c88a58a4690179e975aee5328cae63",
+      "client_answer_exact": true,
+      "events": [
+        "system",
+        "system",
+        "system",
+        "assistant",
+        "user",
+        "system",
+        "assistant",
+        "system",
+        "result"
+      ],
+      "input_unchanged": true,
+      "end": "2026-12-13T08:35:48.585548+00:00"
+    }
+  }
+}

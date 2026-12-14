@@ -1,0 +1,9 @@
+{
+  "dispatch_id": "dispatch-8c605a47df96477a94c6ac8fff8c3d7d",
+  "archive_sha256": "db87d67ca73a871f8274caaaa6008c60f08e0aab26ec1696ea7e190498003f3c",
+  "submission_verified": false,
+  "completion_verified": false,
+  "eligible_for_delivery_check": false,
+  "driver_status": "gate_failed",
+  "driver_stage": "locate_window"
+}

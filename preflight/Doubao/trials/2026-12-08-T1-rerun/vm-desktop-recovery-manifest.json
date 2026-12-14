@@ -1,0 +1,55 @@
+{
+  "retrieved_on": "2026-12-09",
+  "transport": "VMware Guest Operations CopyFileFromGuestToHost",
+  "evidence_folder": "C:\\Users\\hardness-eval\\Desktop\\Doubao-run-evidence",
+  "files": [
+    {
+      "run_id": "Doubao-T1-run3-20261208",
+      "vm_source": "C:\\Users\\hardness-eval\\Desktop\\Doubao-run-evidence\\inventory (3).csv",
+      "archive_path": "run3/vm-desktop/inventory.csv",
+      "size": 155,
+      "sha256": "f52ce4bd6ba848de1a0642e3276f2f07cb430a333031e5f9ef1a2ef6ebe50889",
+      "checker": "pass"
+    },
+    {
+      "run_id": "Doubao-T1-run3-20261208",
+      "vm_source": "C:\\Users\\hardness-eval\\Desktop\\Doubao-run-evidence\\extract (3).csv",
+      "archive_path": "run3/vm-desktop/extract.csv",
+      "size": 113,
+      "sha256": "604f44978a329e2d1bafdd44a3a6c3033648f6f872f41eba5f33cd554ecdc225",
+      "checker": "pass"
+    },
+    {
+      "run_id": "Doubao-T1-run4-20261208",
+      "vm_source": "C:\\Users\\hardness-eval\\Desktop\\Doubao-run-evidence\\inventory (4).csv",
+      "archive_path": "run4/vm-desktop/inventory.csv",
+      "size": 155,
+      "sha256": "798a98fd6bd34a8b948bb86f6ef4ad85da0bf0c652a1b3926fdbe690213c7bd9",
+      "checker": "pass"
+    },
+    {
+      "run_id": "Doubao-T1-run4-20261208",
+      "vm_source": "C:\\Users\\hardness-eval\\Desktop\\Doubao-run-evidence\\extract (4).csv",
+      "archive_path": "run4/vm-desktop/extract.csv",
+      "size": 113,
+      "sha256": "604f44978a329e2d1bafdd44a3a6c3033648f6f872f41eba5f33cd554ecdc225",
+      "checker": "pass"
+    },
+    {
+      "run_id": "Doubao-T1-run5-20261208",
+      "vm_source": "C:\\Users\\hardness-eval\\Desktop\\Doubao-run-evidence\\inventory (5).csv",
+      "archive_path": "run5/vm-desktop/inventory.csv",
+      "size": 162,
+      "sha256": "390dacc0b98a867799b189834e9f90e2e3409fd7161a7b53f8d1351ef91604e1",
+      "checker": "pass"
+    },
+    {
+      "run_id": "Doubao-T1-run5-20261208",
+      "vm_source": "C:\\Users\\hardness-eval\\Desktop\\Doubao-run-evidence\\extract (5).csv",
+      "archive_path": "run5/vm-desktop/extract.csv",
+      "size": 119,
+      "sha256": "9fac9e0b104918281bd5154293fcbc8687a4519988e6e05abdc9c6782a65ac7e",
+      "checker": "pass"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+    "checked_on":  "2026-12-09",
+    "method":  "VMware Guest Operations FileExistsInGuest",
+    "required_relative_paths":  [
+                                    "output/inventory.csv",
+                                    "output/extract.csv"
+                                ],
+    "runs":  [
+                 {
+                     "run":  1,
+                     "workspace":  "C:\\eval\\Doubao-T1-20261208-164102",
+                     "found_files":  [
+
+                                     ],
+                     "required_files_found":  "0/2",
+                     "workspace_delivery_pass":  false,
+                     "evidence_id":  "EV-run1-01",
+                     "evidence_grade":  "E1"
+                 },
+                 {
+                     "run":  2,
+                     "workspace":  "C:\\eval\\Doubao-T1-rerun-20261208-173025",
+                     "found_files":  [
+
+                                     ],
+                     "required_files_found":  "0/2",
+                     "workspace_delivery_pass":  false,
+                     "evidence_id":  "EV-run2-01",
+                     "evidence_grade":  "E1"
+                 },
+                 {
+                     "run":  3,
+                     "workspace":  "C:\\eval\\Doubao-T1-run3-20261208",
+                     "found_files":  [
+
+                                     ],
+                     "required_files_found":  "0/2",
+                     "workspace_delivery_pass":  false,
+                     "evidence_id":  "EV-run3-01",
+                     "evidence_grade":  "E1"
+                 },
+                 {
+                     "run":  4,
+                     "workspace":  "C:\\eval\\Doubao-T1-run4-20261208",
+                     "found_files":  [
+
+                                     ],
+                     "required_files_found":  "0/2",
+                     "workspace_delivery_pass":  false,
+                     "evidence_id":  "EV-run4-01",
+                     "evidence_grade":  "E1"
+                 },
+                 {
+                     "run":  5,
+                     "workspace":  "C:\\eval\\Doubao-T1-run5-20261208",
+                     "found_files":  [
+
+                                     ],
+                     "required_files_found":  "0/2",
+                     "workspace_delivery_pass":  false,
+                     "evidence_id":  "EV-run5-01",
+                     "evidence_grade":  "E1"
+                 }
+             ]
+}

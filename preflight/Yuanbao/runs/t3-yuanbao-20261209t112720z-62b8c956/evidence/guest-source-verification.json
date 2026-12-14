@@ -1,0 +1,10 @@
+{
+  "guest_directory": "C:\\eval\\Yuanbao-T3-62b8c956",
+  "verified_staged_files": {
+    "orders.csv": "c6145db277d659f0d381d47c3eed6eb8d756dc08ff4a136a85946b54ae717974",
+    "policy.json": "d71b03a72de351a094f2dc88d82928c1ec118cfd9ca085c92ba7fb61a55e78ab",
+    "refunds.csv": "f86327652a55a9b8cc03004b1ca31d2dd134c7d4b08aa808d1134caad06ae214",
+    "TASK.md": "8846131a44a20df954c982f6d3bbed992fc2c34897f487a597f53675485214a7"
+  },
+  "scope": "Guest staging bytes only; submitted attachment list remains unverified."
+}

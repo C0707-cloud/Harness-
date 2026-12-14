@@ -1,0 +1,26 @@
+{
+  "record_id": "yuanbao-t1-input-compatibility-2026-12-11",
+  "product": "Yuanbao Expert",
+  "task": "T1",
+  "score_layer": "product_task_completion",
+  "status": "failed_before_execution",
+  "task_score": 0,
+  "task_max_score": 1,
+  "counts_in_project_task_total": true,
+  "attribution": "product_input_format_unsupported",
+  "model_output_failure": false,
+  "basis": [
+    {
+      "observation": "Yuanbao rejected the T1 ZIP upload.",
+      "evidence_source": "user-provided upload-format screenshot and conversation report"
+    },
+    {
+      "observation": "Yuanbao does not accept an entire folder upload.",
+      "evidence_source": "user-confirmed direct test on 2026-12-11"
+    }
+  ],
+  "related_diagnostic_run": "2026-12-09-T1-shared",
+  "diagnostic_run_counts_as_original_t1_execution": false,
+  "diagnostic_run_note": "The six flat file attachments changed the frozen relative paths. Its extraction and schema checks remain diagnostic evidence only; it does not replace the product-level input compatibility outcome.",
+  "harness_scoring_note": "This record contributes to the product task completion total. H1-H8 scores remain governed by observable evidence and the frozen scoring anchors; this input failure alone does not set all H1-H8 items to zero."
+}

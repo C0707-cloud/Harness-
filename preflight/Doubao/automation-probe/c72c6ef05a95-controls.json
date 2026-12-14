@@ -1,0 +1,134 @@
+[
+    {
+        "root_class":  "Chrome_WidgetWin_1",
+        "controls":  [
+                         {
+                             "name":  "豆包工作",
+                             "control_type":  "ControlType.Pane",
+                             "enabled":  true,
+                             "focusable":  false,
+                             "class_tokens":  [
+
+                                              ],
+                             "id":  null,
+                             "bounds":  [
+                                            0,
+                                            0,
+                                            2358,
+                                            1312
+                                        ],
+                             "supported":  [
+                                               "ScrollItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  "豆包工作",
+                             "control_type":  "ControlType.Document",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "id":  null,
+                             "bounds":  [
+                                            0,
+                                            37,
+                                            2358,
+                                            1275
+                                        ],
+                             "supported":  [
+                                               "ValuePatternIdentifiers.Pattern",
+                                               "ScrollPatternIdentifiers.Pattern",
+                                               "TextPatternIdentifiers.Pattern",
+                                               "ScrollItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  "新建项目",
+                             "control_type":  "ControlType.Button",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "id":  null,
+                             "bounds":  [
+                                            274,
+                                            535,
+                                            26,
+                                            26
+                                        ],
+                             "supported":  [
+                                               "InvokePatternIdentifiers.Pattern",
+                                               "ScrollItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  "本地电脑",
+                             "control_type":  "ControlType.Button",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "id":  null,
+                             "bounds":  [
+                                            807,
+                                            1237,
+                                            124,
+                                            40
+                                        ],
+                             "supported":  [
+                                               "InvokePatternIdentifiers.Pattern",
+                                               "ScrollItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  "项目",
+                             "control_type":  "ControlType.Button",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "id":  null,
+                             "bounds":  [
+                                            940,
+                                            1237,
+                                            96,
+                                            40
+                                        ],
+                             "supported":  [
+                                               "ExpandCollapsePatternIdentifiers.Pattern",
+                                               "ScrollItemPatternIdentifiers.Pattern"
+                                           ]
+                         },
+                         {
+                             "name":  "按需确认",
+                             "control_type":  "ControlType.Button",
+                             "enabled":  true,
+                             "focusable":  true,
+                             "class_tokens":  [
+
+                                              ],
+                             "id":  null,
+                             "bounds":  [
+                                            1047,
+                                            1237,
+                                            129,
+                                            40
+                                        ],
+                             "supported":  [
+                                               "ExpandCollapsePatternIdentifiers.Pattern",
+                                               "ScrollItemPatternIdentifiers.Pattern"
+                                           ]
+                         }
+                     ]
+    },
+    {
+        "root_class":  "#32770",
+        "controls":  [
+
+                     ]
+    }
+]

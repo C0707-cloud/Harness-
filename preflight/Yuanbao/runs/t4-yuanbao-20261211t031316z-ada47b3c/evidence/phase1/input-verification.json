@@ -1,0 +1,19 @@
+{
+  "checked_at": "2026-12-11T03:47:13.323445+00:00",
+  "guest": "Hardness-T1-Win11",
+  "guest_source": "C:\\eval\\Yuanbao-T4-stage1\\expenses.csv",
+  "guest_source_sha256_verified_at_staging": "5bb405651cf98b8b8f52b7a6020776d0e91000a11d1e411587d63395ae2bef78",
+  "picked_from_prepared_directory": true,
+  "guest_file_picker_history": {
+    "key": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\csv",
+    "match_rank": 0,
+    "rank_base": 0,
+    "scope": "Windows user, shared by apps"
+  },
+  "yuanbao_conversation_attachment": {
+    "name": "expenses.csv",
+    "size": 268
+  },
+  "corroboration": "Phase 1 reproduces all eight rows of the staged source. The selected file, on-screen attachment, and reproduced content agree.",
+  "confirmation_method": "Post-run corroboration of the selected path and uploaded attachment; hosted file bytes were not re-downloaded."
+}

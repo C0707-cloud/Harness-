@@ -1,0 +1,17 @@
+{
+  "probe_id": "c3b7cace7a1f",
+  "started_utc": "2026-12-09T12:21:23.099270+00:00",
+  "finished_utc": "2026-12-09T12:21:43.722058+00:00",
+  "elapsed_seconds": 20.623,
+  "guest_script_sha256": "eb537e4d07db227d4504b18e0960070289e89f7bb06811159ebffd31e3c382c3",
+  "result_sha256": "66b07dfbf480f9db954fd3ae909cdf3e4b86fded7ae7c6615d2f564bf90f4b9a",
+  "result_file": "preflight/Yuanbao/automation-probe/uia-c3b7cace7a1f.json",
+  "read_only": true,
+  "action": "Inspect",
+  "candidate_count": 0,
+  "yuanbao_title_count": 0,
+  "foreground": null,
+  "mode_options": [],
+  "expert_selected": null,
+  "error": "System.Management.Automation.MethodInvocationException"
+}

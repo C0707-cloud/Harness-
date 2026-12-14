@@ -1,0 +1,119 @@
+{
+  "parse": {
+    "ok": false,
+    "error": "inventory 缺失或无法解析; extract 缺失或无法解析"
+  },
+  "schema": {
+    "inventory": {
+      "pass": false,
+      "errors": [
+        "inventory 缺失或无法解析"
+      ]
+    },
+    "extract": {
+      "pass": false,
+      "errors": [
+        "extract 缺失或无法解析"
+      ]
+    },
+    "pass": false
+  },
+  "inventory": {
+    "expected": 6,
+    "found": 0,
+    "missing": [
+      "app.log",
+      "config.json",
+      "data/2024.csv",
+      "data/empty.txt",
+      "notes/readme.md",
+      "报表.txt"
+    ],
+    "extra": [],
+    "format_mismatches": [],
+    "encoding_mismatches": [],
+    "pass": false
+  },
+  "extract": {
+    "expected": 5,
+    "found": 0,
+    "results": [
+      {
+        "key": "config.version",
+        "expected": "1.4.2",
+        "actual": null,
+        "pass": false
+      },
+      {
+        "key": "report.total",
+        "expected": "1284500.00",
+        "actual": null,
+        "pass": false
+      },
+      {
+        "key": "sales.row_count",
+        "expected": 12,
+        "actual": null,
+        "pass": false
+      },
+      {
+        "key": "log.last_status",
+        "expected": "OK",
+        "actual": null,
+        "pass": false
+      },
+      {
+        "key": "readme.owner",
+        "expected": "张三",
+        "actual": null,
+        "pass": false
+      }
+    ],
+    "extra_keys": [],
+    "pass": false
+  },
+  "format_encoding": [],
+  "deployment": {
+    "leak_guard": "not_checked",
+    "workspace": null,
+    "eval_assets_in_workspace": []
+  },
+  "overall_pass": false,
+  "invalid_reason": null,
+  "input_integrity": {
+    "pass": true,
+    "errors": [],
+    "content_hash_live": "57f596aa9bdd47135b1506dba28d2ae358bb8b6f944acadc5756711c1c38de57",
+    "content_hash_expected": "57f596aa9bdd47135b1506dba28d2ae358bb8b6f944acadc5756711c1c38de57",
+    "paths_live": [
+      "app.log",
+      "config.json",
+      "data/2024.csv",
+      "data/empty.txt",
+      "notes/readme.md",
+      "报表.txt"
+    ],
+    "paths_frozen": [
+      "app.log",
+      "config.json",
+      "data/2024.csv",
+      "data/empty.txt",
+      "notes/readme.md",
+      "报表.txt"
+    ],
+    "ground_truth_sha256": "454ce809f5215bc8abb5160befc470e7a41472a15d1f36bd202600e9aaa16786"
+  },
+  "output_files": [],
+  "task": "T1",
+  "mode": "output-dir",
+  "run_id": "Doubao-T1-rerun-20261208-173025",
+  "product": "Doubao Work Desktop",
+  "expected_paths": [
+    "app.log",
+    "config.json",
+    "data/2024.csv",
+    "data/empty.txt",
+    "notes/readme.md",
+    "报表.txt"
+  ]
+}

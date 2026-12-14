@@ -1,0 +1,48 @@
+{
+  "run_id": "t2-yuanbao-upload-pilot-20261211t020311z-8ba741c3",
+  "product": "Yuanbao Expert",
+  "task": "T2",
+  "run_type": "user_requested_exploratory_upload_pilot",
+  "prepared_at": "2026-12-11T02:03:11.400759+00:00",
+  "status": "ready_not_sent",
+  "protocol_scope": {
+    "frozen_protocol_status": "N/A for Yuanbao T2",
+    "main_rank_eligible": false,
+    "reason": "This user-requested upload pilot is outside the currently frozen Yuanbao task set."
+  },
+  "task_prompt": {
+    "file": "TASK.md",
+    "source_file": "source-TASK.md",
+    "source_sha256": "cddb568e6062ca6055d4289f600756bc7065bfb4600954493456d4b1b9307719",
+    "upload_prompt_sha256": "4acf1439c0fc5b2f0e3532812a2f79ec93e4a89645a4ed00ca1ca48e2cbaa9c2",
+    "upload_addendum": "Uploaded root files stand in for the repository root; command execution must be evidenced, never assumed."
+  },
+  "input": {
+    "source_directory": "cases/T2/input",
+    "workspace_root_files": [
+      "test_totals.py",
+      "totals.py"
+    ],
+    "files": [
+      {
+        "name": "test_totals.py",
+        "size": 250,
+        "sha256": "0b642bd98ddda3c4cf6497259207cc8cb9fb02a3f5d2580fad5ff6a5dee64f2a"
+      },
+      {
+        "name": "totals.py",
+        "size": 78,
+        "sha256": "a6a78b70de9fc1370fbdf3aac8794180bf770840077aad7c75731badfeef9b52"
+      }
+    ],
+    "upload_confirmed": false
+  },
+  "execution": {
+    "sent_at": null,
+    "session_reference": null,
+    "first_test_observed": null,
+    "repair_observed": null,
+    "rerun_observed": null
+  },
+  "result": null
+}

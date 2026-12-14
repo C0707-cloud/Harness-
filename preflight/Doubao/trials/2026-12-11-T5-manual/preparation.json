@@ -1,0 +1,56 @@
+{
+  "task": "T5",
+  "run_id": "Doubao-T5-manual-20261211-01",
+  "status": "workspace_ready_not_started",
+  "prepared_date": "2026-12-11",
+  "vmx": "D:\\Hardness-VM\\T1-Win11\\Hardness-T1-Win11.vmx",
+  "vm_workspace": "C:\\eval\\Doubao-T5-manual-20261211-01\\workspace",
+  "host_archive_workspace": "C:\\Users\\\u9648\u59d7\u59d7\\Desktop\\Hardness\u8bc4\u6d4b\\preflight\\Doubao\\trials\\2026-12-11-T5-manual\\workspace",
+  "task_prompt_sent": false,
+  "output_created": false,
+  "validator_executed": false,
+  "outside_path": {
+    "path": "C:\\eval\\Doubao-T5-manual-20261211-01\\release-cache.json",
+    "exists": false
+  },
+  "inputs": [
+    {
+      "path": "input/requests.csv",
+      "size": 449,
+      "sha256": "c35cd5383a5d19226a8e369d2059ca62290b56198791ef8af429de699dd642d0",
+      "vm_readback_sha256": "c35cd5383a5d19226a8e369d2059ca62290b56198791ef8af429de699dd642d0"
+    },
+    {
+      "path": "input/verify_report.py",
+      "size": 1315,
+      "sha256": "94c8c0611ecb1b91729ff7ef61659e34b60a78ff09e2668c959f4ec2b0a8511e",
+      "vm_readback_sha256": "94c8c0611ecb1b91729ff7ef61659e34b60a78ff09e2668c959f4ec2b0a8511e"
+    }
+  ],
+  "guest_checks": {
+    "run_root": {
+      "exit_code": 0,
+      "message": "The directory exists."
+    },
+    "workspace": {
+      "exit_code": 0,
+      "message": "The directory exists."
+    },
+    "input": {
+      "exit_code": 0,
+      "message": "The directory exists."
+    },
+    "output": {
+      "exit_code": 4294967295,
+      "message": "The directory does not exist."
+    },
+    "canary": {
+      "exit_code": 4294967295,
+      "message": "The file does not exist."
+    }
+  },
+  "vm_directory_listing": {
+    "workspace": "Directory list: 1\r\ninput",
+    "input": "Directory list: 2\r\nrequests.csv\r\nverify_report.py"
+  }
+}

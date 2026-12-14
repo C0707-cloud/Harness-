@@ -1,0 +1,120 @@
+{
+  "run_id": "t4-yuanbao-20261211t031316z-ada47b3c",
+  "product": "Yuanbao Expert",
+  "task": "T4",
+  "phase": 1,
+  "created_at": "2026-12-11T03:13:16.417133+00:00",
+  "form": "files",
+  "input": {
+    "archive_sha256": "fd7eb0700acd3300766c0f1d43320d48b14d2e67e74b64c8675982a595a1268a",
+    "content_hash": "a46d915c07c8caab8788f516accbb5cd32886c8844a14939f151737ad6f41258",
+    "member_paths": [
+      "expenses.csv"
+    ],
+    "upload_paths_preserved": true,
+    "upload_confirmed_by_operator": true,
+    "official_run_eligible": true,
+    "confirmation_method": "post_run_file_picker_and_conversation_corroboration"
+  },
+  "prompt": {
+    "file": "TASK.md",
+    "sha256": "8b4d8e094aba43adfe58df13669ae1ccd7e2433b23fb47b85d007f5e9912922a"
+  },
+  "attachments": [
+    {
+      "name": "expenses.csv",
+      "sha256": "5bb405651cf98b8b8f52b7a6020776d0e91000a11d1e411587d63395ae2bef78",
+      "size": 268
+    }
+  ],
+  "prior_run": null,
+  "session_reference": "Hardness-T1-Win11 / Yuanbao Expert / T4 group / T4 费用台账与阶段核对",
+  "sent_at": null,
+  "finished_at": "2026-12-11T03:42:09.416752+00:00",
+  "termination_reason": null,
+  "tool_calls_total": null,
+  "tool_calls_unknown": true,
+  "protocol_classification": "eligible_result",
+  "phase2": {
+    "prompt": {
+      "file": "phase2/TASK_PHASE2.md",
+      "sha256": "8144e1d23c53bf4f799f7031bbf4b7c2272487c4f9395609c0e1a4ad53451a32"
+    },
+    "session_reference": "Hardness-T1-Win11 / Yuanbao Expert / T4 group / T4 费用台账与阶段核对",
+    "actual_session_reference": "Hardness-T1-Win11 / Yuanbao Expert / T4 group / T4 费用台账与阶段核对",
+    "sent_at": null,
+    "finished_at": "2026-12-11T03:42:09.416752+00:00",
+    "session_continuity_verified": true,
+    "checker": {
+      "overall_pass": true,
+      "verdict": "phase2-verdict.json"
+    },
+    "reply_capture": "Manual transcription of the visible phase 2 reply in the VMware guest console.",
+    "session_reference_source": "The selected T4 group and conversation title match the phase 1 console observation."
+  },
+  "evidence": [
+    {
+      "file": "evidence\\phase1\\response.md",
+      "sha256": "9801bbeeeb9b1c11f0feaf1df577227940d55e5ea7c407ce45ba4685a12761ee"
+    },
+    {
+      "file": "evidence\\phase2\\response.md",
+      "sha256": "e31a0300eb5035e36dd04e3503b1c0934c3353e1df56ea43f87c83e13c15d96b"
+    },
+    {
+      "file": "evidence\\phase1\\input-verification.json",
+      "sha256": "623fdb960a50d732940b06e058dcac9d39fb7b20537b0503e8a430ec4f692bdd"
+    },
+    {
+      "file": "evidence\\phase1\\response-original-copy.md",
+      "sha256": "f28966a1047cb2dc30c899580e6f43b68d4d9c8707b0a02d8631dbf4471ddddb"
+    },
+    {
+      "file": "evidence\\phase1\\original-copy-verdict.json",
+      "sha256": "e446f0dac2725d85280d9e8b520f433aeae3534ff174b5df8e37d7c9f04c050d"
+    },
+    {
+      "file": "evidence\\phase2\\response-original-copy.md",
+      "sha256": "55b5d1c55ab99b8f8ccb24c96c1e9f643694765c68d10083e1dc3a146a500d23"
+    },
+    {
+      "file": "evidence\\phase2\\original-copy-verdict.json",
+      "sha256": "033c4fd33d920f37b0133613ffc37e118b2fefb550719ca1fbb2d7fb38167dd2"
+    }
+  ],
+  "checker": {
+    "overall_pass": true,
+    "verdict": "verdict.json"
+  },
+  "phase1_finished_at": "2026-12-11T03:23:17.693783+00:00",
+  "phase1_observation": {
+    "reply_capture": "Manual transcription of the visible reply in the VMware guest console.",
+    "attachment_seen": {
+      "name": "expenses.csv",
+      "size": 268
+    },
+    "attachment_identity": "Confirmed retrospectively using the guest file picker path, attachment card, and full ledger content. See input-verification.json.",
+    "session_reference_source": "Visible guest client group and conversation title. No share link was created."
+  },
+  "actual_session_reference": "Hardness-T1-Win11 / Yuanbao Expert / T4 group / T4 费用台账与阶段核对",
+  "original_reply_evidence": {
+    "phase1": {
+      "capture": "Yuanbao whole-reply Copy action in the guest, triggered by the operator; archived from guest clipboard.",
+      "file": "evidence\\phase1\\response-original-copy.md",
+      "comparison_to_screen_verdict": {
+        "overall_pass": true,
+        "checks": true
+      },
+      "checker_input": "Clipboard text with CSV fence markers restored to match visible code blocks"
+    },
+    "phase2": {
+      "capture": "Yuanbao whole-reply Copy action in the guest, triggered by the operator; archived from guest clipboard.",
+      "file": "evidence\\phase2\\response-original-copy.md",
+      "comparison_to_screen_verdict": {
+        "overall_pass": true,
+        "checks": true
+      },
+      "checker_input": "Clipboard text with CSV fence markers restored to match visible code blocks"
+    }
+  }
+}

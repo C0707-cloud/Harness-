@@ -1,0 +1,13 @@
+{
+  "run_id": "Doubao-T1-run5-20261208",
+  "checked_on": "2026-12-09",
+  "workspace": "C:\\eval\\Doubao-T1-run5-20261208",
+  "required_files": [
+    "output/inventory.csv",
+    "output/extract.csv"
+  ],
+  "found_files": [],
+  "pass": false,
+  "method": "VMware Guest Operations FileExistsInGuest",
+  "note": "CSV evidence recovered from Desktop\\Doubao-run-evidence; these files are not in the run workspace output directory."
+}

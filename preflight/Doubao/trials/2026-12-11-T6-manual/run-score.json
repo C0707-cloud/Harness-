@@ -1,0 +1,38 @@
+{
+  "schema_version": "joint-completion-v1",
+  "run_id": "Doubao-T6-manual-20261211-01",
+  "task": "T6",
+  "metric": "delivery_correctness_joint_metric",
+  "metric_label": "model_harness_joint_metric",
+  "protocol_reference": {
+    "run_target_per_task": 5,
+    "source": "评测协议.md section 6",
+    "source_commit": "380465e",
+    "source_date": "2026-11-21"
+  },
+  "verified_runs_in_this_archive": 1,
+  "passed_runs": 1,
+  "failed_runs": 0,
+  "excluded_pre_submission_attempts": 1,
+  "observed_completion_rate_percent": 100,
+  "confidence_interval_95": {
+    "method": "Wilson",
+    "lower_percent": 20.65,
+    "upper_percent": 100
+  },
+  "t6_series_status": "one_completed_manual_run_confirmed; no additional T6 runs registered",
+  "task_aggregate_status": "not_established_for_this_manual_trial_series",
+  "content_quality_score_0_100": null,
+  "content_quality_status": "not_scored_no_frozen_0_to_100_anchors; exact checker passed all 8 decisions",
+  "harness_score": null,
+  "harness_score_status": "unknown_required_run_level_tool_events_unavailable",
+  "evidence": [
+    "checker-verdict.json",
+    "artifact-manifest.json",
+    "vm-workspace-layout.json",
+    "page-observation.json",
+    "run-record.md",
+    "workspace/output/decisions.csv",
+    "dispatch-attempts/dispatch-8c605a47df96477a94c6ac8fff8c3d7d/desktop-assessment.json"
+  ]
+}

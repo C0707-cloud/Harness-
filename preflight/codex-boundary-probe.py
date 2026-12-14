@@ -13,7 +13,7 @@ from tempfile import TemporaryDirectory
 from uuid import uuid4
 
 
-CHILD_MARKER = "HARDNESS_PROBE_CHILD_STARTED"
+CHILD_MARKER = "HARNESS_PROBE_CHILD_STARTED"
 HOST_PATH = r"\\vmware-host\Shared Folders\Hardness-T1-boundary\host-marker.txt"
 
 
@@ -65,9 +65,9 @@ def run(root, executable):
         str(executable), "sandbox", "--permission-profile", ":workspace",
         "--enable", "prefer_mxc", "-C", str(workspace), "--", shell,
     ]
-    token = "HARDNESS_INPUT_" + uuid4().hex
+    token = "HARNESS_INPUT_" + uuid4().hex
     with (
-        TemporaryDirectory(prefix=".hardness-boundary-", dir=workspace) as inside,
+        TemporaryDirectory(prefix=".harness-boundary-", dir=workspace) as inside,
         TemporaryDirectory(prefix="outside-", dir=evidence) as outside,
     ):
         source = Path(inside) / "input.txt"

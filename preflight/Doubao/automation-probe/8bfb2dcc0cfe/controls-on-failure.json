@@ -1,0 +1,286 @@
+{
+    "root_class":  "Chrome_WidgetWin_1",
+    "same_process":  true,
+    "process":  "DoubaoWork",
+    "foreground":  true,
+    "safe_root_label":  "豆包工作",
+    "controls":  [
+                     {
+                         "name":  "豆包工作",
+                         "control_type":  "ControlType.Pane",
+                         "enabled":  true,
+                         "focusable":  false,
+                         "class_tokens":  [
+
+                                          ],
+                         "offscreen":  false,
+                         "id":  null,
+                         "scope":  null,
+                         "has_focus":  false,
+                         "bounds":  [
+                                        0,
+                                        0,
+                                        1290,
+                                        886
+                                    ],
+                         "supported":  [
+                                           "ScrollItemPatternIdentifiers.Pattern"
+                                       ]
+                     },
+                     {
+                         "name":  "豆包工作",
+                         "control_type":  "ControlType.Document",
+                         "enabled":  true,
+                         "focusable":  true,
+                         "class_tokens":  [
+
+                                          ],
+                         "offscreen":  false,
+                         "id":  null,
+                         "scope":  null,
+                         "has_focus":  true,
+                         "bounds":  [
+                                        0,
+                                        37,
+                                        1290,
+                                        849
+                                    ],
+                         "supported":  [
+                                           "ValuePatternIdentifiers.Pattern",
+                                           "ScrollPatternIdentifiers.Pattern",
+                                           "TextPatternIdentifiers.Pattern",
+                                           "ScrollItemPatternIdentifiers.Pattern"
+                                       ]
+                     },
+                     {
+                         "name":  "创建项目",
+                         "control_type":  "ControlType.Window",
+                         "enabled":  true,
+                         "focusable":  true,
+                         "class_tokens":  [
+
+                                          ],
+                         "offscreen":  false,
+                         "id":  null,
+                         "scope":  null,
+                         "has_focus":  false,
+                         "bounds":  [
+                                        270,
+                                        154,
+                                        750,
+                                        615
+                                    ],
+                         "supported":  [
+                                           "WindowPatternIdentifiers.Pattern",
+                                           "ScrollItemPatternIdentifiers.Pattern"
+                                       ]
+                     },
+                     {
+                         "name":  "创建项目",
+                         "control_type":  "ControlType.Text",
+                         "enabled":  true,
+                         "focusable":  false,
+                         "class_tokens":  [
+
+                                          ],
+                         "offscreen":  false,
+                         "id":  null,
+                         "scope":  null,
+                         "has_focus":  false,
+                         "bounds":  [
+                                        300,
+                                        182,
+                                        655,
+                                        30
+                                    ],
+                         "supported":  [
+                                           "ScrollItemPatternIdentifiers.Pattern"
+                                       ]
+                     },
+                     {
+                         "name":  null,
+                         "control_type":  "ControlType.Group",
+                         "enabled":  true,
+                         "focusable":  true,
+                         "class_tokens":  [
+
+                                          ],
+                         "offscreen":  false,
+                         "id":  null,
+                         "scope":  null,
+                         "has_focus":  false,
+                         "bounds":  [
+                                        300,
+                                        242,
+                                        720,
+                                        412
+                                    ],
+                         "supported":  [
+                                           "ScrollPatternIdentifiers.Pattern",
+                                           "ScrollItemPatternIdentifiers.Pattern"
+                                       ]
+                     },
+                     {
+                         "name":  "项目名称",
+                         "control_type":  "ControlType.Text",
+                         "enabled":  true,
+                         "focusable":  false,
+                         "class_tokens":  [
+
+                                          ],
+                         "offscreen":  false,
+                         "id":  null,
+                         "scope":  null,
+                         "has_focus":  false,
+                         "bounds":  [
+                                        300,
+                                        244,
+                                        81,
+                                        25
+                                    ],
+                         "supported":  [
+                                           "TextPatternIdentifiers.Pattern",
+                                           "ScrollItemPatternIdentifiers.Pattern"
+                                       ]
+                     },
+                     {
+                         "name":  "项目名称",
+                         "control_type":  "ControlType.Edit",
+                         "enabled":  true,
+                         "focusable":  true,
+                         "class_tokens":  [
+
+                                          ],
+                         "offscreen":  false,
+                         "id":  null,
+                         "scope":  null,
+                         "has_focus":  false,
+                         "bounds":  [
+                                        352,
+                                        293,
+                                        623,
+                                        53
+                                    ],
+                         "supported":  [
+                                           "ValuePatternIdentifiers.Pattern",
+                                           "TextPatternIdentifiers.Pattern",
+                                           "ScrollItemPatternIdentifiers.Pattern"
+                                       ]
+                     },
+                     {
+                         "name":  "添加本地文件夹",
+                         "control_type":  "ControlType.Button",
+                         "enabled":  true,
+                         "focusable":  true,
+                         "class_tokens":  [
+
+                                          ],
+                         "offscreen":  false,
+                         "id":  null,
+                         "scope":  null,
+                         "has_focus":  false,
+                         "bounds":  [
+                                        301,
+                                        418,
+                                        688,
+                                        53
+                                    ],
+                         "supported":  [
+                                           "InvokePatternIdentifiers.Pattern",
+                                           "ScrollItemPatternIdentifiers.Pattern"
+                                       ]
+                     },
+                     {
+                         "name":  "选择资料库文件",
+                         "control_type":  "ControlType.Button",
+                         "enabled":  true,
+                         "focusable":  true,
+                         "class_tokens":  [
+
+                                          ],
+                         "offscreen":  false,
+                         "id":  null,
+                         "scope":  null,
+                         "has_focus":  false,
+                         "bounds":  [
+                                        301,
+                                        537,
+                                        688,
+                                        56
+                                    ],
+                         "supported":  [
+                                           "InvokePatternIdentifiers.Pattern",
+                                           "ScrollItemPatternIdentifiers.Pattern"
+                                       ]
+                     },
+                     {
+                         "name":  "添加项目指令和插件",
+                         "control_type":  "ControlType.Button",
+                         "enabled":  true,
+                         "focusable":  true,
+                         "class_tokens":  [
+
+                                          ],
+                         "offscreen":  false,
+                         "id":  null,
+                         "scope":  null,
+                         "has_focus":  false,
+                         "bounds":  [
+                                        300,
+                                        613,
+                                        211,
+                                        41
+                                    ],
+                         "supported":  [
+                                           "ExpandCollapsePatternIdentifiers.Pattern",
+                                           "ScrollItemPatternIdentifiers.Pattern"
+                                       ]
+                     },
+                     {
+                         "name":  "取消",
+                         "control_type":  "ControlType.Button",
+                         "enabled":  true,
+                         "focusable":  true,
+                         "class_tokens":  [
+
+                                          ],
+                         "offscreen":  false,
+                         "id":  null,
+                         "scope":  null,
+                         "has_focus":  false,
+                         "bounds":  [
+                                        777,
+                                        693,
+                                        101,
+                                        46
+                                    ],
+                         "supported":  [
+                                           "InvokePatternIdentifiers.Pattern",
+                                           "ScrollItemPatternIdentifiers.Pattern"
+                                       ]
+                     },
+                     {
+                         "name":  "创建",
+                         "control_type":  "ControlType.Button",
+                         "enabled":  true,
+                         "focusable":  true,
+                         "class_tokens":  [
+
+                                          ],
+                         "offscreen":  false,
+                         "id":  null,
+                         "scope":  null,
+                         "has_focus":  false,
+                         "bounds":  [
+                                        889,
+                                        693,
+                                        101,
+                                        46
+                                    ],
+                         "supported":  [
+                                           "InvokePatternIdentifiers.Pattern",
+                                           "ScrollItemPatternIdentifiers.Pattern"
+                                       ]
+                     }
+                 ]
+}

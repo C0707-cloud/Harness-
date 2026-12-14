@@ -1,0 +1,21 @@
+{
+  "checked_at": "2026-12-11T07:56:41.447133+00:00",
+  "scope": "All three cards above the original sent T3 prompt in the guest Yuanbao Expert conversation.",
+  "operator_action": "The operator opened the T3 conversation and showed the sent attachment cards.",
+  "observed_cards": [
+    {
+      "name": "orders.csv",
+      "size_bytes": 369
+    },
+    {
+      "name": "policy.json",
+      "size_bytes": 124
+    },
+    {
+      "name": "refunds.csv",
+      "size_bytes": 588
+    }
+  ],
+  "confirmation_method": "All observed file names and displayed byte sizes matched the frozen manifest. Guest staging file hashes were independently verified. Hosted bytes were not re-downloaded.",
+  "guest_staging_verification": "evidence/guest-source-verification.json"
+}

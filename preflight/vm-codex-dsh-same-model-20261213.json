@@ -1,0 +1,72 @@
+{
+  "checked_local": "2026-12-13 18:32 Asia/Shanghai",
+  "scope": "Evaluation VM, temporary isolated identities; not scored runs",
+  "provider": "https://api.deepseek.com",
+  "requested_model": "deepseek-flash",
+  "clients": {
+    "codex": {
+      "entry": "Codex CLI 0.171.0-alpha.13.2",
+      "transport": "Responses",
+      "exit_code": 0,
+      "returned_exact_marker": true,
+      "input_unchanged": true,
+      "requests": [
+        {
+          "status": 200,
+          "server_model_id": "deepseek-flash",
+          "response_id": "40be990e-3ff8-4c61-9c07-8813793feb61",
+          "system_fingerprint": null,
+          "model_version": null,
+          "tools_count": 8
+        },
+        {
+          "status": 200,
+          "server_model_id": "deepseek-flash",
+          "response_id": "9e8f2dbb-0fab-4213-9c27-30a4a84d6bb1",
+          "system_fingerprint": null,
+          "model_version": null,
+          "tools_count": 8
+        }
+      ]
+    },
+    "dsh": {
+      "entry": "DSH headless 0.2.2-rc.5",
+      "transport": "Chat Completions",
+      "exit_code": 0,
+      "returned_exact_marker": true,
+      "input_unchanged": true,
+      "requests": [
+        {
+          "status": 200,
+          "server_model_id": "deepseek-flash",
+          "response_id": "6c4effe1-20e0-44af-9bbf-bcd114f587e6",
+          "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+          "model_version": null,
+          "tools_count": 22
+        },
+        {
+          "status": 200,
+          "server_model_id": "deepseek-flash",
+          "response_id": "bf697a04-faa2-4a30-a26a-960c9c6337f5",
+          "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+          "model_version": null,
+          "tools_count": 0
+        },
+        {
+          "status": 200,
+          "server_model_id": "deepseek-flash",
+          "response_id": "9e314d40-0466-48a3-812d-9e8c1c719329",
+          "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+          "model_version": null,
+          "tools_count": 22
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "Codex Responses replies did not expose system_fingerprint or model_version.",
+    "Neither entry returned an exact model_version field.",
+    "WorkBuddy desktop VM entry still needs verification."
+  ],
+  "interpretation": "The two tested VM entries' observed server model IDs match. This is sufficient to continue testing a shared model condition, but stage 2 point 1 remains open until WorkBuddy desktop is verified and exact version availability/limits are recorded."
+}

@@ -1,0 +1,12 @@
+{
+    "schema":  "yuanbao-uia-probe-v1",
+    "observed_utc":  "2026-12-09T12:22:30.5442554Z",
+    "probe_mode":  "read-only; no message text or screenshots captured",
+    "stage":  "complete",
+    "candidates":  [
+
+                   ],
+    "error":  "System.Management.Automation.RuntimeException",
+    "error_message":  "Yuanbao window could not be activated",
+    "error_stage":  "tag_window"
+}

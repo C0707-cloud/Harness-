@@ -1,0 +1,7 @@
+Run: t4-yuanbao-20261211t031316z-ada47b3c
+Task: T4 phase 1
+VM: Hardness-T1-Win11
+Prompt: C:\eval\Yuanbao-T4-stage1\TASK.md
+Attachment: C:\eval\Yuanbao-T4-stage1\expenses.csv
+Input paths preserved: True
+In a new Yuanbao Expert conversation in the VM, paste the stage 1 prompt and upload expenses.csv. Record the first complete reply, the session reference, and the send time.

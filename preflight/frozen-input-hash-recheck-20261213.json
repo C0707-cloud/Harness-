@@ -1,0 +1,10 @@
+{
+  "checked_at_local": "2026-12-13T19:58:00+08:00",
+  "manifest": "H1-H8运行配置批次清单.md#4-计划任务输入快照索引",
+  "scope": "Read-only recheck of frozen task and input package hashes",
+  "tasks": ["T1", "T3", "T4", "T6"],
+  "files_checked": 10,
+  "mismatches": 0,
+  "result": "all 10 current file hashes match the frozen manifest",
+  "interpretation": "This supports integrity of the frozen source task/input snapshot. It does not freeze actual per-Run workspaces or satisfy the shared model/skill gate."
+}

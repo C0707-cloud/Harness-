@@ -1,0 +1,10 @@
+{
+    "status":  "gate_failed",
+    "stage":  "verify_workspace",
+    "workspace_verified":  false,
+    "prompt_verified":  false,
+    "submitted_utc":  null,
+    "finished_utc":  "2026-12-09T10:58:34.7618425+00:00",
+    "detail":  "The selected folder was not confirmed in the Doubao Work project form",
+    "workspace_path_entered":  "C:\\eval\\doubao-desktop-probe-967e9dfb4ae6\\doubao-probe-967e9dfb4ae6"
+}
