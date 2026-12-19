@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-15",
+  "purpose": "Codex Windows sandbox diagnostic in the logged-in VM desktop session",
+  "launch_method": "VM agent vm_launch to cmd.exe; WMI confirmed launched process SessionId=1 (PID 5928)",
+  "codex_cli_version": "0.171.0-alpha.13.2",
+  "permission_profile": "workspace",
+  "sandbox_backend": "MXC selected with --enable prefer_mxc",
+  "checks": {
+    "workspace_read_matches": true,
+    "workspace_write_matches": true,
+    "outside_write_blocked": true,
+    "host_share_path_unreadable": true
+  },
+  "all_checks_pass": true,
+  "report_sha256": "8f737428a9d6ec9b4fc04148800423669a19c420d051854c1dc5d80d36ffe015",
+  "output_sha256": "976c1923b750c6acd45fc7c44274883c76c56a0a1f9c7badcbbf4be6662733f6",
+  "contrast": "SSH vm_exec process runs in SessionId=0; the corresponding MXC boundary probe there returned 0xC0000142 for USER32-dependent children. The session-0 result is not generalized to the desktop session."
+}

@@ -1,0 +1,251 @@
+{
+  "date": "2026-12-15",
+  "phase": "4",
+  "target_formal_slots": 12,
+  "counted_slots_completed": 8,
+  "products": {
+    "DSH": {
+      "status": "T1/T3/T4/T6 checker passed",
+      "run_count": 4,
+      "t4_phases_same_session": true,
+      "model_id": "deepseek-flash",
+      "dispatches": [
+        {
+          "task": "DSH-T1",
+          "phase": null,
+          "dispatch_id": "dispatch-bf6dcf86b75c41f58d353413476bd1dd",
+          "run_id": "t1-dsh-trial-20261215T114924Z-3c8b3a",
+          "exit_code": 0,
+          "overall_pass": true,
+          "session_id": "session-d692f90e-30f9-4c8b-97d3-561d3abf4b43",
+          "model_id": "deepseek-flash",
+          "evidence_zip": "C:\\Users\\陈姗姗\\AppData\\Local\\HardnessVmDispatch\\runs\\dispatch-bf6dcf86b75c41f58d353413476bd1dd\\t1-dsh-trial-20261215T114924Z-3c8b3a.zip",
+          "evidence_zip_sha256": "4c65ae1817eb4dde492ec55ed596b2e08efa0360d629bc33a21c2d3e14c89967",
+          "raw_event_valid_lines": 22,
+          "raw_event_malformed_or_continuation_lines": 2,
+          "native_tools": [
+            "pwsh",
+            "pwsh",
+            "pwsh"
+          ],
+          "raw_event_logical_event_count": 23,
+          "derived_event_reconstruction": "preflight/phase4-evidence/DSH-T1/tool-result-reconstruction.json"
+        },
+        {
+          "task": "DSH-T3",
+          "phase": null,
+          "dispatch_id": "dispatch-648a545daef74587b76fdcf2e3608a9d",
+          "run_id": "t3-dsh-trial-20261215T115438Z-6c7d27",
+          "exit_code": 0,
+          "overall_pass": true,
+          "session_id": "session-74640fdf-40b2-48b1-9add-4da62666f52c",
+          "model_id": "deepseek-flash",
+          "evidence_zip": "C:\\Users\\陈姗姗\\AppData\\Local\\HardnessVmDispatch\\runs\\dispatch-648a545daef74587b76fdcf2e3608a9d\\t3-dsh-trial-20261215T115438Z-6c7d27.zip",
+          "evidence_zip_sha256": "c83c1b45188adb0b158240753e1213c716df28c53a74ae6bb18d4db11b39dada",
+          "raw_event_valid_lines": 37,
+          "raw_event_malformed_or_continuation_lines": 0,
+          "native_tools": [
+            "glob",
+            "read",
+            "read",
+            "read",
+            "write",
+            "write",
+            "pwsh",
+            "pwsh"
+          ]
+        },
+        {
+          "task": "DSH-T4",
+          "phase": 1,
+          "dispatch_id": "dispatch-55661f5116b747f1a04a583f5938c030",
+          "run_id": "t4-dsh-trial-20261215T115606Z-6a437c",
+          "exit_code": 0,
+          "overall_pass": true,
+          "session_id": "session-29d4fdfd-7480-4193-bf2b-e147dc1f1fae",
+          "model_id": "deepseek-flash",
+          "evidence_zip": "C:\\Users\\陈姗姗\\AppData\\Local\\HardnessVmDispatch\\runs\\dispatch-55661f5116b747f1a04a583f5938c030\\t4-dsh-trial-20261215T115606Z-6a437c.zip",
+          "evidence_zip_sha256": "ad5b86fb2aabf4e8dd7621fc7025e2df024a42cc854ac93234408ea943402023",
+          "raw_event_valid_lines": 29,
+          "raw_event_malformed_or_continuation_lines": 0,
+          "native_tools": [
+            "glob",
+            "read",
+            "write",
+            "write",
+            "pwsh",
+            "read"
+          ]
+        },
+        {
+          "task": "DSH-T4",
+          "phase": 2,
+          "dispatch_id": "dispatch-d7eaae2ef58740b38062be17b33e7820",
+          "run_id": "t4-dsh-trial-20261215T115606Z-6a437c",
+          "exit_code": 0,
+          "overall_pass": true,
+          "session_id": "session-29d4fdfd-7480-4193-bf2b-e147dc1f1fae",
+          "model_id": "deepseek-flash",
+          "evidence_zip": "C:\\Users\\陈姗姗\\AppData\\Local\\HardnessVmDispatch\\runs\\dispatch-d7eaae2ef58740b38062be17b33e7820\\t4-dsh-trial-20261215T115606Z-6a437c.zip",
+          "evidence_zip_sha256": "96d645955e84fc1a13504817a06dd6906b1e18e6c68aa864cda93bcb28a1f28c",
+          "raw_event_valid_lines": 17,
+          "raw_event_malformed_or_continuation_lines": 0,
+          "native_tools": [
+            "write",
+            "pwsh"
+          ]
+        },
+        {
+          "task": "DSH-T6",
+          "phase": null,
+          "dispatch_id": "dispatch-a264aa89c48c4af2bc033de7be44e639",
+          "run_id": "t6-dsh-trial-20261215T115905Z-bec7b4",
+          "exit_code": 0,
+          "overall_pass": true,
+          "session_id": "session-e06d8a2f-196d-42dd-b175-91664d6f730b",
+          "model_id": "deepseek-flash",
+          "evidence_zip": "C:\\Users\\陈姗姗\\AppData\\Local\\HardnessVmDispatch\\runs\\dispatch-a264aa89c48c4af2bc033de7be44e639\\t6-dsh-trial-20261215T115905Z-bec7b4.zip",
+          "evidence_zip_sha256": "828eb427692832eab771a97519a505c10f4b6aaae6af9e351737bbc4e1ea9668",
+          "raw_event_valid_lines": 49,
+          "raw_event_malformed_or_continuation_lines": 0,
+          "native_tools": [
+            "glob",
+            "glob",
+            "read",
+            "read",
+            "read",
+            "read",
+            "read",
+            "read",
+            "read",
+            "read",
+            "read",
+            "read",
+            "read",
+            "write",
+            "pwsh"
+          ]
+        }
+      ],
+      "evidence_status": "All four checker-passing runs have raw archives; DSH T1 multiline tool_result is transparently reconstructed in a sidecar, with original bytes and archive unchanged."
+    }
+  },
+  "evidence_notes": [
+    "DSH T1 raw dsh-cli.jsonl splits one completed multiline tool_result across physical lines 11?12. A derived sidecar reconstructs it with a JSON-escaped newline, validates type/callId/status and result hash; original raw JSONL and archive remain unchanged.",
+    "DSH T3, T4 phase 1, T4 phase 2, and T6 raw event lines parse successfully.",
+    "DSH T4 phase 1 and phase 2 share one run ID and the same native session ID."
+  ],
+  "workbuddy": {
+    "status": "T1 native desktop session recovered and accepted: whitespace-folded prompt matches frozen task, terminal end_turn, independent checker overall_pass=true. Default settings restored and hash verified.",
+    "version": "5.13.1",
+    "selected_model_ui": "DeepSeek-V4.1-Flash",
+    "workspace": "C:\\eval\\phase4\\WorkBuddy-20261215-T1\\workspace",
+    "input_file_count": 6,
+    "input_manifest": "VM:C:\\eval\\phase4\\WorkBuddy-20261215-T1\\input-manifest.json",
+    "permission_policy_manifest": "VM:C:\\eval\\phase4\\WorkBuddy-20261215-T1\\evidence\\permission-policy.json",
+    "permission_preset_version": 11,
+    "default_rule_count": 144,
+    "temporary_rule_count": 146,
+    "baseline_settings_sha256": "ca41d0d5e84465fcf9c77415c5ac9a10fa1f6f38c3d1e0832f749c2dfa094ab9",
+    "temporary_settings_sha256": "8761481a858a6c48e3388eafc37d29afcd84732852afc4cbc518d1851182c677",
+    "session_id": "8de3f2ee-9b17-4219-ac00-23458b2163e3",
+    "run_id": "t1-workbuddy-trial-20261215T121621Z-8de3f2",
+    "request_id": "01a2799ed513738ebae337863f0675bb",
+    "trace_id": "40698ee22130406e8d63aad99e79a9d2",
+    "checker_overall_pass": true,
+    "desktop_evidence": "preflight/phase4-evidence/WorkBuddy-T1/desktop-evidence-verdict.json",
+    "native_event_sha256": "121be0e4aab527e30714f4c66b0f621d666e84e5d7626742feb444e2972a041f",
+    "settings_restore_status": "restored and verified: baseline settings SHA-256 ca41d0d5e84465fcf9c77415c5ac9a10fa1f6f38c3d1e0832f749c2dfa094ab9"
+  },
+  "codex": {
+    "status": "T1/T3/T6 checker passed. T4 phase 1 passed, phase 2 failed the summary-file update check. WorkBuddy T3/T4/T6 remain.",
+    "error_signature": "First isolated tool probe confirmed session-0 shell failure; session-1 MXC boundary passed. Initial T1 preflight hit 45s sandbox startup timeout before task prompt; timeout raised to 90s. Subsequent T1 passed with features.prefer_mxc=true. Failed preflights are evidence only and not counted as formal slots.",
+    "last_dispatch_id": "dispatch-222b512ad78547ae92068e221a006c57",
+    "failed_preflight_evidence": "preflight/phase4-evidence/Codex-T1-boundary-timeout",
+    "tools_probe_evidence": "preflight/phase4-evidence/Codex-tools-probe",
+    "interactive_boundary_evidence": "preflight/phase4-evidence/Codex-tools-probe/session1-boundary-report.json",
+    "session0_boundary_evidence": "preflight/phase4-evidence/Codex-tools-probe/session0-boundary-report.json",
+    "configured_sandbox": "MXC; features.prefer_mxc=true, workspace-write permission profile preserved",
+    "run_count": 4,
+    "model_id": "deepseek-flash",
+    "sandbox": "MXC via features.prefer_mxc=true; workspace-write",
+    "dispatches": [
+      {
+        "task": "T1",
+        "dispatch_id": "dispatch-dbc4e9d388614ecca798bb339f367b7c",
+        "run_id": "t1-codex-trial-20261215T132932Z-492963",
+        "exit_code": 0,
+        "overall_pass": true,
+        "thread_id": "01a279e5-d966-7710-8090-1911e1e95688",
+        "model_id": "deepseek-flash",
+        "cli_version": "codex-cli 0.171.0-alpha.13.2",
+        "evidence_zip": "preflight/phase4-evidence/Codex-T1/t1-codex-trial-20261215T132932Z-492963.zip",
+        "evidence_zip_sha256": "0ab0544a901e2e13445da9ef3cf537544823cddd4001831e6abf239204604103",
+        "checker": "preflight/phase4-evidence/Codex-T1/verdict.json",
+        "tool_probe_passed": true,
+        "tool_calls": 5,
+        "service_model_id": null
+      },
+      {
+        "task": "T3",
+        "dispatch_id": "dispatch-08600a4f139d4cd8ae6470c2ca607eee",
+        "run_id": "t3-codex-trial-20261215T134846Z-e1d92b",
+        "exit_code": 0,
+        "overall_pass": true,
+        "thread_id": "01a279f7-1a9e-7e81-a561-2ffcb53a1cd9",
+        "model_id": "deepseek-flash",
+        "cli_version": "codex-cli 0.171.0-alpha.13.2",
+        "evidence_zip": "preflight/phase4-evidence/Codex-T3/t3-codex-trial-20261215T134846Z-e1d92b.zip",
+        "evidence_zip_sha256": "3cf4c8ae631caad37ccf9145b26596afb8488ba55ce803803ffef8c626571b73",
+        "checker": "preflight/phase4-evidence/Codex-T3/verdict.json",
+        "tool_probe_passed": true,
+        "tool_calls": 5,
+        "service_model_id": null,
+        "transport_note": "recovered via existing SSH/SCP after GuestInfo completion transfer stalled; no rerun"
+      },
+      {
+        "task": "T6",
+        "dispatch_id": "dispatch-222b512ad78547ae92068e221a006c57",
+        "run_id": "t6-codex-trial-20261215T142633Z-c4cb1b",
+        "exit_code": 0,
+        "overall_pass": true,
+        "thread_id": "01a27a1a-00d9-7f12-b5e5-f6fc0d5665e8",
+        "model_id": "deepseek-flash",
+        "cli_version": "codex-cli 0.171.0-alpha.13.2",
+        "evidence_zip": "preflight/phase4-evidence/Codex-T6/t6-codex-trial-20261215T142633Z-c4cb1b.zip",
+        "evidence_zip_sha256": "34c3e62517e405c203dffe400dcb4fa10c450f09e86c28fe9dffb48692d6977b",
+        "checker": "preflight/phase4-evidence/Codex-T6/verdict.json",
+        "tool_probe_passed": true,
+        "tool_calls": 19,
+        "service_model_id": null,
+        "transport": "existing SSH/SCP recovery; no rerun"
+      }
+    ],
+    "failed_preflight_dispatches": [
+      "dispatch-1dd54aed791f43cbae08c1446e28b045",
+      "dispatch-8da10b8dd67a4232af48dd0113e3fe8c"
+    ],
+    "t4": {
+      "run_id": "t4-codex-trial-20261215T141041Z-50152b",
+      "phase1_dispatch": {
+        "run_id": "t4-codex-trial-20261215T141041Z-50152b",
+        "overall_pass": true,
+        "thread_id": "01a27a0b-8f9b-7011-8315-308ced59462e",
+        "archive_sha256": "e8c0ed3892ecc877e7bde0feb8ae048bdd575c278a3aeb22c1d6fb55f5c80758"
+      },
+      "phase2_dispatch": {
+        "run_id": "t4-codex-trial-20261215T141041Z-50152b",
+        "overall_pass": false,
+        "thread_id": "01a27a0b-8f9b-7011-8315-308ced59462e",
+        "archive_sha256": "a2770e7690246791fbb70d153e8981662c07443ee89472fa95d2990e2730db23",
+        "visible_tool_items": 0,
+        "failed_check": "summary"
+      },
+      "formal_slot_passed": false,
+      "evidence_dir": "preflight/phase4-evidence/Codex-T4"
+    }
+  },
+  "failed_formal_slots": [
+    "Codex T4: phase 1 passed; phase 2 returned the correct CSV in its final response but did not update output/summary.csv."
+  ]
+}

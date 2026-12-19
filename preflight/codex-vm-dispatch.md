@@ -45,7 +45,7 @@ VM 工作区保留在本轮 `C:\eval\dispatch-<id>` 下。Guest Operations 逐�
 
 ```powershell
 python -B preflight/dispatch-codex-vm.py probe --transport relay
-python -B preflight/dispatch-codex-vm.py run T6 --transport relay
+python -B preflight/dispatch-codex-vm.py run T6 --transport relay --model deepseek-flash
 ```
 
 `fetch` 会使用原派发记录中的传输方式。

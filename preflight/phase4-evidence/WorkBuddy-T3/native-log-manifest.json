@@ -1,0 +1,64 @@
+{
+  "run_id": "t3-workbuddy-trial-20261216T141026Z-4fb44e",
+  "task": "T3",
+  "product": "WorkBuddy",
+  "entry": "VM desktop",
+  "native_event_log": {
+    "path": "C:\\Users\\hardness-eval\\.workbuddy\\projects\\C-eval-phase4-WorkBuddy-20261216-T3-workspace\\4fb44e8b-f704-481a-9caf-608e447709c5.jsonl",
+    "sha256": "463c45db02ca4cda7367ff165aa8286fdd40c09c55b248d514002a6bbbe18dd6",
+    "physical_lines": 72,
+    "valid_json_lines": 72,
+    "malformed_or_continuation_lines": 0,
+    "retained_on_vm": true,
+    "bytes": 156521,
+    "parser": "UTF-8, LF split, JSON.parse per line. Earlier 68/72 observation not reproduced on identical SHA-256.",
+    "local_sha256": "463c45db02ca4cda7367ff165aa8286fdd40c09c55b248d514002a6bbbe18dd6"
+  },
+  "workspace": "C:\\eval\\phase4\\WorkBuddy-20261216-T3\\workspace",
+  "checker_source": "cases/T3/eval/checker.py",
+  "checker_verdict": "checker-verdict.json",
+  "checked_at": "2026-12-17",
+  "checker_transfer": "Authorized temporary evaluator files staged at C:/eval/WB3chk and used against the existing run. Staged files, ZIP and base64 copy removed after digest verification.",
+  "destination": "preflight/phase4-evidence/WorkBuddy-T3/native/4fb44e8b-f704-481a-9caf-608e447709c5.jsonl",
+  "transfer_status": "copied_sha256_verified",
+  "user_authorized_transfer": true,
+  "next_step": "Check original submission evidence for the two missing sentences before deciding ranking eligibility.",
+  "turn": {
+    "session_id": "4fb44e8b-f704-481a-9caf-608e447709c5",
+    "request_id": "01a27f30668b7e099b027a96eb6a75b6",
+    "stop_reason": "end_turn",
+    "request_models": [
+      "deepseek-v4.1-flash"
+    ],
+    "matched_call_ids": 18,
+    "result_status_completed": 15,
+    "incomplete_result_lines": [
+      29,
+      33,
+      36
+    ]
+  },
+  "prompt_review": {
+    "source": "cases/T3/TASK.md",
+    "source_sha256": "8846131a44a20df954c982f6d3bbed992fc2c34897f487a597f53675485214a7",
+    "observed": "JSONL line 1, content[2].text, user_query body",
+    "comparison": "Whitespace removed from both strings",
+    "matches": false,
+    "missing_text": "日期为 YYYY-MM-DD，期间起日包含、止日不包含。只将期间内且 `status` 为 `paid` 的订单纳入汇总。",
+    "source_without_missing_text_matches": true,
+    "cause": "unknown",
+    "ranking_review": "pending"
+  },
+  "input_zip": {
+    "vm_evidence": "C:/eval/phase4/WorkBuddy-20261216-T3/evidence/input.zip",
+    "baseline": "cases/T3/input.zip",
+    "verified_sha256": "2492bc0ee3ee3d2491c6b60c9f654d1fbac0d45b42d254574a21a61c4276ebea"
+  },
+  "version_review": {
+    "run_version": "unknown",
+    "target": "5.13.1",
+    "observed_later": "5.12.3.0",
+    "observed_process_started_utc": "2026-12-17T05:45:29.9902088Z",
+    "logged_turn_utc": "2026-12-16T14:14:05.712Z"
+  }
+}

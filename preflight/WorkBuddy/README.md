@@ -1,5 +1,13 @@
 ﻿# WorkBuddy 产品预检记录
 
+> **阶段 4 入口要求：使用 WorkBuddy 桌面客户端。** 本文中“包内模块”或旧记录中的“无头入口”指评测器直接调用 WorkBuddy 安装包里的 CodeBuddy 内部模块 `codebuddy-lite-wb.mjs`；它不是 WorkBuddy 桌面入口，也不是本阶段可用的替代品。下列历史结果保留作诊断，不计作 WorkBuddy 桌面样本。
+
+## 2026-12-17 WorkBuddy T2/T4/T5/T6 输入准备
+
+四题输入已冻结为逐题只读 ISO，盘内仅含原样 `TASK.md`、`input/` 和文件哈希清单，不含 `eval/` 或 checker。T2/T5 另有只供宿主侧归档的冻结 ZIP。构建、哈希和 VM 铺设规则见[输入介质操作说明](input-transfer.md)；四盘 SHA-256 见[ISO 索引](materials/iso/iso-index.json)，T2/T5 ZIP 与逐文件指纹见[材料清单](materials/manifest.json)。
+
+四个 ISO 已复制到宿主机 `D:\Hardness-VM` 并与工作区副本哈希一致。VM 当前 `D:` 仍挂载 `DSH_SUITE`；尚未切换介质、在 WorkBuddy 工作区落盘或提交这些题目。因此当前状态是材料已冻结、VM 铺设未完成、无新增 WorkBuddy Run。
+
 2026-11-28，Windows 桌面 5.11.3。范围为现有账号和默认权限下的两条合成请求，以及设置只读核对。以下状态按评测协议 §2.1 登记。
 
 | 项目 | 复核状态与依据 | 缺口及复验方式 |

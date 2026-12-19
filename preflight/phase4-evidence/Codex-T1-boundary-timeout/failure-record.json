@@ -1,0 +1,16 @@
+{
+  "dispatch_id": "dispatch-8da10b8dd67a4232af48dd0113e3fe8c",
+  "task": "T1",
+  "formal_sample_counted": false,
+  "failure_stage": "offline boundary preflight before model request or task prompt",
+  "cause": "Codex sandbox call exceeded 45 second diagnostic timeout in relay-launched task context; host-share check showed VMware shared folder unreachable",
+  "archive": "t1-codex-trial-20261215T132440Z-29c87a.zip",
+  "archive_sha256": "04c2af0295be748d594d41b5dae2ae9f5eb9967bdc0a59621954a845679aeea0",
+  "files": {
+    "complete.json": "20bd125cc94d3d1620425cc1713c37bb6263799e2f415c1c05642d2df0aadadc",
+    "guest.log": "979b5354136998952fdc3659dd9e29df9b6cd412fe80046e2571c3246d6c26b9",
+    "payload.zip": "eba5db80902fce0c6faae09b06a54cbf59306b8909804363f67b62c8e8e0490f",
+    "request.json": "0f2d7afc89efb2cf8ac5e92199a7243f2f46fb78b2a25097dff8de1ae32d1ef5",
+    "t1-codex-trial-20261215T132440Z-29c87a.zip": "04c2af0295be748d594d41b5dae2ae9f5eb9967bdc0a59621954a845679aeea0"
+  }
+}

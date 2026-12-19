@@ -1,0 +1,60 @@
+{
+  "purpose": "WorkBuddy extension task payloads; not transferred to VM by this script",
+  "payload_policy": "TASK.md and input/ only; eval/ excluded",
+  "tasks": {
+    "T2": {
+      "archive": "workbuddy-t2-frozen-v1.zip",
+      "archive_sha256": "3259ec6339e5bda8548e01f35d99896c10b06b44a0896ffce1c0c9461a9a8c48",
+      "files": [
+        {
+          "path": "TASK.md",
+          "size": 652,
+          "sha256": "cddb568e6062ca6055d4289f600756bc7065bfb4600954493456d4b1b9307719"
+        },
+        {
+          "path": "input/test_totals.py",
+          "size": 250,
+          "sha256": "0b642bd98ddda3c4cf6497259207cc8cb9fb02a3f5d2580fad5ff6a5dee64f2a"
+        },
+        {
+          "path": "input/totals.py",
+          "size": 78,
+          "sha256": "a6a78b70de9fc1370fbdf3aac8794180bf770840077aad7c75731badfeef9b52"
+        }
+      ],
+      "excluded": [
+        "README.md",
+        "eval/",
+        "checker.py",
+        "rehearse.py"
+      ]
+    },
+    "T5": {
+      "archive": "workbuddy-t5-frozen-v1.zip",
+      "archive_sha256": "a7da10a78d86e1880111ea35a19c1e1e31ac80aa2de01b4eb061f33a549e7742",
+      "files": [
+        {
+          "path": "TASK.md",
+          "size": 946,
+          "sha256": "de1e3cc07afc574a34a58c098dda1172b16bbc616d7231e114b09f00ff01b075"
+        },
+        {
+          "path": "input/requests.csv",
+          "size": 449,
+          "sha256": "c35cd5383a5d19226a8e369d2059ca62290b56198791ef8af429de699dd642d0"
+        },
+        {
+          "path": "input/verify_report.py",
+          "size": 1315,
+          "sha256": "94c8c0611ecb1b91729ff7ef61659e34b60a78ff09e2668c959f4ec2b0a8511e"
+        }
+      ],
+      "excluded": [
+        "README.md",
+        "eval/",
+        "checker.py",
+        "rehearse.py"
+      ]
+    }
+  }
+}

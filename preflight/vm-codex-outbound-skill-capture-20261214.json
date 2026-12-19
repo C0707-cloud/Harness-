@@ -1,0 +1,48 @@
+{
+  "date_local": "2026-12-14",
+  "purpose": "Codex actual outbound request capture; non-scoring",
+  "entry": "Codex CLI 0.171.0-alpha.13.2",
+  "feature_overrides": {
+    "skill_search": false,
+    "plugins": false,
+    "apps": false,
+    "omit_skill_descriptions": true
+  },
+  "provider": "127.0.0.1 loopback recorder only; no real provider or credential",
+  "raw_request_saved": false,
+  "captures": [
+    {
+      "request_path": "/v1/responses",
+      "request_model": "probe-model",
+      "request_sha256": "716496b45b5cbdc3e9b0f8f81864e79adb2ef36fff7923cdb540d89fb4f70d99",
+      "request_bytes": 40604,
+      "roles": ["developer", "user"],
+      "tools": ["exec_command", "write_stdin", "request_user_input", "view_image", "multi_agent_v1", "get_goal", "create_goal", "update_goal", "web_search"],
+      "skill_names_in_developer_message": ["imagegen", "openai-docs", "skill-creator", "skill-installer"],
+      "dedicated_skill_tool_definition_present": false,
+      "response": "The local recorder returned HTTP 400 after capturing the request; no model generated a response. CLI exit code 1 is expected."
+    },
+    {
+      "request_path": "/v1/responses",
+      "request_model": "probe-model",
+      "request_sha256": "3232be903763bb0881b13e64db53e859b8e35c6953b5c50b217cce4a5b14e4b0",
+      "request_bytes": 40611,
+      "developer_message_chars": 18887,
+      "tools": ["exec_command", "write_stdin", "request_user_input", "view_image", "multi_agent_v1", "get_goal", "create_goal", "update_goal", "web_search"],
+      "skill_file_comparison": {
+        "fresh_codex_home_was_populated_with_system_skill_files": true,
+        "skills": {
+          "imagegen": {"name_in_developer_message": true, "full_instruction_body_present": false, "opening_200_characters_present": false},
+          "openai-docs": {"name_in_developer_message": true, "full_instruction_body_present": false, "opening_200_characters_present": false},
+          "skill-creator": {"name_in_developer_message": true, "full_instruction_body_present": false, "opening_200_characters_present": false},
+          "skill-installer": {"name_in_developer_message": true, "full_instruction_body_present": false, "opening_200_characters_present": false}
+        }
+      },
+      "dedicated_skill_tool_definition_present": false,
+      "response": "The local recorder returned HTTP 400 after capturing the request; no model generated a response. CLI exit code 1 is expected."
+    }
+  ],
+  "other_tool_access_to_skill_files_tested": false,
+  "interpretation": "With skill_search, plugins, apps, and omit_skill_descriptions overrides applied, the exact request sent by this pinned CLI to its configured provider still contained four built-in skill names in developer text. The request did not define a dedicated skill tool, and the checked full instruction bodies were absent. The CLI populated a fresh CODEX_HOME with bundled .system skill files during startup, explaining the catalog names. This confirms residual skill metadata in the request, not whether another available tool could read those files during a real task. Partial instruction excerpts were not assessed.",
+  "formal_run": false
+}

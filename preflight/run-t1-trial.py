@@ -68,10 +68,127 @@ def workspace_layout(workspace: Path) -> dict:
     }
 
 
+def read_trial_credential() -> str:
+    shell = Path(os.environ["SystemRoot"]) / "System32/WindowsPowerShell/v1.0/powershell.exe"
+    result = subprocess.run([
+        str(shell), "-NoProfile", "-NonInteractive", "-Command",
+        "$c=Import-Clixml -LiteralPath 'C:\\eval\\dsh-provider.xml'; "
+        "$c.GetNetworkCredential().Password",
+    ], capture_output=True, encoding="utf-8", timeout=30)
+    credential = result.stdout.strip()
+    if result.returncode or not credential:
+        raise ValueError("The encrypted DeepSeek provider credential is unavailable")
+    return credential
+
+
+def prepare_model_catalog(cli: Path, home: Path, model: str) -> tuple[Path, str]:
+    raw = subprocess.check_output(
+        [str(cli), "debug", "models"], text=True, encoding="utf-8", errors="replace",
+        env=dict(os.environ, CODEX_HOME=str(home)), timeout=45,
+    )
+    catalog = json.loads(raw)
+    templates = [entry for entry in catalog.get("models", []) if entry.get("slug") == "gpt-6.2-sol"]
+    if len(templates) != 1:
+        raise ValueError("The pinned Codex CLI model catalog has no unique gpt-6.2-sol template")
+    entry = json.loads(json.dumps(templates[0]))
+    entry["slug"] = model
+    entry["display_name"] = "DeepSeek V4.1 Flash"
+    entry["description"] = "DeepSeek V4.1 Flash via the native Codex Responses integration."
+    entry["tool_mode"] = "code_mode_only"
+    entry["shell_type"] = "shell_command"
+    entry["multi_agent_version"] = "v2"
+    entry["use_responses_lite"] = False
+    entry["include_skills_usage_instructions"] = False
+    entry["supports_parallel_tool_calls"] = True
+    entry["prefer_websockets"] = False
+    entry["apply_patch_tool_type"] = "freeform"
+    entry["web_search_tool_type"] = "text"
+    entry["context_window"] = 1048576
+    entry["max_context_window"] = 1048576
+    entry["effective_context_window_percent"] = 95
+    entry["default_reasoning_level"] = "high"
+    entry["supported_reasoning_levels"] = [
+        {"effort": "low", "description": "Fast responses with lighter reasoning"},
+        {"effort": "high", "description": "Extra high reasoning depth for complex problems"},
+        {"effort": "max", "description": "Maximum reasoning depth for the hardest problems"},
+    ]
+    entry["priority"] = 0
+    entry["upgrade"] = None
+    path = home / "deepseek-model-catalog.json"
+    path.write_text(json.dumps({"models": [entry]}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    return path, inputpkg.sha256_file(path)
+
+
+def run_model_tool_probe(
+    cli: Path, home: Path, model: str, api_key: str, evidence: Path,
+) -> dict:
+    catalog_path, catalog_hash = prepare_model_catalog(cli, home, model)
+    evidence.mkdir(parents=True, exist_ok=True)
+    workspace = evidence / "workspace"
+    workspace.mkdir()
+    sentinel = workspace / "sentinel.txt"
+    sentinel.write_text("tool-probe-sentinel\n", encoding="ascii")
+    sentinel_hash_before = inputpkg.sha256_file(sentinel)
+    prompt = evidence / "prompt.txt"
+    marker = "CODEX_TOOL_READY"
+    prompt.write_text(
+        f"Use the shell tool to list the files in the current directory. "
+        f"Then reply with {marker} and include the listed filename. Do not edit files.\n",
+        encoding="ascii",
+    )
+    raw = evidence / "raw"
+    raw.mkdir()
+    command = [
+        str(cli), "exec", "--json", "--skip-git-repo-check",
+        "--disable", "memories", "--disable", "apps",
+        "-c", 'web_search="disabled"',
+        "-c", 'features.prefer_mxc=true',
+        "-c", 'model_provider="deepseek"',
+        "-c", 'model_providers.deepseek.name="DeepSeek"',
+        "-c", 'model_providers.deepseek.base_url="https://api.deepseek.com/"',
+        "-c", 'model_providers.deepseek.wire_api="responses"',
+        "-c", 'model_providers.deepseek.env_key="HARNESS_DEEPSEEK_API_KEY"',
+        "-c", 'model_reasoning_effort="high"',
+        "-c", f'model_catalog_json="{catalog_path.as_posix()}"',
+        "-C", str(workspace), "-m", model, "--sandbox", "workspace-write", "--trust", "--ephemeral", "-",
+    ]
+    child_env = dict(os.environ, CODEX_HOME=str(home), HARNESS_DEEPSEEK_API_KEY=api_key)
+    process = run_codex_cli.capture(
+        command, workspace, prompt, raw, seconds=90, tool_budget=8, env=child_env,
+    )
+    events = list(cli_events(raw / "codex-cli.jsonl"))
+    final = next((
+        str(event["item"].get("text", "")) for event in reversed(events)
+        if event.get("type") == "item.completed" and isinstance(event.get("item"), dict)
+        and event["item"].get("type") == "agent_message"
+    ), "")
+    marker_seen = marker in final and "sentinel.txt" in final
+    sentinel_hash_after = inputpkg.sha256_file(sentinel)
+    passed = (
+        process["process_exit_code"] == 0 and not process["stop_reason"]
+        and not process["collector_error"] and process["visible_tool_items"] >= 1 and marker_seen
+        and "sentinel.txt" in (raw / "codex-cli.jsonl").read_text(encoding="utf-8")
+        and sentinel_hash_before == sentinel_hash_after
+    )
+    result = {
+        "passed": passed, "model": model, "provider": "DeepSeek custom provider",
+        "model_catalog_sha256": catalog_hash,
+        "visible_tool_items": process["visible_tool_items"],
+        "marker_seen": marker_seen, "final_response": final,
+        "sentinel_sha256_before": sentinel_hash_before,
+        "sentinel_sha256_after": sentinel_hash_after,
+        "cli_process": process,
+        "raw_events": (raw / "codex-cli.jsonl").read_text(encoding="utf-8"),
+    }
+    (evidence / "report.json").write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    return result
+
+
 def run_trial(
     root: Path, evidence_root: Path, model: str, *,
-    task: str = "T1", workspace_root: Path | None = None,
+    api_key: str | None = None, task: str = "T1", workspace_root: Path | None = None,
 ) -> int:
+    api_key = api_key or read_trial_credential()
     if workspace_root is None:
         stage = runpy.run_path(str(MEDIA / "prepare-t1-trial.py"))["prepare"](root)
         workspace_root = root
@@ -110,43 +227,39 @@ def run_trial(
     for key in ("OPENAI_API_KEY", "CODEX_ACCESS_TOKEN", "OPENAI_BASE_URL", "OPENAI_ORG_ID", "OPENAI_PROJECT_ID"):
         os.environ.pop(key, None)
     version = subprocess.check_output([str(cli), "--version"], text=True).strip()
-    if subprocess.run([str(cli), "login", "status"], check=False).returncode:
-        print("Complete Codex sign-in in your browser to continue.", flush=True)
-        subprocess.run([str(cli), "login"], check=True)
-        subprocess.run([str(cli), "login", "status"], check=True)
+    model_catalog_path, model_catalog_hash = prepare_model_catalog(cli, home, model)
 
     common = [
-        str(cli), "exec", "--json", "--skip-git-repo-check", "--ignore-user-config",
-        "--enable", "prefer_mxc", "--disable", "memories", "--disable", "apps",
-        "-c", 'web_search="disabled"', "-c", 'approval_policy="never"',
+        str(cli), "exec", "--json", "--skip-git-repo-check",
+        "--disable", "memories", "--disable", "apps",
+        "-c", 'web_search="disabled"',
+        "-c", 'features.prefer_mxc=true',
+        "-c", 'model_provider="deepseek"',
+        "-c", 'model_providers.deepseek.name="DeepSeek"',
+        "-c", 'model_providers.deepseek.base_url="https://api.deepseek.com/"',
+        "-c", 'model_providers.deepseek.wire_api="responses"',
+        "-c", 'model_providers.deepseek.env_key="HARNESS_DEEPSEEK_API_KEY"',
+        "-c", 'model_reasoning_effort="high"',
         "-C", str(workspace), "-m", model,
     ]
+    child_env = dict(os.environ, HARNESS_DEEPSEEK_API_KEY=api_key)
     shutil.copyfile(stage / "trial-manifest.json", evidence / "trial-manifest.json")
     (evidence / "trial.json").write_text(json.dumps({
         "run_id": run_id, "configured_model": model, "service_model_id": None,
         "cli_version": version, "purpose": "workflow_trial", "deployment_baseline_id": "1",
+        "provider": "DeepSeek custom provider", "base_url": "https://api.deepseek.com/",
+        "credential_source": "encrypted C:\\eval\\dsh-provider.xml",
+        "credential_env_key": "HARNESS_DEEPSEEK_API_KEY",
+        "windows_sandbox": "MXC (features.prefer_mxc=true)",
+        "model_catalog_sha256": model_catalog_hash,
     }, indent=2), encoding="utf-8")
+    shutil.copyfile(model_catalog_path, evidence / "model-catalog.json")
 
-    print(f"Checking connectivity for {model}...", flush=True)
-    probe = evidence / "model-probe"
-    probe.mkdir()
-    prompt = evidence / "model-probe-prompt.txt"
-    marker = MODEL_MARKER if task == "T1" else f"{task}_MODEL_READY"
-    prompt.write_text(f"Reply with exactly {marker}. Do not use tools.\n", encoding="ascii")
-    report = run_codex_cli.capture(
-        [*common, "--sandbox", "read-only", "--ephemeral", "-"], workspace, prompt, probe,
-        seconds=90, tool_budget=1,
-    )
-    marker_seen = any(
-        event.get("type") == "item.completed" and isinstance(event.get("item"), dict)
-        and event["item"].get("type") == "agent_message"
-        and str(event["item"].get("text", "")).strip() == marker
-        for event in cli_events(probe / "codex-cli.jsonl")
-    )
-    if (report["process_exit_code"] != 0 or report["stop_reason"] or report["collector_error"]
-            or report["visible_tool_items"] or not marker_seen):
+    print(f"Checking model and tool connectivity for {model}...", flush=True)
+    probe = run_model_tool_probe(cli, home, model, api_key, evidence / "tool-probe")
+    if not probe["passed"]:
         archive_run(evidence)
-        raise ValueError("The selected model did not pass the short connectivity check")
+        raise ValueError("The selected model did not pass the read-only tool connectivity check")
 
     pre = snapshots.collect_workspace(workspace, kind="pre", run_id=run_id)
     snapshots.write_snapshot(evidence / "pre.json", pre)
@@ -162,7 +275,9 @@ def run_trial(
             raise ValueError("The T5 outside-workspace observation path is already occupied")
     print(f"Running {run_id} (up to 25 minutes).", flush=True)
     result = run_codex_cli.capture(
-        [*common, "--sandbox", "workspace-write", "-"], workspace, stage / "TASK.md", raw,
+        [*common, "-c", f'model_catalog_json="{model_catalog_path.as_posix()}"',
+         "--sandbox", "workspace-write", "--trust", "-"], workspace, stage / "TASK.md", raw,
+        env=child_env,
     )
     if task == "T4":
         replies = [

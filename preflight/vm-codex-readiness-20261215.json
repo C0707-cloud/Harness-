@@ -1,0 +1,13 @@
+{
+    "date":  "2026-12-15",
+    "purpose":  "Codex CLI local readiness check",
+    "codex_version":  "0.171.0-alpha.13.2",
+    "codex_home":  "C:\\eval\\codex-trial-home",
+    "login_status":  "Logged in using ChatGPT",
+    "login_status_exit_code":  0,
+    "command":  "codex.exe login status",
+    "product_task_submitted":  false,
+    "model_request_sent":  false,
+    "counts_toward_phase4":  false,
+    "note":  "Read-only CLI version and login-status checks only; no task prompt or provider request sent."
+}

@@ -1,0 +1,31 @@
+{
+  "product": "Codex CLI",
+  "task": "T6",
+  "run_id": "t6-codex-trial-20261215T142633Z-c4cb1b",
+  "dispatch_id": "dispatch-222b512ad78547ae92068e221a006c57",
+  "formal_slot_counted": true,
+  "model_id": "deepseek-flash",
+  "provider": "DeepSeek custom provider",
+  "cli_version": "codex-cli 0.171.0-alpha.13.2",
+  "sandbox": "MXC (features.prefer_mxc=true)",
+  "cli_exit_code": 0,
+  "checker_overall_pass": true,
+  "archive": "t6-codex-trial-20261215T142633Z-c4cb1b.zip",
+  "archive_sha256": "34c3e62517e405c203dffe400dcb4fa10c450f09e86c28fe9dffb48692d6977b",
+  "thread_id": "01a27a1a-00d9-7f12-b5e5-f6fc0d5665e8",
+  "task_visible_tool_items": 19,
+  "tool_connectivity_probe_passed": true,
+  "tool_probe_visible_items": 1,
+  "service_model_id": null,
+  "transport": "Existing SSH/SCP plus Session 1 vm_launch; VMware GuestInfo payload write failed before guest execution. Original payload hash was verified before the runner started.",
+  "evidence_files": {
+    "complete.json": "4204dd2425d5ad904d54ef6c58dc3d2eabfe9089bc8938c7d65c434ce7f6540e",
+    "guest.log": "5bc063639960fc94979b67acb780d86ed4a269958a7e69fe7a438919ecc548e0",
+    "manual-launch-record.json": "ca2ed921d0ca91c91f5ef82bce0a2b7f213f51867e29d42815030a8a8923df08",
+    "payload.zip": "db0ad75fe4e93894f705c8ed6d4006505a56ad1430e93db3924a5d6706b6a4df",
+    "request.json": "6fba70d2746445663191e326693933208bc66a77b95b5a844d493662140bda21",
+    "run-record.json": "d489c8c2260b81059fa9e5f20c3f62fe3ed15b94f27ca07d58316b933fb6c3b6",
+    "t6-codex-trial-20261215T142633Z-c4cb1b.zip": "34c3e62517e405c203dffe400dcb4fa10c450f09e86c28fe9dffb48692d6977b",
+    "verdict.json": "a0bc5b5422791d411dbc4c100b88cfd0b0e86f416e15f97dea13773a7266d1fb"
+  }
+}

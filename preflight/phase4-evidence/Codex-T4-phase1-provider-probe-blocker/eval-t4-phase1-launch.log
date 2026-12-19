@@ -1,0 +1,7 @@
+Checking workspace and host isolation...
+Logged in using ChatGPT
+Checking connectivity for deepseek-flash...
+T4 workflow stopped: The selected model did not pass the short connectivity check
+Evidence ZIP: C:\eval-t4-evidence\t4-codex-trial-20261215T140550Z-93902a.zip
+SHA-256: 975286d59757be4f77e6128324129b7fed8360766b688d3d21f6013eea49c780
+Press any key to continue . . . 

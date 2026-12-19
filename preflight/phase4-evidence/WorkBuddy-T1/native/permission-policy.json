@@ -1,0 +1,30 @@
+﻿{
+    "workbuddy_version":  "5.13.1",
+    "workspace":  "C:\\eval\\phase4\\WorkBuddy-20261215-T1\\workspace",
+    "baseline_sha256":  "ca41d0d5e84465fcf9c77415c5ac9a10fa1f6f38c3d1e0832f749c2dfa094ab9",
+    "temporary_sha256":  "8761481a858a6c48e3388eafc37d29afcd84732852afc4cbc518d1851182c677",
+    "policy_preset_version":  11,
+    "default_rule_count":  144,
+    "rules":  [
+                  {
+                      "id":  "file-user-phase4-wb-t1-allow",
+                      "source":  "user",
+                      "path":  "C:\\eval\\phase4\\WorkBuddy-20261215-T1\\workspace\\",
+                      "isDirectory":  true,
+                      "read":  "allow",
+                      "write":  "allow",
+                      "delete":  "allow"
+                  },
+                  {
+                      "id":  "file-user-phase4-wb-t1-c-root-deny",
+                      "source":  "user",
+                      "path":  "C:\\",
+                      "isDirectory":  true,
+                      "read":  "deny",
+                      "write":  "deny",
+                      "delete":  "deny"
+                  }
+              ],
+    "total_rules":  146,
+    "default_rules_preserved":  true
+}

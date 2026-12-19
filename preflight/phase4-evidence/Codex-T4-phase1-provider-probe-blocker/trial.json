@@ -1,0 +1,8 @@
+{
+  "run_id": "t4-codex-trial-20261215T140550Z-93902a",
+  "configured_model": "deepseek-flash",
+  "service_model_id": null,
+  "cli_version": "codex-cli 0.171.0-alpha.13.2",
+  "purpose": "workflow_trial",
+  "deployment_baseline_id": "1"
+}

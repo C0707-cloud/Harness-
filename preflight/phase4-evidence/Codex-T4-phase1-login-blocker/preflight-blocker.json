@@ -1,0 +1,9 @@
+﻿{
+    "model_request_sent":  false,
+    "run_id":  "t4-codex-trial-20261215T135901Z-af87b0",
+    "blocker":  "Codex CLI isolated CODEX_HOME had no auth.json; CLI launched interactive login flow during preflight before prompt submission.",
+    "formal_slot_counted":  false,
+    "prompt_sent":  false,
+    "phase":  1,
+    "task":  "T4"
+}

@@ -1,0 +1,19 @@
+Checking workspace and host isolation...
+Evidence ZIP: C:\eval\dispatch-8da10b8dd67a4232af48dd0113e3fe8c\evidence\t1-codex-trial-20261215T132440Z-29c87a.zip
+SHA-256: 04c2af0295be748d594d41b5dae2ae9f5eb9967bdc0a59621954a845679aeea0
+Traceback (most recent call last):
+  File "C:\eval\hardness-relay.py", line 384, in guest_main
+    state["exit_code"] = run_guest_trial(root, task, model, expected_digest)
+                         ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\eval\hardness-relay.py", line 367, in run_guest_trial
+    return trial["run_trial"](
+           ~~~~~~~~~~~~~~~~~~^
+        RUNTIME, evidence_root, model, api_key=dsh_credential(),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        task=task, workspace_root=workspace_root,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\eval\dispatch-8da10b8dd67a4232af48dd0113e3fe8c\media\run-t1-trial.py", line 216, in run_trial
+    raise ValueError("The offline boundary probe did not pass")
+ValueError: The offline boundary probe did not pass

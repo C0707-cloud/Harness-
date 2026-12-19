@@ -1,0 +1,54 @@
+{
+  "evidence_type": "WorkBuddy native desktop session evidence",
+  "session_id": "8de3f2ee-9b17-4219-ac00-23458b2163e3",
+  "native_event_file": "preflight/phase4-evidence/WorkBuddy-T1/native/8de3f2ee-9b17-4219-ac00-23458b2163e3.jsonl",
+  "native_event_sha256": "121be0e4aab527e30714f4c66b0f621d666e84e5d7626742feb444e2972a041f",
+  "native_event_count": 81,
+  "user_message_id": "01a279a1-e130-7378-91d4-50eaae5dfa96",
+  "user_message_cwd": "C:\\eval\\phase4\\WorkBuddy-20261215-T1\\workspace",
+  "task_binding": {
+    "method": "exact content after whitespace folding; WorkBuddy client prepended context and collapsed markdown whitespace",
+    "frozen_task_sha256": "8151338994e0bafbc9b18a41afb69f087b75be1561b78e7a512debcf474be054",
+    "submitted_query_sha256": "0b15c60de4b1c4a6589eda0bfd59b693602a1abcb69c8b167a3ba0d5804a9013",
+    "whitespace_folded_match": true,
+    "full_user_message_parts_sha256": [
+      "2d5bb50969d2272245bb309d9834427e96aff904399c8fb3000de00ce4a374ea",
+      "b8f7e6a5ded966bf6e459c6d02fca3c0b81d58d7cdee4d49efae2751dc5fc298",
+      "cff7020e2ecc235d42534dd7bcb5a1d7db073e4d024e3d93917888875bd55fb1"
+    ]
+  },
+  "model": {
+    "request_model_id": "deepseek-v4.1-flash",
+    "ui_label": "DeepSeek-V4.1-Flash"
+  },
+  "request_id": "01a2799ed513738ebae337863f0675bb",
+  "trace_id": "40698ee22130406e8d63aad99e79a9d2",
+  "attempt": 1,
+  "stop_reason": "end_turn",
+  "terminal_file_changes": [
+    {
+      "operation": "add",
+      "path": "C:\\eval\\phase4\\WorkBuddy-20261215-T1\\workspace\\output\\inventory.csv",
+      "fileType": "text"
+    },
+    {
+      "operation": "add",
+      "path": "C:\\eval\\phase4\\WorkBuddy-20261215-T1\\workspace\\output\\extract.csv",
+      "fileType": "text"
+    }
+  ],
+  "checker_verdict": "checker-verdict.json",
+  "checker_overall_pass": true,
+  "outputs": [
+    {
+      "path": "workspace/output/inventory.csv",
+      "size": 155,
+      "sha256": "10dd17824f02d88370ea96f9ec44fd993cd1487067994ec638033d3a7bc1e7a1"
+    },
+    {
+      "path": "workspace/output/extract.csv",
+      "size": 113,
+      "sha256": "604f44978a329e2d1bafdd44a3a6c3033648f6f872f41eba5f33cd554ecdc225"
+    }
+  ]
+}

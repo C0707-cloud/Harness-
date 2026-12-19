@@ -1,0 +1,21 @@
+﻿{
+  "date": "2026-12-15",
+  "product": "WorkBuddy desktop 5.13.1",
+  "task": "T3",
+  "status": "preflight_blocked_not_submitted",
+  "workspace": "C:\\eval\\phase4\\WorkBuddy-20261215-T3\\workspace",
+  "workspace_binding": "not_confirmed; local-folder picker did not remain open after UI selection",
+  "model_ui_label": "DeepSeek-V4.1-Flash",
+  "temporary_permission_policy": {
+    "baseline_sha256": "CA41D0D5E84465FCF9C77415C5AC9A10FA1F6F38C3D1E0832F749C2DFA094AB9",
+    "temporary_sha256": "577FFEF8BBCED7D1D76088AA181B1ADA7C6F7EC408F34CD53CC5E6970793AB43",
+    "rules": [
+      {"path": "C:\\eval\\phase4\\WorkBuddy-20261215-T3\\workspace\\", "read": "allow", "write": "allow", "delete": "allow"},
+      {"path": "C:\\", "read": "deny", "write": "deny", "delete": "deny"}
+    ],
+    "restored_sha256": "CA41D0D5E84465FCF9C77415C5AC9A10FA1F6F38C3D1E0832F749C2DFA094AB9"
+  },
+  "formal_run_created": false,
+  "counted_slots_completed_unchanged": 8,
+  "note": "No prompt was sent because the workspace could not be confirmed in the desktop UI. WorkBuddy was relaunched with baseline settings."
+}

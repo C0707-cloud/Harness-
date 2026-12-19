@@ -1,0 +1,44 @@
+{
+  "record_date_asia_shanghai": "2026-12-14",
+  "vm_local_log_date": "2026-12-13",
+  "purpose": "non-scoring built-in DeepSeek task-route verification",
+  "product": {
+    "name": "WorkBuddy",
+    "version": "5.12.3",
+    "selected_ui_model": "DeepSeek-V4.1-Flash"
+  },
+  "task": {
+    "type": "simple fixed-marker response; no file or tool operation",
+    "completed": true,
+    "response_marker_matched": true,
+    "formal_run": false
+  },
+  "request_log": {
+    "path": "~/.workbuddy/logs/2026-12-13/sdk/conversations/45c205ae-0afe-4ea0-9941-aef762256601.log",
+    "line": 127,
+    "event": "sendPrompt",
+    "model_id": "deepseek-v4.1-flash",
+    "explicit_model_version_field": false,
+    "request_or_trace_id_field": false
+  },
+  "model_config_cache": {
+    "active_ui_process_cache": "acc-product-config-v3-14484-251a9312-0f46-4302-a434-b43df437fbb5.json",
+    "active_ui_process_model_id": "deepseek-v4.1-flash",
+    "active_ui_process_description": "DeepSeek 旗舰模型，支持 1M 上下文窗口，原生多模态",
+    "active_ui_process_version_field": null,
+    "active_child_process_id": 7256,
+    "active_child_process_cache": "acc-product-config-v3-7256-8ed7e914-ef5c-4085-b4d3-853c021a2052.json",
+    "active_child_model_id": "deepseek-v4.1-flash",
+    "active_child_description": "已更新至 V4.1-Flash-1017 最新版，支持1M上下文窗口，原生多模态",
+    "active_child_is_in_same_workbuddy_process_tree": true,
+    "sdk_instance_id": "ci-1",
+    "sdk_instance_id_directly_maps_to_pid": false
+  },
+  "conclusion": {
+    "task_model_id_verified": true,
+    "product_declared_version_cross_checked": true,
+    "per_request_immutable_version_field_present": false,
+    "same_published_version_as_codex_dsh_supported_by_cross_check": true,
+    "stage_2_1": "complete under the approved request-modelId plus same-ID product-cache cross-check; preserve cache and per-request metadata limitations"
+  }
+}

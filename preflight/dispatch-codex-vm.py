@@ -38,7 +38,7 @@ DOUBAO_BUDGET_SECONDS = 1500
 T2_TASKS = ("DSH-T2", "WB-T2", "DOU-T2")
 T4_TASKS = ("DSH-T4", "WB-T4", "DOU-T4")
 TASKS = ("T1", "T3", "T6", *DSH_TASKS, *WB_TASKS, *DOUBAO_TASKS)
-PROBES = ("probe", "probe-dsh", "probe-workbuddy")
+PROBES = ("probe", "probe-dsh", "probe-workbuddy", "probe-codex-tools")
 
 
 def case_name(task):
@@ -201,6 +201,8 @@ def build_payload(destination: Path, task: str, prior: dict | None = None, *, au
         files[name] = (REPO / name).read_bytes()
         if auth_probe:
             files["auth-probe.txt"] = b"Check the VM provider route.\n"
+    if task == "probe-codex-tools":
+        files.update({name: (REPO / source).read_bytes() for name, source in SUPPORT.items()})
     manifest = {"task": task, "sha256": {name: digest(data) for name, data in files.items()}}
     with ZipFile(destination, "x", compression=ZIP_DEFLATED) as archive:
         for name, data in files.items():
@@ -329,6 +331,21 @@ def run_guest_trial(root: Path, task: str, model: str, expected_digest: str) -> 
             return runner["run"](root, media, model, case_name(task))
         runner["probe"](root)
     if task in PROBES:
+        if task == "probe-codex-tools":
+            os.environ["PATH"] = str(GUEST_PYTHON.parent) + os.pathsep + os.environ["PATH"]
+            home = RUNTIME / "codex-trial-home"
+            os.environ["CODEX_HOME"] = str(home)
+            for key in ("OPENAI_API_KEY", "CODEX_ACCESS_TOKEN", "OPENAI_BASE_URL", "OPENAI_ORG_ID", "OPENAI_PROJECT_ID"):
+                os.environ.pop(key, None)
+            runner = runpy.run_path(str(media / "run-t1-trial.py"))
+            report = runner["run_model_tool_probe"](
+                RUNTIME / "runtime/codex/codex.exe", home, model, dsh_credential(),
+                root / "tool-probe-evidence",
+            )
+            (root / "probe-result.txt").write_text(
+                json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8",
+            )
+            return 0 if report["passed"] else 1
         if task == "probe-dsh":
             node, dsh = dsh_runtime()
             result = subprocess.run([str(node), str(dsh), "--version"], capture_output=True, timeout=30)
@@ -345,17 +362,11 @@ def run_guest_trial(root: Path, task: str, model: str, expected_digest: str) -> 
     workspace_root = root / "trial"
     shutil.copytree(media / "input", workspace_root / "workspace/input")
     trial = runpy.run_path(str(media / "run-t1-trial.py"))
-    cli = RUNTIME / "runtime/codex/codex.exe"
-    login_env = dict(os.environ, CODEX_HOME=str(RUNTIME / "codex-trial-home"))
-    for key in ("OPENAI_API_KEY", "CODEX_ACCESS_TOKEN", "OPENAI_BASE_URL", "OPENAI_ORG_ID", "OPENAI_PROJECT_ID"):
-        login_env.pop(key, None)
-    login = subprocess.run([str(cli), "login", "status"], env=login_env, capture_output=True, timeout=30)
-    if login.returncode:
-        raise ValueError("Sign in to Codex in the VM using the existing trial profile before dispatching")
     evidence_root = root / "evidence"
     try:
         return trial["run_trial"](
-            RUNTIME, evidence_root, model, task=task, workspace_root=workspace_root,
+            RUNTIME, evidence_root, model, api_key=dsh_credential(),
+            task=task, workspace_root=workspace_root,
         )
     finally:
         archives = list(evidence_root.glob("*.zip"))
@@ -699,6 +710,16 @@ def collect(guest: Guest | GuestInfo, root: PureWindowsPath, folder: Path, task:
             f"{state['sha256']}  {destination.name}\n", encoding="ascii",
         )
     if task in PROBES:
+        if task == "probe-codex-tools":
+            report = read_json(destination)
+            if (report.get("passed") is not True or report.get("model") != "deepseek-flash"
+                    or report.get("provider") != "DeepSeek custom provider"
+                    or type(report.get("visible_tool_items")) is not int
+                    or report["visible_tool_items"] < 1 or report.get("marker_seen") is not True
+                    or "sentinel.txt" not in report.get("raw_events", "")):
+                raise ValueError("Codex custom-provider tool probe did not pass")
+            print(f"Codex DeepSeek read-only tool probe passed: {folder}", flush=True)
+            return state["exit_code"]
         with ZipFile(folder / "payload.zip") as package:
             if destination.read_bytes() != package.read("probe.txt"):
                 raise ValueError("Probe round trip changed the original bytes")
@@ -887,7 +908,8 @@ def main() -> int:
         print(f"{folder.name}: {task} | {folder}", flush=True)
         model = getattr(args, "model", None) or (
             "deepseek-flash" if task in DSH_TASKS else "configured" if task in (*WB_TASKS, *DOUBAO_TASKS)
-            else "probe" if task in PROBES else "gpt-6.2-sol"
+            else "deepseek-flash" if task == "probe-codex-tools" else "probe" if task in PROBES
+            else "deepseek-flash"
         )
         data = payload.read_bytes()
         if isinstance(guest, GuestInfo):

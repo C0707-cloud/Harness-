@@ -1,0 +1,33 @@
+{
+  "date_local": "2026-12-14",
+  "purpose": "Read-only attribution check for residual Codex skill names; no provider request",
+  "entry": "Codex CLI 0.177.4",
+  "version_boundary": "This is the current host CLI and differs from the earlier evaluated CLI 0.171.0-alpha.13.2; it supplements but does not replace the pinned-version evidence.",
+  "method": "codex debug prompt-input",
+  "cwd": "%TEMP%\\phase23-codex-attribution-20261214\\cwd",
+  "codex_home": "%TEMP%\\phase23-codex-attribution-20261214\\empty-codex-home",
+  "codex_home_was_empty_before_command": true,
+  "feature_overrides": {
+    "skill_search": false,
+    "plugins": false,
+    "apps": false,
+    "omit_skill_descriptions": true
+  },
+  "prompt_input": {
+    "file": "%TEMP%\\phase23-codex-attribution-20261214\\prompt-input.json",
+    "sha256": "be864c8860b9de7863f55bc27e3b684bf323e317c52738f8b5a1ba19c4ae056b",
+    "message_count": 7,
+    "developer_skill_name_occurrences": {
+      "imagegen": 3,
+      "openai-docs": 2,
+      "skill-creator": 2,
+      "skill-installer": 2,
+      "create-statusline": 0,
+      "review-agent": 0
+    },
+    "observed_structure": "A developer-message text block contains an Available skills catalog with names, descriptions, and paths rooted under the empty CODEX_HOME skills/.system directory. Other developer text also references skills. The debug output is a list of prompt messages and contains no separate request tool-schema field to establish callable-tool availability."
+  },
+  "interpretation": "The residual names are not merely incidental matches in unrelated prose: this current-version prompt snapshot includes a skill catalog and descriptions in developer text. The snapshot does not include full skill instruction bodies for those entries or a tool schema, so it cannot establish that the names are callable model tools. Since the version differs from the evaluated 0.171.0-alpha.13.2 CLI, retain the original pinned-version deviation and record callable-skill status as unknown.",
+  "model_request_sent": false,
+  "formal_run": false
+}

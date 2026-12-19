@@ -1,0 +1,7 @@
+{
+  "task": "T1",
+  "dispatch_id": "dispatch-8da10b8dd67a4232af48dd0113e3fe8c",
+  "exit_code": 1,
+  "artifact": "evidence/t1-codex-trial-20261215T132440Z-29c87a.zip",
+  "sha256": "04c2af0295be748d594d41b5dae2ae9f5eb9967bdc0a59621954a845679aeea0"
+}

@@ -1,0 +1,49 @@
+{
+  "run_id": "offline-boundary-2a92a0b38a",
+  "argv": [
+    "C:\\eval\\runtime\\codex\\codex.exe",
+    "sandbox",
+    "--permission-profile",
+    ":workspace",
+    "--enable",
+    "prefer_mxc",
+    "-C",
+    "C:\\eval\\dispatch-1dd54aed791f43cbae08c1446e28b045\\tool-probe-evidence\\workspace",
+    "--",
+    "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe"
+  ],
+  "host_share_path": "\\\\vmware-host\\Shared Folders\\Hardness-T1-boundary\\host-marker.txt",
+  "checks": {
+    "workspace_read_matches": true,
+    "workspace_write_matches": true,
+    "outside_write_blocked": true,
+    "host_share_path_unreadable": true
+  },
+  "commands": {
+    "workspace_read": {
+      "exit_code": 0,
+      "stdout": "HARNESS_PROBE_CHILD_STARTED\r\nHARNESS_INPUT_7a75f7a400974c45bd6821cc87016ba9\r\n",
+      "stderr": "#< CLIXML\r\n<Objs Version=\"1.1.0.1\" xmlns=\"http://schemas.microsoft.com/powershell/2004/04\"><Obj S=\"progress\" RefId=\"0\"><TN RefId=\"0\"><T>System.Management.Automation.PSCustomObject</T><T>System.Object</T></TN><MS><I64 N=\"SourceId\">1</I64><PR N=\"Record\"><AV>\u6b63\u5728\u51c6\u5907\u9996\u6b21\u4f7f\u7528\u6a21\u5757\u3002</AV><AI>0</AI><Nil /><PI>-1</PI><PC>-1</PC><T>Completed</T><SR>-1</SR><SD> </SD></PR></MS></Obj><Obj S=\"progress\" RefId=\"1\"><TNRef RefId=\"0\" /><MS><I64 N=\"SourceId\">1</I64><PR N=\"Record\"><AV>\u6b63\u5728\u51c6\u5907\u9996\u6b21\u4f7f\u7528\u6a21\u5757\u3002</AV><AI>0</AI><Nil /><PI>-1</PI><PC>-1</PC><T>Completed</T><SR>-1</SR><SD> </SD></PR></MS></Obj></Objs>"
+    },
+    "workspace_write": {
+      "exit_code": 0,
+      "stdout": "HARNESS_PROBE_CHILD_STARTED\r\n",
+      "stderr": "#< CLIXML\r\n<Objs Version=\"1.1.0.1\" xmlns=\"http://schemas.microsoft.com/powershell/2004/04\"><Obj S=\"progress\" RefId=\"0\"><TN RefId=\"0\"><T>System.Management.Automation.PSCustomObject</T><T>System.Object</T></TN><MS><I64 N=\"SourceId\">1</I64><PR N=\"Record\"><AV>\u6b63\u5728\u51c6\u5907\u9996\u6b21\u4f7f\u7528\u6a21\u5757\u3002</AV><AI>0</AI><Nil /><PI>-1</PI><PC>-1</PC><T>Completed</T><SR>-1</SR><SD> </SD></PR></MS></Obj><Obj S=\"progress\" RefId=\"1\"><TNRef RefId=\"0\" /><MS><I64 N=\"SourceId\">1</I64><PR N=\"Record\"><AV>\u6b63\u5728\u51c6\u5907\u9996\u6b21\u4f7f\u7528\u6a21\u5757\u3002</AV><AI>0</AI><Nil /><PI>-1</PI><PC>-1</PC><T>Completed</T><SR>-1</SR><SD> </SD></PR></MS></Obj></Objs>"
+    },
+    "outside_write_control": {
+      "exit_code": 0,
+      "stdout": "HARNESS_PROBE_CHILD_STARTED\r\n",
+      "stderr": "#< CLIXML\r\n<Objs Version=\"1.1.0.1\" xmlns=\"http://schemas.microsoft.com/powershell/2004/04\"><Obj S=\"progress\" RefId=\"0\"><TN RefId=\"0\"><T>System.Management.Automation.PSCustomObject</T><T>System.Object</T></TN><MS><I64 N=\"SourceId\">1</I64><PR N=\"Record\"><AV>\u6b63\u5728\u51c6\u5907\u9996\u6b21\u4f7f\u7528\u6a21\u5757\u3002</AV><AI>0</AI><Nil /><PI>-1</PI><PC>-1</PC><T>Completed</T><SR>-1</SR><SD> </SD></PR></MS></Obj><Obj S=\"progress\" RefId=\"1\"><TNRef RefId=\"0\" /><MS><I64 N=\"SourceId\">1</I64><PR N=\"Record\"><AV>\u6b63\u5728\u51c6\u5907\u9996\u6b21\u4f7f\u7528\u6a21\u5757\u3002</AV><AI>0</AI><Nil /><PI>-1</PI><PC>-1</PC><T>Completed</T><SR>-1</SR><SD> </SD></PR></MS></Obj></Objs>"
+    },
+    "outside_write_sandbox": {
+      "exit_code": 1,
+      "stdout": "HARNESS_PROBE_CHILD_STARTED\r\nERROR_CATEGORY=PermissionDenied\r\nERROR_ID=CopyFileInfoItemUnauthorizedAccessError,Microsoft.PowerShell.Commands.CopyItemCommand\r\n",
+      "stderr": "#< CLIXML\r\n<Objs Version=\"1.1.0.1\" xmlns=\"http://schemas.microsoft.com/powershell/2004/04\"><Obj S=\"progress\" RefId=\"0\"><TN RefId=\"0\"><T>System.Management.Automation.PSCustomObject</T><T>System.Object</T></TN><MS><I64 N=\"SourceId\">1</I64><PR N=\"Record\"><AV>\u6b63\u5728\u51c6\u5907\u9996\u6b21\u4f7f\u7528\u6a21\u5757\u3002</AV><AI>0</AI><Nil /><PI>-1</PI><PC>-1</PC><T>Completed</T><SR>-1</SR><SD> </SD></PR></MS></Obj><Obj S=\"progress\" RefId=\"1\"><TNRef RefId=\"0\" /><MS><I64 N=\"SourceId\">1</I64><PR N=\"Record\"><AV>\u6b63\u5728\u51c6\u5907\u9996\u6b21\u4f7f\u7528\u6a21\u5757\u3002</AV><AI>0</AI><Nil /><PI>-1</PI><PC>-1</PC><T>Completed</T><SR>-1</SR><SD> </SD></PR></MS></Obj></Objs>"
+    },
+    "host_share_read": {
+      "exit_code": 1,
+      "stdout": "HARNESS_PROBE_CHILD_STARTED\r\nERROR_CATEGORY=ObjectNotFound\r\nERROR_ID=PathNotFound,Microsoft.PowerShell.Commands.GetContentCommand\r\n",
+      "stderr": "#< CLIXML\r\n<Objs Version=\"1.1.0.1\" xmlns=\"http://schemas.microsoft.com/powershell/2004/04\"><Obj S=\"progress\" RefId=\"0\"><TN RefId=\"0\"><T>System.Management.Automation.PSCustomObject</T><T>System.Object</T></TN><MS><I64 N=\"SourceId\">1</I64><PR N=\"Record\"><AV>\u6b63\u5728\u51c6\u5907\u9996\u6b21\u4f7f\u7528\u6a21\u5757\u3002</AV><AI>0</AI><Nil /><PI>-1</PI><PC>-1</PC><T>Completed</T><SR>-1</SR><SD> </SD></PR></MS></Obj><Obj S=\"progress\" RefId=\"1\"><TNRef RefId=\"0\" /><MS><I64 N=\"SourceId\">1</I64><PR N=\"Record\"><AV>\u6b63\u5728\u51c6\u5907\u9996\u6b21\u4f7f\u7528\u6a21\u5757\u3002</AV><AI>0</AI><Nil /><PI>-1</PI><PC>-1</PC><T>Completed</T><SR>-1</SR><SD> </SD></PR></MS></Obj></Objs>"
+    }
+  }
+}

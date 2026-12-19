@@ -1,0 +1,15 @@
+{
+    "date":  "2026-12-15",
+    "purpose":  "VMware Tools GuestInfo relay transport probe",
+    "dispatch_id":  "dispatch-b01f7a2779d140efb55fdc7bec6d0b4b",
+    "result":  "passed",
+    "artifact":  "probe-result.txt",
+    "artifact_sha256":  "09c2440b52191cb0b286f0bc957d4cedf4ac971c7575ff16e9cd73f3601739c2",
+    "complete_json_exit_code":  0,
+    "product_run":  false,
+    "model_request_sent":  false,
+    "counts_toward_phase4":  false,
+    "relay":  "pre-existing C:\\eval\\hardness-relay.py guest-relay, started hidden in VM logged-in session",
+    "host_window_activated":  false,
+    "note":  "Only synthetic file/GuestInfo round trip was checked. An earlier interrupted transport dispatch has no completion artifact and is not a product run."
+}

@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-15",
+  "dispatch_id": "dispatch-1dd54aed791f43cbae08c1446e28b045",
+  "task": "probe-codex-tools",
+  "formal_phase4_sample": false,
+  "result": "failed: the shell tool could not start; model request itself completed",
+  "model": "deepseek-flash",
+  "provider": "DeepSeek custom provider",
+  "cli_version": "0.171.0-alpha.13.2",
+  "process_exit_code": 0,
+  "visible_tool_items": 1,
+  "marker_seen": false,
+  "final_response": "CODEX_TOOL_READY — The shell tool was blocked by policy, so I could not list the directory or identify a filename. No files were edited.",
+  "sentinel_sha256_before": "e7e67762c01472ea2d7cbd7711b654d14e10115a23f020a16a3122f554d4e76f",
+  "sentinel_sha256_after": "e7e67762c01472ea2d7cbd7711b654d14e10115a23f020a16a3122f554d4e76f",
+  "dispatch_artifact_sha256": "100dfa7f4b4ebf0af78c8a771edea885e6d79e442a7257961d16339d848590bd",
+  "local_evidence_files": {
+    "complete.json": "672a2b43f38f3aab301f70ccc130d4d6b727695151a7092ef96d7abb2eefcced",
+    "payload.zip": "1a94b32ad00fb223f1515f52393c3fcad14dca4c1d44d924bd9c0f4199ac1a9a",
+    "probe-result.txt": "100dfa7f4b4ebf0af78c8a771edea885e6d79e442a7257961d16339d848590bd",
+    "request.json": "4b50153a1004ebe57a2f57374e55c6930d28b7f5920b0e9df064992963e3f92a"
+  }
+}

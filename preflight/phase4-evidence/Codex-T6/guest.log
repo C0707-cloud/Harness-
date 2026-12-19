@@ -1,0 +1,6 @@
+Checking workspace and host isolation...
+Checking model and tool connectivity for deepseek-flash...
+Running t6-codex-trial-20261215T142633Z-c4cb1b (up to 25 minutes).
+Evidence ZIP: C:\eval\dispatch-222b512ad78547ae92068e221a006c57\evidence\t6-codex-trial-20261215T142633Z-c4cb1b.zip
+SHA-256: 34c3e62517e405c203dffe400dcb4fa10c450f09e86c28fe9dffb48692d6977b
+CLI exit: 0. Verify the submission with the T6 checker.

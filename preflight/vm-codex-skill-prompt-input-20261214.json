@@ -1,0 +1,66 @@
+{
+  "date_local": "2026-12-14",
+  "purpose": "Codex skill visibility preflight; non-scoring; no provider request",
+  "entry": "Codex CLI 0.171.0-alpha.13.2",
+  "method": "codex debug prompt-input",
+  "cases": [
+    {
+      "name": "skill-search-and-plugins-disabled",
+      "features": {
+        "skill_search": false,
+        "omit_skill_descriptions": true,
+        "plugins": false,
+        "apps": "default"
+      },
+      "developer_prompt_chars": 38501,
+      "developer_message_skill_name_occurrences": {
+        "imagegen": 3,
+        "openai-docs": 2,
+        "skill-creator": 2,
+        "skill-installer": 2,
+        "create-statusline": 0,
+        "review-agent": 0
+      }
+    },
+    {
+      "name": "apps-skill-search-and-plugins-disabled",
+      "features": {
+        "apps": false,
+        "skill_search": false,
+        "omit_skill_descriptions": true,
+        "plugins": false
+      },
+      "developer_prompt_chars": 35766,
+      "developer_message_skill_name_occurrences": {
+        "imagegen": 3,
+        "openai-docs": 2,
+        "skill-creator": 2,
+        "skill-installer": 2,
+        "create-statusline": 0,
+        "review-agent": 0
+      }
+    },
+    {
+      "name": "empty-codex-home-with-apps-skill-search-and-plugins-disabled",
+      "codex_home": "C:\\eval\\phase23-codex-empty-home-20261214",
+      "features": {
+        "apps": false,
+        "skill_search": false,
+        "omit_skill_descriptions": true,
+        "plugins": false
+      },
+      "developer_prompt_chars": 34206,
+      "developer_message_skill_name_occurrences": {
+        "imagegen": 3,
+        "openai-docs": 2,
+        "skill-creator": 2,
+        "skill-installer": 2,
+        "create-statusline": 0,
+        "review-agent": 0
+      }
+    }
+  ],
+  "interpretation": "The debug output's developer messages still contain the listed skill names under all tested overrides, including an empty CODEX_HOME. This does not identify the injection source, but the tested feature combination cannot be treated as a verified skill-free model context. Classify Codex as a skill-context deviation for this batch.",
+  "model_request_sent": false,
+  "formal_run": false
+}

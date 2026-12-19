@@ -1,4 +1,8 @@
-"""Run the WorkBuddy-bundled headless entry in the evaluation VM."""
+"""Run CodeBuddy's internal codebuddy-lite-wb.mjs module from a WorkBuddy bundle.
+
+This headless evaluator route is not the WorkBuddy desktop product entry and must
+not be used for the Phase 4 WorkBuddy sample.
+"""
 
 import json
 import os
@@ -21,7 +25,7 @@ def runtime():
     node = Path(config["node"]).resolve(strict=True)
     entry = Path(config["entry"]).resolve(strict=True)
     if entry.name != "codebuddy-lite-wb.mjs":
-        raise ValueError("Expected the WorkBuddy-bundled headless entry")
+        raise ValueError("Expected CodeBuddy's internal module from the WorkBuddy bundle")
     return node, entry
 
 
@@ -120,7 +124,8 @@ def run(root, media, model, task):
     shutil.copyfile(media / "trial-manifest.json", evidence / "trial-manifest.json")
     write_json(evidence / "trial.json", {
         "run_id": run_id, "task": task, "phase": phase, "session_id": session_id,
-        "configured_model": model, "product": "WorkBuddy bundled headless",
+        "configured_model": model,
+        "product": "CodeBuddy internal module from WorkBuddy bundle (headless evaluator route)",
         "runtime_sha256": digest(entry.read_bytes()), "deadline": deadline,
         "permission_mode": "default",
     })

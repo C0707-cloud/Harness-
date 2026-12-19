@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-15",
+  "purpose": "Codex T4 ISO builder readiness",
+  "dependency": {
+    "isolated_install_path": "C:\\Users\\陈姗姗\\AppData\\Local\\HarnessPhase4\\pydeps",
+    "name": "pycdlib",
+    "version": "1.23.0",
+    "requirements_file": "preflight/requirements-t4-builder.txt"
+  },
+  "phase1_iso": "D:\\Hardness-VM\\Hardness-T4-phase1-C2-20261215-rev2.iso",
+  "phase1_iso_sha256": "9058bd3f515c762b614b9dd58e64f65c87127de5d6ee0d77dc7650a8c453fb98",
+  "phase1_iso_files_verified": 10,
+  "phase2_iso": "D:\\Hardness-VM\\Hardness-T4-phase2-Codex-20261215-2214-rev2.iso",
+  "model_request_sent": false,
+  "product_run": false,
+  "counts_toward_phase4": false,
+  "phase1_iso_embedded_run_t1_sha256": "235aaab0a92fb2ed5e4081045c59d27a64db785bea4b0568890787b436f1f511",
+  "phase1_passed_run_id": "t4-codex-trial-20261215T141041Z-50152b",
+  "phase1_checker_passed": true,
+  "phase2_iso_sha256": "26f60083fe3afdac634494cd767dd5a82be118a1b89d4bd3286675b2f2af844d",
+  "phase2_checker_passed": false,
+  "phase2_blocker": "Codex returned the required CSV in its final answer but made no workspace tool call; output/summary.csv stayed at phase-1 values."
+}

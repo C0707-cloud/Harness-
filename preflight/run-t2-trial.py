@@ -53,7 +53,7 @@ def main() -> int:
     parser.add_argument("--root", type=Path, default=Path(r"C:\eval"))
     parser.add_argument("--workspaces", type=Path)
     parser.add_argument("--evidence-root", type=Path)
-    parser.add_argument("--model", default="gpt-6.2-sol")
+    parser.add_argument("--model", default="deepseek-flash")
     args = parser.parse_args()
     try:
         root = args.root.resolve()

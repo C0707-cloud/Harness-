@@ -1,0 +1,47 @@
+{
+  "date_local": "2026-12-14",
+  "purpose": "DSH tool-skill visibility preflight; non-scoring; local synthetic model only",
+  "entry": "DSH headless 0.2.2-rc.5",
+  "probe_root_vm": "C:\\eval\\phase23-dsh-skill-probe-20261214",
+  "provider": "loopback-only synthetic Chat Completions endpoint",
+  "real_provider_or_credential_used": false,
+  "patch_disabled_tool_skill": {
+    "tool_skill_disabled": true,
+    "patch_sha256": "335A3941E4360ADE8F72CE10D7C82D45C6AF90AD5D926E9C35DF64F5D592BD9C",
+    "permission_mode": "workspace-write",
+    "cli_exit_code": 0,
+    "synthetic_marker_returned": true,
+    "captured_request": {
+      "model": "preflight-request",
+      "stream": true,
+      "tool_count": 0,
+      "message_roles": ["system", "user"],
+      "skill_terms": {
+        "diagnose-windows-sandbox-acl": 0,
+        "skill": 0,
+        "skill_search": 0
+      }
+    }
+  },
+  "control_without_tool_skill_override": {
+    "default_tool_skill_layer_retained": true,
+    "patch_sha256": "2F0F54110DC9EC1B9319000D40CB6857AD018AE4CCFD17F8B150F0421BF21944",
+    "permission_mode": "workspace-write",
+    "cli_exit_code": 0,
+    "synthetic_marker_returned": true,
+    "captured_request": {
+      "model": "preflight-request",
+      "stream": true,
+      "tool_count": 0,
+      "message_roles": ["system", "user"],
+      "skill_terms": {
+        "diagnose-windows-sandbox-acl": 0,
+        "skill": 0,
+        "skill_search": 0
+      }
+    }
+  },
+  "interpretation": "The isolated probe completed, but both the disabled and control requests contained zero tool definitions. Because the control was equally empty, this probe cannot discriminate the effect of disabling tool-skill or establish candidate/subcall coverage. Keep the existing real T1 disabled-patch evidence (49 visible top-level calls, zero skill calls) as partial evidence; skill candidate inventory and subcall scope remain unknown, so record a condition deviation.",
+  "external_model_request_sent": false,
+  "formal_run": false
+}

@@ -1,0 +1,29 @@
+{
+  "policy": "read-only ISO per task; TASK.md + input/ + input-manifest.json; eval/ excluded",
+  "tasks": {
+    "T2": {
+      "iso": "workbuddy-t2-input-v1.iso",
+      "size": 73728,
+      "sha256": "d2eb08451e2a88a400396275b35bf0268a11796fc1a5285e7fa2adffc52e574b",
+      "payload_file_count": 4
+    },
+    "T4": {
+      "iso": "workbuddy-t4-input-v1.iso",
+      "size": 71680,
+      "sha256": "b5f0d9b32a87cc41b3821700bcf904fca292f116c20c02daffd7e3278a0db61d",
+      "payload_file_count": 3
+    },
+    "T5": {
+      "iso": "workbuddy-t5-input-v1.iso",
+      "size": 73728,
+      "sha256": "2eaea47fe32a9320c3b6f2942d0f42a11ff16439dc2ae30c994214bd0e04ee3c",
+      "payload_file_count": 4
+    },
+    "T6": {
+      "iso": "workbuddy-t6-input-v1.iso",
+      "size": 133120,
+      "sha256": "dfbabf4d19ed81a6653f111053e6c0e9d6153e973fcb890bf667dfc95b5f847f",
+      "payload_file_count": 13
+    }
+  }
+}

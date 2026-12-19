@@ -1,0 +1,7 @@
+{
+  "task": "probe-codex-tools",
+  "dispatch_id": "dispatch-1dd54aed791f43cbae08c1446e28b045",
+  "exit_code": 1,
+  "artifact": "probe-result.txt",
+  "sha256": "100dfa7f4b4ebf0af78c8a771edea885e6d79e442a7257961d16339d848590bd"
+}

@@ -1,0 +1,19 @@
+{
+    "date":  "2026-12-15",
+    "purpose":  "DSH runtime and relay preflight",
+    "dispatch_id":  "dispatch-3012e86952a24b9981d76c6dadddc27a",
+    "result":  "passed",
+    "checks":  [
+                   "DSH runtime reports pinned version 0.2.2-rc.5",
+                   "DSH credential is readable by the guest runner",
+                   "GuestInfo relay round trip returned the exact synthetic probe payload"
+               ],
+    "artifact":  "probe-result.txt",
+    "artifact_sha256":  "09c2440b52191cb0b286f0bc957d4cedf4ac971c7575ff16e9cd73f3601739c2",
+    "complete_json_exit_code":  0,
+    "product_run":  false,
+    "model_request_sent":  false,
+    "counts_toward_phase4":  false,
+    "relay":  "pre-existing C:\\eval\\hardness-relay-dsh.py guest-relay, started hidden in VM logged-in session",
+    "note":  "The probe task checks local runtime/version/credential access only; it sends no task prompt to the provider."
+}

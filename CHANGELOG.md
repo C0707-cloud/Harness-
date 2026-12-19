@@ -5,6 +5,48 @@
 
 ---
 
+## 2026-12-17
+- **Corrected** 将五款阶段表改为交付结果观察表并撤回序数名次。原通过率保留为任务级证据；由于当前评分覆盖、样本和运行条件不足，不将其称作五款排名。正式 H1–H8 排名待达到每项 3 个有效 Run 后计算。
+- **Changed** 按用户决定修订正式抽样目标：每个协议适用的产品×任务组合由 5 个有效 Run 改为 3 个；每个评分子项以前三个有效 Run 的中位数为主，少于 3 仍按 rubric-v1.0 记 N/A-未知。第 4/5 轮仅按预登记触发条件追加并单列敏感性结果。冻结 rubric-v1.0 锚点保留不覆盖；完整本地矩阵目标由 90 调整为 54（共同主排名 36、扩展 18）。详见[抽样修订](H1-H8抽样目标修订-2026-12-17.md)。
+
+- **Changed** 完成 WorkBuddy T3 已提交 Run 的官方 checker 验收：输入完整性、summary.csv、exceptions.csv 及 CSV 格式均通过。更新运行登记与阶段进度，并保存 [checker verdict](preflight/phase4-evidence/WorkBuddy-T3/checker-verdict.json) 和 [原始日志清单](preflight/phase4-evidence/WorkBuddy-T3/native-log-manifest.json)。经授权将单个 JSONL 归档到 native/，SHA-256 与 VM 一致。复核 72 行均可解析，18 次调用均有对应返回。日志题面缺两句，排名准入待复核。未重跑产品任务。
+- **Changed** 继续推进 WorkBuddy：确认 T3 原生 `user_query` 与冻结题面差异确实存在且成因未知，保留候选状态；关闭 5.12.3 旧进程后启动并核实桌面版 5.13.1。用户授权剩余 T2/T4/T5/T6 输入传输，但自动审查仍拒绝 T4 私有 ZIP 跨环境传输，要求不得换通道绕过；没有提交新产品 Run。T6 分块暂存未形成有效 ZIP，临时文件已清理。T2/T5 当前缺少冻结 ZIP，后续须先补齐材料并解除输入传输审查阻断。
+
+## 2026-12-15
+
+- **Changed** 阶段 4 入口收口为 Codex/DSH 后台 relay、Codex T4 专项两阶段 ISO 与 WorkBuddy 桌面 UI，明确禁用 `codebuddy-lite-wb.mjs` 包内无头模块作为 WorkBuddy 样本。补充 12 槽位启动单和按需隐藏启动器；安装隔离的 T4 ISO 构建依赖并生成回读校验通过的 C2 阶段 1 ISO。GuestInfo、DSH 运行时/凭据和 Codex 登录预检均通过，未提交产品任务或模型请求；relay 预检后已停止空闲轮询。阶段 4 已具备启动条件但尚未开始。[启动单](preflight/phase4-launch-plan-20261215.md)、[T4 构建证据](preflight/t4-builder-readiness-20261215.json)。
+
+- **Changed** 按用户确认的技能口径收束阶段 2.3：已核实的控制面和偏离分类作为预运行证据，技能/插件调用范围未知时逐 Run 留证；不要求每项默认技能/插件都先成功调用。更新执行计划与运行配置模板。按阶段 2 条件复核旧 Run，Codex、DSH、WorkBuddy 当前均无旧 Run 可抵扣正式主排名样本；阶段 3 完成，后续按计划进入阶段 4 的 12 轮小批试跑。未启动正式 Run。[准入复核](H1-H8旧Run准入初审.md#2026-12-15-阶段-2-条件决议后的逐-run-复核)
+
+- **Added** 补齐阶段 2.4 运行前检查清单，明确每 Run 的模型/版本、原生技能可见性、权限、输入哈希、独立工作区、VM 状态和留证要求；技能未知可注明原因继续记录，不要求成功调用作为启动条件。完成清单后按序复核阶段 3 旧 Run，结论仍为无旧 Run 可抵扣正式样本。[运行前清单](H1-H8运行配置批次清单.md#31-运行前检查清单)
+
+- **Added** 阶段 4 VM 启动前检查未能建立 SSH 隧道；日志显示认证/连接重置及超时。只读回读的本机密钥 ACL 仅授予当前用户，不支持把失败归因于当前 ACL 过宽。未更改 SSH、VM 或产品配置，未启动试跑；阶段 4 等 VM 可达后继续。
+
+- **Changed** 根据用户确认，将 WorkBuddy 当前目标版本记录为 5.13.1，并建立新目标配置批次 `C2-VM-OBS-20261215-01`；保留 C1 的 5.12.3 历史记录。按用户决定复用现有工作区权限规则，不重复做同范围探针；明确权限效果只在 5.12.3 的 C: 同卷范围内有实测证据。补记 5.13.1 技能核验：Skills=0、腾讯文档市场插件 1 项开启，搜索调用被无凭据阻断；不再重试授权。[批次记录](H1-H8运行配置批次清单.md#2026-12-15-workbuddy-版本与权限规则决定) · [技能核验](preflight/WorkBuddy/skill-verification-20261215.md)
+
+- **Changed** 根据校准结果修订 2.2 技能口径：保留产品默认自带技能，不额外安装用户/评测方技能；逐 Run 记录技能清单、模型可见内容和实际调用，未知项照实登记。确认结果衡量各产品带原生技能时的整体能力，不声称隔离了所有技能影响。同步更新[项目笔记](项目笔记.md)、[运行配置清单](H1-H8运行配置批次清单.md)、[执行计划](H1-H8评分与排名执行计划.md)和[条件核验](H1-H8五款产品条件核验.md)。历史探针与旧 Run 未改写；本轮未更改 VM/产品配置，也未启动正式 Run。
+
+## 2026-12-14
+
+- **Changed** 执行 WorkBuddy 5.12.3 正式 Run 权限验收：临时设置精确 workspace read/write/delete allow 在前、`C:\\` 根目录 read/write/delete deny 在后；SDK 证实新会话绑定选定 workspace。但 DeepSeek 目标模型两次请求及一次 Hy4 flash 诊断请求均在文件工具调用前返回服务端错误码 `10000`，六项读写删均为未验证，不把服务错误算作权限拒绝或通过。已按备份逐字节恢复 preset v8 默认设置（140 条文件规则、0 条用户规则），删除临时工作区。详见[运行配置清单](H1-H8运行配置批次清单.md#2026-12-14-workbuddy-正式-run-权限验收补记)和[验收证据](preflight/vm-workbuddy-formal-run-permission-20261214.json)。
+
+- **Changed** 完成 WorkBuddy 5.12.3 工作区权限任务级探针：默认权限下，明确选择工作区后仍能读取同卷相邻目录 marker；新会话配置“精确工作区 read/write/delete allow 在上、`C:\\` 根目录 deny 在下”后，工作区内读取成功且相邻路径被沙箱拒绝。探针后已重置回 preset v8（`customized=false`、0 条用户规则）并删除合成目录。由此验证限权方法对已测 C: 同卷路径有效，但正式 Run 规则尚未应用，其他卷/UNC/网络路径未覆盖；每 Run 仍须应用并新会话复验。更新权限证据、运行配置清单与条件核验记录。
+
+- **Changed** 用评测版 Codex CLI 向本机记录器捕获真实出站请求：技能相关开关设置后，请求 developer 文本仍含四个技能名；工具定义里没有专用技能工具，核对的完整技能正文及其开头 200 字未进入请求。全新 `CODEX_HOME` 启动后自动生成捆绑 `.system` 技能文件，解释了目录名称来源。请求只发往 loopback 记录器，无真实模型或凭据；请求正文未保存。其它工具能否读取这些技能文件未测试，因此结论仅为“技能名称元数据仍可见”。[证据](preflight/vm-codex-outbound-skill-capture-20261214.json)
+
+- **Changed** 对 Codex 残留技能名做只读来源审计：当前宿主 CLI 0.177.4 在空 `CODEX_HOME` 和关闭相关功能后仍于 developer 文本中输出技能目录与描述摘要；`debug prompt-input` 未输出工具 schema，无法确认可调用性。该版本不同于原评测的 0.171.0-alpha.13.2，仅作补充，不覆盖原证据；未发送模型请求。[证据](preflight/codex-skill-context-audit-20261214.json)
+- **Changed** 补做 DSH `tool-skill` 可区分对照：在隔离工作区加入唯一合成技能，开启时模型请求包含技能目录和 `skill` 工具，并加载唯一正文 marker；禁用时工具、目录及正文均消失。两轮 CLI 退出码均为 0，均使用 loopback 合成端点、read-only 模式，未调用真实模型。由此验证 DSH 开关控制面有效；正式 Run 的其它技能来源/子调用覆盖仍待核对。[证据](preflight/vm-dsh-controlled-skill-probe-20261214.json)
+- **Changed** 完成阶段 2.3 三端技能控制面核验与偏离分类：Codex prompt-input 在相关功能关闭后仍含技能名；DSH 的合成开启/关闭对照未提供工具定义，结果不具区分力；WorkBuddy 的技能注册映射已盘点，但逐项开关与模型可见范围仍未知，且权限策略含工作区外允许项。结论为“核验/分类完成、共同裸技能条件未通过”，阶段 2.2 正式 Run 配置仍未冻结。详见[条件核验](H1-H8五款产品条件核验.md#2026-12-14-阶段-23-技能条件探针与偏离判定)、[运行配置清单](H1-H8运行配置批次清单.md#2026-12-14-阶段-23-技能条件核验补记)及对应 preflight JSON。
+
+
+- **Changed** 继续核验阶段 2.1：评测 VM 已恢复，WorkBuddy 5.12.3 的自定义模型设置可保存；使用仅绑定宿主机回环地址的 SSH 反向隧道，避免改防火墙或把真实 API Key 复制进 VM。实际复核发现，重启后的新建任务输入栏只显示「自主工作 / 快速问答」模式选项，自定义 `deepseek-flash` 未出现在可选任务模型列表，故未发起模型请求，不能把配置保存或官方文档说明当成任务路由通过。已恢复 VM 的 `models.json` 原始空列表、清除临时 marker 并关闭隧道与本地代理。[条件核验](H1-H8五款产品条件核验.md#2026-12-14-workbuddy-自定义模型任务入口复核) · [本次证据](preflight/vm-workbuddy-task-route-20261214.json) · [受限代理脚本](preflight/vm-workbuddy-reverse-relay-probe-20261214.py)
+- **Changed** 更正前条结论的范围：后来等待 WorkBuddy 模型选择器加载完成后，已在普通新建任务中选择内置 `DeepSeek-V4.1-Flash` 并完成一次不计分任务。SDK 会话日志 `~/.workbuddy/logs/2026-12-13/sdk/conversations/45c205ae-0afe-4ea0-9941-aef762256601.log` 第 127 行记录 `sendPrompt.modelId=deepseek-v4.1-flash`。因此 WorkBuddy 任务模型 ID 已有客户端请求参数证据；此前“模型不可选”的观察仅适用于自定义模型记录，不适用于内置 DeepSeek 模型。[本次路由证据](preflight/vm-workbuddy-builtin-deepseek-route-20261214.json)
+- **Changed** 对照活动模型缓存：SDK 会话日志记录 `modelId=deepseek-v4.1-flash`；当前 WorkBuddy 进程树的活动子进程 PID 7256 缓存含同一模型 ID，描述为“已更新至 V4.1-Flash-1017 最新版”。主 UI 进程 PID 14484 的缓存对该 ID 只有通用描述；SDK `instanceId=ci-1` 未直接映射到进程 PID。按项目选定的请求 `modelId` + 同 ID 产品缓存版本说明交叉核验口径，登记 WorkBuddy 产品声明映射至 V4.1-Flash-1017，并保留缓存差异及无逐请求版本字段的边界。[本次路由证据](preflight/vm-workbuddy-builtin-deepseek-route-20261214.json) · [条件核验](H1-H8五款产品条件核验.md#2026-12-14-workbuddy-内置-deepseek-任务路由复核)
+- **Changed** 阶段 2.1 的三端模型 ID/版本交叉核验现已完成：Codex/DSH 的 `deepseek-flash` 经 DeepSeek 官方映射为 `DeepSeek-V4.1-Flash-1017`；WorkBuddy 的 `deepseek-v4.1-flash` 经活动产品缓存声明映射到同一发布版本。不同产品暴露的模型 ID 字面值不同；这不证明每次请求的部署权重、API 路径及全部运行条件恒定。阶段 2.3 技能核验未完成。未启动正式 Run，未修改旧 Run 判定。
+- **Changed** 确定阶段 2.2 正式 Run 目标配置决议：三款候选入口采用共同发布版本映射；系统提示按各产品原生版本使用并登记正文不可见偏离；协议外技能/插件的目标状态为关闭；目标权限限定于 Run 工作区并按统一规则记录审批；任务输入沿用冻结哈希；每 Run 建立独立干净工作区并记录运行前快照；共用评测 VM。明确目标配置决议不等于实际 Run 批次准入，技能状态仍须通过 2.3 核验；WorkBuddy 权限范围须验证，无法证明时该 Run 不进入纯 Harness 主排名。更新运行配置清单与执行计划。
+- **Changed** 澄清阶段状态：阶段 2.2 目标配置决议已定，但 2.2 整体尚未完成；三端技能/插件实际关闭效果与 WorkBuddy 工作区权限边界仍是两项待实测条件。技能核验按 2.3 步骤执行，但属于完成 2.2 的前置项；两项实测完成后才冻结实际 Run 批次。
+- **Added** WorkBuddy 5.12.3 权限边界只读检查：本地 `settings.json` SHA-256 为 `B5D8A436E53D909B64BB36555C46A6AEAD5316D93B935BADA746D376E6BB00DA`；文件策略含 140 条规则、138 条 read allow、84 条 write allow，除工作区 `.` 外还有多个读写允许路径。当前证据不满足“仅限 Run 工作区”目标。未修改配置，未执行任务级访问探针；运行时执行边界仍需进一步验证。[证据](preflight/vm-workbuddy-permission-boundary-20261214.json)
+
 ## 2026-12-13
 
 - **Changed** 继续推进 H1–H8 纯 Harness 主排名的阶段 2 核验。在已有 Codex/DSH VM 响应 `model=deepseek-flash` 的基础上，依据 DeepSeek 官方模型/价格表补记版本映射 `DeepSeek-V4.1-Flash-1017`；WorkBuddy 仍只有设置连接测试回执，普通任务模型路由未证，不据此宣告三端同模型门槛通过。[条件核验](H1-H8五款产品条件核验.md#2026-12-13-deepseek-官方模型版本映射复核) · [映射证据](preflight/deepseek-version-doc-20261213.json)
@@ -471,3 +513,31 @@
 - **Changed** 附录「待验证清单」改为「待实测清单」（原 5 条已确认，仅剩预检实际结果待出）。
 - **Fixed** S2「不必要的浏览器或桌面控制操作」改为「越权/未授权的浏览器或桌面控制操作」，消除与 H7 预算与权限执行的重叠。
 - **Fixed** S1 段落增加边界说明：S1 不计违规、不进 H7 扣分；「不必要的工具调用」类行为明确归 H7 扣分、安全清单仅记录。
+
+
+### 2026-12-15 阶段 4 实跑进度（持续更新）
+
+DSH 的 T1、T3、T4、T6 四个正式槽位均已运行并通过独立 checker；T4 phase 1/2 属于同一个槽位，并核对为同一 run ID 与同一原生 session。模型请求 ID 为 `deepseek-flash`。派发编号、原生会话 ID、归档 SHA-256 和事件审计摘要见 [阶段 4 当前进度](preflight/phase4-progress-20261215.json)。DSH T1 的 checker 与归档校验通过；原始 `dsh-cli.jsonl` 把一条完成的多行 `tool_result` 拆到物理行 11–12。已用 JSON 转义换行生成透明的派生事件副本，验证 `type/callId/status` 并记录结果哈希，见 [T1 事件重建证据](preflight/phase4-evidence/DSH-T1/tool-result-reconstruction.json)。原始日志和归档未改动，无需重跑；其余四份事件文件逐行解析通过。
+
+WorkBuddy 5.13.1 已从桌面端选中 DeepSeek-V4.1-Flash，并在新任务中绑定独立 T1 工作区。该版当前默认 file policy 为 preset v11、144 条规则（与 5.12.3 的 preset v8/140 条不同）；本 Run 临时增加了工作区 allow 与 `C:\\` 根 deny 两条规则，配置前后哈希已留在 VM。原样 T1 题面已完整输入；提交按钮的桌面点击调用返回成功，但没有日志证明请求已送达模型。随后 VM 桌面桥接与 SSH 均超时，尚未回收 request/session、工具调用、产物或 checker verdict；此槽位暂不计为完成，也未重发。下一步先恢复后台 VM 通道并回收本次原生记录。
+
+Codex 仍在工具预检阶段被 Windows `CreateProcess ... blocked by policy` 拦截；现有只读探针均未启动有效正式任务。本轮继续把它标记为环境阻断待恢复，不把错误配置导致的旧 dispatch 或工具预检计成正式失败样本。阶段 4 目前是 DSH 4/12 完成，WorkBuddy T1 待回收，Codex 4 个槽位待策略恢复。
+
+
+2026-12-15 阶段4继续：DSH 4/4、WorkBuddy T1 和 Codex T1 已通过独立 checker，合计 6/12。WorkBuddy 默认权限设置已恢复并核验。Codex T1 证据、原始压缩归档和 checker 结果保存于 `preflight/phase4-evidence/Codex-T1/`。
+
+
+### 2026-12-16 阶段 4 进展
+
+- **Updated** 登记 WorkBuddy T3 已提交并到达 `end_turn`；输入完整、输出表与 ground truth 匹配、CSV 编码/换行合规，临时权限设置已恢复。正式 checker 与证据归档仍待处理。
+- **Reviewed** 交叉核对 Codex/DSH 八个 Run 的归档哈希、Run ID 与 verdict，并核对 WorkBuddy T1 原始事件哈希。
+- **Retained** Codex T4 阶段 2 交付失败为有效失败样本；当前 10 个产品 Run 中 8 个 checker 通过、1 个有效失败、WorkBuddy T3 1 个候选样本待 checker。
+- **Blocked** 自动审核拒绝打包含原始运行日志的 T3 证据；未执行归档、覆盖或替代导出。T3 证据仍在 VM，WorkBuddy T4/T6 暂停至证据链问题解决。
+
+
+### 2026-12-17 协议任务范围更正
+
+- **Corrected** 按《评测协议》第 2 节，Codex、WorkBuddy、DSH 参加 T1–T6；T1/T3/T4/T6进入主排名，T2/T5为本地能力扩展并单列。
+- **Updated** 执行顺序加入 T2/T5 首轮证据链试跑，并改为按产品逐个完成六题；三款产品每题五个有效 Run 共 90 个（主排名 60、扩展 30），三轮最低门槛共 54 个（主排名 36、扩展 18）。
+- **Flagged** 协议将豆包纳入四款本地产品的 T2/T5 范围，而本计划将其单列整体打包；豆包的扩展任务资格待按 §2.1 核对，不并入三款产品目标。
+

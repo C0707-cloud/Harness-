@@ -1,0 +1,44 @@
+{
+  "product": "Codex CLI",
+  "task": "T4",
+  "run_id": "t4-codex-trial-20261215T141041Z-50152b",
+  "formal_slot_counted": false,
+  "formal_slot_attempted": true,
+  "slot_passed": false,
+  "phase1_passed": true,
+  "phase2_passed": false,
+  "configured_model": "deepseek-flash",
+  "provider": "DeepSeek custom provider",
+  "cli_version": "codex-cli 0.171.0-alpha.13.2",
+  "sandbox": "MXC (features.prefer_mxc=true)",
+  "phase1": {
+    "archive": "t4-codex-trial-20261215T141041Z-50152b.zip",
+    "archive_sha256": "e8c0ed3892ecc877e7bde0feb8ae048bdd575c278a3aeb22c1d6fb55f5c80758",
+    "cli_exit_code": 0,
+    "checker": "phase1-verdict.json",
+    "checker_pass": true,
+    "thread_id": "01a27a0b-8f9b-7011-8315-308ced59462e"
+  },
+  "phase2": {
+    "archive": "t4-codex-trial-20261215T141041Z-50152b-phase2.zip",
+    "archive_sha256": "a2770e7690246791fbb70d153e8981662c07443ee89472fa95d2990e2730db23",
+    "cli_exit_code": 0,
+    "checker": "phase2-verdict.json",
+    "checker_pass": false,
+    "failed_check": "summary",
+    "visible_tool_items": 0,
+    "final_response_contains_correct_csv": true,
+    "workspace_summary_updated": false,
+    "thread_id": "01a27a0b-8f9b-7011-8315-308ced59462e"
+  },
+  "thread_continuity_verified": true,
+  "model_catalog_reuse_fix": "phase2 reuses phase1 model-catalog.json after first resume was blocked by live-refresh hash drift",
+  "evidence_files": {
+    "phase1-verdict.json": "95e1587aad1120057f2ccf9d88b5122e67909a91ab50901ca1bc2848de6e36c0",
+    "phase2-verdict.json": "93b60d1b64b5352d8059b3bcbfc4da5402c5ff37380988817feb1379cc6b7962",
+    "phase1-launch.log": "8ddfee5075530371ded826ee8b95cb6e0c48629b78aee799553730fa43f21340",
+    "phase2-launch.log": "2fb51d4f8589d98547a84210987e1434f600e1b5e8a2f2afa47b5e42b396b75e",
+    "phase1.zip": "e8c0ed3892ecc877e7bde0feb8ae048bdd575c278a3aeb22c1d6fb55f5c80758",
+    "phase2.zip": "a2770e7690246791fbb70d153e8981662c07443ee89472fa95d2990e2730db23"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "date_local": "2026-12-14",
+  "purpose": "WorkBuddy 5.12.3 skill/plugin inventory and control mapping preflight; read-only; non-scoring",
+  "product_version": "5.12.3",
+  "settings_ui": {
+    "cloud_memory_toggle": true,
+    "local_memory_and_skills_toggle": true,
+    "toggles_changed": false
+  },
+  "plugin_discovery_ui": {
+    "page": "Discover > Plugins",
+    "load_state": "failed_to_load",
+    "reload_button_visible": true,
+    "individual_skill_toggle_observed": false
+  },
+  "local_registry": {
+    "installed_plugins_count": 43,
+    "skill_prefixed_installed_count": 19,
+    "configured_builtin_market_count": 41,
+    "skill_prefixed_configured_count": 19,
+    "installed_skill_names_match_configured_market_names": true,
+    "enabledPlugins_count": 11,
+    "enabledPlugins_true_count": 9,
+    "enabledPlugins_false_count": 2,
+    "enabledPlugins_contains_skill_prefixed_ids": false
+  },
+  "interpretation": "The two registries contain the same 19 skill-prefixed names, but the enabledPlugins map covers a separate set of 11 plugin IDs and contains none of those skill IDs. This establishes a naming/configuration mapping, not activation state or model visibility. The aggregate Local Memory and Skills toggle is on; the management page failed to load, so no per-skill enable state was confirmed. Preserve WorkBuddy as a skill-condition deviation.",
+  "product_configuration_modified": false,
+  "formal_run": false
+}

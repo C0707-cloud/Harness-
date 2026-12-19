@@ -157,23 +157,39 @@ def resume(root: Path, workspaces: Path, evidence_root: Path) -> int:
         raise ValueError("The original saved Codex session is missing or has changed since phase 1")
 
     share_check = helpers["check_host_shares"]()
+    api_key = helpers["read_trial_credential"]()
     cli = root / "runtime/codex/codex.exe"
+    # Reuse the catalog captured in phase 1. Refreshing the CLI catalog here can
+    # change metadata between phases even when the configured model is unchanged.
+    model_catalog_path = source / "model-catalog.json"
+    model_catalog_hash = sha256_file(model_catalog_path)
+    if model_catalog_hash != trial.get("model_catalog_sha256"):
+        raise ValueError("T4 phase 2 model metadata differs from the accepted phase 1 run")
     os.environ["CODEX_HOME"] = str(home)
     os.environ["PATH"] = str(root / "runtime/python") + os.pathsep + os.environ.get("PATH", "")
     for key in ("OPENAI_API_KEY", "CODEX_ACCESS_TOKEN", "OPENAI_BASE_URL", "OPENAI_ORG_ID", "OPENAI_PROJECT_ID"):
         os.environ.pop(key, None)
     command = [
-        str(cli), "exec", "--json", "--skip-git-repo-check", "--ignore-user-config",
-        "--enable", "prefer_mxc", "--disable", "memories", "--disable", "apps",
-        "-c", 'web_search="disabled"', "-c", 'approval_policy="never"',
-        "-C", str(workspace), "-m", trial["configured_model"], "--sandbox", "workspace-write",
+        str(cli), "exec", "--json", "--skip-git-repo-check",
+        "--disable", "memories", "--disable", "apps",
+        "-c", 'web_search="disabled"',
+        "-c", 'model_provider="deepseek"',
+        "-c", 'model_providers.deepseek.name="DeepSeek"',
+        "-c", 'model_providers.deepseek.base_url="https://api.deepseek.com/"',
+        "-c", 'model_providers.deepseek.wire_api="responses"',
+        "-c", 'model_providers.deepseek.env_key="HARNESS_DEEPSEEK_API_KEY"',
+        "-c", 'model_reasoning_effort="high"',
+        "-c", f'model_catalog_json="{model_catalog_path.as_posix()}"',
+        "-C", str(workspace), "-m", trial["configured_model"], "--sandbox", "workspace-write", "--trust",
         "resume", thread, "-",
     ]
+    child_env = dict(os.environ, HARNESS_DEEPSEEK_API_KEY=api_key)
 
     evidence.mkdir(parents=True)
     try:
         shutil.copyfile(MEDIA / "phase2-manifest.json", evidence / "phase2-manifest.json")
         shutil.copyfile(MEDIA / "phase1-verdict.json", evidence / "phase1-verdict.json")
+        shutil.copyfile(model_catalog_path, evidence / "model-catalog.json")
         prompt = evidence / "TASK_PHASE2.md"
         shutil.copyfile(MEDIA / "TASK_PHASE2.md", prompt)
         write_json(evidence / "host-share-check.json", share_check)
@@ -193,7 +209,8 @@ def resume(root: Path, workspaces: Path, evidence_root: Path) -> int:
             raise ValueError(f"T4 phase 2 blocked by the combined {reason} limit")
 
         print(f"Resuming {run_id} in Codex thread {thread}.", flush=True)
-        result = capture(command, workspace, prompt, raw, seconds=seconds, tool_budget=tool_budget)
+        result = capture(command, workspace, prompt, raw, seconds=seconds,
+                         tool_budget=tool_budget, env=child_env)
         post = collect_workspace(workspace, kind="post", run_id=run_id)
         write_snapshot(evidence / "post.json", post)
         write_snapshot(evidence / "diff.json", diff_snapshots(pre, post))

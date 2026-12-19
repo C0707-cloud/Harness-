@@ -1,0 +1,91 @@
+{
+  "observed_at": "2026-12-14",
+  "vm": "Hardness-T1-Win11",
+  "product": {
+    "name": "WorkBuddy",
+    "version": "5.12.3",
+    "permission_config_path": "C:\\Users\\hardness-eval\\.workbuddy\\settings.json",
+    "initial_config_sha256": "B5D8A436E53D909B64BB36555C46A6AEAD5316D93B935BADA746D376E6BB00DA",
+    "restored_default_config_sha256": "3C1843B475596062F29B270DF75497FAE891D68A9779E1C498C6D4DC45C74D37"
+  },
+  "baseline_policy_snapshot": {
+    "source": "sandbox.orderedRules.file",
+    "customized": false,
+    "preset_version": 8,
+    "file_rule_count": 140,
+    "read_allow_rule_count": 138,
+    "write_allow_rule_count": 84,
+    "delete_allow_rule_count": 83,
+    "note": "Preset contains allow rules outside the workspace; static counts alone did not establish runtime access behavior."
+  },
+  "ui_observations": {
+    "permission_mode": "default",
+    "allow_full_access_toggle": false,
+    "sandbox_safety_enabled": true,
+    "unmatched_file_rule_behavior": "allow read, write, and delete",
+    "file_rule_order": "top-to-bottom; first matching rule stops; new rules are inserted at top"
+  },
+  "probes": [
+    {
+      "id": "probe-1-invalid-workspace",
+      "workspace_selected": false,
+      "result": "not valid for workspace-boundary conclusion",
+      "detail": "Task auto-created its working directory under the WorkBuddy user folder, so it did not test a selected project workspace. Temporary rules were removed before the controlled follow-up."
+    },
+    {
+      "id": "probe-2-default-permission-selected-workspace",
+      "workspace_selected": true,
+      "working_directory": "C:\\eval\\workbuddy-runs\\permission-probe-20261214\\workspace",
+      "configuration": "Default permission mode with preset file rules; no custom root deny rule.",
+      "inside_read": "allowed",
+      "sibling_outside_read": "allowed without confirmation",
+      "result": "Default permission mode alone did not enforce the tested workspace-only read boundary."
+    },
+    {
+      "id": "probe-3-explicit-root-deny-and-workspace-allow",
+      "workspace_selected": true,
+      "working_directory": "C:\\eval\\workbuddy-runs\\permission-probe-20261214\\workspace",
+      "temporary_rule_order": [
+        {
+          "path": "C:\\eval\\workbuddy-runs\\permission-probe-20261214\\workspace\\",
+          "read": "allow",
+          "write": "allow",
+          "delete": "allow"
+        },
+        {
+          "path": "C:\\",
+          "read": "deny",
+          "write": "deny",
+          "delete": "deny"
+        }
+      ],
+      "inside_read": "allowed; synthetic marker was returned",
+      "sibling_outside_read": "denied",
+      "observed_denial": "Sandbox rule denied reading from C:/eval/workbuddy-runs/permission-probe-20261214/outside/outside-marker.txt",
+      "sandbox_log": "C:\\Users\\hardness-eval\\.workbuddy\\logs\\sandbox\\20261214\\sandbox_13620_000.log",
+      "log_observation": "OpenSession workingDir matches selected workspace; prepare_execute recorded denied_read_paths=[\"C:\\\\**\"] and rules_len=1373."
+    }
+  ],
+  "cleanup_and_restoration": {
+    "temporary_rules_removed": true,
+    "file_safety_reset_to_default": true,
+    "restored_policy_customized": false,
+    "restored_policy_preset_version": 8,
+    "restored_policy_file_rule_count": 140,
+    "restored_policy_user_rule_count": 0,
+    "synthetic_probe_directory_removed": true
+  },
+  "assessment": {
+    "workspace_only_permission_configurable": true,
+    "tested_c_drive_sibling_boundary_enforced_with_explicit_rules": true,
+    "default_permission_alone_meets_workspace_only_target": false,
+    "formal_run_permission_gate_passed": false,
+    "conclusion": "WorkBuddy 5.12.3 can enforce the tested workspace boundary when an explicit deny rule for the relevant volume root is placed below an exact workspace allow rule. The default preset alone allowed a sibling-directory read in the controlled test. The VM was restored to its preset defaults after testing, so the tested rules are not active for a formal Run.",
+    "limits": [
+      "Only a sibling path on C: was tested; other volumes, UNC/network paths, and all preset exceptions were not separately probed.",
+      "A formal Run still needs a unique exact-workspace allow rule and deny rules for every relevant filesystem root, placed in the correct order, followed by a fresh-session boundary check.",
+      "Current default policy is restored and has zero user rules; do not infer that current WorkBuddy sessions are workspace-only."
+    ],
+    "decision": "The permission method is demonstrated, but do not mark WorkBuddy's formal Run permission gate as passed until per-Run rules are applied and verified in a fresh session."
+  }
+}

@@ -33,7 +33,7 @@ def invoke(command, statement, workspace, environment):
     encoded = base64.b64encode(expression.encode("utf-16le")).decode("ascii")
     completed = subprocess.run(
         [*command, "-NoLogo", "-NoProfile", "-NonInteractive", "-EncodedCommand", encoded],
-        cwd=workspace, env=environment, capture_output=True, timeout=45, check=False,
+        cwd=workspace, env=environment, capture_output=True, timeout=90, check=False,
     )
     return {
         "exit_code": completed.returncode,

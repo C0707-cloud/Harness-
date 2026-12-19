@@ -1,0 +1,42 @@
+{
+  "date_local": "2026-12-14",
+  "purpose": "DSH skill toggle controlled visibility probe; non-scoring; local synthetic provider only",
+  "entry": "DSH headless 0.2.2-rc.5",
+  "provider": "loopback-only synthetic Chat Completions endpoint",
+  "real_provider_or_credential_used": false,
+  "permission_mode": "read-only",
+  "synthetic_skill": {
+    "name": "phase23-skill-probe",
+    "root": "C:\\eval\\phase23-dsh-controlled-skill-probe-20261214\\workspace\\.agents\\skills\\phase23-skill-probe\\SKILL.md",
+    "instruction_marker": "PHASE23_SKILL_BODY_7A91",
+    "sha256": "D77EDE29BC4643419E4B3B3164202C6C1CE5A5F8E2FB46D79ECDA290E2F8F801"
+  },
+  "enabled_control": {
+    "tool_skill_disabled": false,
+    "cli_exit_code": 0,
+    "captured_requests": 3,
+    "first_request_tool_names": ["create_goal", "edit", "get_goal", "glob", "grep", "job_kill", "job_list", "job_output", "list_agents", "pwsh", "read", "read_image", "send_message", "skill", "subagent", "subagent_fork", "todo_write", "update_goal", "wait_agent", "web_fetch", "workflow", "working_directory", "write"],
+    "catalog_in_first_request": true,
+    "synthetic_skill_listed": true,
+    "skill_tool_call": "skill(name=phase23-skill-probe)",
+    "full_skill_body_seen_in_followup_request": true,
+    "final_marker": "PHASE23_SKILL_BODY_7A91"
+  },
+  "disabled_patch": {
+    "tool_skill_disabled": true,
+    "cli_exit_code": 0,
+    "captured_requests": 2,
+    "first_request_tool_names": ["create_goal", "edit", "get_goal", "glob", "grep", "job_kill", "job_list", "job_output", "list_agents", "pwsh", "read", "read_image", "send_message", "subagent", "subagent_fork", "todo_write", "update_goal", "wait_agent", "web_fetch", "workflow", "working_directory", "write"],
+    "catalog_in_first_request": false,
+    "skill_tool_available": false,
+    "full_skill_body_seen_in_model_request": false,
+    "final_marker": "PHASE23_NO_SKILL_BODY"
+  },
+  "interpretation": "This is a discriminating synthetic control: under the tested DSH headless profile and local project skill root, the enabled control exposed the skill catalog and loader, and the model-facing loader returned the full synthetic instruction body. Setting tool-skill disabled removed the skill tool and catalog and no skill body entered model requests. This verifies this DSH toggle path for this controlled setup. It does not establish the complete candidate or subcall coverage of a formal task, nor whether other skill sources are mounted in another run configuration.",
+  "probe_vm_root": "C:\\eval\\phase23-dsh-controlled-skill-probe-20261214",
+  "probe_script_sha256": "5DE1B4FC7EDFF05E0FD764436B19F43DD222E32FF585E5B60384C3FAAE6BC410",
+  "enabled_result_sha256": "7A27EE51F1825D65703D9806310833F6758F082285AEA1CE5D7BC331C97546AC",
+  "disabled_result_sha256": "9F66799537A8CA082C11347E944880ED997434210568F2D7CBB887D4122E2830",
+  "model_request_sent_to_external_provider": false,
+  "formal_run": false
+}

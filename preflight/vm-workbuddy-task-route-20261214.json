@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-14",
+  "purpose": "non-scoring WorkBuddy custom-model task-route preflight",
+  "vm": {
+    "workbuddy_version": "5.12.3",
+    "user_model_config_before": [],
+    "user_model_config_after_cleanup": [],
+    "temporary_marker_removed": true
+  },
+  "custom_model_attempt": {
+    "model_id": "deepseek-flash",
+    "endpoint_kind": "host loopback through SSH reverse tunnel",
+    "tunnel_reachable_from_vm": true,
+    "real_api_key_copied_to_vm": false,
+    "placeholder_api_key_used": true,
+    "model_connection_test_clicked": false,
+    "chat_completion_requests": 0,
+    "model_picker_after_restart": ["自主工作", "快速问答"],
+    "custom_model_visible_in_task_picker": false
+  },
+  "cleanup": {
+    "vm_model_config_restored_to_empty_array": true,
+    "temporary_marker_deleted": true,
+    "host_loopback_relay_stopped": true,
+    "ssh_reverse_tunnel_stopped": true,
+    "firewall_changed": false
+  },
+  "result": "No task-route evidence obtained. Stage 2.1 remains incomplete; determine the WorkBuddy 5.12.3 model binding/selection path before retrying.",
+  "formal_run_started": false,
+  "ranking_changed": false
+}
