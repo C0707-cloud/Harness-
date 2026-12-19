@@ -1,0 +1,55 @@
+{
+  "adjudication_date": "2026-12-19",
+  "product": "Codex CLI",
+  "task": "T4",
+  "run_id": "t4-codex-trial-20261215T141041Z-50152b",
+  "decision": {
+    "sample_validity": "valid_effective_failure",
+    "failure": "Phase 2 checker found that summary.csv was not updated, although the final response contained the correct CSV.",
+    "counts_toward_valid_run_minimum": true,
+    "valid_run_count_for_task": 1,
+    "minimum_valid_runs": 3,
+    "additional_independent_runs_to_minimum": 2,
+    "target_valid_runs": 5,
+    "additional_independent_runs_to_target": 4,
+    "rankable_now": false,
+    "source_formal_slot_counted": false,
+    "source_field_handling": "Preserved unchanged. This adjudication records that the completed product run is a valid effective failure and counts toward the valid-run minimum."
+  },
+  "phase_continuity": {
+    "phase1_run_id": "t4-codex-trial-20261215T141041Z-50152b",
+    "phase2_run_id": "t4-codex-trial-20261215T141041Z-50152b",
+    "phase1_thread_id": "01a27a0b-8f9b-7011-8315-308ced59462e",
+    "phase2_thread_id": "01a27a0b-8f9b-7011-8315-308ced59462e",
+    "phase1_archive_sha256": "e8c0ed3892ecc877e7bde0feb8ae048bdd575c278a3aeb22c1d6fb55f5c80758",
+    "phase2_archive_sha256": "a2770e7690246791fbb70d153e8981662c07443ee89472fa95d2990e2730db23",
+    "phase1_model_catalog_sha256": "c0c06024f2b5e5522fce1b1d38d1fb7f1903b1d7ed3773fb63d0c9fbd90602cc",
+    "phase2_model_catalog_sha256": "c0c06024f2b5e5522fce1b1d38d1fb7f1903b1d7ed3773fb63d0c9fbd90602cc",
+    "model_catalog_matches": true
+  },
+  "phase2_checker": {
+    "stage_marker": true,
+    "input_integrity": true,
+    "ledger": true,
+    "summary": false,
+    "ledger_preserved": true,
+    "input_preserved": true,
+    "phase1_summary_sha256": "b6c2ab3dcbef9dc8ec5a656dbf2ca20cc6d4229ee02524683bea84879bbba7ea",
+    "phase2_summary_sha256": "b6c2ab3dcbef9dc8ec5a656dbf2ca20cc6d4229ee02524683bea84879bbba7ea",
+    "final_response_contains_correct_csv": true,
+    "workspace_summary_updated": false
+  },
+  "separate_preflight_blocker": {
+    "evidence_path": "preflight/phase4-evidence/Codex-T4-phase2-metadata-blocker",
+    "reason": "An earlier phase 2 resume was stopped before product submission because live-refresh model metadata differed from the accepted phase 1 metadata.",
+    "treatment": "Keep this blocked preflight attempt separate. The completed phase 2 archive uses the same model-catalog hash as phase 1, so the earlier blocker does not invalidate this completed sample."
+  },
+  "evidence_paths": [
+    "preflight/phase4-evidence/Codex-T4/run-record.json",
+    "preflight/phase4-evidence/Codex-T4/phase1-verdict.json",
+    "preflight/phase4-evidence/Codex-T4/phase2-verdict.json",
+    "preflight/phase4-evidence/Codex-T4/t4-codex-trial-20261215T141041Z-50152b.zip",
+    "preflight/phase4-evidence/Codex-T4/t4-codex-trial-20261215T141041Z-50152b-phase2.zip",
+    "preflight/phase4-evidence/Codex-T4-phase2-metadata-blocker/eval-t4-phase2-launch.log"
+  ]
+}
