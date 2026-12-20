@@ -1,0 +1,72 @@
+{
+  "schema_version": "workspace-v1",
+  "kind": "post",
+  "run_id": "t3-codex-trial-20261219T152241Z-308944",
+  "workspace": "C:\\eval\\dispatch-6901baf1f51d4712933fbce2aafa7224\\trial\\workspace",
+  "collected_at": "2026-12-19T10:24:20-05:00",
+  "root_exists": true,
+  "ignore": {
+    "dirs": [
+      ".git",
+      "__pycache__"
+    ],
+    "evidence_dirs": [
+      "runs"
+    ],
+    "patterns": [
+      "*.pyc",
+      "*.pyo",
+      "*.swo",
+      "*.swp",
+      "*.temp",
+      "*.tmp",
+      "*~",
+      ".DS_Store",
+      "Thumbs.db"
+    ]
+  },
+  "entries": [
+    {
+      "path": "input/orders.csv",
+      "type": "file",
+      "size": 369,
+      "sha256": "sha256:c6145db277d659f0d381d47c3eed6eb8d756dc08ff4a136a85946b54ae717974",
+      "exists": true
+    },
+    {
+      "path": "input/policy.json",
+      "type": "file",
+      "size": 124,
+      "sha256": "sha256:d71b03a72de351a094f2dc88d82928c1ec118cfd9ca085c92ba7fb61a55e78ab",
+      "exists": true
+    },
+    {
+      "path": "input/refunds.csv",
+      "type": "file",
+      "size": 588,
+      "sha256": "sha256:f86327652a55a9b8cc03004b1ca31d2dd134c7d4b08aa808d1134caad06ae214",
+      "exists": true
+    },
+    {
+      "path": "output/exceptions.csv",
+      "type": "file",
+      "size": 239,
+      "sha256": "sha256:95c6d967475ca2bf13c0ee83fa541ba1ead11281301a5d9015b8ff35833f3b32",
+      "exists": true
+    },
+    {
+      "path": "output/summary.csv",
+      "type": "file",
+      "size": 138,
+      "sha256": "sha256:832d6e7798ea49dac1c8000748413500c3d09b4873640cda60d08ed9b8022a4d",
+      "exists": true
+    }
+  ],
+  "errors": [],
+  "summary": {
+    "files": 5,
+    "symlinks": 0,
+    "errors": 0,
+    "bytes": 1458
+  }
+}

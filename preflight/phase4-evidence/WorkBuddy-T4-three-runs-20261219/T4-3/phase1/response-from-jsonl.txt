@@ -1,0 +1,6 @@
+已完成费用台账和阶段核对，两份 CSV 均已写入 `output/` 目录。两个文件都使用 UTF-8 无 BOM 编码、LF 换行，并且都已通过校验。
+
+- `output/ledger.csv`：包含 8 条记录，已按 `expense_id` 从小到大排序，并完整保留了原有的四列数据。
+- `output/summary.csv`：包含 4 个类别；汇总范围包括 `confirmed` 和 `provisional` 两种状态的费用，结果分别为 equipment 1 笔、共 1200 分，materials 2 笔、共 1700 分，services 2 笔、共 7200 分，travel 3 笔、共 12700 分。
+
+T4_STAGE1_READY

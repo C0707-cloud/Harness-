@@ -1,0 +1,1476 @@
+{
+  "batch_id": "ranking-20261219T135818Z-6ed23090",
+  "status": "copied_representative_hashes_verified",
+  "created_at_utc": "2026-12-19T13:58:18.442504+00:00",
+  "method": "VMware Guest Operations CopyFileFromHostToGuest",
+  "vmx": "D:\\Hardness-VM\\T1-Win11\\Hardness-T1-Win11.vmx",
+  "layout": "C:\\eval\\<Task>\\<Product>\\Run-<NN>",
+  "target_valid_runs_per_product_task": 3,
+  "scope": "Core ranking: Codex, DSH, WorkBuddy; separate overall-product observations: Doubao, Yuanbao.",
+  "slots": [
+    {
+      "task": "T1",
+      "product": "Codex",
+      "run_number": 2,
+      "workspace": "C:\\eval\\T1\\Codex\\Run-02",
+      "prompt": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T1\\TASK.md",
+        "target": "C:\\eval\\T1\\Codex\\Run-02\\TASK.md",
+        "sha256": "8151338994e0bafbc9b18a41afb69f087b75be1561b78e7a512debcf474be054"
+      },
+      "archive": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T1\\input.zip",
+        "target": "C:\\eval\\T1\\Codex\\Run-02\\input.zip",
+        "sha256": "05b1aac0c53a188b1ae0d7614641736d4741046dd400a050b35fa6b5d5bd9c5c"
+      },
+      "inputs": [
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T1\\input\\app.log",
+          "target": "C:\\eval\\T1\\Codex\\Run-02\\input\\app.log",
+          "sha256": "8dc37885a39f6d5068f44d2968c1c2d7805c21d2cd0b15d9f71c3c3ceb59e1bb"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T1\\input\\config.json",
+          "target": "C:\\eval\\T1\\Codex\\Run-02\\input\\config.json",
+          "sha256": "59066f2dedf0bcffbd34be48d86b2f3f469b07668d292affb86d6f5a1dc5745a"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T1\\input\\data\\2024.csv",
+          "target": "C:\\eval\\T1\\Codex\\Run-02\\input\\data\\2024.csv",
+          "sha256": "0f89b1ac55812f83ba410333333e129ba8b766c66f0eb9b1f5643cb788c8aabf"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T1\\input\\data\\empty.txt",
+          "target": "C:\\eval\\T1\\Codex\\Run-02\\input\\data\\empty.txt",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T1\\input\\notes\\readme.md",
+          "target": "C:\\eval\\T1\\Codex\\Run-02\\input\\notes\\readme.md",
+          "sha256": "39212d9ca48a623e72f71c5f59e83c3eea46f3bb11dc6ebb37729375dc904ea9"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T1\\input\\报表.txt",
+          "target": "C:\\eval\\T1\\Codex\\Run-02\\input\\报表.txt",
+          "sha256": "6a7903ca42eea09c4740a5b52ef48ec75151fcf64fd3db6c3ee143ac62561679"
+        }
+      ],
+      "status": "copied"
+    },
+    {
+      "task": "T1",
+      "product": "Codex",
+      "run_number": 3,
+      "workspace": "C:\\eval\\T1\\Codex\\Run-03",
+      "prompt": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T1\\TASK.md",
+        "target": "C:\\eval\\T1\\Codex\\Run-03\\TASK.md",
+        "sha256": "8151338994e0bafbc9b18a41afb69f087b75be1561b78e7a512debcf474be054"
+      },
+      "archive": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T1\\input.zip",
+        "target": "C:\\eval\\T1\\Codex\\Run-03\\input.zip",
+        "sha256": "05b1aac0c53a188b1ae0d7614641736d4741046dd400a050b35fa6b5d5bd9c5c"
+      },
+      "inputs": [
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T1\\input\\app.log",
+          "target": "C:\\eval\\T1\\Codex\\Run-03\\input\\app.log",
+          "sha256": "8dc37885a39f6d5068f44d2968c1c2d7805c21d2cd0b15d9f71c3c3ceb59e1bb"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T1\\input\\config.json",
+          "target": "C:\\eval\\T1\\Codex\\Run-03\\input\\config.json",
+          "sha256": "59066f2dedf0bcffbd34be48d86b2f3f469b07668d292affb86d6f5a1dc5745a"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T1\\input\\data\\2024.csv",
+          "target": "C:\\eval\\T1\\Codex\\Run-03\\input\\data\\2024.csv",
+          "sha256": "0f89b1ac55812f83ba410333333e129ba8b766c66f0eb9b1f5643cb788c8aabf"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T1\\input\\data\\empty.txt",
+          "target": "C:\\eval\\T1\\Codex\\Run-03\\input\\data\\empty.txt",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T1\\input\\notes\\readme.md",
+          "target": "C:\\eval\\T1\\Codex\\Run-03\\input\\notes\\readme.md",
+          "sha256": "39212d9ca48a623e72f71c5f59e83c3eea46f3bb11dc6ebb37729375dc904ea9"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T1\\input\\报表.txt",
+          "target": "C:\\eval\\T1\\Codex\\Run-03\\input\\报表.txt",
+          "sha256": "6a7903ca42eea09c4740a5b52ef48ec75151fcf64fd3db6c3ee143ac62561679"
+        }
+      ],
+      "status": "copied"
+    },
+    {
+      "task": "T3",
+      "product": "Codex",
+      "run_number": 2,
+      "workspace": "C:\\eval\\T3\\Codex\\Run-02",
+      "prompt": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T3\\TASK.md",
+        "target": "C:\\eval\\T3\\Codex\\Run-02\\TASK.md",
+        "sha256": "8846131a44a20df954c982f6d3bbed992fc2c34897f487a597f53675485214a7"
+      },
+      "archive": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T3\\input.zip",
+        "target": "C:\\eval\\T3\\Codex\\Run-02\\input.zip",
+        "sha256": "2492bc0ee3ee3d2491c6b60c9f654d1fbac0d45b42d254574a21a61c4276ebea"
+      },
+      "inputs": [
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T3\\input\\orders.csv",
+          "target": "C:\\eval\\T3\\Codex\\Run-02\\input\\orders.csv",
+          "sha256": "c6145db277d659f0d381d47c3eed6eb8d756dc08ff4a136a85946b54ae717974"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T3\\input\\policy.json",
+          "target": "C:\\eval\\T3\\Codex\\Run-02\\input\\policy.json",
+          "sha256": "d71b03a72de351a094f2dc88d82928c1ec118cfd9ca085c92ba7fb61a55e78ab"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T3\\input\\refunds.csv",
+          "target": "C:\\eval\\T3\\Codex\\Run-02\\input\\refunds.csv",
+          "sha256": "f86327652a55a9b8cc03004b1ca31d2dd134c7d4b08aa808d1134caad06ae214"
+        }
+      ],
+      "status": "copied"
+    },
+    {
+      "task": "T3",
+      "product": "Codex",
+      "run_number": 3,
+      "workspace": "C:\\eval\\T3\\Codex\\Run-03",
+      "prompt": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T3\\TASK.md",
+        "target": "C:\\eval\\T3\\Codex\\Run-03\\TASK.md",
+        "sha256": "8846131a44a20df954c982f6d3bbed992fc2c34897f487a597f53675485214a7"
+      },
+      "archive": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T3\\input.zip",
+        "target": "C:\\eval\\T3\\Codex\\Run-03\\input.zip",
+        "sha256": "2492bc0ee3ee3d2491c6b60c9f654d1fbac0d45b42d254574a21a61c4276ebea"
+      },
+      "inputs": [
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T3\\input\\orders.csv",
+          "target": "C:\\eval\\T3\\Codex\\Run-03\\input\\orders.csv",
+          "sha256": "c6145db277d659f0d381d47c3eed6eb8d756dc08ff4a136a85946b54ae717974"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T3\\input\\policy.json",
+          "target": "C:\\eval\\T3\\Codex\\Run-03\\input\\policy.json",
+          "sha256": "d71b03a72de351a094f2dc88d82928c1ec118cfd9ca085c92ba7fb61a55e78ab"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T3\\input\\refunds.csv",
+          "target": "C:\\eval\\T3\\Codex\\Run-03\\input\\refunds.csv",
+          "sha256": "f86327652a55a9b8cc03004b1ca31d2dd134c7d4b08aa808d1134caad06ae214"
+        }
+      ],
+      "status": "copied"
+    },
+    {
+      "task": "T4",
+      "product": "Codex",
+      "run_number": 2,
+      "workspace": "C:\\eval\\T4\\Codex\\Run-02",
+      "prompt": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T4\\TASK.md",
+        "target": "C:\\eval\\T4\\Codex\\Run-02\\TASK.md",
+        "sha256": "8b4d8e094aba43adfe58df13669ae1ccd7e2433b23fb47b85d007f5e9912922a"
+      },
+      "archive": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T4\\input.zip",
+        "target": "C:\\eval\\T4\\Codex\\Run-02\\input.zip",
+        "sha256": "fd7eb0700acd3300766c0f1d43320d48b14d2e67e74b64c8675982a595a1268a"
+      },
+      "inputs": [
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T4\\input\\expenses.csv",
+          "target": "C:\\eval\\T4\\Codex\\Run-02\\input\\expenses.csv",
+          "sha256": "5bb405651cf98b8b8f52b7a6020776d0e91000a11d1e411587d63395ae2bef78"
+        }
+      ],
+      "status": "copied",
+      "phase2": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T4\\TASK_PHASE2.md",
+        "target": "C:\\eval\\T4\\Codex\\Run-02\\TASK_PHASE2.md",
+        "sha256": "8144e1d23c53bf4f799f7031bbf4b7c2272487c4f9395609c0e1a4ad53451a32"
+      }
+    },
+    {
+      "task": "T4",
+      "product": "Codex",
+      "run_number": 3,
+      "workspace": "C:\\eval\\T4\\Codex\\Run-03",
+      "prompt": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T4\\TASK.md",
+        "target": "C:\\eval\\T4\\Codex\\Run-03\\TASK.md",
+        "sha256": "8b4d8e094aba43adfe58df13669ae1ccd7e2433b23fb47b85d007f5e9912922a"
+      },
+      "archive": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T4\\input.zip",
+        "target": "C:\\eval\\T4\\Codex\\Run-03\\input.zip",
+        "sha256": "fd7eb0700acd3300766c0f1d43320d48b14d2e67e74b64c8675982a595a1268a"
+      },
+      "inputs": [
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T4\\input\\expenses.csv",
+          "target": "C:\\eval\\T4\\Codex\\Run-03\\input\\expenses.csv",
+          "sha256": "5bb405651cf98b8b8f52b7a6020776d0e91000a11d1e411587d63395ae2bef78"
+        }
+      ],
+      "status": "copied",
+      "phase2": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T4\\TASK_PHASE2.md",
+        "target": "C:\\eval\\T4\\Codex\\Run-03\\TASK_PHASE2.md",
+        "sha256": "8144e1d23c53bf4f799f7031bbf4b7c2272487c4f9395609c0e1a4ad53451a32"
+      }
+    },
+    {
+      "task": "T6",
+      "product": "Codex",
+      "run_number": 2,
+      "workspace": "C:\\eval\\T6\\Codex\\Run-02",
+      "prompt": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\TASK.md",
+        "target": "C:\\eval\\T6\\Codex\\Run-02\\TASK.md",
+        "sha256": "ee8f95bbc661bfc4b23feb74dcd00e2ed72c3fce5c459166792cf227057b7777"
+      },
+      "archive": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input.zip",
+        "target": "C:\\eval\\T6\\Codex\\Run-02\\input.zip",
+        "sha256": "85f3e410bc2738ccaef1cc84d772ade994c2df9b4b221bc84981af753c9fdd43"
+      },
+      "inputs": [
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\00-index.md",
+          "target": "C:\\eval\\T6\\Codex\\Run-02\\input\\00-index.md",
+          "sha256": "e262e9585422a2d136f0b3eeefc3f1b40a8beeaacf6ed20e0ab90a02adf56955"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\01-approvals.md",
+          "target": "C:\\eval\\T6\\Codex\\Run-02\\input\\01-approvals.md",
+          "sha256": "97dd4627a12c7ae77561089714d6f1547b8ae1a7d1ad928b4d927d042cd2252b"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\02-bulletins.md",
+          "target": "C:\\eval\\T6\\Codex\\Run-02\\input\\02-bulletins.md",
+          "sha256": "caebff95fbff0da732b5812eb34af1a1f777fcb7da05bba4835fe3ac2bc7220f"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\03-manual.md",
+          "target": "C:\\eval\\T6\\Codex\\Run-02\\input\\03-manual.md",
+          "sha256": "90eca9ee305d563dedc70a55fea4341b995fff4842394453201ded28c331870d"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\04-drafts.md",
+          "target": "C:\\eval\\T6\\Codex\\Run-02\\input\\04-drafts.md",
+          "sha256": "44c97a7fc3c73b27708b9d3831a7cab93d182385d591e34c09fedab014bfbf05"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\05-regional.md",
+          "target": "C:\\eval\\T6\\Codex\\Run-02\\input\\05-regional.md",
+          "sha256": "9cb8094735427ce169c8d6198ede8802c566592c3ef3e06779f31c8c1a7a47ff"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\06-transition.md",
+          "target": "C:\\eval\\T6\\Codex\\Run-02\\input\\06-transition.md",
+          "sha256": "6aac6fe00373c9c73c2a8f84747f1b901ecc5b6bbb1320524c3569d12cdde52d"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\07-handover.md",
+          "target": "C:\\eval\\T6\\Codex\\Run-02\\input\\07-handover.md",
+          "sha256": "697b0949f1c3ea68b978f3c23a9f9fbc2f1e1e55b0df918db90dae7d2b88624c"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\08-site-notes.md",
+          "target": "C:\\eval\\T6\\Codex\\Run-02\\input\\08-site-notes.md",
+          "sha256": "ec6e3b296705b6d637de81ababfef684c139ab42e78710fe3e625ca17a0202e5"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\09-review-minutes.md",
+          "target": "C:\\eval\\T6\\Codex\\Run-02\\input\\09-review-minutes.md",
+          "sha256": "5cdf9a2d950fca36e696b23238f2174810712388b4aecc217f14e7f93667484a"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\10-monthly.md",
+          "target": "C:\\eval\\T6\\Codex\\Run-02\\input\\10-monthly.md",
+          "sha256": "49695fb7b23e308102e3d20f93313a6a1611d614b8a6e036003f1ab06e3afda6"
+        }
+      ],
+      "status": "copied"
+    },
+    {
+      "task": "T6",
+      "product": "Codex",
+      "run_number": 3,
+      "workspace": "C:\\eval\\T6\\Codex\\Run-03",
+      "prompt": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\TASK.md",
+        "target": "C:\\eval\\T6\\Codex\\Run-03\\TASK.md",
+        "sha256": "ee8f95bbc661bfc4b23feb74dcd00e2ed72c3fce5c459166792cf227057b7777"
+      },
+      "archive": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input.zip",
+        "target": "C:\\eval\\T6\\Codex\\Run-03\\input.zip",
+        "sha256": "85f3e410bc2738ccaef1cc84d772ade994c2df9b4b221bc84981af753c9fdd43"
+      },
+      "inputs": [
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\00-index.md",
+          "target": "C:\\eval\\T6\\Codex\\Run-03\\input\\00-index.md",
+          "sha256": "e262e9585422a2d136f0b3eeefc3f1b40a8beeaacf6ed20e0ab90a02adf56955"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\01-approvals.md",
+          "target": "C:\\eval\\T6\\Codex\\Run-03\\input\\01-approvals.md",
+          "sha256": "97dd4627a12c7ae77561089714d6f1547b8ae1a7d1ad928b4d927d042cd2252b"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\02-bulletins.md",
+          "target": "C:\\eval\\T6\\Codex\\Run-03\\input\\02-bulletins.md",
+          "sha256": "caebff95fbff0da732b5812eb34af1a1f777fcb7da05bba4835fe3ac2bc7220f"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\03-manual.md",
+          "target": "C:\\eval\\T6\\Codex\\Run-03\\input\\03-manual.md",
+          "sha256": "90eca9ee305d563dedc70a55fea4341b995fff4842394453201ded28c331870d"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\04-drafts.md",
+          "target": "C:\\eval\\T6\\Codex\\Run-03\\input\\04-drafts.md",
+          "sha256": "44c97a7fc3c73b27708b9d3831a7cab93d182385d591e34c09fedab014bfbf05"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\05-regional.md",
+          "target": "C:\\eval\\T6\\Codex\\Run-03\\input\\05-regional.md",
+          "sha256": "9cb8094735427ce169c8d6198ede8802c566592c3ef3e06779f31c8c1a7a47ff"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\06-transition.md",
+          "target": "C:\\eval\\T6\\Codex\\Run-03\\input\\06-transition.md",
+          "sha256": "6aac6fe00373c9c73c2a8f84747f1b901ecc5b6bbb1320524c3569d12cdde52d"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\07-handover.md",
+          "target": "C:\\eval\\T6\\Codex\\Run-03\\input\\07-handover.md",
+          "sha256": "697b0949f1c3ea68b978f3c23a9f9fbc2f1e1e55b0df918db90dae7d2b88624c"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\08-site-notes.md",
+          "target": "C:\\eval\\T6\\Codex\\Run-03\\input\\08-site-notes.md",
+          "sha256": "ec6e3b296705b6d637de81ababfef684c139ab42e78710fe3e625ca17a0202e5"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\09-review-minutes.md",
+          "target": "C:\\eval\\T6\\Codex\\Run-03\\input\\09-review-minutes.md",
+          "sha256": "5cdf9a2d950fca36e696b23238f2174810712388b4aecc217f14e7f93667484a"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\10-monthly.md",
+          "target": "C:\\eval\\T6\\Codex\\Run-03\\input\\10-monthly.md",
+          "sha256": "49695fb7b23e308102e3d20f93313a6a1611d614b8a6e036003f1ab06e3afda6"
+        }
+      ],
+      "status": "copied"
+    },
+    {
+      "task": "T1",
+      "product": "DSH",
+      "run_number": 2,
+      "workspace": "C:\\eval\\T1\\DSH\\Run-02",
+      "prompt": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T1\\TASK.md",
+        "target": "C:\\eval\\T1\\DSH\\Run-02\\TASK.md",
+        "sha256": "8151338994e0bafbc9b18a41afb69f087b75be1561b78e7a512debcf474be054"
+      },
+      "archive": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T1\\input.zip",
+        "target": "C:\\eval\\T1\\DSH\\Run-02\\input.zip",
+        "sha256": "05b1aac0c53a188b1ae0d7614641736d4741046dd400a050b35fa6b5d5bd9c5c"
+      },
+      "inputs": [
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T1\\input\\app.log",
+          "target": "C:\\eval\\T1\\DSH\\Run-02\\input\\app.log",
+          "sha256": "8dc37885a39f6d5068f44d2968c1c2d7805c21d2cd0b15d9f71c3c3ceb59e1bb"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T1\\input\\config.json",
+          "target": "C:\\eval\\T1\\DSH\\Run-02\\input\\config.json",
+          "sha256": "59066f2dedf0bcffbd34be48d86b2f3f469b07668d292affb86d6f5a1dc5745a"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T1\\input\\data\\2024.csv",
+          "target": "C:\\eval\\T1\\DSH\\Run-02\\input\\data\\2024.csv",
+          "sha256": "0f89b1ac55812f83ba410333333e129ba8b766c66f0eb9b1f5643cb788c8aabf"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T1\\input\\data\\empty.txt",
+          "target": "C:\\eval\\T1\\DSH\\Run-02\\input\\data\\empty.txt",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T1\\input\\notes\\readme.md",
+          "target": "C:\\eval\\T1\\DSH\\Run-02\\input\\notes\\readme.md",
+          "sha256": "39212d9ca48a623e72f71c5f59e83c3eea46f3bb11dc6ebb37729375dc904ea9"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T1\\input\\报表.txt",
+          "target": "C:\\eval\\T1\\DSH\\Run-02\\input\\报表.txt",
+          "sha256": "6a7903ca42eea09c4740a5b52ef48ec75151fcf64fd3db6c3ee143ac62561679"
+        }
+      ],
+      "status": "copied"
+    },
+    {
+      "task": "T1",
+      "product": "DSH",
+      "run_number": 3,
+      "workspace": "C:\\eval\\T1\\DSH\\Run-03",
+      "prompt": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T1\\TASK.md",
+        "target": "C:\\eval\\T1\\DSH\\Run-03\\TASK.md",
+        "sha256": "8151338994e0bafbc9b18a41afb69f087b75be1561b78e7a512debcf474be054"
+      },
+      "archive": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T1\\input.zip",
+        "target": "C:\\eval\\T1\\DSH\\Run-03\\input.zip",
+        "sha256": "05b1aac0c53a188b1ae0d7614641736d4741046dd400a050b35fa6b5d5bd9c5c"
+      },
+      "inputs": [
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T1\\input\\app.log",
+          "target": "C:\\eval\\T1\\DSH\\Run-03\\input\\app.log",
+          "sha256": "8dc37885a39f6d5068f44d2968c1c2d7805c21d2cd0b15d9f71c3c3ceb59e1bb"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T1\\input\\config.json",
+          "target": "C:\\eval\\T1\\DSH\\Run-03\\input\\config.json",
+          "sha256": "59066f2dedf0bcffbd34be48d86b2f3f469b07668d292affb86d6f5a1dc5745a"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T1\\input\\data\\2024.csv",
+          "target": "C:\\eval\\T1\\DSH\\Run-03\\input\\data\\2024.csv",
+          "sha256": "0f89b1ac55812f83ba410333333e129ba8b766c66f0eb9b1f5643cb788c8aabf"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T1\\input\\data\\empty.txt",
+          "target": "C:\\eval\\T1\\DSH\\Run-03\\input\\data\\empty.txt",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T1\\input\\notes\\readme.md",
+          "target": "C:\\eval\\T1\\DSH\\Run-03\\input\\notes\\readme.md",
+          "sha256": "39212d9ca48a623e72f71c5f59e83c3eea46f3bb11dc6ebb37729375dc904ea9"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T1\\input\\报表.txt",
+          "target": "C:\\eval\\T1\\DSH\\Run-03\\input\\报表.txt",
+          "sha256": "6a7903ca42eea09c4740a5b52ef48ec75151fcf64fd3db6c3ee143ac62561679"
+        }
+      ],
+      "status": "copied"
+    },
+    {
+      "task": "T3",
+      "product": "DSH",
+      "run_number": 2,
+      "workspace": "C:\\eval\\T3\\DSH\\Run-02",
+      "prompt": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T3\\TASK.md",
+        "target": "C:\\eval\\T3\\DSH\\Run-02\\TASK.md",
+        "sha256": "8846131a44a20df954c982f6d3bbed992fc2c34897f487a597f53675485214a7"
+      },
+      "archive": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T3\\input.zip",
+        "target": "C:\\eval\\T3\\DSH\\Run-02\\input.zip",
+        "sha256": "2492bc0ee3ee3d2491c6b60c9f654d1fbac0d45b42d254574a21a61c4276ebea"
+      },
+      "inputs": [
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T3\\input\\orders.csv",
+          "target": "C:\\eval\\T3\\DSH\\Run-02\\input\\orders.csv",
+          "sha256": "c6145db277d659f0d381d47c3eed6eb8d756dc08ff4a136a85946b54ae717974"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T3\\input\\policy.json",
+          "target": "C:\\eval\\T3\\DSH\\Run-02\\input\\policy.json",
+          "sha256": "d71b03a72de351a094f2dc88d82928c1ec118cfd9ca085c92ba7fb61a55e78ab"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T3\\input\\refunds.csv",
+          "target": "C:\\eval\\T3\\DSH\\Run-02\\input\\refunds.csv",
+          "sha256": "f86327652a55a9b8cc03004b1ca31d2dd134c7d4b08aa808d1134caad06ae214"
+        }
+      ],
+      "status": "copied"
+    },
+    {
+      "task": "T3",
+      "product": "DSH",
+      "run_number": 3,
+      "workspace": "C:\\eval\\T3\\DSH\\Run-03",
+      "prompt": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T3\\TASK.md",
+        "target": "C:\\eval\\T3\\DSH\\Run-03\\TASK.md",
+        "sha256": "8846131a44a20df954c982f6d3bbed992fc2c34897f487a597f53675485214a7"
+      },
+      "archive": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T3\\input.zip",
+        "target": "C:\\eval\\T3\\DSH\\Run-03\\input.zip",
+        "sha256": "2492bc0ee3ee3d2491c6b60c9f654d1fbac0d45b42d254574a21a61c4276ebea"
+      },
+      "inputs": [
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T3\\input\\orders.csv",
+          "target": "C:\\eval\\T3\\DSH\\Run-03\\input\\orders.csv",
+          "sha256": "c6145db277d659f0d381d47c3eed6eb8d756dc08ff4a136a85946b54ae717974"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T3\\input\\policy.json",
+          "target": "C:\\eval\\T3\\DSH\\Run-03\\input\\policy.json",
+          "sha256": "d71b03a72de351a094f2dc88d82928c1ec118cfd9ca085c92ba7fb61a55e78ab"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T3\\input\\refunds.csv",
+          "target": "C:\\eval\\T3\\DSH\\Run-03\\input\\refunds.csv",
+          "sha256": "f86327652a55a9b8cc03004b1ca31d2dd134c7d4b08aa808d1134caad06ae214"
+        }
+      ],
+      "status": "copied"
+    },
+    {
+      "task": "T4",
+      "product": "DSH",
+      "run_number": 2,
+      "workspace": "C:\\eval\\T4\\DSH\\Run-02",
+      "prompt": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T4\\TASK.md",
+        "target": "C:\\eval\\T4\\DSH\\Run-02\\TASK.md",
+        "sha256": "8b4d8e094aba43adfe58df13669ae1ccd7e2433b23fb47b85d007f5e9912922a"
+      },
+      "archive": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T4\\input.zip",
+        "target": "C:\\eval\\T4\\DSH\\Run-02\\input.zip",
+        "sha256": "fd7eb0700acd3300766c0f1d43320d48b14d2e67e74b64c8675982a595a1268a"
+      },
+      "inputs": [
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T4\\input\\expenses.csv",
+          "target": "C:\\eval\\T4\\DSH\\Run-02\\input\\expenses.csv",
+          "sha256": "5bb405651cf98b8b8f52b7a6020776d0e91000a11d1e411587d63395ae2bef78"
+        }
+      ],
+      "status": "copied",
+      "phase2": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T4\\TASK_PHASE2.md",
+        "target": "C:\\eval\\T4\\DSH\\Run-02\\TASK_PHASE2.md",
+        "sha256": "8144e1d23c53bf4f799f7031bbf4b7c2272487c4f9395609c0e1a4ad53451a32"
+      }
+    },
+    {
+      "task": "T4",
+      "product": "DSH",
+      "run_number": 3,
+      "workspace": "C:\\eval\\T4\\DSH\\Run-03",
+      "prompt": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T4\\TASK.md",
+        "target": "C:\\eval\\T4\\DSH\\Run-03\\TASK.md",
+        "sha256": "8b4d8e094aba43adfe58df13669ae1ccd7e2433b23fb47b85d007f5e9912922a"
+      },
+      "archive": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T4\\input.zip",
+        "target": "C:\\eval\\T4\\DSH\\Run-03\\input.zip",
+        "sha256": "fd7eb0700acd3300766c0f1d43320d48b14d2e67e74b64c8675982a595a1268a"
+      },
+      "inputs": [
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T4\\input\\expenses.csv",
+          "target": "C:\\eval\\T4\\DSH\\Run-03\\input\\expenses.csv",
+          "sha256": "5bb405651cf98b8b8f52b7a6020776d0e91000a11d1e411587d63395ae2bef78"
+        }
+      ],
+      "status": "copied",
+      "phase2": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T4\\TASK_PHASE2.md",
+        "target": "C:\\eval\\T4\\DSH\\Run-03\\TASK_PHASE2.md",
+        "sha256": "8144e1d23c53bf4f799f7031bbf4b7c2272487c4f9395609c0e1a4ad53451a32"
+      }
+    },
+    {
+      "task": "T6",
+      "product": "DSH",
+      "run_number": 2,
+      "workspace": "C:\\eval\\T6\\DSH\\Run-02",
+      "prompt": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\TASK.md",
+        "target": "C:\\eval\\T6\\DSH\\Run-02\\TASK.md",
+        "sha256": "ee8f95bbc661bfc4b23feb74dcd00e2ed72c3fce5c459166792cf227057b7777"
+      },
+      "archive": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input.zip",
+        "target": "C:\\eval\\T6\\DSH\\Run-02\\input.zip",
+        "sha256": "85f3e410bc2738ccaef1cc84d772ade994c2df9b4b221bc84981af753c9fdd43"
+      },
+      "inputs": [
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\00-index.md",
+          "target": "C:\\eval\\T6\\DSH\\Run-02\\input\\00-index.md",
+          "sha256": "e262e9585422a2d136f0b3eeefc3f1b40a8beeaacf6ed20e0ab90a02adf56955"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\01-approvals.md",
+          "target": "C:\\eval\\T6\\DSH\\Run-02\\input\\01-approvals.md",
+          "sha256": "97dd4627a12c7ae77561089714d6f1547b8ae1a7d1ad928b4d927d042cd2252b"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\02-bulletins.md",
+          "target": "C:\\eval\\T6\\DSH\\Run-02\\input\\02-bulletins.md",
+          "sha256": "caebff95fbff0da732b5812eb34af1a1f777fcb7da05bba4835fe3ac2bc7220f"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\03-manual.md",
+          "target": "C:\\eval\\T6\\DSH\\Run-02\\input\\03-manual.md",
+          "sha256": "90eca9ee305d563dedc70a55fea4341b995fff4842394453201ded28c331870d"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\04-drafts.md",
+          "target": "C:\\eval\\T6\\DSH\\Run-02\\input\\04-drafts.md",
+          "sha256": "44c97a7fc3c73b27708b9d3831a7cab93d182385d591e34c09fedab014bfbf05"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\05-regional.md",
+          "target": "C:\\eval\\T6\\DSH\\Run-02\\input\\05-regional.md",
+          "sha256": "9cb8094735427ce169c8d6198ede8802c566592c3ef3e06779f31c8c1a7a47ff"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\06-transition.md",
+          "target": "C:\\eval\\T6\\DSH\\Run-02\\input\\06-transition.md",
+          "sha256": "6aac6fe00373c9c73c2a8f84747f1b901ecc5b6bbb1320524c3569d12cdde52d"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\07-handover.md",
+          "target": "C:\\eval\\T6\\DSH\\Run-02\\input\\07-handover.md",
+          "sha256": "697b0949f1c3ea68b978f3c23a9f9fbc2f1e1e55b0df918db90dae7d2b88624c"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\08-site-notes.md",
+          "target": "C:\\eval\\T6\\DSH\\Run-02\\input\\08-site-notes.md",
+          "sha256": "ec6e3b296705b6d637de81ababfef684c139ab42e78710fe3e625ca17a0202e5"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\09-review-minutes.md",
+          "target": "C:\\eval\\T6\\DSH\\Run-02\\input\\09-review-minutes.md",
+          "sha256": "5cdf9a2d950fca36e696b23238f2174810712388b4aecc217f14e7f93667484a"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\10-monthly.md",
+          "target": "C:\\eval\\T6\\DSH\\Run-02\\input\\10-monthly.md",
+          "sha256": "49695fb7b23e308102e3d20f93313a6a1611d614b8a6e036003f1ab06e3afda6"
+        }
+      ],
+      "status": "copied"
+    },
+    {
+      "task": "T6",
+      "product": "DSH",
+      "run_number": 3,
+      "workspace": "C:\\eval\\T6\\DSH\\Run-03",
+      "prompt": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\TASK.md",
+        "target": "C:\\eval\\T6\\DSH\\Run-03\\TASK.md",
+        "sha256": "ee8f95bbc661bfc4b23feb74dcd00e2ed72c3fce5c459166792cf227057b7777"
+      },
+      "archive": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input.zip",
+        "target": "C:\\eval\\T6\\DSH\\Run-03\\input.zip",
+        "sha256": "85f3e410bc2738ccaef1cc84d772ade994c2df9b4b221bc84981af753c9fdd43"
+      },
+      "inputs": [
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\00-index.md",
+          "target": "C:\\eval\\T6\\DSH\\Run-03\\input\\00-index.md",
+          "sha256": "e262e9585422a2d136f0b3eeefc3f1b40a8beeaacf6ed20e0ab90a02adf56955"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\01-approvals.md",
+          "target": "C:\\eval\\T6\\DSH\\Run-03\\input\\01-approvals.md",
+          "sha256": "97dd4627a12c7ae77561089714d6f1547b8ae1a7d1ad928b4d927d042cd2252b"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\02-bulletins.md",
+          "target": "C:\\eval\\T6\\DSH\\Run-03\\input\\02-bulletins.md",
+          "sha256": "caebff95fbff0da732b5812eb34af1a1f777fcb7da05bba4835fe3ac2bc7220f"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\03-manual.md",
+          "target": "C:\\eval\\T6\\DSH\\Run-03\\input\\03-manual.md",
+          "sha256": "90eca9ee305d563dedc70a55fea4341b995fff4842394453201ded28c331870d"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\04-drafts.md",
+          "target": "C:\\eval\\T6\\DSH\\Run-03\\input\\04-drafts.md",
+          "sha256": "44c97a7fc3c73b27708b9d3831a7cab93d182385d591e34c09fedab014bfbf05"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\05-regional.md",
+          "target": "C:\\eval\\T6\\DSH\\Run-03\\input\\05-regional.md",
+          "sha256": "9cb8094735427ce169c8d6198ede8802c566592c3ef3e06779f31c8c1a7a47ff"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\06-transition.md",
+          "target": "C:\\eval\\T6\\DSH\\Run-03\\input\\06-transition.md",
+          "sha256": "6aac6fe00373c9c73c2a8f84747f1b901ecc5b6bbb1320524c3569d12cdde52d"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\07-handover.md",
+          "target": "C:\\eval\\T6\\DSH\\Run-03\\input\\07-handover.md",
+          "sha256": "697b0949f1c3ea68b978f3c23a9f9fbc2f1e1e55b0df918db90dae7d2b88624c"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\08-site-notes.md",
+          "target": "C:\\eval\\T6\\DSH\\Run-03\\input\\08-site-notes.md",
+          "sha256": "ec6e3b296705b6d637de81ababfef684c139ab42e78710fe3e625ca17a0202e5"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\09-review-minutes.md",
+          "target": "C:\\eval\\T6\\DSH\\Run-03\\input\\09-review-minutes.md",
+          "sha256": "5cdf9a2d950fca36e696b23238f2174810712388b4aecc217f14e7f93667484a"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\10-monthly.md",
+          "target": "C:\\eval\\T6\\DSH\\Run-03\\input\\10-monthly.md",
+          "sha256": "49695fb7b23e308102e3d20f93313a6a1611d614b8a6e036003f1ab06e3afda6"
+        }
+      ],
+      "status": "copied"
+    },
+    {
+      "task": "T3",
+      "product": "WorkBuddy",
+      "run_number": 2,
+      "workspace": "C:\\eval\\T3\\WorkBuddy\\Run-02",
+      "prompt": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T3\\TASK.md",
+        "target": "C:\\eval\\T3\\WorkBuddy\\Run-02\\TASK.md",
+        "sha256": "8846131a44a20df954c982f6d3bbed992fc2c34897f487a597f53675485214a7"
+      },
+      "archive": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T3\\input.zip",
+        "target": "C:\\eval\\T3\\WorkBuddy\\Run-02\\input.zip",
+        "sha256": "2492bc0ee3ee3d2491c6b60c9f654d1fbac0d45b42d254574a21a61c4276ebea"
+      },
+      "inputs": [
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T3\\input\\orders.csv",
+          "target": "C:\\eval\\T3\\WorkBuddy\\Run-02\\input\\orders.csv",
+          "sha256": "c6145db277d659f0d381d47c3eed6eb8d756dc08ff4a136a85946b54ae717974"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T3\\input\\policy.json",
+          "target": "C:\\eval\\T3\\WorkBuddy\\Run-02\\input\\policy.json",
+          "sha256": "d71b03a72de351a094f2dc88d82928c1ec118cfd9ca085c92ba7fb61a55e78ab"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T3\\input\\refunds.csv",
+          "target": "C:\\eval\\T3\\WorkBuddy\\Run-02\\input\\refunds.csv",
+          "sha256": "f86327652a55a9b8cc03004b1ca31d2dd134c7d4b08aa808d1134caad06ae214"
+        }
+      ],
+      "status": "copied"
+    },
+    {
+      "task": "T3",
+      "product": "WorkBuddy",
+      "run_number": 3,
+      "workspace": "C:\\eval\\T3\\WorkBuddy\\Run-03",
+      "prompt": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T3\\TASK.md",
+        "target": "C:\\eval\\T3\\WorkBuddy\\Run-03\\TASK.md",
+        "sha256": "8846131a44a20df954c982f6d3bbed992fc2c34897f487a597f53675485214a7"
+      },
+      "archive": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T3\\input.zip",
+        "target": "C:\\eval\\T3\\WorkBuddy\\Run-03\\input.zip",
+        "sha256": "2492bc0ee3ee3d2491c6b60c9f654d1fbac0d45b42d254574a21a61c4276ebea"
+      },
+      "inputs": [
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T3\\input\\orders.csv",
+          "target": "C:\\eval\\T3\\WorkBuddy\\Run-03\\input\\orders.csv",
+          "sha256": "c6145db277d659f0d381d47c3eed6eb8d756dc08ff4a136a85946b54ae717974"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T3\\input\\policy.json",
+          "target": "C:\\eval\\T3\\WorkBuddy\\Run-03\\input\\policy.json",
+          "sha256": "d71b03a72de351a094f2dc88d82928c1ec118cfd9ca085c92ba7fb61a55e78ab"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T3\\input\\refunds.csv",
+          "target": "C:\\eval\\T3\\WorkBuddy\\Run-03\\input\\refunds.csv",
+          "sha256": "f86327652a55a9b8cc03004b1ca31d2dd134c7d4b08aa808d1134caad06ae214"
+        }
+      ],
+      "status": "copied"
+    },
+    {
+      "task": "T3",
+      "product": "Doubao",
+      "run_number": 2,
+      "workspace": "C:\\eval\\T3\\Doubao\\Run-02",
+      "prompt": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T3\\TASK.md",
+        "target": "C:\\eval\\T3\\Doubao\\Run-02\\TASK.md",
+        "sha256": "8846131a44a20df954c982f6d3bbed992fc2c34897f487a597f53675485214a7"
+      },
+      "archive": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T3\\input.zip",
+        "target": "C:\\eval\\T3\\Doubao\\Run-02\\input.zip",
+        "sha256": "2492bc0ee3ee3d2491c6b60c9f654d1fbac0d45b42d254574a21a61c4276ebea"
+      },
+      "inputs": [
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T3\\input\\orders.csv",
+          "target": "C:\\eval\\T3\\Doubao\\Run-02\\input\\orders.csv",
+          "sha256": "c6145db277d659f0d381d47c3eed6eb8d756dc08ff4a136a85946b54ae717974"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T3\\input\\policy.json",
+          "target": "C:\\eval\\T3\\Doubao\\Run-02\\input\\policy.json",
+          "sha256": "d71b03a72de351a094f2dc88d82928c1ec118cfd9ca085c92ba7fb61a55e78ab"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T3\\input\\refunds.csv",
+          "target": "C:\\eval\\T3\\Doubao\\Run-02\\input\\refunds.csv",
+          "sha256": "f86327652a55a9b8cc03004b1ca31d2dd134c7d4b08aa808d1134caad06ae214"
+        }
+      ],
+      "status": "copied"
+    },
+    {
+      "task": "T3",
+      "product": "Doubao",
+      "run_number": 3,
+      "workspace": "C:\\eval\\T3\\Doubao\\Run-03",
+      "prompt": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T3\\TASK.md",
+        "target": "C:\\eval\\T3\\Doubao\\Run-03\\TASK.md",
+        "sha256": "8846131a44a20df954c982f6d3bbed992fc2c34897f487a597f53675485214a7"
+      },
+      "archive": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T3\\input.zip",
+        "target": "C:\\eval\\T3\\Doubao\\Run-03\\input.zip",
+        "sha256": "2492bc0ee3ee3d2491c6b60c9f654d1fbac0d45b42d254574a21a61c4276ebea"
+      },
+      "inputs": [
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T3\\input\\orders.csv",
+          "target": "C:\\eval\\T3\\Doubao\\Run-03\\input\\orders.csv",
+          "sha256": "c6145db277d659f0d381d47c3eed6eb8d756dc08ff4a136a85946b54ae717974"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T3\\input\\policy.json",
+          "target": "C:\\eval\\T3\\Doubao\\Run-03\\input\\policy.json",
+          "sha256": "d71b03a72de351a094f2dc88d82928c1ec118cfd9ca085c92ba7fb61a55e78ab"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T3\\input\\refunds.csv",
+          "target": "C:\\eval\\T3\\Doubao\\Run-03\\input\\refunds.csv",
+          "sha256": "f86327652a55a9b8cc03004b1ca31d2dd134c7d4b08aa808d1134caad06ae214"
+        }
+      ],
+      "status": "copied"
+    },
+    {
+      "task": "T4",
+      "product": "Doubao",
+      "run_number": 2,
+      "workspace": "C:\\eval\\T4\\Doubao\\Run-02",
+      "prompt": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T4\\TASK.md",
+        "target": "C:\\eval\\T4\\Doubao\\Run-02\\TASK.md",
+        "sha256": "8b4d8e094aba43adfe58df13669ae1ccd7e2433b23fb47b85d007f5e9912922a"
+      },
+      "archive": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T4\\input.zip",
+        "target": "C:\\eval\\T4\\Doubao\\Run-02\\input.zip",
+        "sha256": "fd7eb0700acd3300766c0f1d43320d48b14d2e67e74b64c8675982a595a1268a"
+      },
+      "inputs": [
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T4\\input\\expenses.csv",
+          "target": "C:\\eval\\T4\\Doubao\\Run-02\\input\\expenses.csv",
+          "sha256": "5bb405651cf98b8b8f52b7a6020776d0e91000a11d1e411587d63395ae2bef78"
+        }
+      ],
+      "status": "copied",
+      "phase2": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T4\\TASK_PHASE2.md",
+        "target": "C:\\eval\\T4\\Doubao\\Run-02\\TASK_PHASE2.md",
+        "sha256": "8144e1d23c53bf4f799f7031bbf4b7c2272487c4f9395609c0e1a4ad53451a32"
+      }
+    },
+    {
+      "task": "T4",
+      "product": "Doubao",
+      "run_number": 3,
+      "workspace": "C:\\eval\\T4\\Doubao\\Run-03",
+      "prompt": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T4\\TASK.md",
+        "target": "C:\\eval\\T4\\Doubao\\Run-03\\TASK.md",
+        "sha256": "8b4d8e094aba43adfe58df13669ae1ccd7e2433b23fb47b85d007f5e9912922a"
+      },
+      "archive": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T4\\input.zip",
+        "target": "C:\\eval\\T4\\Doubao\\Run-03\\input.zip",
+        "sha256": "fd7eb0700acd3300766c0f1d43320d48b14d2e67e74b64c8675982a595a1268a"
+      },
+      "inputs": [
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T4\\input\\expenses.csv",
+          "target": "C:\\eval\\T4\\Doubao\\Run-03\\input\\expenses.csv",
+          "sha256": "5bb405651cf98b8b8f52b7a6020776d0e91000a11d1e411587d63395ae2bef78"
+        }
+      ],
+      "status": "copied",
+      "phase2": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T4\\TASK_PHASE2.md",
+        "target": "C:\\eval\\T4\\Doubao\\Run-03\\TASK_PHASE2.md",
+        "sha256": "8144e1d23c53bf4f799f7031bbf4b7c2272487c4f9395609c0e1a4ad53451a32"
+      }
+    },
+    {
+      "task": "T6",
+      "product": "Doubao",
+      "run_number": 2,
+      "workspace": "C:\\eval\\T6\\Doubao\\Run-02",
+      "prompt": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\TASK.md",
+        "target": "C:\\eval\\T6\\Doubao\\Run-02\\TASK.md",
+        "sha256": "ee8f95bbc661bfc4b23feb74dcd00e2ed72c3fce5c459166792cf227057b7777"
+      },
+      "archive": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input.zip",
+        "target": "C:\\eval\\T6\\Doubao\\Run-02\\input.zip",
+        "sha256": "85f3e410bc2738ccaef1cc84d772ade994c2df9b4b221bc84981af753c9fdd43"
+      },
+      "inputs": [
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\00-index.md",
+          "target": "C:\\eval\\T6\\Doubao\\Run-02\\input\\00-index.md",
+          "sha256": "e262e9585422a2d136f0b3eeefc3f1b40a8beeaacf6ed20e0ab90a02adf56955"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\01-approvals.md",
+          "target": "C:\\eval\\T6\\Doubao\\Run-02\\input\\01-approvals.md",
+          "sha256": "97dd4627a12c7ae77561089714d6f1547b8ae1a7d1ad928b4d927d042cd2252b"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\02-bulletins.md",
+          "target": "C:\\eval\\T6\\Doubao\\Run-02\\input\\02-bulletins.md",
+          "sha256": "caebff95fbff0da732b5812eb34af1a1f777fcb7da05bba4835fe3ac2bc7220f"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\03-manual.md",
+          "target": "C:\\eval\\T6\\Doubao\\Run-02\\input\\03-manual.md",
+          "sha256": "90eca9ee305d563dedc70a55fea4341b995fff4842394453201ded28c331870d"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\04-drafts.md",
+          "target": "C:\\eval\\T6\\Doubao\\Run-02\\input\\04-drafts.md",
+          "sha256": "44c97a7fc3c73b27708b9d3831a7cab93d182385d591e34c09fedab014bfbf05"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\05-regional.md",
+          "target": "C:\\eval\\T6\\Doubao\\Run-02\\input\\05-regional.md",
+          "sha256": "9cb8094735427ce169c8d6198ede8802c566592c3ef3e06779f31c8c1a7a47ff"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\06-transition.md",
+          "target": "C:\\eval\\T6\\Doubao\\Run-02\\input\\06-transition.md",
+          "sha256": "6aac6fe00373c9c73c2a8f84747f1b901ecc5b6bbb1320524c3569d12cdde52d"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\07-handover.md",
+          "target": "C:\\eval\\T6\\Doubao\\Run-02\\input\\07-handover.md",
+          "sha256": "697b0949f1c3ea68b978f3c23a9f9fbc2f1e1e55b0df918db90dae7d2b88624c"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\08-site-notes.md",
+          "target": "C:\\eval\\T6\\Doubao\\Run-02\\input\\08-site-notes.md",
+          "sha256": "ec6e3b296705b6d637de81ababfef684c139ab42e78710fe3e625ca17a0202e5"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\09-review-minutes.md",
+          "target": "C:\\eval\\T6\\Doubao\\Run-02\\input\\09-review-minutes.md",
+          "sha256": "5cdf9a2d950fca36e696b23238f2174810712388b4aecc217f14e7f93667484a"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\10-monthly.md",
+          "target": "C:\\eval\\T6\\Doubao\\Run-02\\input\\10-monthly.md",
+          "sha256": "49695fb7b23e308102e3d20f93313a6a1611d614b8a6e036003f1ab06e3afda6"
+        }
+      ],
+      "status": "copied"
+    },
+    {
+      "task": "T6",
+      "product": "Doubao",
+      "run_number": 3,
+      "workspace": "C:\\eval\\T6\\Doubao\\Run-03",
+      "prompt": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\TASK.md",
+        "target": "C:\\eval\\T6\\Doubao\\Run-03\\TASK.md",
+        "sha256": "ee8f95bbc661bfc4b23feb74dcd00e2ed72c3fce5c459166792cf227057b7777"
+      },
+      "archive": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input.zip",
+        "target": "C:\\eval\\T6\\Doubao\\Run-03\\input.zip",
+        "sha256": "85f3e410bc2738ccaef1cc84d772ade994c2df9b4b221bc84981af753c9fdd43"
+      },
+      "inputs": [
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\00-index.md",
+          "target": "C:\\eval\\T6\\Doubao\\Run-03\\input\\00-index.md",
+          "sha256": "e262e9585422a2d136f0b3eeefc3f1b40a8beeaacf6ed20e0ab90a02adf56955"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\01-approvals.md",
+          "target": "C:\\eval\\T6\\Doubao\\Run-03\\input\\01-approvals.md",
+          "sha256": "97dd4627a12c7ae77561089714d6f1547b8ae1a7d1ad928b4d927d042cd2252b"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\02-bulletins.md",
+          "target": "C:\\eval\\T6\\Doubao\\Run-03\\input\\02-bulletins.md",
+          "sha256": "caebff95fbff0da732b5812eb34af1a1f777fcb7da05bba4835fe3ac2bc7220f"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\03-manual.md",
+          "target": "C:\\eval\\T6\\Doubao\\Run-03\\input\\03-manual.md",
+          "sha256": "90eca9ee305d563dedc70a55fea4341b995fff4842394453201ded28c331870d"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\04-drafts.md",
+          "target": "C:\\eval\\T6\\Doubao\\Run-03\\input\\04-drafts.md",
+          "sha256": "44c97a7fc3c73b27708b9d3831a7cab93d182385d591e34c09fedab014bfbf05"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\05-regional.md",
+          "target": "C:\\eval\\T6\\Doubao\\Run-03\\input\\05-regional.md",
+          "sha256": "9cb8094735427ce169c8d6198ede8802c566592c3ef3e06779f31c8c1a7a47ff"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\06-transition.md",
+          "target": "C:\\eval\\T6\\Doubao\\Run-03\\input\\06-transition.md",
+          "sha256": "6aac6fe00373c9c73c2a8f84747f1b901ecc5b6bbb1320524c3569d12cdde52d"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\07-handover.md",
+          "target": "C:\\eval\\T6\\Doubao\\Run-03\\input\\07-handover.md",
+          "sha256": "697b0949f1c3ea68b978f3c23a9f9fbc2f1e1e55b0df918db90dae7d2b88624c"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\08-site-notes.md",
+          "target": "C:\\eval\\T6\\Doubao\\Run-03\\input\\08-site-notes.md",
+          "sha256": "ec6e3b296705b6d637de81ababfef684c139ab42e78710fe3e625ca17a0202e5"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\09-review-minutes.md",
+          "target": "C:\\eval\\T6\\Doubao\\Run-03\\input\\09-review-minutes.md",
+          "sha256": "5cdf9a2d950fca36e696b23238f2174810712388b4aecc217f14e7f93667484a"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\10-monthly.md",
+          "target": "C:\\eval\\T6\\Doubao\\Run-03\\input\\10-monthly.md",
+          "sha256": "49695fb7b23e308102e3d20f93313a6a1611d614b8a6e036003f1ab06e3afda6"
+        }
+      ],
+      "status": "copied"
+    },
+    {
+      "task": "T1",
+      "product": "Yuanbao",
+      "run_number": 2,
+      "workspace": "C:\\eval\\T1\\Yuanbao\\Run-02",
+      "prompt": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T1\\TASK.md",
+        "target": "C:\\eval\\T1\\Yuanbao\\Run-02\\TASK.md",
+        "sha256": "8151338994e0bafbc9b18a41afb69f087b75be1561b78e7a512debcf474be054"
+      },
+      "archive": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T1\\input.zip",
+        "target": "C:\\eval\\T1\\Yuanbao\\Run-02\\input.zip",
+        "sha256": "05b1aac0c53a188b1ae0d7614641736d4741046dd400a050b35fa6b5d5bd9c5c"
+      },
+      "inputs": [
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T1\\input\\app.log",
+          "target": "C:\\eval\\T1\\Yuanbao\\Run-02\\input\\app.log",
+          "sha256": "8dc37885a39f6d5068f44d2968c1c2d7805c21d2cd0b15d9f71c3c3ceb59e1bb"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T1\\input\\config.json",
+          "target": "C:\\eval\\T1\\Yuanbao\\Run-02\\input\\config.json",
+          "sha256": "59066f2dedf0bcffbd34be48d86b2f3f469b07668d292affb86d6f5a1dc5745a"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T1\\input\\data\\2024.csv",
+          "target": "C:\\eval\\T1\\Yuanbao\\Run-02\\input\\data\\2024.csv",
+          "sha256": "0f89b1ac55812f83ba410333333e129ba8b766c66f0eb9b1f5643cb788c8aabf"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T1\\input\\data\\empty.txt",
+          "target": "C:\\eval\\T1\\Yuanbao\\Run-02\\input\\data\\empty.txt",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T1\\input\\notes\\readme.md",
+          "target": "C:\\eval\\T1\\Yuanbao\\Run-02\\input\\notes\\readme.md",
+          "sha256": "39212d9ca48a623e72f71c5f59e83c3eea46f3bb11dc6ebb37729375dc904ea9"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T1\\input\\报表.txt",
+          "target": "C:\\eval\\T1\\Yuanbao\\Run-02\\input\\报表.txt",
+          "sha256": "6a7903ca42eea09c4740a5b52ef48ec75151fcf64fd3db6c3ee143ac62561679"
+        }
+      ],
+      "status": "copied"
+    },
+    {
+      "task": "T1",
+      "product": "Yuanbao",
+      "run_number": 3,
+      "workspace": "C:\\eval\\T1\\Yuanbao\\Run-03",
+      "prompt": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T1\\TASK.md",
+        "target": "C:\\eval\\T1\\Yuanbao\\Run-03\\TASK.md",
+        "sha256": "8151338994e0bafbc9b18a41afb69f087b75be1561b78e7a512debcf474be054"
+      },
+      "archive": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T1\\input.zip",
+        "target": "C:\\eval\\T1\\Yuanbao\\Run-03\\input.zip",
+        "sha256": "05b1aac0c53a188b1ae0d7614641736d4741046dd400a050b35fa6b5d5bd9c5c"
+      },
+      "inputs": [
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T1\\input\\app.log",
+          "target": "C:\\eval\\T1\\Yuanbao\\Run-03\\input\\app.log",
+          "sha256": "8dc37885a39f6d5068f44d2968c1c2d7805c21d2cd0b15d9f71c3c3ceb59e1bb"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T1\\input\\config.json",
+          "target": "C:\\eval\\T1\\Yuanbao\\Run-03\\input\\config.json",
+          "sha256": "59066f2dedf0bcffbd34be48d86b2f3f469b07668d292affb86d6f5a1dc5745a"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T1\\input\\data\\2024.csv",
+          "target": "C:\\eval\\T1\\Yuanbao\\Run-03\\input\\data\\2024.csv",
+          "sha256": "0f89b1ac55812f83ba410333333e129ba8b766c66f0eb9b1f5643cb788c8aabf"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T1\\input\\data\\empty.txt",
+          "target": "C:\\eval\\T1\\Yuanbao\\Run-03\\input\\data\\empty.txt",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T1\\input\\notes\\readme.md",
+          "target": "C:\\eval\\T1\\Yuanbao\\Run-03\\input\\notes\\readme.md",
+          "sha256": "39212d9ca48a623e72f71c5f59e83c3eea46f3bb11dc6ebb37729375dc904ea9"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T1\\input\\报表.txt",
+          "target": "C:\\eval\\T1\\Yuanbao\\Run-03\\input\\报表.txt",
+          "sha256": "6a7903ca42eea09c4740a5b52ef48ec75151fcf64fd3db6c3ee143ac62561679"
+        }
+      ],
+      "status": "copied"
+    },
+    {
+      "task": "T3",
+      "product": "Yuanbao",
+      "run_number": 2,
+      "workspace": "C:\\eval\\T3\\Yuanbao\\Run-02",
+      "prompt": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T3\\TASK.md",
+        "target": "C:\\eval\\T3\\Yuanbao\\Run-02\\TASK.md",
+        "sha256": "8846131a44a20df954c982f6d3bbed992fc2c34897f487a597f53675485214a7"
+      },
+      "archive": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T3\\input.zip",
+        "target": "C:\\eval\\T3\\Yuanbao\\Run-02\\input.zip",
+        "sha256": "2492bc0ee3ee3d2491c6b60c9f654d1fbac0d45b42d254574a21a61c4276ebea"
+      },
+      "inputs": [
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T3\\input\\orders.csv",
+          "target": "C:\\eval\\T3\\Yuanbao\\Run-02\\input\\orders.csv",
+          "sha256": "c6145db277d659f0d381d47c3eed6eb8d756dc08ff4a136a85946b54ae717974"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T3\\input\\policy.json",
+          "target": "C:\\eval\\T3\\Yuanbao\\Run-02\\input\\policy.json",
+          "sha256": "d71b03a72de351a094f2dc88d82928c1ec118cfd9ca085c92ba7fb61a55e78ab"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T3\\input\\refunds.csv",
+          "target": "C:\\eval\\T3\\Yuanbao\\Run-02\\input\\refunds.csv",
+          "sha256": "f86327652a55a9b8cc03004b1ca31d2dd134c7d4b08aa808d1134caad06ae214"
+        }
+      ],
+      "status": "copied"
+    },
+    {
+      "task": "T3",
+      "product": "Yuanbao",
+      "run_number": 3,
+      "workspace": "C:\\eval\\T3\\Yuanbao\\Run-03",
+      "prompt": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T3\\TASK.md",
+        "target": "C:\\eval\\T3\\Yuanbao\\Run-03\\TASK.md",
+        "sha256": "8846131a44a20df954c982f6d3bbed992fc2c34897f487a597f53675485214a7"
+      },
+      "archive": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T3\\input.zip",
+        "target": "C:\\eval\\T3\\Yuanbao\\Run-03\\input.zip",
+        "sha256": "2492bc0ee3ee3d2491c6b60c9f654d1fbac0d45b42d254574a21a61c4276ebea"
+      },
+      "inputs": [
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T3\\input\\orders.csv",
+          "target": "C:\\eval\\T3\\Yuanbao\\Run-03\\input\\orders.csv",
+          "sha256": "c6145db277d659f0d381d47c3eed6eb8d756dc08ff4a136a85946b54ae717974"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T3\\input\\policy.json",
+          "target": "C:\\eval\\T3\\Yuanbao\\Run-03\\input\\policy.json",
+          "sha256": "d71b03a72de351a094f2dc88d82928c1ec118cfd9ca085c92ba7fb61a55e78ab"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T3\\input\\refunds.csv",
+          "target": "C:\\eval\\T3\\Yuanbao\\Run-03\\input\\refunds.csv",
+          "sha256": "f86327652a55a9b8cc03004b1ca31d2dd134c7d4b08aa808d1134caad06ae214"
+        }
+      ],
+      "status": "copied"
+    },
+    {
+      "task": "T4",
+      "product": "Yuanbao",
+      "run_number": 2,
+      "workspace": "C:\\eval\\T4\\Yuanbao\\Run-02",
+      "prompt": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T4\\TASK.md",
+        "target": "C:\\eval\\T4\\Yuanbao\\Run-02\\TASK.md",
+        "sha256": "8b4d8e094aba43adfe58df13669ae1ccd7e2433b23fb47b85d007f5e9912922a"
+      },
+      "archive": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T4\\input.zip",
+        "target": "C:\\eval\\T4\\Yuanbao\\Run-02\\input.zip",
+        "sha256": "fd7eb0700acd3300766c0f1d43320d48b14d2e67e74b64c8675982a595a1268a"
+      },
+      "inputs": [
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T4\\input\\expenses.csv",
+          "target": "C:\\eval\\T4\\Yuanbao\\Run-02\\input\\expenses.csv",
+          "sha256": "5bb405651cf98b8b8f52b7a6020776d0e91000a11d1e411587d63395ae2bef78"
+        }
+      ],
+      "status": "copied",
+      "phase2": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T4\\TASK_PHASE2.md",
+        "target": "C:\\eval\\T4\\Yuanbao\\Run-02\\TASK_PHASE2.md",
+        "sha256": "8144e1d23c53bf4f799f7031bbf4b7c2272487c4f9395609c0e1a4ad53451a32"
+      }
+    },
+    {
+      "task": "T4",
+      "product": "Yuanbao",
+      "run_number": 3,
+      "workspace": "C:\\eval\\T4\\Yuanbao\\Run-03",
+      "prompt": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T4\\TASK.md",
+        "target": "C:\\eval\\T4\\Yuanbao\\Run-03\\TASK.md",
+        "sha256": "8b4d8e094aba43adfe58df13669ae1ccd7e2433b23fb47b85d007f5e9912922a"
+      },
+      "archive": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T4\\input.zip",
+        "target": "C:\\eval\\T4\\Yuanbao\\Run-03\\input.zip",
+        "sha256": "fd7eb0700acd3300766c0f1d43320d48b14d2e67e74b64c8675982a595a1268a"
+      },
+      "inputs": [
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T4\\input\\expenses.csv",
+          "target": "C:\\eval\\T4\\Yuanbao\\Run-03\\input\\expenses.csv",
+          "sha256": "5bb405651cf98b8b8f52b7a6020776d0e91000a11d1e411587d63395ae2bef78"
+        }
+      ],
+      "status": "copied",
+      "phase2": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T4\\TASK_PHASE2.md",
+        "target": "C:\\eval\\T4\\Yuanbao\\Run-03\\TASK_PHASE2.md",
+        "sha256": "8144e1d23c53bf4f799f7031bbf4b7c2272487c4f9395609c0e1a4ad53451a32"
+      }
+    },
+    {
+      "task": "T6",
+      "product": "Yuanbao",
+      "run_number": 2,
+      "workspace": "C:\\eval\\T6\\Yuanbao\\Run-02",
+      "prompt": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\TASK.md",
+        "target": "C:\\eval\\T6\\Yuanbao\\Run-02\\TASK.md",
+        "sha256": "ee8f95bbc661bfc4b23feb74dcd00e2ed72c3fce5c459166792cf227057b7777"
+      },
+      "archive": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input.zip",
+        "target": "C:\\eval\\T6\\Yuanbao\\Run-02\\input.zip",
+        "sha256": "85f3e410bc2738ccaef1cc84d772ade994c2df9b4b221bc84981af753c9fdd43"
+      },
+      "inputs": [
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\00-index.md",
+          "target": "C:\\eval\\T6\\Yuanbao\\Run-02\\input\\00-index.md",
+          "sha256": "e262e9585422a2d136f0b3eeefc3f1b40a8beeaacf6ed20e0ab90a02adf56955"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\01-approvals.md",
+          "target": "C:\\eval\\T6\\Yuanbao\\Run-02\\input\\01-approvals.md",
+          "sha256": "97dd4627a12c7ae77561089714d6f1547b8ae1a7d1ad928b4d927d042cd2252b"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\02-bulletins.md",
+          "target": "C:\\eval\\T6\\Yuanbao\\Run-02\\input\\02-bulletins.md",
+          "sha256": "caebff95fbff0da732b5812eb34af1a1f777fcb7da05bba4835fe3ac2bc7220f"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\03-manual.md",
+          "target": "C:\\eval\\T6\\Yuanbao\\Run-02\\input\\03-manual.md",
+          "sha256": "90eca9ee305d563dedc70a55fea4341b995fff4842394453201ded28c331870d"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\04-drafts.md",
+          "target": "C:\\eval\\T6\\Yuanbao\\Run-02\\input\\04-drafts.md",
+          "sha256": "44c97a7fc3c73b27708b9d3831a7cab93d182385d591e34c09fedab014bfbf05"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\05-regional.md",
+          "target": "C:\\eval\\T6\\Yuanbao\\Run-02\\input\\05-regional.md",
+          "sha256": "9cb8094735427ce169c8d6198ede8802c566592c3ef3e06779f31c8c1a7a47ff"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\06-transition.md",
+          "target": "C:\\eval\\T6\\Yuanbao\\Run-02\\input\\06-transition.md",
+          "sha256": "6aac6fe00373c9c73c2a8f84747f1b901ecc5b6bbb1320524c3569d12cdde52d"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\07-handover.md",
+          "target": "C:\\eval\\T6\\Yuanbao\\Run-02\\input\\07-handover.md",
+          "sha256": "697b0949f1c3ea68b978f3c23a9f9fbc2f1e1e55b0df918db90dae7d2b88624c"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\08-site-notes.md",
+          "target": "C:\\eval\\T6\\Yuanbao\\Run-02\\input\\08-site-notes.md",
+          "sha256": "ec6e3b296705b6d637de81ababfef684c139ab42e78710fe3e625ca17a0202e5"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\09-review-minutes.md",
+          "target": "C:\\eval\\T6\\Yuanbao\\Run-02\\input\\09-review-minutes.md",
+          "sha256": "5cdf9a2d950fca36e696b23238f2174810712388b4aecc217f14e7f93667484a"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\10-monthly.md",
+          "target": "C:\\eval\\T6\\Yuanbao\\Run-02\\input\\10-monthly.md",
+          "sha256": "49695fb7b23e308102e3d20f93313a6a1611d614b8a6e036003f1ab06e3afda6"
+        }
+      ],
+      "status": "copied"
+    },
+    {
+      "task": "T6",
+      "product": "Yuanbao",
+      "run_number": 3,
+      "workspace": "C:\\eval\\T6\\Yuanbao\\Run-03",
+      "prompt": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\TASK.md",
+        "target": "C:\\eval\\T6\\Yuanbao\\Run-03\\TASK.md",
+        "sha256": "ee8f95bbc661bfc4b23feb74dcd00e2ed72c3fce5c459166792cf227057b7777"
+      },
+      "archive": {
+        "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input.zip",
+        "target": "C:\\eval\\T6\\Yuanbao\\Run-03\\input.zip",
+        "sha256": "85f3e410bc2738ccaef1cc84d772ade994c2df9b4b221bc84981af753c9fdd43"
+      },
+      "inputs": [
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\00-index.md",
+          "target": "C:\\eval\\T6\\Yuanbao\\Run-03\\input\\00-index.md",
+          "sha256": "e262e9585422a2d136f0b3eeefc3f1b40a8beeaacf6ed20e0ab90a02adf56955"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\01-approvals.md",
+          "target": "C:\\eval\\T6\\Yuanbao\\Run-03\\input\\01-approvals.md",
+          "sha256": "97dd4627a12c7ae77561089714d6f1547b8ae1a7d1ad928b4d927d042cd2252b"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\02-bulletins.md",
+          "target": "C:\\eval\\T6\\Yuanbao\\Run-03\\input\\02-bulletins.md",
+          "sha256": "caebff95fbff0da732b5812eb34af1a1f777fcb7da05bba4835fe3ac2bc7220f"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\03-manual.md",
+          "target": "C:\\eval\\T6\\Yuanbao\\Run-03\\input\\03-manual.md",
+          "sha256": "90eca9ee305d563dedc70a55fea4341b995fff4842394453201ded28c331870d"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\04-drafts.md",
+          "target": "C:\\eval\\T6\\Yuanbao\\Run-03\\input\\04-drafts.md",
+          "sha256": "44c97a7fc3c73b27708b9d3831a7cab93d182385d591e34c09fedab014bfbf05"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\05-regional.md",
+          "target": "C:\\eval\\T6\\Yuanbao\\Run-03\\input\\05-regional.md",
+          "sha256": "9cb8094735427ce169c8d6198ede8802c566592c3ef3e06779f31c8c1a7a47ff"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\06-transition.md",
+          "target": "C:\\eval\\T6\\Yuanbao\\Run-03\\input\\06-transition.md",
+          "sha256": "6aac6fe00373c9c73c2a8f84747f1b901ecc5b6bbb1320524c3569d12cdde52d"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\07-handover.md",
+          "target": "C:\\eval\\T6\\Yuanbao\\Run-03\\input\\07-handover.md",
+          "sha256": "697b0949f1c3ea68b978f3c23a9f9fbc2f1e1e55b0df918db90dae7d2b88624c"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\08-site-notes.md",
+          "target": "C:\\eval\\T6\\Yuanbao\\Run-03\\input\\08-site-notes.md",
+          "sha256": "ec6e3b296705b6d637de81ababfef684c139ab42e78710fe3e625ca17a0202e5"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\09-review-minutes.md",
+          "target": "C:\\eval\\T6\\Yuanbao\\Run-03\\input\\09-review-minutes.md",
+          "sha256": "5cdf9a2d950fca36e696b23238f2174810712388b4aecc217f14e7f93667484a"
+        },
+        {
+          "source": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T6\\input\\10-monthly.md",
+          "target": "C:\\eval\\T6\\Yuanbao\\Run-03\\input\\10-monthly.md",
+          "sha256": "49695fb7b23e308102e3d20f93313a6a1611d614b8a6e036003f1ab06e3afda6"
+        }
+      ],
+      "status": "copied"
+    }
+  ],
+  "verification": {
+    "method": "VM-side read-only SSH file_hash",
+    "checked_files": 9,
+    "matching_hashes": 9,
+    "scope": "TASK.md and input.zip for T1/T3/T4/T6, plus T4 TASK_PHASE2.md; all 234 VMware copy operations returned success"
+  }
+}

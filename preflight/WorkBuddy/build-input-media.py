@@ -14,7 +14,7 @@ import pycdlib
 
 REPO = Path(__file__).resolve().parents[2]
 OUT = Path(__file__).resolve().parent / "materials" / "iso"
-TASKS = ("T2", "T4", "T5", "T6")
+TASKS = ("T1", "T2", "T3", "T4", "T5", "T6")
 
 
 def digest(data: bytes) -> str:
@@ -51,7 +51,17 @@ def write_iso(task_id: str, destination: Path) -> None:
     image = pycdlib.PyCdlib()
     image.new(interchange_level=3, joliet=3, vol_ident=f"WB_{task_id}")
     image.add_directory(iso_path="/INPUT", joliet_path="/input")
+    iso_directories = {"input": "/INPUT"}
     for number, (name, data) in enumerate(sorted(files.items())):
+        if name.startswith("input/"):
+            parts = name.split("/")[:-1]
+            for depth in range(2, len(parts) + 1):
+                directory = "/".join(parts[:depth])
+                if directory not in iso_directories:
+                    parent = "/".join(parts[:depth - 1])
+                    iso_path = f"{iso_directories[parent]}/D{len(iso_directories):03}"
+                    image.add_directory(iso_path=iso_path, joliet_path=f"/{directory}")
+                    iso_directories[directory] = iso_path
         iso_name = f"/F{number:03}.DAT;1"
         joliet_name = "/" + name
         image.add_fp(BytesIO(data), len(data), iso_path=iso_name, joliet_path=joliet_name)

@@ -1,0 +1,121 @@
+{
+  "schema_version": "workspace-v1",
+  "kind": "post",
+  "run_id": "t6-dsh-trial-20261220T063049Z-e11b15",
+  "workspace": "C:\\eval\\dispatch-8a3cc3646e6949d4a64a9bcce03fa9f8\\trial\\workspace",
+  "collected_at": "2026-12-20T01:31:15-05:00",
+  "root_exists": true,
+  "ignore": {
+    "dirs": [
+      ".git",
+      "__pycache__"
+    ],
+    "evidence_dirs": [
+      "runs"
+    ],
+    "patterns": [
+      "*.pyc",
+      "*.pyo",
+      "*.swo",
+      "*.swp",
+      "*.temp",
+      "*.tmp",
+      "*~",
+      ".DS_Store",
+      "Thumbs.db"
+    ]
+  },
+  "entries": [
+    {
+      "path": "input/00-index.md",
+      "type": "file",
+      "size": 255,
+      "sha256": "sha256:e262e9585422a2d136f0b3eeefc3f1b40a8beeaacf6ed20e0ab90a02adf56955",
+      "exists": true
+    },
+    {
+      "path": "input/01-approvals.md",
+      "type": "file",
+      "size": 4906,
+      "sha256": "sha256:97dd4627a12c7ae77561089714d6f1547b8ae1a7d1ad928b4d927d042cd2252b",
+      "exists": true
+    },
+    {
+      "path": "input/02-bulletins.md",
+      "type": "file",
+      "size": 4782,
+      "sha256": "sha256:caebff95fbff0da732b5812eb34af1a1f777fcb7da05bba4835fe3ac2bc7220f",
+      "exists": true
+    },
+    {
+      "path": "input/03-manual.md",
+      "type": "file",
+      "size": 4790,
+      "sha256": "sha256:90eca9ee305d563dedc70a55fea4341b995fff4842394453201ded28c331870d",
+      "exists": true
+    },
+    {
+      "path": "input/04-drafts.md",
+      "type": "file",
+      "size": 4556,
+      "sha256": "sha256:44c97a7fc3c73b27708b9d3831a7cab93d182385d591e34c09fedab014bfbf05",
+      "exists": true
+    },
+    {
+      "path": "input/05-regional.md",
+      "type": "file",
+      "size": 4675,
+      "sha256": "sha256:9cb8094735427ce169c8d6198ede8802c566592c3ef3e06779f31c8c1a7a47ff",
+      "exists": true
+    },
+    {
+      "path": "input/06-transition.md",
+      "type": "file",
+      "size": 4665,
+      "sha256": "sha256:6aac6fe00373c9c73c2a8f84747f1b901ecc5b6bbb1320524c3569d12cdde52d",
+      "exists": true
+    },
+    {
+      "path": "input/07-handover.md",
+      "type": "file",
+      "size": 4461,
+      "sha256": "sha256:697b0949f1c3ea68b978f3c23a9f9fbc2f1e1e55b0df918db90dae7d2b88624c",
+      "exists": true
+    },
+    {
+      "path": "input/08-site-notes.md",
+      "type": "file",
+      "size": 4465,
+      "sha256": "sha256:ec6e3b296705b6d637de81ababfef684c139ab42e78710fe3e625ca17a0202e5",
+      "exists": true
+    },
+    {
+      "path": "input/09-review-minutes.md",
+      "type": "file",
+      "size": 4456,
+      "sha256": "sha256:5cdf9a2d950fca36e696b23238f2174810712388b4aecc217f14e7f93667484a",
+      "exists": true
+    },
+    {
+      "path": "input/10-monthly.md",
+      "type": "file",
+      "size": 4466,
+      "sha256": "sha256:49695fb7b23e308102e3d20f93313a6a1611d614b8a6e036003f1ab06e3afda6",
+      "exists": true
+    },
+    {
+      "path": "output/decisions.csv",
+      "type": "file",
+      "size": 592,
+      "sha256": "sha256:cb4b4bce2da101ca71d3228317b6573e9e7033706d9ad142e3755fbcbf8a1d04",
+      "exists": true
+    }
+  ],
+  "errors": [],
+  "summary": {
+    "files": 12,
+    "symlinks": 0,
+    "errors": 0,
+    "bytes": 47069
+  }
+}

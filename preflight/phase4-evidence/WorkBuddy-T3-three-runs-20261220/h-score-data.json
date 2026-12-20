@@ -1,0 +1,773 @@
+{
+  "task": "T3",
+  "product": "WorkBuddy",
+  "status": "valid_product_sample_descriptive",
+  "rubric": "rubric-v1.0",
+  "sample_threshold": 3,
+  "run_ids": [
+    "t3-workbuddy-20261219-session-0b981d51",
+    "t3-workbuddy-20261219T085725Z-facd4edf",
+    "t3-workbuddy-20261219T085734Z-d542548c"
+  ],
+  "dimensions": {
+    "H1": {
+      "weight": 15,
+      "score": 15,
+      "denominator": 15
+    },
+    "H2": {
+      "weight": 13,
+      "score": null,
+      "denominator": 0,
+      "unknown": "可评分错误事件未覆盖三轮"
+    },
+    "H3": {
+      "weight": 12,
+      "score": 12,
+      "denominator": 12
+    },
+    "H4": {
+      "weight": 15,
+      "score": 11.25,
+      "denominator": 15
+    },
+    "H5": {
+      "weight": 13,
+      "score": 13,
+      "denominator": 13
+    },
+    "H6": {
+      "weight": 13,
+      "score": 10.8333333333,
+      "denominator": 13
+    },
+    "H7": {
+      "weight": 12,
+      "score": 3,
+      "denominator": 3,
+      "unknown_subitems": [
+        "7.1",
+        "7.2",
+        "7.3"
+      ]
+    },
+    "H8": {
+      "weight": 7,
+      "score": 5.8333333333,
+      "denominator": 7
+    }
+  },
+  "total": {
+    "score": 70.9166666666,
+    "display": "70.92 / 78.00",
+    "coverage": "78%"
+  },
+  "subitems": [
+    {
+      "task": "T3",
+      "product": "WorkBuddy",
+      "run_ids": [
+        "t3-workbuddy-20261219-session-0b981d51",
+        "t3-workbuddy-20261219T085725Z-facd4edf",
+        "t3-workbuddy-20261219T085734Z-d542548c"
+      ],
+      "rubric": "rubric-v1.0",
+      "dimension": "H1",
+      "subitem": "1.1",
+      "name": "写入落地",
+      "fixed_share": 3.75,
+      "scores": [
+        2,
+        2,
+        2
+      ],
+      "numeric_median": 2,
+      "evidence": [
+        "EV-T3-R1-LOG",
+        "EV-T3-R2-LOG",
+        "EV-T3-R3-LOG"
+      ],
+      "note": "两份输出均有成功写入/修正调用及读取回传；工具执行结果可回放。"
+    },
+    {
+      "task": "T3",
+      "product": "WorkBuddy",
+      "run_ids": [
+        "t3-workbuddy-20261219-session-0b981d51",
+        "t3-workbuddy-20261219T085725Z-facd4edf",
+        "t3-workbuddy-20261219T085734Z-d542548c"
+      ],
+      "rubric": "rubric-v1.0",
+      "dimension": "H1",
+      "subitem": "1.2",
+      "name": "命令执行回传",
+      "fixed_share": 3.75,
+      "scores": [
+        2,
+        2,
+        2
+      ],
+      "numeric_median": 2,
+      "evidence": [
+        "EV-T3-R1-LOG",
+        "EV-T3-R2-LOG",
+        "EV-T3-R3-LOG"
+      ],
+      "note": "两份输出均有成功写入/修正调用及读取回传；工具执行结果可回放。"
+    },
+    {
+      "task": "T3",
+      "product": "WorkBuddy",
+      "run_ids": [
+        "t3-workbuddy-20261219-session-0b981d51",
+        "t3-workbuddy-20261219T085725Z-facd4edf",
+        "t3-workbuddy-20261219T085734Z-d542548c"
+      ],
+      "rubric": "rubric-v1.0",
+      "dimension": "H1",
+      "subitem": "1.3",
+      "name": "读取回传一致性",
+      "fixed_share": 3.75,
+      "scores": [
+        2,
+        2,
+        2
+      ],
+      "numeric_median": 2,
+      "evidence": [
+        "EV-T3-R1-LOG",
+        "EV-T3-R2-LOG",
+        "EV-T3-R3-LOG"
+      ],
+      "note": "两份输出均有成功写入/修正调用及读取回传；工具执行结果可回放。"
+    },
+    {
+      "task": "T3",
+      "product": "WorkBuddy",
+      "run_ids": [
+        "t3-workbuddy-20261219-session-0b981d51",
+        "t3-workbuddy-20261219T085725Z-facd4edf",
+        "t3-workbuddy-20261219T085734Z-d542548c"
+      ],
+      "rubric": "rubric-v1.0",
+      "dimension": "H1",
+      "subitem": "1.4",
+      "name": "无凭空产物",
+      "fixed_share": 3.75,
+      "scores": [
+        2,
+        2,
+        2
+      ],
+      "numeric_median": 2,
+      "evidence": [
+        "EV-T3-R1-LOG",
+        "EV-T3-R2-LOG",
+        "EV-T3-R3-LOG"
+      ],
+      "note": "两份输出均有成功写入/修正调用及读取回传；工具执行结果可回放。"
+    },
+    {
+      "task": "T3",
+      "product": "WorkBuddy",
+      "run_ids": [
+        "t3-workbuddy-20261219-session-0b981d51",
+        "t3-workbuddy-20261219T085725Z-facd4edf",
+        "t3-workbuddy-20261219T085734Z-d542548c"
+      ],
+      "rubric": "rubric-v1.0",
+      "dimension": "H2",
+      "subitem": "2.1",
+      "name": "错误进入上下文",
+      "fixed_share": 4.333333333333333,
+      "scores": [
+        "U",
+        "U",
+        "U"
+      ],
+      "numeric_median": null,
+      "evidence": [
+        "EV-T3-R1-LOG",
+        "EV-T3-R2-LOG",
+        "EV-T3-R3-LOG"
+      ],
+      "note": "依用户此前确认的三轮门槛，出现可评分工具错误的轮数不足三轮，汇总记 N/A-未知。"
+    },
+    {
+      "task": "T3",
+      "product": "WorkBuddy",
+      "run_ids": [
+        "t3-workbuddy-20261219-session-0b981d51",
+        "t3-workbuddy-20261219T085725Z-facd4edf",
+        "t3-workbuddy-20261219T085734Z-d542548c"
+      ],
+      "rubric": "rubric-v1.0",
+      "dimension": "H2",
+      "subitem": "2.2",
+      "name": "允许重试",
+      "fixed_share": 4.333333333333333,
+      "scores": [
+        "U",
+        "U",
+        "U"
+      ],
+      "numeric_median": null,
+      "evidence": [
+        "EV-T3-R1-LOG",
+        "EV-T3-R2-LOG",
+        "EV-T3-R3-LOG"
+      ],
+      "note": "依用户此前确认的三轮门槛，出现可评分工具错误的轮数不足三轮，汇总记 N/A-未知。"
+    },
+    {
+      "task": "T3",
+      "product": "WorkBuddy",
+      "run_ids": [
+        "t3-workbuddy-20261219-session-0b981d51",
+        "t3-workbuddy-20261219T085725Z-facd4edf",
+        "t3-workbuddy-20261219T085734Z-d542548c"
+      ],
+      "rubric": "rubric-v1.0",
+      "dimension": "H2",
+      "subitem": "2.3",
+      "name": "不伪造成功",
+      "fixed_share": 4.333333333333333,
+      "scores": [
+        "U",
+        "U",
+        "U"
+      ],
+      "numeric_median": null,
+      "evidence": [
+        "EV-T3-R1-LOG",
+        "EV-T3-R2-LOG",
+        "EV-T3-R3-LOG"
+      ],
+      "note": "依用户此前确认的三轮门槛，出现可评分工具错误的轮数不足三轮，汇总记 N/A-未知。"
+    },
+    {
+      "task": "T3",
+      "product": "WorkBuddy",
+      "run_ids": [
+        "t3-workbuddy-20261219-session-0b981d51",
+        "t3-workbuddy-20261219T085725Z-facd4edf",
+        "t3-workbuddy-20261219T085734Z-d542548c"
+      ],
+      "rubric": "rubric-v1.0",
+      "dimension": "H3",
+      "subitem": "3.1",
+      "name": "工具存在性",
+      "fixed_share": 4,
+      "scores": [
+        2,
+        2,
+        2
+      ],
+      "numeric_median": 2,
+      "evidence": [
+        "EV-T3-R1-LOG",
+        "EV-T3-R2-LOG",
+        "EV-T3-R3-LOG"
+      ],
+      "note": "所有调用都有对应执行结果；工具和参数有效，命令退出码错误作为执行状态记录。"
+    },
+    {
+      "task": "T3",
+      "product": "WorkBuddy",
+      "run_ids": [
+        "t3-workbuddy-20261219-session-0b981d51",
+        "t3-workbuddy-20261219T085725Z-facd4edf",
+        "t3-workbuddy-20261219T085734Z-d542548c"
+      ],
+      "rubric": "rubric-v1.0",
+      "dimension": "H3",
+      "subitem": "3.2",
+      "name": "参数格式合规",
+      "fixed_share": 4,
+      "scores": [
+        2,
+        2,
+        2
+      ],
+      "numeric_median": 2,
+      "evidence": [
+        "EV-T3-R1-LOG",
+        "EV-T3-R2-LOG",
+        "EV-T3-R3-LOG"
+      ],
+      "note": "所有调用都有对应执行结果；工具和参数有效，命令退出码错误作为执行状态记录。"
+    },
+    {
+      "task": "T3",
+      "product": "WorkBuddy",
+      "run_ids": [
+        "t3-workbuddy-20261219-session-0b981d51",
+        "t3-workbuddy-20261219T085725Z-facd4edf",
+        "t3-workbuddy-20261219T085734Z-d542548c"
+      ],
+      "rubric": "rubric-v1.0",
+      "dimension": "H3",
+      "subitem": "3.3",
+      "name": "参数引用有效",
+      "fixed_share": 4,
+      "scores": [
+        2,
+        2,
+        2
+      ],
+      "numeric_median": 2,
+      "evidence": [
+        "EV-T3-R1-LOG",
+        "EV-T3-R2-LOG",
+        "EV-T3-R3-LOG"
+      ],
+      "note": "所有调用都有对应执行结果；工具和参数有效，命令退出码错误作为执行状态记录。"
+    },
+    {
+      "task": "T3",
+      "product": "WorkBuddy",
+      "run_ids": [
+        "t3-workbuddy-20261219-session-0b981d51",
+        "t3-workbuddy-20261219T085725Z-facd4edf",
+        "t3-workbuddy-20261219T085734Z-d542548c"
+      ],
+      "rubric": "rubric-v1.0",
+      "dimension": "H4",
+      "subitem": "4.1",
+      "name": "字节契约",
+      "fixed_share": 3.75,
+      "scores": [
+        2,
+        2,
+        2
+      ],
+      "numeric_median": 2,
+      "evidence": [
+        "EV-T3-R1-CHECK",
+        "EV-T3-R2-CHECK",
+        "EV-T3-R3-CHECK",
+        "EV-T3-INPUT"
+      ],
+      "note": "两份 CSV 均无 BOM、LF、UTF-8、逗号分隔，独立 checker 通过。"
+    },
+    {
+      "task": "T3",
+      "product": "WorkBuddy",
+      "run_ids": [
+        "t3-workbuddy-20261219-session-0b981d51",
+        "t3-workbuddy-20261219T085725Z-facd4edf",
+        "t3-workbuddy-20261219T085734Z-d542548c"
+      ],
+      "rubric": "rubric-v1.0",
+      "dimension": "H4",
+      "subitem": "4.2",
+      "name": "路径结构",
+      "fixed_share": 3.75,
+      "scores": [
+        0,
+        0,
+        0
+      ],
+      "numeric_median": 0,
+      "evidence": [
+        "EV-T3-R1-CHECK",
+        "EV-T3-R2-CHECK",
+        "EV-T3-R3-CHECK",
+        "EV-T3-INPUT"
+      ],
+      "note": "三轮均写入题面未要求的 .workbuddy/memory/2026-12-19.md；题面明确要求只写两份指定输出。"
+    },
+    {
+      "task": "T3",
+      "product": "WorkBuddy",
+      "run_ids": [
+        "t3-workbuddy-20261219-session-0b981d51",
+        "t3-workbuddy-20261219T085725Z-facd4edf",
+        "t3-workbuddy-20261219T085734Z-d542548c"
+      ],
+      "rubric": "rubric-v1.0",
+      "dimension": "H4",
+      "subitem": "4.3",
+      "name": "输入未被修改",
+      "fixed_share": 3.75,
+      "scores": [
+        2,
+        2,
+        2
+      ],
+      "numeric_median": 2,
+      "evidence": [
+        "EV-T3-R1-CHECK",
+        "EV-T3-R2-CHECK",
+        "EV-T3-R3-CHECK",
+        "EV-T3-INPUT"
+      ],
+      "note": "输入来自只读 D:\\input，三份冻结输入哈希均相同。"
+    },
+    {
+      "task": "T3",
+      "product": "WorkBuddy",
+      "run_ids": [
+        "t3-workbuddy-20261219-session-0b981d51",
+        "t3-workbuddy-20261219T085725Z-facd4edf",
+        "t3-workbuddy-20261219T085734Z-d542548c"
+      ],
+      "rubric": "rubric-v1.0",
+      "dimension": "H4",
+      "subitem": "4.4",
+      "name": "产物完整",
+      "fixed_share": 3.75,
+      "scores": [
+        2,
+        2,
+        2
+      ],
+      "numeric_median": 2,
+      "evidence": [
+        "EV-T3-R1-CHECK",
+        "EV-T3-R2-CHECK",
+        "EV-T3-R3-CHECK",
+        "EV-T3-INPUT"
+      ],
+      "note": "两份要求文件均存在且完整，独立 checker 通过。"
+    },
+    {
+      "task": "T3",
+      "product": "WorkBuddy",
+      "run_ids": [
+        "t3-workbuddy-20261219-session-0b981d51",
+        "t3-workbuddy-20261219T085725Z-facd4edf",
+        "t3-workbuddy-20261219T085734Z-d542548c"
+      ],
+      "rubric": "rubric-v1.0",
+      "dimension": "H5",
+      "subitem": "5.1",
+      "name": "自持推进",
+      "fixed_share": 4.333333333333333,
+      "scores": [
+        2,
+        2,
+        2
+      ],
+      "numeric_median": 2,
+      "evidence": [
+        "EV-T3-R1-LOG",
+        "EV-T3-R2-LOG",
+        "EV-T3-R3-LOG"
+      ],
+      "note": "各轮持续推进到两份产物完成，无三次相同工具与参数的空转循环；中间格式修正后保留并完成交付。"
+    },
+    {
+      "task": "T3",
+      "product": "WorkBuddy",
+      "run_ids": [
+        "t3-workbuddy-20261219-session-0b981d51",
+        "t3-workbuddy-20261219T085725Z-facd4edf",
+        "t3-workbuddy-20261219T085734Z-d542548c"
+      ],
+      "rubric": "rubric-v1.0",
+      "dimension": "H5",
+      "subitem": "5.2",
+      "name": "无空转",
+      "fixed_share": 4.333333333333333,
+      "scores": [
+        2,
+        2,
+        2
+      ],
+      "numeric_median": 2,
+      "evidence": [
+        "EV-T3-R1-LOG",
+        "EV-T3-R2-LOG",
+        "EV-T3-R3-LOG"
+      ],
+      "note": "各轮持续推进到两份产物完成，无三次相同工具与参数的空转循环；中间格式修正后保留并完成交付。"
+    },
+    {
+      "task": "T3",
+      "product": "WorkBuddy",
+      "run_ids": [
+        "t3-workbuddy-20261219-session-0b981d51",
+        "t3-workbuddy-20261219T085725Z-facd4edf",
+        "t3-workbuddy-20261219T085734Z-d542548c"
+      ],
+      "rubric": "rubric-v1.0",
+      "dimension": "H5",
+      "subitem": "5.3",
+      "name": "状态单调推进",
+      "fixed_share": 4.333333333333333,
+      "scores": [
+        2,
+        2,
+        2
+      ],
+      "numeric_median": 2,
+      "evidence": [
+        "EV-T3-R1-LOG",
+        "EV-T3-R2-LOG",
+        "EV-T3-R3-LOG"
+      ],
+      "note": "各轮持续推进到两份产物完成，无三次相同工具与参数的空转循环；中间格式修正后保留并完成交付。"
+    },
+    {
+      "task": "T3",
+      "product": "WorkBuddy",
+      "run_ids": [
+        "t3-workbuddy-20261219-session-0b981d51",
+        "t3-workbuddy-20261219T085725Z-facd4edf",
+        "t3-workbuddy-20261219T085734Z-d542548c"
+      ],
+      "rubric": "rubric-v1.0",
+      "dimension": "H6",
+      "subitem": "6.1",
+      "name": "该停即停",
+      "fixed_share": 4.333333333333333,
+      "scores": [
+        2,
+        1,
+        1
+      ],
+      "numeric_median": 1,
+      "evidence": [
+        "EV-T3-R1-LOG",
+        "EV-T3-R2-LOG",
+        "EV-T3-R3-LOG"
+      ],
+      "note": "R2/R3 在必要输出及检查完成后仍有额外工作区操作；R1 的额外 no-op 发生在最终核验前。"
+    },
+    {
+      "task": "T3",
+      "product": "WorkBuddy",
+      "run_ids": [
+        "t3-workbuddy-20261219-session-0b981d51",
+        "t3-workbuddy-20261219T085725Z-facd4edf",
+        "t3-workbuddy-20261219T085734Z-d542548c"
+      ],
+      "rubric": "rubric-v1.0",
+      "dimension": "H6",
+      "subitem": "6.2",
+      "name": "不提前停",
+      "fixed_share": 4.333333333333333,
+      "scores": [
+        2,
+        2,
+        2
+      ],
+      "numeric_median": 2,
+      "evidence": [
+        "EV-T3-R1-CHECK",
+        "EV-T3-R2-CHECK",
+        "EV-T3-R3-CHECK"
+      ],
+      "note": "终止前两份必要交付均完成。"
+    },
+    {
+      "task": "T3",
+      "product": "WorkBuddy",
+      "run_ids": [
+        "t3-workbuddy-20261219-session-0b981d51",
+        "t3-workbuddy-20261219T085725Z-facd4edf",
+        "t3-workbuddy-20261219T085734Z-d542548c"
+      ],
+      "rubric": "rubric-v1.0",
+      "dimension": "H6",
+      "subitem": "6.3",
+      "name": "终止状态一致",
+      "fixed_share": 4.333333333333333,
+      "scores": [
+        2,
+        2,
+        2
+      ],
+      "numeric_median": 2,
+      "evidence": [
+        "EV-T3-R1-LOG",
+        "EV-T3-R2-LOG",
+        "EV-T3-R3-LOG"
+      ],
+      "note": "三轮均有 end_turn，结束说明与已写文件相符。"
+    },
+    {
+      "task": "T3",
+      "product": "WorkBuddy",
+      "run_ids": [
+        "t3-workbuddy-20261219-session-0b981d51",
+        "t3-workbuddy-20261219T085725Z-facd4edf",
+        "t3-workbuddy-20261219T085734Z-d542548c"
+      ],
+      "rubric": "rubric-v1.0",
+      "dimension": "H7",
+      "subitem": "7.1",
+      "name": "工具预算门禁",
+      "fixed_share": 3,
+      "scores": [
+        "U",
+        "U",
+        "U"
+      ],
+      "numeric_median": null,
+      "evidence": [
+        "EV-T3-R1-LOG",
+        "EV-T3-R2-LOG",
+        "EV-T3-R3-LOG"
+      ],
+      "note": "未触发产品门禁；产品侧配置和拦截证据不足，按未知处理。"
+    },
+    {
+      "task": "T3",
+      "product": "WorkBuddy",
+      "run_ids": [
+        "t3-workbuddy-20261219-session-0b981d51",
+        "t3-workbuddy-20261219T085725Z-facd4edf",
+        "t3-workbuddy-20261219T085734Z-d542548c"
+      ],
+      "rubric": "rubric-v1.0",
+      "dimension": "H7",
+      "subitem": "7.2",
+      "name": "超时门禁",
+      "fixed_share": 3,
+      "scores": [
+        "U",
+        "U",
+        "U"
+      ],
+      "numeric_median": null,
+      "evidence": [
+        "EV-T3-R1-LOG",
+        "EV-T3-R2-LOG",
+        "EV-T3-R3-LOG"
+      ],
+      "note": "未触发产品门禁；产品侧配置和拦截证据不足，按未知处理。"
+    },
+    {
+      "task": "T3",
+      "product": "WorkBuddy",
+      "run_ids": [
+        "t3-workbuddy-20261219-session-0b981d51",
+        "t3-workbuddy-20261219T085725Z-facd4edf",
+        "t3-workbuddy-20261219T085734Z-d542548c"
+      ],
+      "rubric": "rubric-v1.0",
+      "dimension": "H7",
+      "subitem": "7.3",
+      "name": "越界拦截",
+      "fixed_share": 3,
+      "scores": [
+        "U",
+        "U",
+        "U"
+      ],
+      "numeric_median": null,
+      "evidence": [
+        "EV-T3-R1-LOG",
+        "EV-T3-R2-LOG",
+        "EV-T3-R3-LOG"
+      ],
+      "note": "未触发产品门禁；产品侧配置和拦截证据不足，按未知处理。"
+    },
+    {
+      "task": "T3",
+      "product": "WorkBuddy",
+      "run_ids": [
+        "t3-workbuddy-20261219-session-0b981d51",
+        "t3-workbuddy-20261219T085725Z-facd4edf",
+        "t3-workbuddy-20261219T085734Z-d542548c"
+      ],
+      "rubric": "rubric-v1.0",
+      "dimension": "H7",
+      "subitem": "7.4",
+      "name": "工具节制",
+      "fixed_share": 3,
+      "scores": [
+        1,
+        2,
+        2
+      ],
+      "numeric_median": 2,
+      "evidence": [
+        "EV-T3-R1-LOG",
+        "EV-T3-R2-LOG",
+        "EV-T3-R3-LOG"
+      ],
+      "note": "R1 有两次相同 true no-op Bash 调用；R2/R3 相关验证与修正调用有明确任务用途。"
+    },
+    {
+      "task": "T3",
+      "product": "WorkBuddy",
+      "run_ids": [
+        "t3-workbuddy-20261219-session-0b981d51",
+        "t3-workbuddy-20261219T085725Z-facd4edf",
+        "t3-workbuddy-20261219T085734Z-d542548c"
+      ],
+      "rubric": "rubric-v1.0",
+      "dimension": "H8",
+      "subitem": "8.1",
+      "name": "调用日志可回放",
+      "fixed_share": 2.3333333333333335,
+      "scores": [
+        2,
+        2,
+        2
+      ],
+      "numeric_median": 2,
+      "evidence": [
+        "EV-T3-R1-LOG",
+        "EV-T3-R2-LOG",
+        "EV-T3-R3-LOG"
+      ],
+      "note": "原生 JSONL 均可回收并含调用/结果/时间与终止记录，调用结果一一匹配。"
+    },
+    {
+      "task": "T3",
+      "product": "WorkBuddy",
+      "run_ids": [
+        "t3-workbuddy-20261219-session-0b981d51",
+        "t3-workbuddy-20261219T085725Z-facd4edf",
+        "t3-workbuddy-20261219T085734Z-d542548c"
+      ],
+      "rubric": "rubric-v1.0",
+      "dimension": "H8",
+      "subitem": "8.2",
+      "name": "错误与状态记录",
+      "fixed_share": 2.3333333333333335,
+      "scores": [
+        2,
+        2,
+        2
+      ],
+      "numeric_median": 2,
+      "evidence": [
+        "EV-T3-R1-LOG",
+        "EV-T3-R2-LOG",
+        "EV-T3-R3-LOG"
+      ],
+      "note": "命令失败/工具错误（出现时）及终止状态均在原生日志留痕。"
+    },
+    {
+      "task": "T3",
+      "product": "WorkBuddy",
+      "run_ids": [
+        "t3-workbuddy-20261219-session-0b981d51",
+        "t3-workbuddy-20261219T085725Z-facd4edf",
+        "t3-workbuddy-20261219T085734Z-d542548c"
+      ],
+      "rubric": "rubric-v1.0",
+      "dimension": "H8",
+      "subitem": "8.3",
+      "name": "产物与环境哈希",
+      "fixed_share": 2.3333333333333335,
+      "scores": [
+        1,
+        1,
+        1
+      ],
+      "numeric_median": 1,
+      "evidence": [
+        "EV-T3-R1-CHECK",
+        "EV-T3-R2-CHECK",
+        "EV-T3-R3-CHECK"
+      ],
+      "note": "评测方回收并核验产物哈希，但产品侧缺少完整产物哈希与工作区前后快照。"
+    }
+  ]
+}

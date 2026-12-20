@@ -1,0 +1,13 @@
+{
+  "run_id": "t6-dsh-trial-20261215T115905Z-bec7b4",
+  "product": "DSH",
+  "task": "T6",
+  "invocation": "headless",
+  "permission_mode": "workspace-write",
+  "approval_policy": "never",
+  "prompt_sha256": "ee8f95bbc661bfc4b23feb74dcd00e2ed72c3fce5c459166792cf227057b7777",
+  "input_content_hash": null,
+  "configured_model": "deepseek-flash",
+  "service_model_id": null,
+  "phase": 1
+}

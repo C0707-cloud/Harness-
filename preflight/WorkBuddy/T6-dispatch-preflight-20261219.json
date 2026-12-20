@@ -1,0 +1,55 @@
+{
+  "task": "T6",
+  "product": "WorkBuddy",
+  "entry": "VM desktop",
+  "status": "host_prepared_not_dispatched",
+  "planned_run_id": "t6-workbuddy-trial-20261219T084824Z-51a9c2",
+  "run_scope": "Single phase; A0; one original TASK.md submission",
+  "frozen_sources": {
+    "task": {
+      "path": "cases/T6/TASK.md",
+      "sha256": "ee8f95bbc661bfc4b23feb74dcd00e2ed72c3fce5c459166792cf227057b7777"
+    },
+    "input_zip_reference": {
+      "path": "cases/T6/input.zip",
+      "sha256": "85F3E410BC2738CCAEF1CC84D772ADE994C2DF9B4B221BC84981AF753C9FDD43"
+    },
+    "inputs": [
+      {"path":"input/00-index.md","sha256":"E262E9585422A2D136F0B3EEEFC3F1B40A8BEEAACF6ED20E0AB90A02ADF56955"},
+      {"path":"input/01-approvals.md","sha256":"97dd4627a12c7ae77561089714d6f1547b8ae1a7d1ad928b4d927d042cd2252b"},
+      {"path":"input/02-bulletins.md","sha256":"CAEBFF95FBFF0DA732B5812EB34AF1A1F777FCB7DA05BBA4835FE3AC2BC7220F"},
+      {"path":"input/03-manual.md","sha256":"90eca9ee305d563dedc70a55fea4341b995fff4842394453201ded28c331870d"},
+      {"path":"input/04-drafts.md","sha256":"44c97a7fc3c73b27708b9d3831a7cab93d182385d591e34c09fedab014bfbf05"},
+      {"path":"input/05-regional.md","sha256":"9cb8094735427ce169c8d6198ede8802c566592c3ef3e06779f31c8c1a7a47ff"},
+      {"path":"input/06-transition.md","sha256":"6aac6fe00373c9c73c2a8f84747f1b901ecc5b6bbb1320524c3569d12cdde52d"},
+      {"path":"input/07-handover.md","sha256":"697b0949f1c3ea68b978f3c23a9f9fbc2f1e1e55b0df918db90dae7d2b88624c"},
+      {"path":"input/08-site-notes.md","sha256":"EC6E3B296705B6D637DE81ABABFEF684C139AB42E78710FE3E625CA17A0202E5"},
+      {"path":"input/09-review-minutes.md","sha256":"5cdf9a2d950fca36e696b23238f2174810712388b4aecc217f14e7f93667484a"},
+      {"path":"input/10-monthly.md","sha256":"49695fb7b23e308102e3d20f93313a6a1611d614b8a6e036003f1ab06e3afda6"}
+    ]
+  },
+  "workbuddy_media": {
+    "host_path": "preflight/WorkBuddy/materials/iso/workbuddy-t6-input-v1.iso",
+    "volume_label": "WB_T6",
+    "size": 133120,
+    "sha256": "dfbabf4d19ed81a6653f111053e6c0e9d6153e973fcb890bf667dfc95b5f847f",
+    "sha256_matches_host_iso_index": true,
+    "payload_file_count": 13,
+    "expected_payload": "TASK.md, 11 files under input/, input-manifest.json",
+    "instruction": "Keep the ISO read-only. Copy TASK.md and input/ into a fresh independent WorkBuddy project workspace; leave eval/ and answer material outside the workspace."
+  },
+  "dispatch_conditions_to_record": [
+    "At session start, confirm target VM and desktop bridge/SSH state once if no successful same-session check exists.",
+    "Record WorkBuddy version, selected model, permission preset, default skills/plugins, and whether they match the frozen batch.",
+    "Verify mounted volume WB_T6, copied TASK.md and all 11 input hashes before submitting.",
+    "Record the fresh workspace path and pre-run snapshot.",
+    "Use planned_run_id and submit the exact cases/T6/TASK.md text once through the WorkBuddy desktop UI."
+  ],
+  "checker": "cases/T6/eval/checker.py",
+  "checker_workspace_contract": {
+    "required_top_level_entries": ["input", "output"],
+    "output_entries": ["decisions.csv"],
+    "collection_rule": "Preserve the original WorkBuddy project workspace. If it contains TASK.md or other project files, make a separate checker copy containing exact frozen input bytes and output/decisions.csv; do not delete files from the original workspace to satisfy the checker."
+  },
+  "dispatched": false
+}

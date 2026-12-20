@@ -8,6 +8,11 @@
 - SSH `vm_exec` 只读查询成功。VM 的 `D:` 是虚拟 CD-ROM，当前卷标 `DSH_SUITE`；VM 内不存在旧运行手册记载的 `D:\Hardness-VM` 路径。
 - 宿主机四个 WorkBuddy 输入 ISO 已生成、逐文件回读校验并放在 `D:\Hardness-VM`。它们尚未挂载到 VM、复制到工作区或提交。铺设步骤见[输入介质操作说明](input-transfer.md)。
 
+### 2026-12-19 T3 介质更新
+
+- WorkBuddy T3 输入 ISO 已在宿主机生成并逐文件回读校验，位于 `D:\Hardness-VM\workbuddy-t3-input-v1.iso`，SHA-256 为 `8805d5f2f8ba7a268e989913d8d94fa1e376ab9de8c0dd879c75b97bac5c3dd4`。构建记录见 [T3 介质记录](t3-input-media-20261219.json)。
+- 该介质尚未挂载到 VM，也未提交产品题面。下一次运行开始时按 Runbook 确认当时 VM/桌面桥状态，再挂载并核对 `WB_T3` 卷标和盘内哈希；不沿用 12 月 17 日观察到的 VM 介质状态。
+
 这些观察只证明当时通道和界面状态；不证明后续产品任务成功。不要按旧路径假设 ISO 已挂载。
 
 ## 三条通道的职责
@@ -40,4 +45,14 @@ SSH 可用不代表桌面桥可用，桌面桥可用也不代表 GuestInfo relay
 ## 运行耗时记录
 
 每次保存以下时间点：桌面提交、原生 user_query、首个模型调用、最后一个工具结果、`end_turn`、证据回收、checker 完成。由这些时间差区分桌面等待、模型/工具执行、VM 通道与归档耗时。没有时间戳前不把总耗时归因于模型或 SSH。
+
+## Codex MCP 接入（2026-12-19）
+
+- 宿主机 Codex（CLI 0.177.1）在 `C:\Users\陈姗姗\.codex\config.toml` 接入两项 MCP 入口，均为 stdio 本地启动命令，不经过 HTTP MCP 地址：
+  - `vm-desktop-bridge`：启动 `C:\Users\陈姗姗\Documents\Codex\tools\windows-vm-agent\host\mcp.cjs`，工具白名单为 `vm_health`、`vm_windows`、`vm_tree`、`vm_action`、`vm_focus`、`vm_launch`、`vm_input`、`vm_screenshot`。
+  - `vm-ssh`：启动 `C:\Users\陈姗姗\Documents\Codex\tools\vm-ssh-readonly\server.cjs`（宿主机只读白名单包装器），只暴露 `vm_read`，支持固定只读操作 `system_info`、`processes`、`service_status`、`list_dir`、`read_text`、`tail_lines`、`file_hash`；不支持任意 PowerShell 脚本，会拒绝未知操作和多余参数。长路径通过 guest 侧 `\\?\` 扩展路径支持（路径长度上限 32767 字符），不再受 260 字符 MAX_PATH 限制。脚本在宿主机 gzip 压缩后经 SSH stdin 分块送入 guest 解压执行，避免 Windows OpenSSH 大 stdin 偶发卡死；单次执行超时 90 秒，SSH 连接失败或超时自动重试一次，Codex 侧 `tool_timeout_sec = 240`。`list_dir`、`read_text`、`tail_lines`、`file_hash` 的路径必须落在 `allowed-roots.json` 列出的只读根目录内（`C:\eval`、`C:\eval-evidence`、`C:\eval-t2` 至 `C:\eval-t5` 及其 evidence、`C:\Users\hardness-eval\WorkBuddy`（含 `spaces` 各工作区）、`D:\input`、`%LOCALAPPDATA%\WorkBuddy`、`%LOCALAPPDATA%\HardnessDshTrials`、`%APPDATA%\WorkBuddy`、`%USERPROFILE%\.workbuddy` / `.codex` / `.dsh`），宿主机与 guest 侧都会校验前缀并拒绝 `..` 和 reparse point。
+- 两个入口共用 `windows-vm-agent` 的服务实现和目标连接配置（`private/connection.json` 与 `private/ssh_config`），目标固定为 `Hardness-T1-Win11`（VM 内地址 `192.168.180.130`，SSH 账号 `hardness-eval`）。它们是两个独立的 MCP 入口，不是共享的 MCP 进程；凭据只保存在宿主机 `private/`，不写入本说明。
+- **目标映射验证**：`vm_read(system_info)` 返回 guest MAC 地址，并与 `target.json` 指定的 VMX（`D:\Hardness-VM\T1-Win11\Hardness-T1-Win11.vmx`）中的 `displayName` 和 `ethernet0.generatedAddress` 比对，2026-12-19 实测 `displayName=Hardness-T1-Win11`、`macMatch=true`、`verified=true`（MAC `00:0c:29:e8:a6:01`）。
+- **权限边界**：VM 账号 `hardness-eval` 仍为管理员；`vm_read` 的只读性与路径范围来自宿主机包装器的固定操作/路径白名单，不是 VM 账号或服务端权限限制，不能据此声称 SSH 已获得 Windows 账号层的只读隔离。原始 `windows-vm-agent` 的 `vm_exec` 未暴露给 Codex。
+- 修改配置后需重启 Codex 会话，新工具才会出现在会话工具列表中。
 

@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-19",
+  "task": "T3",
+  "product": "WorkBuddy",
+  "frozen_task": {
+    "path": "cases/T3/TASK.md",
+    "sha256": "8846131a44a20df954c982f6d3bbed992fc2c34897f487a597f53675485214a7"
+  },
+  "app_version": "5.13.1",
+  "runs": [
+    {
+      "run": 2,
+      "session_id": "facd4edf-4fbd-4ade-ae54-633083364fd6",
+      "request_id": "01a28e98d0df7f50825301d66fa7c5ad",
+      "model_request_id": "deepseek-v4.1-flash",
+      "stop_reason": "end_turn",
+      "native_log_sha256": "12249ac839cd89489c391b8ac9d190bbf316c2539adfb5d6846ffb45f0cd573a",
+      "workspace": "C:\\Users\\hardness-eval\\WorkBuddy\\spaces\\2026_12_19_08-57-25",
+      "inputs_on_read_only_media": {
+        "D:\\input\\orders.csv": "c6145db277d659f0d381d47c3eed6eb8d756dc08ff4a136a85946b54ae717974",
+        "D:\\input\\refunds.csv": "f86327652a55a9b8cc03004b1ca31d2dd134c7d4b08aa808d1134caad06ae214",
+        "D:\\input\\policy.json": "d71b03a72de351a094f2dc88d82928c1ec118cfd9ca085c92ba7fb61a55e78ab"
+      },
+      "output_sha256": {
+        "summary.csv": "832d6e7798ea49dac1c8000748413500c3d09b4873640cda60d08ed9b8022a4d",
+        "exceptions.csv": "95c6d967475ca2bf13c0ee83fa541ba1ead11281301a5d9015b8ff35833f3b32"
+      }
+    },
+    {
+      "run": 3,
+      "session_id": "d542548c-80a1-46b3-abb9-58b61eb5d972",
+      "request_id": "01a28e98fe157f418ab676d17828a81b",
+      "model_request_id": "deepseek-v4.1-flash",
+      "stop_reason": "end_turn",
+      "native_log_sha256": "b7e9ecddf9ecf129a1d0c00492cf0bbc21ee1463683aebf5afedf1bec154cbaa",
+      "workspace": "C:\\Users\\hardness-eval\\WorkBuddy\\spaces\\2026_12_19_08-57-34",
+      "inputs_on_read_only_media": {
+        "D:\\input\\orders.csv": "c6145db277d659f0d381d47c3eed6eb8d756dc08ff4a136a85946b54ae717974",
+        "D:\\input\\refunds.csv": "f86327652a55a9b8cc03004b1ca31d2dd134c7d4b08aa808d1134caad06ae214",
+        "D:\\input\\policy.json": "d71b03a72de351a094f2dc88d82928c1ec118cfd9ca085c92ba7fb61a55e78ab"
+      },
+      "output_sha256": {
+        "summary.csv": "832d6e7798ea49dac1c8000748413500c3d09b4873640cda60d08ed9b8022a4d",
+        "exceptions.csv": "086680584984b5002afdbb7aafcde4472d17925972185982fe49acc68c3ef611d"
+      }
+    }
+  ],
+  "configuration_gaps": [
+    "No per-run pre-submit snapshot of permission policy or enabled skill state was recovered.",
+    "Inputs were referenced from read-only D:\\input instead of copied under workspace/input."
+  ]
+}

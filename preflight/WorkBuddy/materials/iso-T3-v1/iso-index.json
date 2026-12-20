@@ -1,0 +1,11 @@
+{
+  "policy": "read-only ISO per task; TASK.md + input/ + input-manifest.json; eval/ excluded",
+  "tasks": {
+    "T3": {
+      "iso": "workbuddy-t3-input-v1.iso",
+      "size": 75776,
+      "sha256": "8805d5f2f8ba7a268e989913d8d94fa1e376ab9de8c0dd879c75b97bac5c3dd4",
+      "payload_file_count": 5
+    }
+  }
+}

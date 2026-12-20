@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-19",
+  "task": "T1",
+  "purpose": "Prepare WorkBuddy T1 additional runs without submitting a product task",
+  "builder": "preflight/WorkBuddy/build-input-media.py",
+  "workspace_iso": "preflight/WorkBuddy/materials/iso-T1-v1/workbuddy-t1-input-v1.iso",
+  "host_iso": "D:/Hardness-VM/workbuddy-t1-input-v1.iso",
+  "iso_sha256": "bb278412d763146ca7e2107ead96256e06457e72ad11742bd17da06355a34461",
+  "volume_id": "WB_T1",
+  "payload_file_count_including_manifest": 8,
+  "embedded_manifest": "preflight/WorkBuddy/materials/iso-T1-v1/input-manifest.json",
+  "source_task_sha256": "8151338994e0bafbc9b18a41afb69f087b75be1561b78e7a512debcf474be054",
+  "source_input_zip_sha256": "05b1aac0c53a188b1ae0d7614641736d4741046dd400a050b35fa6b5d5bd9c5c",
+  "readback_verification": "passed: all ISO files matched source payload bytes",
+  "host_copy_sha256_matches_workspace_iso": true,
+  "vm_mounted": false,
+  "product_task_dispatched": false
+}

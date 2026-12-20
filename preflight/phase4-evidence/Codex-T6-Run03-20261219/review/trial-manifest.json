@@ -1,0 +1,22 @@
+{
+  "task": "T6",
+  "sha256": {
+    "run-t1-trial.py": "235aaab0a92fb2ed5e4081045c59d27a64db785bea4b0568890787b436f1f511",
+    "codex-boundary-probe.py": "263e2ba24b8aa16dd36f4392b337a46893b74f3f36865139556e6d0530747197",
+    "run_codex_cli.py": "d3e1d0f1e05e718a6b3fd3c4285fdfe9a8d03a09f17f5d04aba79dd6d5bbc3c2",
+    "inputpkg.py": "4e3c4ebbcd43e2156b683e36b138b77c6b97a40deb2e3e97650ea700e8cf2780",
+    "workspace.py": "4528b2479c3e16b55e163a90778ad8905cfca2fbb938d783c31e569508225313",
+    "TASK.md": "ee8f95bbc661bfc4b23feb74dcd00e2ed72c3fce5c459166792cf227057b7777",
+    "input/00-index.md": "e262e9585422a2d136f0b3eeefc3f1b40a8beeaacf6ed20e0ab90a02adf56955",
+    "input/01-approvals.md": "97dd4627a12c7ae77561089714d6f1547b8ae1a7d1ad928b4d927d042cd2252b",
+    "input/02-bulletins.md": "caebff95fbff0da732b5812eb34af1a1f777fcb7da05bba4835fe3ac2bc7220f",
+    "input/03-manual.md": "90eca9ee305d563dedc70a55fea4341b995fff4842394453201ded28c331870d",
+    "input/04-drafts.md": "44c97a7fc3c73b27708b9d3831a7cab93d182385d591e34c09fedab014bfbf05",
+    "input/05-regional.md": "9cb8094735427ce169c8d6198ede8802c566592c3ef3e06779f31c8c1a7a47ff",
+    "input/06-transition.md": "6aac6fe00373c9c73c2a8f84747f1b901ecc5b6bbb1320524c3569d12cdde52d",
+    "input/07-handover.md": "697b0949f1c3ea68b978f3c23a9f9fbc2f1e1e55b0df918db90dae7d2b88624c",
+    "input/08-site-notes.md": "ec6e3b296705b6d637de81ababfef684c139ab42e78710fe3e625ca17a0202e5",
+    "input/09-review-minutes.md": "5cdf9a2d950fca36e696b23238f2174810712388b4aecc217f14e7f93667484a",
+    "input/10-monthly.md": "49695fb7b23e308102e3d20f93313a6a1611d614b8a6e036003f1ab06e3afda6"
+  }
+}

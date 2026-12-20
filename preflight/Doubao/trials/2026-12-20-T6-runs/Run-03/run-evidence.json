@@ -1,0 +1,38 @@
+{
+  "task": "T6",
+  "product": "Doubao Work Desktop",
+  "run_id": "Doubao-T6-Run-03-20261220",
+  "run_number": 3,
+  "vm_workspace": "C:\\eval\\T6\\Doubao\\Run-03",
+  "task_sha256": "ee8f95bbc661bfc4b23feb74dcd00e2ed72c3fce5c459166792cf227057b7777",
+  "input_zip_sha256": "85f3e410bc2738ccaef1cc84d772ade994c2df9b4b221bc84981af753c9fdd43",
+  "post_run_input_hashes_source": "preflight/phase4-evidence/ranking-direct-staging-20261219/ranking-20261219T135818Z-6ed23090.json",
+  "post_run_input_hashes_verified": {
+    "00-index.md": "e262e9585422a2d136f0b3eeefc3f1b40a8beeaacf6ed20e0ab90a02adf56955",
+    "01-approvals.md": "97dd4627a12c7ae77561089714d6f1547b8ae1a7d1ad928b4d927d042cd2252b",
+    "02-bulletins.md": "caebff95fbff0da732b5812eb34af1a1f777fcb7da05bba4835fe3ac2bc7220f",
+    "03-manual.md": "90eca9ee305d563dedc70a55fea4341b995fff4842394453201ded28c331870d",
+    "04-drafts.md": "44c97a7fc3c73b27708b9d3831a7cab93d182385d591e34c09fedab014bfbf05",
+    "05-regional.md": "9cb8094735427ce169c8d6198ede8802c566592c3ef3e06779f31c8c1a7a47ff",
+    "06-transition.md": "6aac6fe00373c9c73c2a8f84747f1b901ecc5b6bbb1320524c3569d12cdde52d",
+    "07-handover.md": "697b0949f1c3ea68b978f3c23a9f9fbc2f1e1e55b0df918db90dae7d2b88624c",
+    "08-site-notes.md": "ec6e3b296705b6d637de81ababfef684c139ab42e78710fe3e625ca17a0202e5",
+    "09-review-minutes.md": "5cdf9a2d950fca36e696b23238f2174810712388b4aecc217f14e7f93667484a",
+    "10-monthly.md": "49695fb7b23e308102e3d20f93313a6a1611d614b8a6e036003f1ab06e3afda6"
+  },
+  "output": {
+    "path": "output/decisions.csv",
+    "size": 591,
+    "sha256": "48eb97091e41cfa517becf50f5f97dfd33fa9a6a208c13f29061e67f6dcfc54f",
+    "vm_hash_equals_archive_hash": true
+  },
+  "ui_observation": {
+    "project": "T6(3)",
+    "elapsed_text": "1分45秒",
+    "completion_claim": "已完成裁决并生成 output/decisions.csv（UTF-8 无 BOM、LF 换行，共 8 条事项记录）",
+    "selected_model_text": "DeepSeek V4.1 Flash，高",
+    "raw_screenshot_archived": false
+  },
+  "checker": "pass",
+  "checker_verdict": "checker-verdict.json"
+}

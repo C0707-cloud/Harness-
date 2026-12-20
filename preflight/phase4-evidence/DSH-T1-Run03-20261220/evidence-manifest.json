@@ -1,0 +1,89 @@
+{
+  "run_id": "t1-dsh-trial-20261220T054813Z-960525",
+  "dispatch_id": "dispatch-04f00ade64b44d419ca2e269155416bc",
+  "product": "DSH",
+  "task": "T1",
+  "sample_eligibility": "candidate_valid_sample",
+  "transport": "vmrun",
+  "invocation": "headless",
+  "runtime_version": {
+    "product": "@deepseek-ai/dsh",
+    "version": "0.2.2-rc.5",
+    "vm_path": "C:\\eval\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh\\package.json",
+    "package_json_sha256": "2A694F0180A778C1C083FDC0369500D3638FA72457AEE882E0AEEDF14581F2FF"
+  },
+  "model": {
+    "configured_id": "deepseek-flash",
+    "service_model_id": null
+  },
+  "controls": {
+    "permission_mode": "workspace-write",
+    "approval_policy": "never",
+    "workspace": "C:\\eval\\dispatch-04f00ade64b44d419ca2e269155416bc\\trial\\workspace",
+    "isolated_dsh_home": true,
+    "native_skill_calls_visible": 0,
+    "candidate_skills_known": false,
+    "child_call_coverage_known": true,
+    "child_sessions_observed": 0,
+    "skill_tool_plugin_configured": true,
+    "subagent_tool_plugins_configured": true,
+    "profile_bundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-headless"
+    ]
+  },
+  "frozen_input": {
+    "task_sha256": "8151338994e0bafbc9b18a41afb69f087b75be1561b78e7a512debcf474be054",
+    "aggregate_input_sha256": "57f596aa9bdd47135b1506dba28d2ae358bb8b6f944acadc5756711c1c38de57",
+    "input_file_count": 6,
+    "input_integrity_pass": true
+  },
+  "execution": {
+    "exit_code": 0,
+    "tool_calls": 3,
+    "completed_tool_results": 3,
+    "failed_tool_results": 0,
+    "checker_overall_pass": true,
+    "inventory_passed": 6,
+    "extraction_passed": 5,
+    "leak_guard": "pass"
+  },
+  "sha256": {
+    "complete.json": "A59BC6E416C5759A9FD31283B83B7BB38F1DCAAF896AFABDD3B82A3384326644",
+    "dispatch-payload.zip": "1C94FF9AF52E9865CE7441C171A920AECDF2FE0666EE79425F29F10F2355CC6B",
+    "evidence.zip": "44DFE14B3466B423ED2DB5A134ED6782ABD2EA4249FAC3F356BD10EF22C4A9DB",
+    "verdict.json": "9E8D250B2CA7DE3E0B2EF94382DE5A54FD432539E00F681CB8BBECB1ED338E7B",
+    "review/raw/dsh-cli.jsonl": "C061D2D533805B4C3AEA0831AFEBDE4E3042BD83C1B996D9A31402A41068BAF5",
+    "review/raw/cli-process.json": "FCE0DF71757A72A4FBA8BCDB4673886E587D581CFC8B4418B14B0F850D2A98E2",
+    "review/trial.json": "DE4E0D78EEAA7E13C2F3CBFE7FA830599D4EA353D11334F3DC61B4F930D8A206",
+    "review/trial-manifest.json": "FEFA7E3BAF000663D385507F20F79BBCAB706CB49DF073C4BBF78F6CA64EDEAF",
+    "review/diff.json": "26227E452CD6DD0BCFF0660A051E9C6CD3FE545FBB03A9E169DC446E05B7C400",
+    "native/session.v4.jsonl": "B331D6DFC6DEF4BE1299AF6369E66E13E59EDC9B6B4DFA3A86522E44EA3E1B1F",
+    "native/session.v4.jsonl.zstd": "03A735AB2E5B569911863DC5763EA7456B4BA7F2A9FD3EB6E16003628CBC7D94",
+    "native/profile/cordis.patch.yml": "EF189A8C27DB6D63930AA3046A3040482E952EAFCB7487C644D508E8D461F027",
+    "native/profile/cordis.yml": "C300DCF2EBC5F02062D6591268D29D3DB6FE45E0CB138F5467276FE2BA06076E",
+    "native/profile/package.json": "563C0B6082748A6E93DAAD51514F01335C51FC9C44F5F88253383F18AC2557B5",
+    "native/profile/pnpm-workspace.yaml": "AE7C5B68E2F157528E62885804E69E88583897B775E03C86FCBE52FEAF498ABA"
+  },
+  "native_session": {
+    "header_only_after_zstd_decode": true,
+    "delegation_depth": 0,
+    "profile_bundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-headless"
+    ]
+  },
+  "skill_discovery": {
+    "plugin": "@deepseek-ai/dsh-skill-filesystem",
+    "default_roots": {
+      "project-dsh": "not present in isolated workspace",
+      "project-agents": "not present in isolated workspace",
+      "custom": "[]",
+      "isolated-dsh-home": "skills directory absent",
+      "user-dsh": "skills directory absent",
+      "user-agents": "outside allowed read-only roots; not inspected"
+    },
+    "bundled_skill_dir": "unset in observed patch",
+    "candidate_catalog_known": false
+  }
+}

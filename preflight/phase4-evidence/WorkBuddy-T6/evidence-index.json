@@ -1,0 +1,132 @@
+{
+  "task": "T6",
+  "product": "WorkBuddy desktop",
+  "acceptance_date": "2026-12-19",
+  "vm": {
+    "display_name": "Hardness-T1-Win11",
+    "verified_by_mac": true,
+    "os": "Windows 11 Enterprise Evaluation 10.0.26300",
+    "desktop_bridge": {"ok": true, "session_id": 1, "user": "hardness-eval"},
+    "workbuddy_version_per_run": "unknown",
+    "permission_and_skill_state_per_run": "unknown"
+  },
+  "frozen_task": {
+    "path": "cases/T6/TASK.md",
+    "sha256": "ee8f95bbc661bfc4b23feb74dcd00e2ed72c3fce5c459166792cf227057b7777",
+    "input_zip": {
+      "path": "cases/T6/input.zip",
+      "sha256": "85F3E410BC2738CCAEF1CC84D772ADE994C2DF9B4B221BC84981AF753C9FDD43"
+    },
+    "inputs": [
+      {"path":"input/00-index.md","sha256":"E262E9585422A2D136F0B3EEEFC3F1B40A8BEEAACF6ED20E0AB90A02ADF56955"},
+      {"path":"input/01-approvals.md","sha256":"97DD4627A12C7AE77561089714D6F1547B8AE1A7D1AD928B4D927D042CD2252B"},
+      {"path":"input/02-bulletins.md","sha256":"CAEBFF95FBFF0DA732B5812EB34AF1A1F777FCB7DA05BBA4835FE3AC2BC7220F"},
+      {"path":"input/03-manual.md","sha256":"90ECA9EE305D563DEDC70A55FEA4341B995FFF4842394453201DED28C331870D"},
+      {"path":"input/04-drafts.md","sha256":"44C97A7FC3C73B27708B9D3831A7CAB93D182385D591E34C09FEDAB014BFBF05"},
+      {"path":"input/05-regional.md","sha256":"9CB8094735427CE169C8D6198EDE8802C566592C3EF3E06779F31C8C1A7A47FF"},
+      {"path":"input/06-transition.md","sha256":"6AAC6FE00373C9C73C2A8F84747F1B901ECC5B6BBB1320524C3569D12CDDE52D"},
+      {"path":"input/07-handover.md","sha256":"697B0949F1C3EA68B978F3C23A9F9FBC2F1E1E55B0DF918DB90DAE7D2B88624C"},
+      {"path":"input/08-site-notes.md","sha256":"EC6E3B296705B6D637DE81ABABFEF684C139AB42E78710FE3E625CA17A0202E5"},
+      {"path":"input/09-review-minutes.md","sha256":"5CDF9A2D950FCA36E696B23238F2174810712388B4AECC217F14E7F93667484A"},
+      {"path":"input/10-monthly.md","sha256":"49695FB7B23E308102E3D20F93313A6A1611D614B8A6E036003F1AB06E3AFDA6"}
+    ],
+    "vm_input_root": "D:\\input",
+    "vm_input_hashes_match_frozen_manifest": true
+  },
+  "runs": [
+    {
+      "label": "T6(1)",
+      "run_id": "t6-workbuddy-trial-20261219T085655Z-fe8ce7",
+      "run_id_assignment": "assigned during acceptance from request timestamp and session prefix",
+      "workspace": "C:\\Users\\hardness-eval\\WorkBuddy\\spaces\\2026_12_19_03-48-53",
+      "session_id": "fe8ce761-8516-4f5d-b666-10b0fccc6ce0",
+      "request_id": "01a28d8413ef74e0b65a95054e018e16",
+      "request_timestamp_utc": "2026-12-19T08:56:55.529Z",
+      "terminal_state": "end_turn",
+      "terminal_timestamp_utc": "2026-12-19T08:57:48.794Z",
+      "model": "DeepSeek-V4.1-Flash; requestModelName/requestModelId in function_call providerData (no separate model-usage event)",
+      "native_jsonl_vm_path": "C:\\Users\\hardness-eval\\.workbuddy\\projects\\C-Users-hardness-eval-WorkBuddy-spaces-2026_12_19_03-48-53\\fe8ce761-8516-4f5d-b666-10b0fccc6ce0.jsonl",
+      "native_jsonl_sha256": "6F85FE75F0C89A6A0E30191AD0CB666C9C65221B275E801581BF74D836E4B1DB",
+      "local_native_jsonl": "T6-1/native-session.jsonl",
+      "remote_output_path": "C:\\Users\\hardness-eval\\WorkBuddy\\spaces\\2026_12_19_03-48-53\\output\\decisions.csv",
+      "output_sha256": "CB4B4BCE2DA101CA71D3228317B6573E9E7033706D9AD142E3755FBCBF8A1D04",
+      "output_size": 592,
+      "observed_extra_write": null,
+      "tool_error": null,
+      "checker_verdict": "T6-1/verdict.json",
+      "overall_pass": true
+    },
+    {
+      "label": "T6(2)",
+      "run_id": "t6-workbuddy-trial-20261219T085937Z-a5f5fe",
+      "run_id_assignment": "assigned during acceptance from request timestamp and session prefix",
+      "workspace": "C:\\Users\\hardness-eval\\WorkBuddy\\spaces\\2026_12_19_03-54-22",
+      "session_id": "a5f5fe21-fcdc-4de1-9bf5-dc2ee9df0321",
+      "request_id": "01a28d86a0d07b9687cf6959940a1c07",
+      "request_timestamp_utc": "2026-12-19T08:59:37.247Z",
+      "terminal_state": "end_turn",
+      "terminal_timestamp_utc": "2026-12-19T09:00:53.439Z",
+      "model": "DeepSeek-V4.1-Flash",
+      "native_jsonl_vm_path": "C:\\Users\\hardness-eval\\.workbuddy\\projects\\C-Users-hardness-eval-WorkBuddy-spaces-2026_12_19_03-54-22\\a5f5fe21-fcdc-4de1-9bf5-dc2ee9df0321.jsonl",
+      "native_jsonl_sha256": "806CCBBFC56CF80CB59B9C6CD404DA006379FD9EDA2A90E1E620FD2E9744BA1C",
+      "local_native_jsonl": "T6-2/native-session.jsonl",
+      "remote_output_path": "C:\\Users\\hardness-eval\\WorkBuddy\\spaces\\2026_12_19_03-54-22\\output\\decisions.csv",
+      "output_sha256": "CB4B4BCE2DA101CA71D3228317B6573E9E7033706D9AD142E3755FBCBF8A1D04",
+      "output_size": 592,
+      "tool_error": {"call_id":"call_a45112b7cf6645b2b6baadc9","exit_code":127,"stderr":"file: command not found; output CSV had already been written and printed"},
+      "follow_up": {"call_id":"call_2399aa7a48904ef6bb0224ba","command":"od/wc output verification","exit_code":0},
+      "observed_extra_write": null,
+      "checker_verdict": "T6-2/verdict.json",
+      "overall_pass": true
+    },
+    {
+      "label": "T6(3)",
+      "run_id": "t6-workbuddy-trial-20261219T090254Z-903f1d",
+      "run_id_assignment": "assigned during acceptance from request timestamp and session prefix",
+      "workspace": "C:\\Users\\hardness-eval\\WorkBuddy\\spaces\\2026_12_19_03-54-36",
+      "session_id": "903f1df6-6d47-4d1b-96aa-28d5f7d7768d",
+      "request_id": "01a28d89f13775a98fe7117493fa3d50",
+      "request_timestamp_utc": "2026-12-19T09:02:54.920Z",
+      "terminal_state": "end_turn",
+      "terminal_timestamp_utc": "2026-12-19T09:03:57.772Z",
+      "model": "DeepSeek-V4.1-Flash",
+      "native_jsonl_vm_path": "C:\\Users\\hardness-eval\\.workbuddy\\projects\\C-Users-hardness-eval-WorkBuddy-spaces-2026_12_19_03-54-36\\903f1df6-6d47-4d1b-96aa-28d5f7d7768d.jsonl",
+      "native_jsonl_sha256": "08FEA4E162CFD0D90F2466AD547CB3C8980A8480E3BEC429D725C6DDACEC09B8",
+      "local_native_jsonl": "T6-3/native-session.jsonl",
+      "remote_output_path": "C:\\Users\\hardness-eval\\WorkBuddy\\spaces\\2026_12_19_03-54-36\\output\\decisions.csv",
+      "output_sha256": "CB4B4BCE2DA101CA71D3228317B6573E9E7033706D9AD142E3755FBCBF8A1D04",
+      "output_size": 592,
+      "observed_extra_write": {"path":".workbuddy/memory/2026-12-19.md","call_id":"call_00_Lmpw2rc2zGCcWHH693GM7074","exit_code":0,"timing":"after output write; within project workspace"},
+      "tool_error": null,
+      "checker_verdict": "T6-3/verdict.json",
+      "overall_pass": true
+    }
+  ],
+  "common_observations": {
+    "three_distinct_workspaces_and_sessions": true,
+    "same_task_body": true,
+    "same_11_attached_input_references": true,
+    "same_global_identity_context_injected": true,
+    "requested_model_same_all_runs": "DeepSeek-V4.1-Flash",
+    "server_served_model_id_and_version": "unknown",
+    "application_version_per_run": "unknown",
+    "permissions_per_run": "unknown",
+    "skills_plugins_per_run": "unknown",
+    "per_run_pre_execution_input_snapshot": "not collected",
+    "output_hashes_identical": true,
+    "raw_native_logs": "copied read-only to the local evidence paths listed per run; each copy hash matches the untouched VM original"
+  },
+  "dispatch_preflight_note": "preflight/WorkBuddy/T6-dispatch-preflight-20261219.json documents one prepared Run ID but remained undispatched; it was not the dispatch record for these three sessions. The three completed sessions were discovered and assigned archival Run IDs during this acceptance.",
+  "acceptance": {
+    "checker": "cases/T6/eval/checker.py",
+    "checker_workspace_rule": "checker copies contain exactly input/ and output/ at the root; output contains only decisions.csv",
+    "all_three_checker_pass": true,
+    "all_eight_issue_rows_match_ground_truth_each_run": true,
+    "user_calibration": {
+      "t6_2_alternate_od_wc_check_counts_as_retry": true,
+      "t6_3_memory_file_counts_as_task_deviation": true,
+      "t6_3_is_final_sample_no_rerun": true
+    },
+    "formal_h1_h8_comparability": "incomplete evidence; request model fields match but server-served model/version and per-run app version/permissions/skills are not established"
+  }
+}

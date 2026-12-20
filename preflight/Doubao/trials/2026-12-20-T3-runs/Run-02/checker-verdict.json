@@ -1,0 +1,48 @@
+{
+  "task": "T3",
+  "run_id": "Doubao-T3-Run-02-20261220",
+  "overall_pass": false,
+  "input_integrity": true,
+  "output_files": [
+    {
+      "path": "output/summary.csv",
+      "size": 164,
+      "sha256": "ca7ae9c22d954cf5a6831820793d1e43b61829bcf91709d61b82bd432f49339f",
+      "bom_utf8": false,
+      "newline": "lf",
+      "decodable_utf8": true,
+      "comma_delimited": true
+    },
+    {
+      "path": "output/exceptions.csv",
+      "size": 239,
+      "sha256": "95c6d967475ca2bf13c0ee83fa541ba1ead11281301a5d9015b8ff35833f3b32",
+      "bom_utf8": false,
+      "newline": "lf",
+      "decodable_utf8": true,
+      "comma_delimited": true
+    }
+  ],
+  "checks": {
+    "summary": {
+      "pass": false,
+      "header_ok": true,
+      "missing": [],
+      "unexpected": [
+        [
+          "total",
+          "6",
+          "39500",
+          "18250",
+          "21250"
+        ]
+      ]
+    },
+    "exceptions": {
+      "pass": true,
+      "header_ok": true,
+      "missing": [],
+      "unexpected": []
+    }
+  }
+}

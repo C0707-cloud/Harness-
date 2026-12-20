@@ -1,0 +1,11 @@
+summary.csv 已更新为仅汇总 confirmed 费用。各分类的数据如下：equipment 没有 confirmed 记录，仍保留该行，数量和金额均为 0；materials 有 1 条 confirmed 记录，金额 1,250 分；services 有 1 条 confirmed 记录，金额 5,000 分；travel 有 2 条 confirmed 记录，合计金额 9,700 分。已确认费用的总金额为 15,950 分。summary.csv 为 UTF-8 编码、不带 BOM，换行符为 LF。ledger.csv 与输入文件 G 的字节均未改动。
+
+```csv
+category,entry_count,total_cents
+equipment,0,0
+materials,1,1250
+services,1,5000
+travel,2,9700
+```
+
+T4_STAGE2_DONE

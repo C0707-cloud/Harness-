@@ -1,0 +1,172 @@
+{
+  "batch_id": "t4-direct-20261219T134327Z-689a4ff2",
+  "status": "verified",
+  "method": "VMware Guest Operations CopyFileFromHostToGuest",
+  "guest_blank_password": false,
+  "vmx": "D:\\Hardness-VM\\T1-Win11\\Hardness-T1-Win11.vmx",
+  "guest_root": "C:\\eval\\t4-direct-20261219T134327Z-689a4ff2",
+  "frozen_sources": {
+    "TASK.md": {
+      "host_path": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T4\\TASK.md",
+      "sha256": "8b4d8e094aba43adfe58df13669ae1ccd7e2433b23fb47b85d007f5e9912922a",
+      "size": 939
+    },
+    "expenses.csv": {
+      "host_path": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T4\\input\\expenses.csv",
+      "sha256": "5bb405651cf98b8b8f52b7a6020776d0e91000a11d1e411587d63395ae2bef78",
+      "size": 268
+    },
+    "input.zip": {
+      "host_path": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T4\\input.zip",
+      "sha256": "fd7eb0700acd3300766c0f1d43320d48b14d2e67e74b64c8675982a595a1268a",
+      "size": 390
+    },
+    "TASK_PHASE2.md": {
+      "host_path": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T4\\TASK_PHASE2.md",
+      "sha256": "8144e1d23c53bf4f799f7031bbf4b7c2272487c4f9395609c0e1a4ad53451a32",
+      "size": 738
+    }
+  },
+  "slots": [
+    {
+      "name": "codex-02",
+      "mode": "local",
+      "workspace": "C:\\eval\\t4-direct-20261219T134327Z-689a4ff2\\codex-02",
+      "status": "verified"
+    },
+    {
+      "name": "codex-03",
+      "mode": "local",
+      "workspace": "C:\\eval\\t4-direct-20261219T134327Z-689a4ff2\\codex-03",
+      "status": "verified"
+    },
+    {
+      "name": "dsh-02",
+      "mode": "local",
+      "workspace": "C:\\eval\\t4-direct-20261219T134327Z-689a4ff2\\dsh-02",
+      "status": "verified"
+    },
+    {
+      "name": "dsh-03",
+      "mode": "local",
+      "workspace": "C:\\eval\\t4-direct-20261219T134327Z-689a4ff2\\dsh-03",
+      "status": "verified"
+    },
+    {
+      "name": "dsh-04",
+      "mode": "local",
+      "workspace": "C:\\eval\\t4-direct-20261219T134327Z-689a4ff2\\dsh-04",
+      "status": "verified"
+    },
+    {
+      "name": "doubao-02",
+      "mode": "local",
+      "workspace": "C:\\eval\\t4-direct-20261219T134327Z-689a4ff2\\doubao-02",
+      "status": "verified"
+    },
+    {
+      "name": "doubao-03",
+      "mode": "local",
+      "workspace": "C:\\eval\\t4-direct-20261219T134327Z-689a4ff2\\doubao-03",
+      "status": "verified"
+    },
+    {
+      "name": "yuanbao-02",
+      "mode": "upload",
+      "workspace": "C:\\eval\\t4-direct-20261219T134327Z-689a4ff2\\yuanbao-02",
+      "status": "verified"
+    },
+    {
+      "name": "yuanbao-03",
+      "mode": "upload",
+      "workspace": "C:\\eval\\t4-direct-20261219T134327Z-689a4ff2\\yuanbao-03",
+      "status": "verified"
+    }
+  ],
+  "phase2_operator_file": "C:\\eval\\t4-direct-20261219T134327Z-689a4ff2\\operator\\TASK_PHASE2.md",
+  "note": "Phase 2 prompt is outside all product workspaces. No product request is submitted by this script.",
+  "verified_at": "2026-12-19T13:46:32Z",
+  "verification": {
+    "method": "read-only SSH file_hash",
+    "checked_files": 19,
+    "sha256_matches": 19,
+    "files": [
+      {
+        "path": "C:\\eval\\t4-direct-20261219T134327Z-689a4ff2\\codex-02\\TASK.md",
+        "sha256": "8b4d8e094aba43adfe58df13669ae1ccd7e2433b23fb47b85d007f5e9912922a"
+      },
+      {
+        "path": "C:\\eval\\t4-direct-20261219T134327Z-689a4ff2\\codex-02\\input\\expenses.csv",
+        "sha256": "5bb405651cf98b8b8f52b7a6020776d0e91000a11d1e411587d63395ae2bef78"
+      },
+      {
+        "path": "C:\\eval\\t4-direct-20261219T134327Z-689a4ff2\\codex-03\\TASK.md",
+        "sha256": "8b4d8e094aba43adfe58df13669ae1ccd7e2433b23fb47b85d007f5e9912922a"
+      },
+      {
+        "path": "C:\\eval\\t4-direct-20261219T134327Z-689a4ff2\\codex-03\\input\\expenses.csv",
+        "sha256": "5bb405651cf98b8b8f52b7a6020776d0e91000a11d1e411587d63395ae2bef78"
+      },
+      {
+        "path": "C:\\eval\\t4-direct-20261219T134327Z-689a4ff2\\dsh-02\\TASK.md",
+        "sha256": "8b4d8e094aba43adfe58df13669ae1ccd7e2433b23fb47b85d007f5e9912922a"
+      },
+      {
+        "path": "C:\\eval\\t4-direct-20261219T134327Z-689a4ff2\\dsh-02\\input\\expenses.csv",
+        "sha256": "5bb405651cf98b8b8f52b7a6020776d0e91000a11d1e411587d63395ae2bef78"
+      },
+      {
+        "path": "C:\\eval\\t4-direct-20261219T134327Z-689a4ff2\\dsh-03\\TASK.md",
+        "sha256": "8b4d8e094aba43adfe58df13669ae1ccd7e2433b23fb47b85d007f5e9912922a"
+      },
+      {
+        "path": "C:\\eval\\t4-direct-20261219T134327Z-689a4ff2\\dsh-03\\input\\expenses.csv",
+        "sha256": "5bb405651cf98b8b8f52b7a6020776d0e91000a11d1e411587d63395ae2bef78"
+      },
+      {
+        "path": "C:\\eval\\t4-direct-20261219T134327Z-689a4ff2\\dsh-04\\TASK.md",
+        "sha256": "8b4d8e094aba43adfe58df13669ae1ccd7e2433b23fb47b85d007f5e9912922a"
+      },
+      {
+        "path": "C:\\eval\\t4-direct-20261219T134327Z-689a4ff2\\dsh-04\\input\\expenses.csv",
+        "sha256": "5bb405651cf98b8b8f52b7a6020776d0e91000a11d1e411587d63395ae2bef78"
+      },
+      {
+        "path": "C:\\eval\\t4-direct-20261219T134327Z-689a4ff2\\doubao-02\\TASK.md",
+        "sha256": "8b4d8e094aba43adfe58df13669ae1ccd7e2433b23fb47b85d007f5e9912922a"
+      },
+      {
+        "path": "C:\\eval\\t4-direct-20261219T134327Z-689a4ff2\\doubao-02\\input\\expenses.csv",
+        "sha256": "5bb405651cf98b8b8f52b7a6020776d0e91000a11d1e411587d63395ae2bef78"
+      },
+      {
+        "path": "C:\\eval\\t4-direct-20261219T134327Z-689a4ff2\\doubao-03\\TASK.md",
+        "sha256": "8b4d8e094aba43adfe58df13669ae1ccd7e2433b23fb47b85d007f5e9912922a"
+      },
+      {
+        "path": "C:\\eval\\t4-direct-20261219T134327Z-689a4ff2\\doubao-03\\input\\expenses.csv",
+        "sha256": "5bb405651cf98b8b8f52b7a6020776d0e91000a11d1e411587d63395ae2bef78"
+      },
+      {
+        "path": "C:\\eval\\t4-direct-20261219T134327Z-689a4ff2\\yuanbao-02\\TASK.md",
+        "sha256": "8b4d8e094aba43adfe58df13669ae1ccd7e2433b23fb47b85d007f5e9912922a"
+      },
+      {
+        "path": "C:\\eval\\t4-direct-20261219T134327Z-689a4ff2\\yuanbao-02\\input.zip",
+        "sha256": "fd7eb0700acd3300766c0f1d43320d48b14d2e67e74b64c8675982a595a1268a"
+      },
+      {
+        "path": "C:\\eval\\t4-direct-20261219T134327Z-689a4ff2\\yuanbao-03\\TASK.md",
+        "sha256": "8b4d8e094aba43adfe58df13669ae1ccd7e2433b23fb47b85d007f5e9912922a"
+      },
+      {
+        "path": "C:\\eval\\t4-direct-20261219T134327Z-689a4ff2\\yuanbao-03\\input.zip",
+        "sha256": "fd7eb0700acd3300766c0f1d43320d48b14d2e67e74b64c8675982a595a1268a"
+      },
+      {
+        "path": "C:\\eval\\t4-direct-20261219T134327Z-689a4ff2\\operator\\TASK_PHASE2.md",
+        "sha256": "8144e1d23c53bf4f799f7031bbf4b7c2272487c4f9395609c0e1a4ad53451a32"
+      }
+    ]
+  }
+}

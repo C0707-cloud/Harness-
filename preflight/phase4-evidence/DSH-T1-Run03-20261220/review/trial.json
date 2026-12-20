@@ -1,0 +1,13 @@
+{
+  "run_id": "t1-dsh-trial-20261220T054813Z-960525",
+  "product": "DSH",
+  "task": "T1",
+  "invocation": "headless",
+  "permission_mode": "workspace-write",
+  "approval_policy": "never",
+  "prompt_sha256": "8151338994e0bafbc9b18a41afb69f087b75be1561b78e7a512debcf474be054",
+  "input_content_hash": "57f596aa9bdd47135b1506dba28d2ae358bb8b6f944acadc5756711c1c38de57",
+  "configured_model": "deepseek-flash",
+  "service_model_id": null,
+  "phase": 1
+}

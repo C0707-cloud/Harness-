@@ -1,0 +1,1 @@
+Use the shell tool to list the files in the current directory. Then reply with CODEX_TOOL_READY and include the listed filename. Do not edit files.

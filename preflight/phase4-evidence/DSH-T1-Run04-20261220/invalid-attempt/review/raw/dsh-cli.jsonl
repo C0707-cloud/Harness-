@@ -1,0 +1,6 @@
+{"type":"session","sessionId":"session-1629daf1-8b6c-4f12-be8c-fbd3df648c54","cwd":"C:\\eval\\dispatch-419e4245c96d45e09ab48ff74bb2ed9a\\trial\\workspace"}
+{"type":"status","phase":"turn_start","turn":1}
+{"type":"status","phase":"step_start","turn":1,"step":1}
+{"type":"status","phase":"step_end","turn":1,"step":1,"usage":{"inputTokens":0,"outputTokens":0,"totalTokens":0}}
+{"type":"status","phase":"turn_end","turn":1,"reason":{"kind":"error","error":{"message":"400: {\"message\":\"The supported API model names are deepseek-flash, deepseek-v4-pro, but you passed configured. (request_id: 61b2ba20-d528-461f-aa77-dadeca6cf288)\",\"type\":\"invalid_request_error\",\"param\":null,\"code\":\"invalid_request_error\"}","code":"INVALID_REQUEST"}}}
+{"type":"final","sessionId":"session-1629daf1-8b6c-4f12-be8c-fbd3df648c54","reason":{"kind":"error","error":{"message":"400: {\"message\":\"The supported API model names are deepseek-flash, deepseek-v4-pro, but you passed configured. (request_id: 61b2ba20-d528-461f-aa77-dadeca6cf288)\",\"type\":\"invalid_request_error\",\"param\":null,\"code\":\"invalid_request_error\"}","code":"INVALID_REQUEST"}},"text":""}

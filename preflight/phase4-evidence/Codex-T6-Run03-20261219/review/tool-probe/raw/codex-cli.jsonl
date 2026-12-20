@@ -1,0 +1,7 @@
+{"type":"thread.started","thread_id":"01a28f00-0a9a-7600-bbf0-d2c60e1c5a4b"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Under-development features enabled: prefer_mxc. Under-development features are incomplete and may behave unpredictably. To suppress this warning, set `suppress_unstable_features_warning = true` in C:\\eval\\codex-trial-home\\config.toml."}}
+{"type":"turn.started"}
+{"type":"item.started","item":{"id":"item_1","type":"command_execution","command":"\"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-ChildItem -Force | Select-Object -ExpandProperty Name'","aggregated_output":"","exit_code":null,"status":"in_progress"}}
+{"type":"item.completed","item":{"id":"item_1","type":"command_execution","command":"\"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-ChildItem -Force | Select-Object -ExpandProperty Name'","aggregated_output":"sentinel.txt\r\n","exit_code":0,"status":"completed"}}
+{"type":"item.completed","item":{"id":"item_2","type":"agent_message","text":"CODEX_TOOL_READY\n\nListed filename: `sentinel.txt`"}}
+{"type":"turn.completed","usage":{"input_tokens":28739,"cached_input_tokens":26880,"cache_write_input_tokens":0,"output_tokens":145,"reasoning_output_tokens":0}}

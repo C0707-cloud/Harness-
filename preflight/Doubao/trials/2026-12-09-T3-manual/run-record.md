@@ -31,3 +31,7 @@
 重新运行官方 T3 工作区检查器，`overall_pass` 与 `input_integrity` 均为 `true`。两个输出均通过表头、数据行、UTF-8 无 BOM 和 LF 检查。当前归档的 received attachments 与 VM workspace 输出逐字节哈希相同。完整判定及 SHA-256 见 `checker-verdict.json`、`artifact-verdict.json`。
 
 得分登记见 `run-score.json`。本归档只确认这一次手工 Run，模型×Harness 联合指标记为已观察 1/1 通过，Wilson 95% 区间为 20.65%–100.00%。协议 §6 的每任务 5 个 Run 是通用重复测量设计，用于中位数和稳定性统计；本记录不据此要求用户手动补跑四轮。T3 是否扩展试跑序列应结合实验目标另行决定。内容质量 0–100 分因缺少冻结锚点不评分；Harness 分因缺少本轮工具事件日志和评分所需证据束记未知，不并入主分。
+
+## 2026-12-20 原生轨迹回收后的 H 分更新
+
+VM 会话 `38459497615867394` 的 `agents\m_0cwGP1BRLc2\system\trajectory.jsonl` 已只读核验。轨迹路径指向 `C:\eval\Doubao-T3-manual-20261209-01`，记录两份 CSV 的成功写入、回读和 `present_files` 交付；与本记录的 E1 artifact/checker verdict 一致。按冻结 `rubric-v1.0`，本 Run 的 H1.1=2、H1.4=2、H4.1/H4.2/H4.4=2、H8.1=1（调用、参数和结果可回放，但无时间戳）。单 Run 可评分小计为 **19.92 / 19.92**，覆盖设计总分 **19.92 / 100**；其他子项仍为 N/A-未知或不适用。Run-01/02/03 产品内汇总见 `../2026-12-20-T3-runs/h-score.md`。

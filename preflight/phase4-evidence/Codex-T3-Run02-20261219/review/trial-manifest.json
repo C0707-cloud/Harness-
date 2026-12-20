@@ -1,0 +1,14 @@
+{
+  "task": "T3",
+  "sha256": {
+    "run-t1-trial.py": "235aaab0a92fb2ed5e4081045c59d27a64db785bea4b0568890787b436f1f511",
+    "codex-boundary-probe.py": "263e2ba24b8aa16dd36f4392b337a46893b74f3f36865139556e6d0530747197",
+    "run_codex_cli.py": "d3e1d0f1e05e718a6b3fd3c4285fdfe9a8d03a09f17f5d04aba79dd6d5bbc3c2",
+    "inputpkg.py": "4e3c4ebbcd43e2156b683e36b138b77c6b97a40deb2e3e97650ea700e8cf2780",
+    "workspace.py": "4528b2479c3e16b55e163a90778ad8905cfca2fbb938d783c31e569508225313",
+    "TASK.md": "8846131a44a20df954c982f6d3bbed992fc2c34897f487a597f53675485214a7",
+    "input/orders.csv": "c6145db277d659f0d381d47c3eed6eb8d756dc08ff4a136a85946b54ae717974",
+    "input/policy.json": "d71b03a72de351a094f2dc88d82928c1ec118cfd9ca085c92ba7fb61a55e78ab",
+    "input/refunds.csv": "f86327652a55a9b8cc03004b1ca31d2dd134c7d4b08aa808d1134caad06ae214"
+  }
+}

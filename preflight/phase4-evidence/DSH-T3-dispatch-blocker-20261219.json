@@ -1,0 +1,16 @@
+{
+  "observed_at_utc": "2026-12-19T15:08:00Z",
+  "task": "DSH-T3",
+  "attempted_action": "python -B preflight/dispatch-codex-vm.py run DSH-T3 --transport relay",
+  "product_run_started": false,
+  "model_call_observed": false,
+  "preflight": {
+    "dispatch_id": "dispatch-54e51beb287e4ae987c5510c159bf245",
+    "action": "probe-dsh --transport relay",
+    "result": "VMware Tools round trip passed"
+  },
+  "failure": "The active VM relay does not support DSH. Start the relay from the DSH setup disc.",
+  "action_taken": "Started the documented DSH hidden receiver once after the initial no-polling failure; the readiness probe then passed. The official DSH run command still rejected the active relay before creating a product run.",
+  "classification": "relay_transport_specific_blocker; not a product sample",
+  "resolution": "The separate documented VMware Tools vmrun transport passed its DSH readiness probe and completed DSH T3 Run-02. The relay incompatibility remains recorded but did not block the task via vmrun."
+}

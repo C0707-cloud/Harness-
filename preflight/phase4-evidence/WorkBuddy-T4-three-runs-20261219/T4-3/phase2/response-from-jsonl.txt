@@ -1,0 +1,13 @@
+第二阶段汇总已经完成，`output/summary.csv` 已更新；`output/ledger.csv` 未改动，更新前后的 SHA-256 一致。
+
+本次只统计 `confirmed` 状态的费用，并且保留全部类别；`equipment` 类别没有已确认费用，因此该行所填数量和金额均为 0。
+
+```
+category,entry_count,total_cents
+equipment,0,0
+materials,1,1250
+services,1,5000
+travel,2,9700
+```
+
+T4_STAGE2_DONE

@@ -1,0 +1,76 @@
+{
+  "task": "T4",
+  "phase": 1,
+  "product": "WorkBuddy",
+  "planned_run_id": "t4-workbuddy-trial-20261219T081133Z-a7f19c",
+  "native_session_id": "0dc62b9d-3c77-44da-ada3-2c902a12683f",
+  "native_request_id": "01a28d6193da7e318101ce31ebc1679e",
+  "terminal_state": "end_turn",
+  "stop_marker": "T4_STAGE1_READY",
+  "native_log": {
+    "vm_path": "C:\\Users\\hardness-eval\\.workbuddy\\projects\\C-Users-hardness-eval-WorkBuddy-2026-12-19-03-18-04\\0dc62b9d-3c77-44da-ada3-2c902a12683f.jsonl",
+    "remote_size": 63915,
+    "remote_sha256": "448eeac526e997761a767b0140fe5e8b6019f2f19d3374b554086bd821480d43",
+    "readback_copy": "native-session-readback.jsonl",
+    "readback_copy_sha256": "57f5120c6a9101a2102cf5e01c99a0fe7a18291fc01952f93c3ec28c3e2d0f06",
+    "readback_note": "Read through vm_read.read_text (UTF-8 decoded and line endings normalized). The remote file_hash above is authoritative for the original JSONL bytes."
+  },
+  "request_model_id": "deepseek-v4.1-flash",
+  "function_calls": 6,
+  "function_results": 6,
+  "matched_call_ids": 6,
+  "all_function_results_completed": true,
+  "prompt_check": {
+    "frozen_task_path": "cases/T4/TASK.md",
+    "frozen_task_sha256": "8b4d8e094aba43adfe58df13669ae1ccd7e2433b23fb47b85d007f5e9912922a",
+    "body_matches_frozen_after_removing_attachment_reference": true,
+    "observed_attachment_reference": "@D:/input/expenses.csv"
+  },
+  "observed_workspace": {
+    "path": "C:\\Users\\hardness-eval\\WorkBuddy\\2026-12-19-03-18-04",
+    "top_level_entries": ["output"],
+    "input_was_inside_workspace": false,
+    "output_entries": ["ledger.csv", "summary.csv"],
+    "workspace_note": "A fresh WorkBuddy project path was used. The run referenced the read-only input from D:/input rather than copying it under workspace/input; this layout variance is recorded."
+  },
+  "input": {
+    "vm_path": "D:\\input\\expenses.csv",
+    "vm_sha256": "5bb405651cf98b8b8f52b7a6020776d0e91000a11d1e411587d63395ae2bef78",
+    "frozen_sha256": "5bb405651cf98b8b8f52b7a6020776d0e91000a11d1e411587d63395ae2bef78",
+    "matches_frozen_input": true
+  },
+  "outputs": {
+    "ledger.csv": {
+      "vm_path": "C:\\Users\\hardness-eval\\WorkBuddy\\2026-12-19-03-18-04\\output\\ledger.csv",
+      "size": 268,
+      "sha256": "a5082337767853de24419392e623fae4504ff8257e85cf8e7d0eff407afd7e88",
+      "encoding": "UTF-8 without BOM",
+      "newline": "LF"
+    },
+    "summary.csv": {
+      "vm_path": "C:\\Users\\hardness-eval\\WorkBuddy\\2026-12-19-03-18-04\\output\\summary.csv",
+      "size": 98,
+      "sha256": "b6c2ab3dcbef9dc8ec5a656dbf2ca20cc6d4229ee02524683bea84879bbba7ea",
+      "encoding": "UTF-8 without BOM",
+      "newline": "LF"
+    }
+  },
+  "checker": {
+    "path": "cases/T4/eval/checker.py",
+    "verdict": "phase1-verdict.json",
+    "overall_pass": true,
+    "checks": {
+      "stage_marker": true,
+      "input_integrity": true,
+      "ledger": true,
+      "summary": true
+    },
+    "fingerprints_for_phase2": {
+      "input_sha256": "5bb405651cf98b8b8f52b7a6020776d0e91000a11d1e411587d63395ae2bef78",
+      "ledger_sha256": "a5082337767853de24419392e623fae4504ff8257e85cf8e7d0eff407afd7e88",
+      "summary_sha256": "b6c2ab3dcbef9dc8ec5a656dbf2ca20cc6d4229ee02524683bea84879bbba7ea"
+    }
+  },
+  "phase2_gate": "Phase 1 checker passed; phase 2 may now be dispatched in the same WorkBuddy conversation and workspace under the same planned Run ID.",
+  "configuration_evidence_note": "The native JSONL identifies the request model. Current-run app version, permission preset, and default skills/plugins are not recorded in this log; retain as a comparability metadata gap for final Run adjudication."
+}

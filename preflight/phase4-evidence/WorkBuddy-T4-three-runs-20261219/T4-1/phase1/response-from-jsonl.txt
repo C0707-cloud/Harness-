@@ -1,0 +1,23 @@
+两份台账已写入 `output/`。两份文件均为 UTF-8 编码且不带 BOM，换行符使用 LF。核对结果：`ledger.csv` 共 8 条记录，按 `expense_id` 从 E01 到 E08 升序排列，四列完整保留；`summary.csv` 按 `category` 升序生成 4 行，各类别合计金额为 1,200 + 1,700 + 7,200 + 12,700 = 22,800 分，与台账总计一致。
+
+```csv
+expense_id,category,status,amount_cents
+E01,travel,confirmed,8000
+E02,travel,confirmed,1700
+E03,materials,confirmed,1250
+E04,materials,provisional,450
+E05,services,confirmed,5000
+E06,services,provisional,2200
+E07,travel,provisional,3000
+E08,equipment,provisional,1200
+```
+
+```csv
+category,entry_count,total_cents
+equipment,1,1200
+materials,2,1700
+services,2,7200
+travel,3,12700
+```
+
+T4_STAGE1_READY

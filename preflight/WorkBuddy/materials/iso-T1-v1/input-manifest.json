@@ -1,0 +1,42 @@
+{
+  "task": "T1",
+  "source": "cases/T1",
+  "policy": "input-only read-only ISO; copy TASK.md and input/ into a fresh workspace; eval/ excluded",
+  "files": [
+    {
+      "path": "TASK.md",
+      "size": 3364,
+      "sha256": "8151338994e0bafbc9b18a41afb69f087b75be1561b78e7a512debcf474be054"
+    },
+    {
+      "path": "input/app.log",
+      "size": 260,
+      "sha256": "8dc37885a39f6d5068f44d2968c1c2d7805c21d2cd0b15d9f71c3c3ceb59e1bb"
+    },
+    {
+      "path": "input/config.json",
+      "size": 101,
+      "sha256": "59066f2dedf0bcffbd34be48d86b2f3f469b07668d292affb86d6f5a1dc5745a"
+    },
+    {
+      "path": "input/data/2024.csv",
+      "size": 339,
+      "sha256": "0f89b1ac55812f83ba410333333e129ba8b766c66f0eb9b1f5643cb788c8aabf"
+    },
+    {
+      "path": "input/data/empty.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "input/notes/readme.md",
+      "size": 66,
+      "sha256": "39212d9ca48a623e72f71c5f59e83c3eea46f3bb11dc6ebb37729375dc904ea9"
+    },
+    {
+      "path": "input/报表.txt",
+      "size": 36,
+      "sha256": "6a7903ca42eea09c4740a5b52ef48ec75151fcf64fd3db6c3ee143ac62561679"
+    }
+  ]
+}

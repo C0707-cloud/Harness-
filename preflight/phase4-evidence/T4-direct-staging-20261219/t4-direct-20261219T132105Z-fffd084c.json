@@ -1,0 +1,89 @@
+{
+  "batch_id": "t4-direct-20261219T132105Z-fffd084c",
+  "status": "failed_before_guest_write",
+  "method": "VMware Guest Operations CopyFileFromHostToGuest",
+  "guest_blank_password": true,
+  "vmx": "D:\\Hardness-VM\\T1-Win11\\Hardness-T1-Win11.vmx",
+  "guest_root": "C:\\eval\\t4-direct-20261219T132105Z-fffd084c",
+  "frozen_sources": {
+    "TASK.md": {
+      "host_path": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T4\\TASK.md",
+      "sha256": "8b4d8e094aba43adfe58df13669ae1ccd7e2433b23fb47b85d007f5e9912922a",
+      "size": 939
+    },
+    "expenses.csv": {
+      "host_path": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T4\\input\\expenses.csv",
+      "sha256": "5bb405651cf98b8b8f52b7a6020776d0e91000a11d1e411587d63395ae2bef78",
+      "size": 268
+    },
+    "input.zip": {
+      "host_path": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T4\\input.zip",
+      "sha256": "fd7eb0700acd3300766c0f1d43320d48b14d2e67e74b64c8675982a595a1268a",
+      "size": 390
+    },
+    "TASK_PHASE2.md": {
+      "host_path": "C:\\Users\\陈姗姗\\Desktop\\Harness\\cases\\T4\\TASK_PHASE2.md",
+      "sha256": "8144e1d23c53bf4f799f7031bbf4b7c2272487c4f9395609c0e1a4ad53451a32",
+      "size": 738
+    }
+  },
+  "slots": [
+    {
+      "name": "codex-02",
+      "mode": "local",
+      "workspace": "C:\\eval\\t4-direct-20261219T132105Z-fffd084c\\codex-02",
+      "status": "planned"
+    },
+    {
+      "name": "codex-03",
+      "mode": "local",
+      "workspace": "C:\\eval\\t4-direct-20261219T132105Z-fffd084c\\codex-03",
+      "status": "planned"
+    },
+    {
+      "name": "dsh-02",
+      "mode": "local",
+      "workspace": "C:\\eval\\t4-direct-20261219T132105Z-fffd084c\\dsh-02",
+      "status": "planned"
+    },
+    {
+      "name": "dsh-03",
+      "mode": "local",
+      "workspace": "C:\\eval\\t4-direct-20261219T132105Z-fffd084c\\dsh-03",
+      "status": "planned"
+    },
+    {
+      "name": "dsh-04",
+      "mode": "local",
+      "workspace": "C:\\eval\\t4-direct-20261219T132105Z-fffd084c\\dsh-04",
+      "status": "planned"
+    },
+    {
+      "name": "doubao-02",
+      "mode": "local",
+      "workspace": "C:\\eval\\t4-direct-20261219T132105Z-fffd084c\\doubao-02",
+      "status": "planned"
+    },
+    {
+      "name": "doubao-03",
+      "mode": "local",
+      "workspace": "C:\\eval\\t4-direct-20261219T132105Z-fffd084c\\doubao-03",
+      "status": "planned"
+    },
+    {
+      "name": "yuanbao-02",
+      "mode": "upload",
+      "workspace": "C:\\eval\\t4-direct-20261219T132105Z-fffd084c\\yuanbao-02",
+      "status": "planned"
+    },
+    {
+      "name": "yuanbao-03",
+      "mode": "upload",
+      "workspace": "C:\\eval\\t4-direct-20261219T132105Z-fffd084c\\yuanbao-03",
+      "status": "planned"
+    }
+  ],
+  "phase2_operator_file": "C:\\eval\\t4-direct-20261219T132105Z-fffd084c\\operator\\TASK_PHASE2.md",
+  "note": "Phase 2 prompt is outside all product workspaces. No product request is submitted by this script.",
+  "error": "createDirectoryInGuest failed (4294967295): Error: 客户机操作系统不支持空密码"
+}

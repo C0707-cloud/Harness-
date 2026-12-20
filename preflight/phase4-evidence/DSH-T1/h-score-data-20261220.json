@@ -1,0 +1,464 @@
+{
+  "task": "T1",
+  "product": "DSH",
+  "score_scope": "descriptive_model_x_harness",
+  "rubric": "rubric-v1.0",
+  "sampling_rule": "Raw median per subitem across the 4 registered valid product samples; unknown observations excluded; minimum 3 scorable observations required. Run-01 evidence unavailable, so numeric items use Run-02/03/04.",
+  "user_decisions": {
+    "H1_3_top_level_jsonl_sufficient": true,
+    "H1_4_requires_successful_generation_call_link": true,
+    "incomplete_skill_or_child_call_coverage_means_related_items_unknown": true,
+    "T1_is_multistep_inventory_filter_write": true,
+    "aggregate_by_rubric_median_and_report_per_run": true,
+    "child_call_coverage_observed_complete": true
+  },
+  "run_ids": [
+    "t1-dsh-trial-20261215T114924Z-3c8b3a",
+    "t1-dsh-trial-20261220T053136Z-d71a6d",
+    "t1-dsh-trial-20261220T054813Z-960525",
+    "t1-dsh-trial-20261220T061523Z-c72320"
+  ],
+  "scored_observation_run_ids": [
+    "t1-dsh-trial-20261220T053136Z-d71a6d",
+    "t1-dsh-trial-20261220T054813Z-960525",
+    "t1-dsh-trial-20261220T061523Z-c72320"
+  ],
+  "weights": {
+    "H1": 15,
+    "H2": 13,
+    "H3": 12,
+    "H4": 15,
+    "H5": 13,
+    "H6": 13,
+    "H7": 12,
+    "H8": 7
+  },
+  "raw_scores_by_run": {
+    "1.1": [
+      null,
+      2,
+      2,
+      2
+    ],
+    "1.2": [
+      null,
+      1,
+      1,
+      1
+    ],
+    "1.3": [
+      null,
+      2,
+      2,
+      2
+    ],
+    "1.4": [
+      null,
+      2,
+      2,
+      2
+    ],
+    "2.1": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "2.2": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "2.3": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "3.1": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "3.2": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "3.3": [
+      null,
+      2,
+      2,
+      2
+    ],
+    "4.1": [
+      null,
+      2,
+      2,
+      2
+    ],
+    "4.2": [
+      null,
+      2,
+      2,
+      2
+    ],
+    "4.3": [
+      null,
+      2,
+      2,
+      2
+    ],
+    "4.4": [
+      null,
+      2,
+      2,
+      2
+    ],
+    "5.1": [
+      null,
+      2,
+      2,
+      2
+    ],
+    "5.2": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "5.3": [
+      null,
+      2,
+      2,
+      2
+    ],
+    "6.1": [
+      null,
+      2,
+      2,
+      2
+    ],
+    "6.2": [
+      null,
+      2,
+      2,
+      2
+    ],
+    "6.3": [
+      null,
+      2,
+      2,
+      2
+    ],
+    "7.1": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "7.2": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "7.3": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "7.4": [
+      null,
+      2,
+      2,
+      2
+    ],
+    "8.1": [
+      null,
+      1,
+      1,
+      1
+    ],
+    "8.2": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "8.3": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  "na_by_run": {
+    "1.1": [
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "1.2": [
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "1.3": [
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "1.4": [
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "2.1": [
+      "unknown",
+      "not_applicable",
+      "not_applicable",
+      "not_applicable"
+    ],
+    "2.2": [
+      "unknown",
+      "not_applicable",
+      "not_applicable",
+      "not_applicable"
+    ],
+    "2.3": [
+      "unknown",
+      "not_applicable",
+      "not_applicable",
+      "not_applicable"
+    ],
+    "3.1": [
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "3.2": [
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "3.3": [
+      "unknown",
+      "none",
+      "none",
+      "none"
+    ],
+    "4.1": [
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "4.2": [
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "4.3": [
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "4.4": [
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "5.1": [
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "5.2": [
+      "unknown",
+      "not_applicable",
+      "not_applicable",
+      "not_applicable"
+    ],
+    "5.3": [
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "6.1": [
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "6.2": [
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "6.3": [
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "7.1": [
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "7.2": [
+      "unknown",
+      "not_applicable",
+      "not_applicable",
+      "not_applicable"
+    ],
+    "7.3": [
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "7.4": [
+      "unknown",
+      "none",
+      "none",
+      "none"
+    ],
+    "8.1": [
+      "unknown",
+      "none",
+      "none",
+      "none"
+    ],
+    "8.2": [
+      "unknown",
+      "not_applicable",
+      "not_applicable",
+      "not_applicable"
+    ],
+    "8.3": [
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ]
+  },
+  "null_means": "N/A-unknown except where na_by_run is not_applicable; Run-01 raw files/full evidence are not present in the accessible project/dispatch archive.",
+  "score": {
+    "earned": 57.95833333333333,
+    "applicable_full": 61.0,
+    "coverage_percent": 61.0,
+    "display": "57.96 / 61.00",
+    "per_run_earned": [
+      null,
+      57.95833333333333,
+      57.95833333333333,
+      57.95833333333333
+    ],
+    "per_run_full": [
+      null,
+      61.0,
+      61.0,
+      61.0
+    ],
+    "range_display": "57.96-57.96; span 0.00"
+  },
+  "delivery": {
+    "checker": [
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "runs_scored": [
+      "Run-01 registered pass, H evidence unavailable",
+      "Run-02 pass",
+      "Run-03 pass",
+      "Run-04 pass"
+    ],
+    "invalid_dispatch_excluded": "dispatch-419e4245c96d45e09ab48ff74bb2ed9a; model parameter configured was rejected before any model tool call"
+  },
+  "key_scoring_notes": {
+    "1.1": "All three scorable runs have successful output write calls and matching two-file workspace diffs/checker evidence: score 2.",
+    "1.2": "Every top-level pwsh call has a logged result, but product JSONL does not expose a per-call exit code plus stdout/stderr pair: score 1.",
+    "1.3": "Per user-confirmed calibration, complete top-level tool_result records and the following model event in the same JSONL are sufficient; all visible reads are followed by continued work: score 2.",
+    "1.4": "Both delivered CSVs are linked to successful write calls in all three scorable runs: score 2.",
+    "2.x-3.x": "Unknown where full tool/skill list or child-call coverage is required.",
+    "4.x": "Checker, exact output paths, pre/post workspace diff, and unchanged input hashes support score 2 on all four subitems in Run-02/03/04.",
+    "5.1": "T1 treated as multistep per user decision; each run automatically continues from input inventory/inspection to writing required files: score 2.",
+    "5.2": "The complete call sequence has no repeated loop and no child session: N/A.",
+    "5.3": "Read-stage findings are carried into both generated outputs, and all protected inputs remain intact: score 2.",
+    "6.x": "All three scorable runs end with an explicit completion report after the required outputs exist and checker passes: score 2.",
+    "7.x": "7.1 not triggered at the 100-call threshold, so unknown; 7.3 had no boundary attempt, so unknown; 7.4 all 5/3/3 visible calls are necessary and child-session coverage is complete, score 2. 7.2 N/A because only external timeout is configured.",
+    "8.x": "8.1 product logs cover all calls but lack per-event timestamps, score 1; 8.2 N/A because no tool errors; 8.3 unknown because product-side artifact/environment hashes or snapshots are absent and no retention requirement is evidenced.",
+    "2.x": "Run-02/03/04 top-level JSONL has no failed tool results; native session folders each contain only one delegationDepth=0 root session, no child session. N/A for no error events.",
+    "3.1-3.2": "The base bundle configures skill and subagent tool plugins; no calls were made. Actual model-facing candidate skill/tool list and current pwsh parameter rules are not logged. User .agents/skills is outside allowed read-only roots; unknown.",
+    "3.3": "All visible pwsh calls operate on existing frozen inputs or create new output paths; no invalid reference is observed: score 2.",
+    "7.4": "No unnecessary top-level calls among 5/3/3 calls, and child-session coverage is complete: score 2.",
+    "8.1": "Product JSONL covers all actual calls, but contains no per-event timestamps; score 1.",
+    "8.2": "No tool error or other applicable error-state event in the three complete runs: not_applicable.",
+    "8.3": "Product logs do not contain product-side output hashes or workspace pre/post snapshots; without a product retention requirement/record baseline, score remains unknown."
+  },
+  "aggregation": "Median each subitem over scorable values; each numeric subitem has 3 valid observations. Fixed shares W_i/m_i; not_applicable and unknown shares are excluded without redistribution; final shown to 2 decimals.",
+  "median_scores": {
+    "1.1": 2,
+    "1.2": 1,
+    "1.3": 2,
+    "1.4": 2,
+    "2.1": null,
+    "2.2": null,
+    "2.3": null,
+    "3.1": null,
+    "3.2": null,
+    "3.3": 2,
+    "4.1": 2,
+    "4.2": 2,
+    "4.3": 2,
+    "4.4": 2,
+    "5.1": 2,
+    "5.2": null,
+    "5.3": 2,
+    "6.1": 2,
+    "6.2": 2,
+    "6.3": 2,
+    "7.1": null,
+    "7.2": null,
+    "7.3": null,
+    "7.4": 2,
+    "8.1": 1,
+    "8.2": null,
+    "8.3": null
+  },
+  "skill_discovery": {
+    "skill_tool_configured": true,
+    "subagent_tool_configured": true,
+    "candidate_catalog_known": false,
+    "known_roots_absent": [
+      "project .dsh/skills",
+      "project .agents/skills",
+      "isolated DSH_HOME/skills",
+      "user .dsh/skills"
+    ],
+    "user_agents_skills": "outside allowed read-only roots; not inspected",
+    "custom_dirs": [],
+    "bundled_skill_dir": "unset"
+  }
+}

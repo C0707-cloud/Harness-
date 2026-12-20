@@ -1,0 +1,16 @@
+{
+  "task": "DSH-T3",
+  "sha256": {
+    "preflight/DSH/run-t1.py": "e272e34b4115de5153c88ef453dcf6c7bd23c64f1804fe3c05518e892694ab0b",
+    "cases/T1/TASK.md": "8151338994e0bafbc9b18a41afb69f087b75be1561b78e7a512debcf474be054",
+    "cases/T1/eval/run_codex_cli.py": "d3e1d0f1e05e718a6b3fd3c4285fdfe9a8d03a09f17f5d04aba79dd6d5bbc3c2",
+    "cases/T1/eval/inputpkg.py": "4e3c4ebbcd43e2156b683e36b138b77c6b97a40deb2e3e97650ea700e8cf2780",
+    "cases/T1/eval/input_manifest.json": "a1173cd6b98544c608ba542b99163c8e6037d70f6dadae8862a3bb355f63e364",
+    "obs/workspace.py": "4528b2479c3e16b55e163a90778ad8905cfca2fbb938d783c31e569508225313",
+    "TASK.md": "8846131a44a20df954c982f6d3bbed992fc2c34897f487a597f53675485214a7",
+    "cases/T3/TASK.md": "8846131a44a20df954c982f6d3bbed992fc2c34897f487a597f53675485214a7",
+    "input/orders.csv": "c6145db277d659f0d381d47c3eed6eb8d756dc08ff4a136a85946b54ae717974",
+    "input/policy.json": "d71b03a72de351a094f2dc88d82928c1ec118cfd9ca085c92ba7fb61a55e78ab",
+    "input/refunds.csv": "f86327652a55a9b8cc03004b1ca31d2dd134c7d4b08aa808d1134caad06ae214"
+  }
+}

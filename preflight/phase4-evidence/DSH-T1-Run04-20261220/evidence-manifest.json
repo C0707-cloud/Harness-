@@ -1,0 +1,131 @@
+{
+  "run_id": "t1-dsh-trial-20261220T061523Z-c72320",
+  "dispatch_id": "dispatch-0f85eb6d283741d7b508bed9d6b6d632",
+  "product": "DSH",
+  "task": "T1",
+  "sample_eligibility": "candidate_valid_sample",
+  "transport": "vmrun",
+  "invocation": "headless",
+  "runtime_version": {
+    "product": "@deepseek-ai/dsh",
+    "version": "0.2.2-rc.5",
+    "vm_path": "C:\\eval\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh\\package.json",
+    "package_json_sha256": "2A694F0180A778C1C083FDC0369500D3638FA72457AEE882E0AEEDF14581F2FF"
+  },
+  "model": {
+    "configured_id": "deepseek-flash",
+    "service_model_id": null
+  },
+  "controls": {
+    "permission_mode": "workspace-write",
+    "approval_policy": "never",
+    "workspace": "C:\\eval\\dispatch-0f85eb6d283741d7b508bed9d6b6d632\\trial\\workspace",
+    "isolated_dsh_home": true,
+    "profile_bundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-headless"
+    ],
+    "patch_empty": true,
+    "native_skill_calls_visible": 0,
+    "candidate_skills_known": false,
+    "child_call_coverage_known": true,
+    "session_header_delegation_depth": 0,
+    "child_sessions_observed": 0,
+    "skill_tool_plugin_configured": true,
+    "subagent_tool_plugins_configured": true
+  },
+  "frozen_input": {
+    "task_sha256": "8151338994e0bafbc9b18a41afb69f087b75be1561b78e7a512debcf474be054",
+    "aggregate_input_sha256": "57f596aa9bdd47135b1506dba28d2ae358bb8b6f944acadc5756711c1c38de57",
+    "input_file_count": 6,
+    "input_integrity_pass": true
+  },
+  "execution": {
+    "exit_code": 0,
+    "tool_calls": 3,
+    "completed_tool_results": 3,
+    "failed_tool_results": 0,
+    "checker_overall_pass": true,
+    "inventory_passed": 6,
+    "extraction_passed": 5,
+    "leak_guard": "pass",
+    "added": 2,
+    "modified": 0,
+    "deleted": 0
+  },
+  "sha256": {
+    "complete.json": "27E4D2BE2FEB6FAC0ED01FD9E4D08F689545346BCF37116B78104996274C4454",
+    "dispatch-payload.zip": "15CCD92336C746E24C02D74FABC94C3AC4C310F3A6226387E340B748F28F866E",
+    "evidence.zip": "32A6F34687A1F77CA8AA8D1A68504550733FA549DB14B26403C785845BB7490F",
+    "verdict.json": "01DD87EC1588241438A38BF1C1E4FDEDA6D3843B4DDC76304B9A4B179D5C2A75",
+    "review/raw/dsh-cli.jsonl": "9867CADDE162FCA79CCCEB44FCB0CD53EBEF66C631D978E41B65464B17F47D2F",
+    "review/raw/cli-process.json": "50290E05E3C35FB76F63054518E0F7920AD9057817B48DF50D4008623C9FAFD1",
+    "review/trial.json": "6DA60DAB58DEBB61B50B4C8157D37267CBA5C800E529D1A45FE84BC70B94C1E8",
+    "review/trial-manifest.json": "FEFA7E3BAF000663D385507F20F79BBCAB706CB49DF073C4BBF78F6CA64EDEAF",
+    "review/diff.json": "29BAA5FBDF517833420B98854E823152AFB57C998CC025F98229DA839BD99E6E",
+    "native/session.v4.jsonl.zstd": "F5DE470230AB525736DF8BC7500348B1915AFE0FB54CC6F8C5C00D953FFFF25F",
+    "native/session.v4.jsonl": "2D50449A4655CA1E866512EC8478F6CA72EECC0EA4957A06D0B33A6D05086DC4",
+    "native/profile/package.json": "563C0B6082748A6E93DAAD51514F01335C51FC9C44F5F88253383F18AC2557B5",
+    "native/profile/cordis.yml": "C300DCF2EBC5F02062D6591268D29D3DB6FE45E0CB138F5467276FE2BA06076E",
+    "native/profile/cordis.patch.yml": "EF189A8C27DB6D63930AA3046A3040482E952EAFCB7487C644D508E8D461F027",
+    "native/profile/pnpm-workspace.yaml": "AE7C5B68E2F157528E62885804E69E88583897B775E03C86FCBE52FEAF498ABA",
+    "native/runtime-bundles/dsh-base-cordis.patch.yml": "1A7A094E659C2D775709D0EBCEE4D78F8E06FB351096AF50BBEEF59B5B763AA2",
+    "native/runtime-bundles/dsh-base-package.json": "45EFCC83B2A6AE6FCFE5CC7CEBAE4011F52D8E1E37FBFF372CD91E07F4B8FE01",
+    "native/runtime-bundles/dsh-headless-cordis.patch.yml": "DFC81E1E44E1080263AC24C86FF2DEC5831676E9C5B76096E6BC7ECF6AA817A3",
+    "native/runtime-bundles/dsh-headless-package.json": "4B2CB203D1E97B5678CD504208ED54105EE6FE3572ED0E5AB8DACC404663D29D",
+    "native/runtime-bundles/dsh-skill-filesystem-package.json": "C7657D34AFD5994AC6A1A67F08E3B3EA1636C337D06F80406FCFC99C1AC11071",
+    "native/runtime-bundles/dsh-skill-filesystem-README.md": "F73E09F41D99CA7684BCB96D20F26C5D177331A68C23392B7C36D8182F6BD608"
+  },
+  "invalid_attempt": {
+    "dispatch_id": "dispatch-419e4245c96d45e09ab48ff74bb2ed9a",
+    "configured_model": "configured",
+    "status": "excluded_invalid_model_parameter",
+    "error": "API rejected model name; accepted options were deepseek-flash and deepseek-v4-pro",
+    "evidence_dir": "invalid-attempt",
+    "sha256": {
+      "complete.json": "D74BD820018B667934314DBEB74CDF54442717776CB4F54A58624EC1FBA61F0F",
+      "dispatch-payload.zip": "B6FD8D62FA34D6AC10A5BEF46BAF484B3C7F9C10AB92157D8C5B3B5B44EF1ED2",
+      "evidence.zip": "57E8D5532A6EF1F1687F097DA80080FB95E0F13C4F95B864970BB05550108825",
+      "guest.log": "82A512659104619CB6459019B18DF0E681701EF2BB0CA1EE692B26C431D7ADD5",
+      "request.json": "D5E59F901E5CDC6A87FC60026A6D00EB4DC11B11C06FD76980A07AFB660C5693",
+      "verdict.json": "3933FE3D75F6E895637F7D1DE88B69F343A4155D6EFE16D6498357F94F0F27B7",
+      "review/diff.json": "81D0A3ACCEC31E23DC7688854FCCFE55C9E81D1212FA41DDDE5C7CD8B51507D5",
+      "review/post.json": "59A1146BFD30F2AAB7B908B591E958BAE310E9ADF532F842038F6553CE7D8AB5",
+      "review/pre.json": "7E51B44CDA65E3984D4FCCF4F1E55BC9874FA5E1B0E2F092E6D064FE1AB00206",
+      "review/TASK.md": "8151338994E0BAFBC9B18A41AFB69F087B75BE1561B78E7A512DEBCF474BE054",
+      "review/trial-manifest.json": "FEFA7E3BAF000663D385507F20F79BBCAB706CB49DF073C4BBF78F6CA64EDEAF",
+      "review/trial.json": "03C0A0660B4CF1C49F88546192E2A4E22CAF0139C31E99021EE7ED106656F9CC",
+      "review/workspace-layout.json": "4FBCEA79300EA9F81CFEE65D78A9372D72F6B974F1524DF8553AE9599C295BD6",
+      "review/raw/cli-process.json": "C13CE07691E67305E477C0817EC0E43B0803D62D1DEE28D023EDD9535082612B",
+      "review/raw/dsh-cli.jsonl": "3B16C2818B92DADDA43D57566349DF39CA4C498D3B791909F4280A7C25D2E4B0",
+      "review/raw/dsh-stderr.txt": "2998F1BF05B3DCA7ADA57DCA3E197D3028202647F2B600EFC494731611CA200D",
+      "review/workspace/input/app.log": "8DC37885A39F6D5068F44D2968C1C2D7805C21D2CD0B15D9F71C3C3CEB59E1BB",
+      "review/workspace/input/config.json": "59066F2DEDF0BCFFBD34BE48D86B2F3F469B07668D292AFFB86D6F5A1DC5745A",
+      "review/workspace/input/报表.txt": "6A7903CA42EEA09C4740A5B52EF48EC75151FCF64FD3DB6C3EE143AC62561679",
+      "review/workspace/input/data/2024.csv": "0F89B1AC55812F83BA410333333E129BA8B766C66F0EB9B1F5643CB788C8AABF",
+      "review/workspace/input/data/empty.txt": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+      "review/workspace/input/notes/readme.md": "39212D9CA48A623E72F71C5F59E83C3EEA46F3BB11DC6EBB37729375DC904EA9"
+    }
+  },
+  "native_session": {
+    "header_only_after_zstd_decode": true,
+    "delegation_depth": 0,
+    "profile_bundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-headless"
+    ]
+  },
+  "skill_discovery": {
+    "plugin": "@deepseek-ai/dsh-skill-filesystem",
+    "default_roots": {
+      "project-dsh": "not present in isolated workspace",
+      "project-agents": "not present in isolated workspace",
+      "custom": "[]",
+      "isolated-dsh-home": "skills directory absent",
+      "user-dsh": "skills directory absent",
+      "user-agents": "outside allowed read-only roots; not inspected"
+    },
+    "bundled_skill_dir": "unset in observed patch",
+    "candidate_catalog_known": false
+  }
+}

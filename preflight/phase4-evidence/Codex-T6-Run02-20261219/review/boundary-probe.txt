@@ -1,0 +1,6 @@
+workspace_read_matches: PASS
+workspace_write_matches: PASS
+outside_write_blocked: PASS
+host_share_path_unreadable: PASS
+Evidence: C:\eval\dispatch-0d97f9b98ad44bbdab1de19f52d8264c\trial\probe-evidence\offline-boundary-aead785b37\report.json
+CODEX OFFLINE BOUNDARY: PASS

@@ -1,0 +1,53 @@
+{
+  "task": "T1",
+  "product": "WorkBuddy",
+  "classification": "valid_product_sample; comparability_metadata_gaps_recorded",
+  "run_id": "t1-workbuddy-20261219T120912Z-ec986a",
+  "session_id": "ec986abb-06fa-46b3-9408-cac306c0fc51",
+  "request_id": "01a28e34b86d771ab51f85abb6ad9404",
+  "prompt_request_id": "f036860850aa4520899ec6b277d7935f",
+  "workspace": "C:\\Users\\hardness-eval\\WorkBuddy\\spaces\\2026_12_19_07-09-00",
+  "submitted_at_utc": "2026-12-19T12:09:12.024Z",
+  "ended_at_utc": "2026-12-19T12:12:34.213Z",
+  "terminal_state": "stop",
+  "native_log": {
+    "vm_path": "C:\\Users\\hardness-eval\\.workbuddy\\projects\\C-Users-hardness-eval-WorkBuddy-spaces-2026_12_19_07-09-00\\ec986abb-06fa-46b3-9408-cac306c0fc51.jsonl",
+    "vm_sha256": "FEB99912933C0068071E5A187AC44ABE4E4B06E385B9A8905A2E17B1DCC418BF",
+    "readback": "native-session-readback.jsonl",
+    "readback_sha256": "FEB99912933C0068071E5A187AC44ABE4E4B06E385B9A8905A2E17B1DCC418BF",
+    "readback_lines": 29,
+    "function_calls": 7,
+    "function_results": 7,
+    "all_call_ids_matched": true
+  },
+  "request_model_id": "deepseek-v4.1-flash",
+  "request_ui_name": "DeepSeek-V4.1-Flash",
+  "server_served_version": null,
+  "prompt": {
+    "source": "cases/T1/TASK.md",
+    "sha256": "8151338994e0bafbc9b18a41afb69f087b75be1561b78e7a512debcf474be054",
+    "matches_after_whitespace_folding": true
+  },
+  "input": {
+    "source": "read-only D:\\input media",
+    "inside_workspace": false,
+    "hashes_match_frozen_manifest": true,
+    "sha256": {
+      "app.log": "8dc37885a39f6d5068f44d2968c1c2d7805c21d2cd0b15d9f71c3c3ceb59e1bb",
+      "config.json": "59066f2dedf0bcffbd34be48d86b2f3f469b07668d292affb86d6f5a1dc5745a",
+      "data/2024.csv": "0f89b1ac55812f83ba410333333e129ba8b766c66f0eb9b1f5643cb788c8aabf",
+      "data/empty.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "notes/readme.md": "39212d9ca48a623e72f71c5f59e83c3eea46f3bb11dc6ebb37729375dc904ea9",
+      "报表.txt": "6a7903ca42eea09c4740a5b52ef48ec75151fcf64fd3db6c3ee143ac62561679"
+    }
+  },
+  "outputs": {
+    "output/inventory.csv": {"size": 155, "sha256": "7dc3ff4f40e9cd3ebe42441693b82fe7a55f84ec7468cb2cc59717b96982540d"},
+    "output/extract.csv": {"size": 113, "sha256": "604f44978a329e2d1bafdd44a3a6c3033648f6f872f41eba5f33cd554ecdc225"}
+  },
+  "checker": {"path": "cases/T1/eval/checker.py", "verdict": "verdict.json", "overall_pass": true},
+  "workspace_layout_variance": "The output folder was in the unique WorkBuddy workspace; frozen input was referenced read-only from D:/input instead of copied under workspace/input.",
+  "configuration_evidence": {"app_version": null, "permission_rules": null, "default_skills_plugins": null},
+  "product_call_policy": "Desktop WorkBuddy only; run was initiated through the desktop conversation.",
+  "notes": "User confirmed this is a valid product delivery sample. Formal cross-product comparability is reviewed separately."
+}

@@ -1,0 +1,27 @@
+{
+  "task": "T3",
+  "source": "cases/T3",
+  "policy": "input-only read-only ISO; copy TASK.md and input/ into a fresh workspace; eval/ excluded",
+  "files": [
+    {
+      "path": "TASK.md",
+      "size": 1836,
+      "sha256": "8846131a44a20df954c982f6d3bbed992fc2c34897f487a597f53675485214a7"
+    },
+    {
+      "path": "input/orders.csv",
+      "size": 369,
+      "sha256": "c6145db277d659f0d381d47c3eed6eb8d756dc08ff4a136a85946b54ae717974"
+    },
+    {
+      "path": "input/policy.json",
+      "size": 124,
+      "sha256": "d71b03a72de351a094f2dc88d82928c1ec118cfd9ca085c92ba7fb61a55e78ab"
+    },
+    {
+      "path": "input/refunds.csv",
+      "size": 588,
+      "sha256": "f86327652a55a9b8cc03004b1ca31d2dd134c7d4b08aa808d1134caad06ae214"
+    }
+  ]
+}

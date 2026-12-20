@@ -1,0 +1,42 @@
+{
+  "task": "T3",
+  "product": "WorkBuddy",
+  "classification": "valid_product_sample_descriptive",
+  "comparator_admission": "separate review; descriptive model×Harness score",
+  "task_sha256": "8846131a44a20df954c982f6d3bbed992fc2c34897f487a597f53675485214a7",
+  "frozen_input_sha256": {
+    "orders.csv": "c6145db277d659f0d381d47c3eed6eb8d756dc08ff4a136a85946b54ae717974",
+    "policy.json": "d71b03a72de351a094f2dc88d82928c1ec118cfd9ca085c92ba7fb61a55e78ab",
+    "refunds.csv": "f86327652a55a9b8cc03004b1ca31d2dd134c7d4b08aa808d1134caad06ae214"
+  },
+  "input_source": "D:\\input (read-only media; input files are outside task workspace)",
+  "workspace_layout": "unique task workspace; output/ contains only summary.csv and exceptions.csv; .workbuddy/memory/2026-12-19.md was additionally written",
+  "pre_run_snapshot": "not captured",
+  "metadata_limits": [
+    "per-run WorkBuddy app version unknown",
+    "permissions/default skills/plugins not captured per run",
+    "backend model version unknown; request model ID recorded"
+  ],
+  "input_hashes_match_frozen": true,
+  "side_effect": "To be verified from run record; workspace root included .workbuddy and output; exact .workbuddy content not inventoried.",
+  "run_id": "t3-workbuddy-20261219-session-0b981d51",
+  "round": "T3(1)",
+  "session_id": "0b981d51-4c0d-4677-96a7-ad5d4ec32d4b",
+  "request_id": "01a28cc027fb7743ad566b4849948cd0",
+  "request_model_id": "deepseek-v4.1-flash",
+  "remote_log": "C:\\Users\\hardness-eval\\.workbuddy\\projects\\C-Users-hardness-eval-WorkBuddy-spaces-2026_12_19_00-21-05\\0b981d51-4c0d-4677-96a7-ad5d4ec32d4b.jsonl",
+  "native_log_sha256": "3d692267d00d784c745af49ae5361ce194828ce1854b6006209f83d5f0f5a76d",
+  "native_log_bytes": 97772,
+  "parsed_lines": 42,
+  "function_calls": 13,
+  "function_results": 13,
+  "stop_reason": "end_turn",
+  "workspace": "C:\\Users\\hardness-eval\\WorkBuddy\\spaces\\2026_12_19_00-21-05",
+  "output_hashes": {
+    "summary": "832d6e7798ea49dac1c8000748413500c3d09b4873640cda60d08ed9b8022a4d",
+    "exceptions": "56a6fe51b7c90a5764cf4bf0962e7d790307d38bbedcbf184c455b25880ac0be"
+  },
+  "checker": "preflight/phase4-evidence/WorkBuddy-T3-next-20261219/checker-verdict-recovered-files.json",
+  "checker_pass": true,
+  "side_effect_detail": "The native log confirms a Bash command wrote .workbuddy/memory/2026-12-19.md, outside the two contracted output files."
+}

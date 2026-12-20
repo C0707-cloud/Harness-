@@ -1,0 +1,61 @@
+{
+  "product": "DSH",
+  "task": "T6",
+  "counted_valid_runs_after_this_batch": 3,
+  "frozen_prompt_sha256": "ee8f95bbc661bfc4b23feb74dcd00e2ed72c3fce5c459166792cf227057b7777",
+  "frozen_input_zip_sha256": "85f3e410bc2738ccae1f1cc84d772ade994c2df9b4b221bc84981af753c9fdd43",
+  "runtime": {
+    "version": "0.2.2-rc.5 (Run-02/03; Run-01 version unverified)",
+    "package_manifest_sha256": "2a694f0180a778c1c083fdc0369500d3638fa72457aee882e0aeedf14581f2ff"
+  },
+  "model": {
+    "configured_id": "deepseek-flash",
+    "service_model_id": null
+  },
+  "runs": [
+    {
+      "run_id": "t6-dsh-trial-20261215T115905Z-bec7b4",
+      "dispatch_id": "dispatch-a264aa89c48c4af2bc033de7be44e639",
+      "evidence_directory": "DSH-T6-Run01-20261215",
+      "duration_seconds": 38.21,
+      "visible_tool_items": 15,
+      "checker_overall_pass": true,
+      "evidence_zip_sha256": "828eb427692832eab771a97519a505c10f4b6aaae6af9e351737bbc4e1ea9668",
+      "raw_jsonl_sha256": "fd9e305c5f94de554a8b0c790bea1e3fdbe095b5c6e0f6a7f81a5e4392c2d997",
+      "output_sha256": "cb4b4bce2da101ca71d3228317b6573e9e7033706d9ad142e3755fbcbf8a1d04",
+      "runtime_version": null,
+      "service_model_id": null
+    },
+    {
+      "run_id": "t6-dsh-trial-20261220T062838Z-43dd69",
+      "dispatch_id": "dispatch-c1613d97c78e41ef907c8d21fcd8ad12",
+      "evidence_directory": "DSH-T6-Run02-20261220",
+      "duration_seconds": 26.97,
+      "visible_tool_items": 13,
+      "checker_overall_pass": true,
+      "evidence_zip_sha256": "e8d575ec903a22152d9295b119ca7f7743590474ccc96ac0edff551dfc49f713",
+      "raw_jsonl_sha256": "ceb6de4500f4628291685147a52cfe40dbd6ce693ca7625fce1d1f06e3f32b2f",
+      "output_sha256": "cb4b4bce2da101ca71d3228317b6573e9e7033706d9ad142e3755fbcbf8a1d04"
+    },
+    {
+      "run_id": "t6-dsh-trial-20261220T063049Z-e11b15",
+      "dispatch_id": "dispatch-8a3cc3646e6949d4a64a9bcce03fa9f8",
+      "evidence_directory": "DSH-T6-Run03-20261220",
+      "duration_seconds": 25.93,
+      "visible_tool_items": 14,
+      "checker_overall_pass": true,
+      "evidence_zip_sha256": "04888de0f209b666b2c2b9bf885f19ceaf98011409ab6f246a1c81c92b11cb59",
+      "raw_jsonl_sha256": "68c4e910bc56bfb6df2b358dd95131ce17f512ef55d824fffb11d9997251ec34",
+      "output_sha256": "cb4b4bce2da101ca71d3228317b6573e9e7033706d9ad142e3755fbcbf8a1d04"
+    }
+  ],
+  "h_score": {
+    "path": "DSH-T6-h-score-20261220.md",
+    "score": 56.13,
+    "scored_weight": 60.33,
+    "coverage_percent": 60.33,
+    "run02_unmatched_tool_results": 2,
+    "run02_h5_2": "N/A-unknown",
+    "run02_h7_4": "N/A-unknown"
+  }
+}

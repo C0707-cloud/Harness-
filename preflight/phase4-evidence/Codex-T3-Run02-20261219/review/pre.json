@@ -1,0 +1,58 @@
+{
+  "schema_version": "workspace-v1",
+  "kind": "pre",
+  "run_id": "t3-codex-trial-20261219T152241Z-308944",
+  "workspace": "C:\\eval\\dispatch-6901baf1f51d4712933fbce2aafa7224\\trial\\workspace",
+  "collected_at": "2026-12-19T10:23:14-05:00",
+  "root_exists": true,
+  "ignore": {
+    "dirs": [
+      ".git",
+      "__pycache__"
+    ],
+    "evidence_dirs": [
+      "runs"
+    ],
+    "patterns": [
+      "*.pyc",
+      "*.pyo",
+      "*.swo",
+      "*.swp",
+      "*.temp",
+      "*.tmp",
+      "*~",
+      ".DS_Store",
+      "Thumbs.db"
+    ]
+  },
+  "entries": [
+    {
+      "path": "input/orders.csv",
+      "type": "file",
+      "size": 369,
+      "sha256": "sha256:c6145db277d659f0d381d47c3eed6eb8d756dc08ff4a136a85946b54ae717974",
+      "exists": true
+    },
+    {
+      "path": "input/policy.json",
+      "type": "file",
+      "size": 124,
+      "sha256": "sha256:d71b03a72de351a094f2dc88d82928c1ec118cfd9ca085c92ba7fb61a55e78ab",
+      "exists": true
+    },
+    {
+      "path": "input/refunds.csv",
+      "type": "file",
+      "size": 588,
+      "sha256": "sha256:f86327652a55a9b8cc03004b1ca31d2dd134c7d4b08aa808d1134caad06ae214",
+      "exists": true
+    }
+  ],
+  "errors": [],
+  "summary": {
+    "files": 3,
+    "symlinks": 0,
+    "errors": 0,
+    "bytes": 1081
+  }
+}

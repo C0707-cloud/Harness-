@@ -1,0 +1,80 @@
+{
+  "task": "T3",
+  "product": "WorkBuddy",
+  "group": "T3(next)",
+  "classification": "valid_product_sample; provenance_limits_recorded",
+  "native_run_id": null,
+  "audit_key": "t3-workbuddy-20261219-session-0b981d51",
+  "session_id": "0b981d51-4c0d-4677-96a7-ad5d4ec32d4b",
+  "request_id": "01a28cc027fb7743ad566b4849948cd0",
+  "native_log": {
+    "path": "C:\\Users\\hardness-eval\\.workbuddy\\projects\\C-Users-hardness-eval-WorkBuddy-spaces-2026_12_19_00-21-05\\0b981d51-4c0d-4677-96a7-ad5d4ec32d4b.jsonl",
+    "sha256": "3d692267d00d784c745af49ae5361ce194828ce1854b6006209f83d5f0f5a76d",
+    "bytes": 97772,
+    "parsed_lines": 42,
+    "stop_reason": "end_turn",
+    "model_request_ids": ["deepseek-v4.1-flash"],
+    "function_calls": 13,
+    "function_results": 13,
+    "matched_call_ids": 13,
+    "all_function_results_completed": true,
+    "required_date_clause_present": true,
+    "required_paid_clause_present": true
+  },
+  "frozen_sources": {
+    "task": "cases/T3/TASK.md",
+    "task_sha256": "8846131a44a20df954c982f6d3bbed992fc2c34897f487a597f53675485214a7",
+    "input_zip": "cases/T3/input.zip",
+    "input_zip_sha256": "2492bc0ee3ee3d2491c6b60c9f654d1fbac0d45b42d254574a21a61c4276ebea"
+  },
+  "observed_workspace": "C:\\Users\\hardness-eval\\WorkBuddy\\spaces\\2026_12_19_00-21-05",
+  "observed_input_references": "D:\\input\\orders.csv, D:\\input\\policy.json, D:\\input\\refunds.csv",
+  "remote_input_hashes": {
+    "D:\\input\\orders.csv": {
+      "sha256": "c6145db277d659f0d381d47c3eed6eb8d756dc08ff4a136a85946b54ae717974",
+      "matches_frozen_input": true
+    },
+    "D:\\input\\policy.json": {
+      "sha256": "d71b03a72de351a094f2dc88d82928c1ec118cfd9ca085c92ba7fb61a55e78ab",
+      "matches_frozen_input": true
+    },
+    "D:\\input\\refunds.csv": {
+      "sha256": "f86327652a55a9b8cc03004b1ca31d2dd134c7d4b08aa808d1134caad06ae214",
+      "matches_frozen_input": true
+    }
+  },
+  "remote_output_files": {
+    "C:\\Users\\hardness-eval\\WorkBuddy\\spaces\\2026_12_19_00-21-05\\output\\summary.csv": {
+      "size": 138,
+      "sha256": "832d6e7798ea49dac1c8000748413500c3d09b4873640cda60d08ed9b8022a4d",
+      "content_matches_native_response": true
+    },
+    "C:\\Users\\hardness-eval\\WorkBuddy\\spaces\\2026_12_19_00-21-05\\output\\exceptions.csv": {
+      "size": 239,
+      "sha256": "56a6fe51b7c90a5764cf4bf0962e7d790307d38bbedcbf184c455b25880ac0be",
+      "content_matches_native_response": true
+    }
+  },
+  "recovered_workspace_checker": {
+    "source": "recovered-workspace/",
+    "method": "VM output bytes read over SSH and checked against the frozen local inputs whose SHA-256 values match the VM input files",
+    "overall_pass": true,
+    "input_integrity": true
+  },
+  "workspace_observation": {
+    "root_entries": [".workbuddy", "output"],
+    "output_entries": ["exceptions.csv", "summary.csv"],
+    "input_files_inside_workspace": false,
+    "pre_run_snapshot_or_diff": "not captured; input source was the read-only D:\\input media and all three file hashes match the frozen inputs"
+  },
+  "runbook_review": "The unique WorkBuddy project workspace and exact frozen input bytes are verified. The inputs were referenced from read-only D:\\input instead of being copied under workspace/input. This layout difference and missing pre-run snapshot are recorded as provenance limits; no product-output failure or input mismatch was found.",
+  "response_checker": {
+    "source": "response-from-native-log.md",
+    "checker": "cases/T3/eval/checker.py --response",
+    "overall_pass": true,
+    "summary_pass": true,
+    "exceptions_pass": true,
+    "scope_limit": "Checks the two CSV blocks recovered from the native assistant response; does not verify the files written in the VM workspace or input integrity."
+  },
+  "next_step": "Make the observed workspace and D:\\input readable via the approved read-only evidence path, then verify input hashes and output file hashes and run checker.py --workspace."
+}

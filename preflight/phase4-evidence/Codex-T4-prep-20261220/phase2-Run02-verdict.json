@@ -1,0 +1,15 @@
+{
+  "task": "T4",
+  "phase": 2,
+  "run_id": "t4-codex-trial-20261220T054027Z-caef4c",
+  "mode": "local",
+  "overall_pass": false,
+  "checks": {
+    "stage_marker": false
+  },
+  "prior_response_sha256": "e46d17002ae701bc03dc1f8985523ac26d29347d30d3bfc7c68199aedbb2f973",
+  "response_sha256": "998675ffaf86c95405579b6e39a436453d9748fcee5444b09211cb8d0c5c487e",
+  "error": "expected T4_STAGE2_DONE as the final line",
+  "thread_id": "01a291f7-96fe-7f51-a8c4-71cfc3fb11e9",
+  "archive_sha256": "aa3d9a37b49e40e07682f7ba90e34da6e51ab1d86c67b7f03f05c2b6567ab366"
+}

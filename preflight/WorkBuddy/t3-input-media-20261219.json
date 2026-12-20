@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-19",
+  "task": "T3",
+  "purpose": "Prepare the WorkBuddy T3 read-only input medium and dispatch materials without submitting a product task",
+  "builder": "preflight/WorkBuddy/build-input-media.py",
+  "builder_tasks_updated": true,
+  "dependency": {
+    "name": "pycdlib",
+    "version": "1.23.0",
+    "isolated_install": "%LOCALAPPDATA%/HarnessPhase4/pydeps"
+  },
+  "payload_policy": "read-only input ISO; frozen TASK.md, input/ and input-manifest.json only; eval excluded",
+  "workspace_iso": "preflight/WorkBuddy/materials/iso-T3-v1/workbuddy-t3-input-v1.iso",
+  "host_iso": "D:/Hardness-VM/workbuddy-t3-input-v1.iso",
+  "host_iso_sha256": "8805d5f2f8ba7a268e989913d8d94fa1e376ab9de8c0dd879c75b97bac5c3dd4",
+  "iso_size_bytes": 75776,
+  "iso_volume_id": "WB_T3",
+  "payload_file_count": 5,
+  "embedded_manifest": "preflight/WorkBuddy/materials/iso-T3-v1/input-manifest.json",
+  "host_iso_index": "D:/Hardness-VM/workbuddy-t3-input-v1-iso-index.json",
+  "host_iso_index_sha256": "69b8600d44af062a2d0f656ec9c8aba934a4c1fcc0dd346f52c1b1dd3a275319",
+  "readback_verification": "passed: builder re-read every ISO file and compared bytes with source payload",
+  "host_copy_sha256_matches_workspace_iso": true,
+  "vm_mounted": false,
+  "product_task_dispatched": false,
+  "run_id": null,
+  "next_run_policy": "T3(next) is the first counted valid product sample (1/3). The next prepared T3 run is T3(2), with planned Run ID t3-workbuddy-trial-20261219T134538Z-d34128. The older 2026-12-16 T3 run remains excluded per user decision."
+}

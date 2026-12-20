@@ -12,12 +12,16 @@
 
 用 `build-input-media.py` 构建，依赖固定为 `pycdlib==1.23.0`（隔离依赖目录见 `preflight/t4-builder-readiness-20261215.json`）。构建器会逐文件从 ISO 回读并比对字节；盘内清单记录每个输入的路径、字节数和 SHA-256。冻结 ISO 的整盘哈希见 [iso-index.json](materials/iso/iso-index.json)。
 
-当前宿主机副本位于 `D:\Hardness-VM`。VM 的 `D:` 是 VMware 虚拟 CD-ROM；本次核查看到它挂载 `DSH_SUITE`，所以 ISO 已备好但尚未挂入 VM、复制进 Run 工作区或提交题面。挂载时在 VMware Workstation 的当前 VM 设置中将 CD/DVD 指向对应 `workbuddy-<task>-input-v1.iso`；不经文件传输工具、SSH 或 relay 注入字节。切换每题光盘前记录当时 VM 介质状态。
+当前宿主机副本位于 `D:\Hardness-VM`。VM 的 `D:` 是 VMware 虚拟 CD-ROM；上次只读核查看到它挂载 `DSH_SUITE`，所以每次正式任务前都要重新确认当前介质。挂载时在 VMware Workstation 的当前 VM 设置中将 CD/DVD 指向对应 `workbuddy-<task>-input-v1.iso`；不经文件传输工具、SSH 或 relay 注入字节。切换每题光盘前记录当时 VM 介质状态。
+
+**T3 介质（2026-12-19）**　T3 已加入构建器支持列表。输入介质位于宿主机 `D:\Hardness-VM\workbuddy-t3-input-v1.iso`，SHA-256：`8805d5f2f8ba7a268e989913d8d94fa1e376ab9de8c0dd879c75b97bac5c3dd4`；ISO 索引副本为 `workbuddy-t3-input-v1-iso-index.json`。盘内共 5 个文件：原样 `TASK.md`、`input/orders.csv`、`input/policy.json`、`input/refunds.csv` 和 `input-manifest.json`；构建器回读校验通过。宿主机清单副本见 [T3 输入清单](materials/iso-T3-v1/input-manifest.json)，构建记录见 [T3 介质记录](t3-input-media-20261219.json)。本次仅生成并复制宿主机介质，尚未挂载到 VM 或启动产品 Run。
+
+**T1 介质（2026-12-19）**　为补足 T1 样本，已从冻结源生成 `workbuddy-t1-input-v1.iso`，包括原样 `TASK.md`、6 份 `input/` 文件和清单，不含 `eval/`。构建器已逐文件回读核验，工作区和宿主机 `D:\Hardness-VM` 两份 ISO 的 SHA-256 同为 `bb278412d763146ca7e2107ead96256e06457e72ad11742bd17da06355a34461`。T1 的嵌套输入目录由构建器创建 Joliet 目录后写入；清单见 [T1 输入清单](materials/iso-T1-v1/input-manifest.json)。此处只准备介质，尚未在 VM 挂载或提交产品 Run。
 
 ## 每题派发门槛
 
 1. VMware 当前仅运行目标 VM `Hardness-T1-Win11`；确认 WorkBuddy 5.13.1、DeepSeek-V4.1-Flash、C2 工作区权限规则和本 Run 空白工作区。
-2. 挂载对应任务 ISO；在 VM 只读确认卷标为 `WB_T2`、`WB_T4`、`WB_T5` 或 `WB_T6`，并核对清单/输入 SHA-256。
+2. 挂载对应任务 ISO；在 VM 只读确认卷标与题目一致（`WB_T1` 至 `WB_T6`），并核对清单/输入 SHA-256。
 3. 从 ISO 复制到本 Run 的全新工作区。核对只出现该题的允许输入和 `TASK.md`，运行前拍摄工作区快照。T2/T5 的任务输入按原样保留。
 4. 从 WorkBuddy 桌面一次性提交本阶段冻结题面。确认原生 `user_query`、session、working directory 与本 Run 唯一关联后才继续；结果不明时先只读查会话，绝不盲目重发。
 5. 结束后归档原生日志、工作区前后快照、diff、模型/权限/技能记录、ISO 与输入哈希、checker 结果。T4 第一阶段先离线 checker；只有通过才在同一 WorkBuddy 会话发送 `TASK_PHASE2.md`。

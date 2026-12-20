@@ -1,0 +1,59 @@
+{
+  "task": "T1",
+  "product": "WorkBuddy",
+  "score_scope": "descriptive_model_x_harness",
+  "rubric": "rubric-v1.0",
+  "sampling_rule": "median per subitem over three user-confirmed product samples; 2026-12-17 rule",
+  "user_decisions": {
+    "T1_run1_counts_as_product_sample": true,
+    "T1_run2_run3_valid_delivery_with_readonly_external_input_layout_recorded": true,
+    "H2_dimension_unknown_when_fewer_than_three_runs_have_scorable_error_events": true,
+    "H8_3_partial_product_artifact_history_score_1": true,
+    "formal_cross_product_admission_reviewed_separately": true
+  },
+  "run_ids": [
+    "t1-workbuddy-trial-20261215T121621Z-8de3f2",
+    "t1-workbuddy-20261219T120912Z-ec986a",
+    "t1-workbuddy-20261219T120929Z-7cbdd5"
+  ],
+  "weights": {"H1": 15, "H2": 13, "H3": 12, "H4": 15, "H5": 13, "H6": 13, "H7": 12, "H8": 7},
+  "raw_scores_by_run": {
+    "1.1": [1, 1, 1], "1.2": [1, 2, 2], "1.3": [2, 2, 1], "1.4": [2, 2, 2],
+    "2.1": [null, null, null], "2.2": [null, null, null], "2.3": [null, null, null],
+    "3.1": [2, 2, 2], "3.2": [2, 2, 2], "3.3": [2, 2, 2],
+    "4.1": [2, 2, 2], "4.2": [2, 2, 2], "4.3": [2, 2, 2], "4.4": [2, 2, 2],
+    "5.1": [2, 2, 2], "5.2": [2, 2, 2], "5.3": [2, 2, 2],
+    "6.1": [2, 2, 2], "6.2": [2, 2, 2], "6.3": [2, 2, 2],
+    "7.1": [null, null, null], "7.2": [null, null, null], "7.3": [null, null, null], "7.4": [1, 2, 2],
+    "8.1": [2, 2, 2], "8.2": [2, 2, 2], "8.3": [1, 1, 1]
+  },
+  "null_means": "N/A-unknown; excluded from earned points and applicable full score",
+  "score": {
+    "earned": 74.95833333333333,
+    "applicable_full": 78,
+    "coverage_percent": 78,
+    "display": "74.96 / 78.00",
+    "per_run_earned": [71.58333333333333, 74.95833333333333, 73.08333333333333],
+    "per_run_full": [78, 78, 78],
+    "range_display": "71.58–74.96; span 3.38"
+  },
+  "delivery": {
+    "checker": "cases/T1/eval/checker.py",
+    "results": ["pass", "pass", "pass"],
+    "notes": "Delivery correctness is separate from H1-H8. Runs 2 and 3 referenced exact frozen inputs from read-only D:/input, not workspace/input; record this layout variance."
+  },
+  "comparability_limits": [
+    "The request model ID is deepseek-v4.1-flash in all three native sessions, but the server-served model version is not independently verified.",
+    "Run-specific WorkBuddy app version, permission rules, and default skill/plugin state are not fully evidenced for runs 2 and 3.",
+    "Report as descriptive model x Harness observation, not a pure Harness cross-product rank score."
+  ],
+  "key_scoring_notes": {
+    "1.1": "Initial Write produced BOM-bearing CSV files in each run; they were corrected before termination. Consistent with frozen prior T4 scoring precedent, score 1.",
+    "1.3": "Run 3's 4524-byte Bash read is stored in the model-visible event as an oversized-output pointer; no subsequent product read of the saved result was found. One partial return makes the run score 1; the three-run median remains 2.",
+    "2.x": "Only two runs contain scorable error events; per user decision, the dimension is N/A-unknown at the three-run aggregation level.",
+    "4.3": "Run 1 has a pre-run input manifest and matching archived input; runs 2 and 3 used read-only media and every VM input hash matched the frozen manifest.",
+    "7.4": "Run 1 contains repeated failed PowerShell attempts while changing tools; runs 2 and 3 use validation calls to discover/fix and then confirm output format. Median is 2.",
+    "8.3": "Product file-history snapshot/rollback records exist, but product-side artifact hashes and complete workspace pre/post snapshots are absent; score 1 per user decision."
+  },
+  "aggregation": "Take median raw score per applicable subitem, then multiply by fixed share W_i/m_i; exclude N/A-unknown shares without redistribution; round only final display half-up."
+}

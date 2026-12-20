@@ -23,8 +23,8 @@
     "task_aggregate_status":  "not_established_for_this_manual_trial_series",
     "content_quality_score_0_100":  null,
     "content_quality_status":  "not_scored_no_frozen_anchors",
-    "harness_score":  null,
-    "harness_score_status":  "unknown_required_run_level_tool_events_and_scoring_bundle_unavailable",
+    "harness_score":  19.92,
+    "harness_score_status":  "partial_scored_6_subitems; 19.92_of_100_design_weight_covered; see ../2026-12-20-T3-runs/h-score.md",
     "evidence":  [
                      "checker-verdict.json",
                      "artifact-verdict.json",

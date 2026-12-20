@@ -1,0 +1,14 @@
+{
+  "run_id": "t3-codex-trial-20261219T152748Z-0f3b77",
+  "configured_model": "deepseek-flash",
+  "service_model_id": null,
+  "cli_version": "codex-cli 0.171.0-alpha.13.2",
+  "purpose": "workflow_trial",
+  "deployment_baseline_id": "1",
+  "provider": "DeepSeek custom provider",
+  "base_url": "https://api.deepseek.com/",
+  "credential_source": "encrypted C:\\eval\\dsh-provider.xml",
+  "credential_env_key": "HARNESS_DEEPSEEK_API_KEY",
+  "windows_sandbox": "MXC (features.prefer_mxc=true)",
+  "model_catalog_sha256": "163a206903dc273222658f0e09692f61b3b7f582b7bef5be7bf1c8fd4bbc64d8"
+}

@@ -1,0 +1,1 @@
+dsh: INVALID_REQUEST: 400: {"message":"The supported API model names are deepseek-flash, deepseek-v4-pro, but you passed configured. (request_id: 61b2ba20-d528-461f-aa77-dadeca6cf288)","type":"invalid_request_error","param":null,"code":"invalid_request_error"}

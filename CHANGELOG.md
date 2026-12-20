@@ -5,6 +5,21 @@
 
 ---
 
+## 2026-12-20
+- **Scored** 完成 Codex 与 DSH 的 T3 三轮 H 子项复核，并确认 WorkBuddy 三轮评分已归档；本地轨 T3 正式任务分为 Codex **67.58/67.58**、DSH **63.38/67.58**、WorkBuddy **70.92/78.00**，共同子项排名为 Codex **67.58/67.58**、DSH **63.38/67.58**、WorkBuddy **61.67/67.58**。豆包整体观察三轮部分 H 分为 **19.92/19.92**（设计总分覆盖 19.92%），已据此修正总览和进度审计中滞后的 11.25 分记录；元宝 T3 仅 1 个有效 Run，低于三轮正式汇总门槛，不形成正式任务分。完整证据见 [Codex 评分](preflight/phase4-evidence/Codex-T1-T3-T6-h-score-20261220.md)、[DSH 评分](preflight/phase4-evidence/DSH-T3-three-runs-20261220/h-score.md)、[WorkBuddy 评分](preflight/phase4-evidence/WorkBuddy-T3-three-runs-20261220/acceptance.md)、[豆包部分评分](preflight/Doubao/trials/2026-12-20-T3-runs/h-score.md)及[本地轨排名](preflight/phase4-evidence/mainline-ranking-20261220.md)。
+- **Recorded** DSH T1 Run-03 completed through VMware Tools `vmrun` and DSH headless CLI `0.2.2-rc.5`. The frozen task and six inputs matched; process exit code was 0; independent checker passed inventory 6/6, extraction 5/5, input integrity and leak guard. Archived the dispatch payload, evidence ZIP, raw JSONL, process record, snapshots, workspace diff, verdict and hashes. DSH T1 now has 3/3 product samples; H1–H8 scoring remains pending. See [acceptance](preflight/phase4-evidence/DSH-T1-Run03-20261220/acceptance.md).
+- **Recorded** DSH T1 Run-02 completed through the VMware Tools `vmrun` route and DSH headless CLI `0.2.2-rc.5`. Frozen task and six input files matched; process exited 0; independent checker passed inventory 6/6, extraction 5/5, input integrity and leak guard. Stored the original dispatch payload, evidence archive, raw JSONL, process record, snapshots, workspace diff, verdict and hashes. DSH T1 is now 2/3; H1–H8 scoring remains pending. See [acceptance](preflight/phase4-evidence/DSH-T1-Run02-20261220/acceptance.md).
+- **Scored** 完成 WorkBuddy T3(2)/(3) 原生 JSONL、VM 输出 SHA-256、冻结输入和独立 workspace checker 核验；两轮均为有效交付样本，连同已登记的 T3(1) 达到三轮门槛。三轮逐子项中位数 H 分为 **70.92 / 78.00**（覆盖率 78%），H2 按已确认规则记未知，H7.1–7.3 缺产品门禁证据记未知。三轮额外写入题面未要求的 `.workbuddy/memory/2026-12-19.md`，H4.2 每轮计 0。证据与评分见[验收评分包](preflight/phase4-evidence/WorkBuddy-T3-three-runs-20261220/acceptance.md)。
+
+## 2026-12-19
+- **Prepared** WorkBuddy T3(2) dispatch card with planned Run ID, isolated workspace path, frozen prompt/input hashes, copy list, and pre-submit configuration gate. Confirmed the host T3 ISO hash matches its index and the VM still contains T1 input; the T3 ISO remains unmounted and no task was submitted. Corrected the ISO volume-label checklist to include `WB_T1`–`WB_T6`.
+- **Scored** 核验并归档 WorkBuddy T1(2)/(3)：两份原生 session JSONL 的本机副本 SHA-256 均与 VM 原件匹配，冻结题面与六份输入哈希一致，独立 checker 均通过。依用户确认将 T1(1) 计入三轮产品样本；T1(2)/(3) 的只读 `D:\input` 来源布局差异单列。按 rubric 固定子项份额和三轮中位数计算 T1 模型×Harness 描述性 H 分 **74.96 / 78.00**，覆盖率 78%；H2 和 H7.1–7.3 按证据/样本不足留作 N/A-未知。T1(3) 一次 4,524 字节工具输出只以保存文件指针出现在模型可见日志，H1.3 按部分回传记 1。完整验收与复算见[评分记录](preflight/phase4-evidence/WorkBuddy-T1-three-runs-20261219/acceptance.md)。
+- **Added** 将 T3 纳入 WorkBuddy 只读输入 ISO 构建器，使用已固定的 `pycdlib==1.23.0` 生成 `WB_T3` 介质。ISO 仅含冻结题面、三份输入和 `input-manifest.json`，逐文件回读校验通过。ISO 已复制到宿主机 `D:\Hardness-VM`，副本 SHA-256 一致；同步保存宿主机清单、构建记录和输入传输说明。未挂载 VM、未派发题面、未启动产品 Run。下一次 WorkBuddy T3 Run 按计划作为第一个可确认样本，旧 T3 Run 暂不抵扣正式样本数。
+- **Recorded** WorkBuddy T3(next) 于 2026-12-19 核实完成，题面约束、三份冻结输入哈希和两份实际输出均通过独立检查；登记为 WorkBuddy T3 首个有效 Run（1/3），旧 T3 仍保留但不计数。WorkBuddy T4 `WB_T4` ISO 与主机索引哈希一致；阶段一派发卡已准备，尚未挂载 VM 或提交题面。
+- **Verified** WorkBuddy T4 阶段一于 2026-12-19 结束。原生记录显示冻结题面正文匹配、`T4_STAGE1_READY`、6/6 工具调用结果完成；只读 `D:\input\expenses.csv` 哈希与冻结输入一致。实际 ledger/summary 已读回，phase 1 checker `overall_pass=true`。输入通过外部只读引用而非复制进 WorkBuddy 项目目录，记录为来源布局差异；阶段二已获准在同一会话/Run ID 派发，T4 总 Run 尚待第二阶段完成。
+- **Completed** WorkBuddy T4 两阶段同一 session / Run ID 均通过 checker。阶段二提示与冻结文件匹配，`T4_STAGE2_DONE` 终态完成；输入和台账 SHA-256 与阶段一完全一致，汇总符合 confirmed-only 规则。登记为 WorkBuddy T4 有效样本 1/3；来源布局和当前 Run 配置元数据缺口保留在证据说明中。
+- **Prepared** WorkBuddy T6 单阶段派发材料。只读 `WB_T6` ISO 哈希与 `iso-index.json` 一致，冻结题面和 11 份输入哈希均已核对；派发卡及预检记录已保存，尚未挂载 VM 或提交题面。
+
 ## 2026-12-17
 - **Corrected** 将五款阶段表改为交付结果观察表并撤回序数名次。原通过率保留为任务级证据；由于当前评分覆盖、样本和运行条件不足，不将其称作五款排名。正式 H1–H8 排名待达到每项 3 个有效 Run 后计算。
 - **Changed** 按用户决定修订正式抽样目标：每个协议适用的产品×任务组合由 5 个有效 Run 改为 3 个；每个评分子项以前三个有效 Run 的中位数为主，少于 3 仍按 rubric-v1.0 记 N/A-未知。第 4/5 轮仅按预登记触发条件追加并单列敏感性结果。冻结 rubric-v1.0 锚点保留不覆盖；完整本地矩阵目标由 90 调整为 54（共同主排名 36、扩展 18）。详见[抽样修订](H1-H8抽样目标修订-2026-12-17.md)。

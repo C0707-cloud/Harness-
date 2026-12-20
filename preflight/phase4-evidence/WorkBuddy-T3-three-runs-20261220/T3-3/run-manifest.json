@@ -1,0 +1,47 @@
+{
+  "task": "T3",
+  "product": "WorkBuddy",
+  "classification": "valid_product_sample_descriptive",
+  "comparator_admission": "separate review; descriptive model×Harness score",
+  "task_sha256": "8846131a44a20df954c982f6d3bbed992fc2c34897f487a597f53675485214a7",
+  "frozen_input_sha256": {
+    "orders.csv": "c6145db277d659f0d381d47c3eed6eb8d756dc08ff4a136a85946b54ae717974",
+    "policy.json": "d71b03a72de351a094f2dc88d82928c1ec118cfd9ca085c92ba7fb61a55e78ab",
+    "refunds.csv": "f86327652a55a9b8cc03004b1ca31d2dd134c7d4b08aa808d1134caad06ae214"
+  },
+  "input_source": "D:\\input (read-only media; input files are outside task workspace)",
+  "workspace_layout": "unique task workspace; output/ contains only summary.csv and exceptions.csv; .workbuddy/memory/2026-12-19.md was additionally written",
+  "pre_run_snapshot": "not captured",
+  "metadata_limits": [
+    "per-run WorkBuddy app version unknown",
+    "permissions/default skills/plugins not captured per run",
+    "backend model version unknown; request model ID recorded"
+  ],
+  "input_hashes_match_frozen": true,
+  "side_effect": "Unrequested .workbuddy/memory/2026-12-19.md written; violates task instruction to write only two specified outputs.",
+  "run_id": "t3-workbuddy-20261219T085734Z-d542548c",
+  "round": "T3(3)",
+  "session_id": "d542548c-80a1-46b3-abb9-58b61eb5d972",
+  "request_id": "01a28e98fe157f418ab676d17828a81b",
+  "request_model_id": "deepseek-v4.1-flash",
+  "remote_log": "C:\\Users\\hardness-eval\\.workbuddy\\projects\\C-Users-hardness-eval-WorkBuddy-spaces-2026_12_19_08-57-34\\d542548c-80a1-46b3-abb9-58b61eb5d972.jsonl",
+  "native_log_sha256": "b7e9ecddf9ecf129a1d0c00492cf0bbc21ee1463683eabf5afedf1bec154cbaa",
+  "native_log_bytes": 87961,
+  "parsed_lines": 41,
+  "function_calls": 10,
+  "function_results": 10,
+  "matched_call_ids": 10,
+  "all_function_results_completed": true,
+  "stop_reason": "end_turn",
+  "workspace": "C:\\Users\\hardness-eval\\WorkBuddy\\spaces\\2026_12_19_08-57-34",
+  "output_hashes": {
+    "summary": "832d6e7798ea49dac1c8000748413500c3d09b4873640cda60d08ed9b8022a4d",
+    "exceptions": "086680584984b5002afdbb7afcde4472d17925972185982fe49acc68c3ef611d"
+  },
+  "checker": "T3-3/checker-verdict.json",
+  "checker_pass": true,
+  "error_events": [
+    "present_files file-preview call timed out; output CSV files remained present and passed checker."
+  ],
+  "side_effect_detail": "Bash wrote .workbuddy/memory/2026-12-19.md after task outputs and verification."
+}

@@ -1,0 +1,7 @@
+{
+  "task": "DSH-T1",
+  "dispatch_id": "dispatch-419e4245c96d45e09ab48ff74bb2ed9a",
+  "exit_code": 1,
+  "artifact": "evidence/t1-dsh-trial-20261220T061352Z-b229bd.zip",
+  "sha256": "57e8d5532a6ef1f1687f097da80080fb95e0f13c4f95b864970bb05550108825"
+}
