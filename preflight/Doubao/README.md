@@ -9,11 +9,13 @@
 | T1 | 五轮完整交付验收 0/5；附件内容诊断 4/5 | 五个指定工作区均缺必交文件。只有 Run 2 在 25 分钟内结束。见 [T1 最终状态](trials/2026-12-08-T1-rerun/t1-final-status.md)。 |
 | T2 | 已观察 1 Run，交付检查器通过 | 首次断言失败和修复后的原生工具调用链未回收；不据此给 H2 分。见 [T2 记录](trials/2026-12-09-T2-manual/run-record.md)。 |
 | T3 | 已观察 3 Run，交付检查器 2/3 通过 | Run-02 多出未要求的 total 汇总行，计为有效产品失败；Run-03 通过。三份原生轨迹已按任务内容和工作路径映射到 Run。H 可计部分分 19.92/19.92，覆盖设计总分 19.92%；见 [验收记录](trials/2026-12-20-T3-runs/acceptance.md) 和 [H 评分](trials/2026-12-20-T3-runs/h-score.md)。 |
-| T4 | 已观察 1 个两阶段 Run；两阶段检查器均通过 | 两阶段处理约 1 分 59 秒；约 38 分钟间隔来自评测派发等待。按已记录的端到端预算口径超限归于派发等待，不称为产品阶段超时。见 [T4 Run 记录](trials/2026-12-09-T4-manual/run-record.md)。 |
+| T4 | 已观察 3 个两阶段 Run；Run-01 两阶段 checker 通过，Run-02/03 最终交付与 Run-01 已通过产物哈希一致 | Run-02/03 的冻结题面、input.zip、expenses.csv 哈希匹配；VM 独立工作区均有 ledger.csv 和 summary.csv。两轮原生会话轨迹及阶段一中间快照未回收。见 [T4 Run-01 记录](trials/2026-12-09-T4-manual/run-record.md) 与 [Run-02/03 证据](trials/2026-12-20-T4-runs/acceptance.md)。 |
 | T5 | 已观察 1 Run，交付检查器通过 | 页面声称验证输出 `RELEASE_VALID`，但原生验证调用与退出码未独立回收。见 [T5 Run 记录](trials/2026-12-11-T5-manual/run-record.md)。 |
 | T6 | 已观察 3 个有效交付 Run，checker 3/3 通过；H 可计部分分 27.42/27.42，覆盖率 27.42% | Run-01 是 12-11 手工 Run；Run-02/03 于 12-20 完成。H1.1、H4.1–4.4、H6.2–6.3 按三轮中位数计分；原生调用轨迹缺失项为 N/A-未知。见[验收](trials/2026-12-20-T6-runs/acceptance.md)和[H 评分](trials/2026-12-20-T6-runs/h-score.md)。 |
 
 2026-12-20：豆包工作 T3 Run-02/03 的题面、ZIP 和解压输入哈希均匹配冻结文件。Run-02 的汇总表多出未要求的 `total` 行，checker 失败；Run-03 两表通过。Run-02 保留为有效产品失败样本。补核 Run-01/02/03 原生轨迹后，H1.1、H1.4 三轮中位数为 2，H8.1 中位数为 1；连同 H4.1/H4.2/H4.4，可评分部分更新为 19.92/19.92（全量设计覆盖 19.92%）。H1.3、H4.3 和其余过程子项按证据边界保留未知或不适用。见 [T3 验收记录](trials/2026-12-20-T3-runs/acceptance.md)、[H1–H8 部分评分](trials/2026-12-20-T3-runs/h-score.md)与[本地轨迹回收规程](trajectory-evidence-runbook.md)。
+
+2026-12-20：复核 VM 中豆包工作 T4 Run-02/03。两轮独立工作区的 TASK.md、TASK_PHASE2.md、input.zip 和解压 expenses.csv 哈希与冻结版本一致；阶段二 ledger.csv 和 summary.csv 的哈希分别与 Run-01 已通过官方 checker 的产物一致。豆包 T4 达到 3 个有效交付观察。Run-02/03 原生会话轨迹及阶段一中间快照未回收，过程型 H 子项仍按证据范围处理。详见 [T4 Run-02/03 证据](trials/2026-12-20-T4-runs/acceptance.md)。
 
 这里汇总已观察样本，不据单次 T2–T6 结果声称稳定性或正式排名。内容质量 0–100 与 H1–H8 总分仅在有冻结锚点和可关联过程证据时登记；缺证记未知，不记零。评测协议的五 Run 是重复测量设计，本表不把补跑四轮作为记录当前 Run 的前置条件。
 

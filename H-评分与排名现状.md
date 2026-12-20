@@ -81,6 +81,8 @@
 
 2026-12-20 更新：DSH T4 三个有效 Run 的 H1–H8 子项评分完成，三轮逐子项中位数得 **63.38 / 67.58**（覆盖 67.58%）。H1.3、H7.1、H7.3、H8.3 为 N/A-未知；H2 全部不适用，H5.2/H7.2 不适用；H8.1/H8.2 因 DSH 原生日志无时间戳各记 1。Run-01 交接备注所称 ACL skill 与该 Run T4 原始 JSONL 不符，评分记录披露并按原始归档核验。详细证据与逐项判定见[DSH T4 三轮 H 评分](preflight/phase4-evidence/DSH-T4-three-runs-20261220/h-score.md)。
 
+2026-12-20 更新：T4 本地轨三款产品的三轮 H 评分和共同子项排名均已归档。Codex **50.25/63.25**、WorkBuddy **82.04/87.25**、DSH **63.38/67.58**；在 16 个共同有效子项上，WorkBuddy **57.62/59.50** 第 1、DSH **55.29/59.50** 第 2、Codex **46.50/59.50** 第 3。Codex 三轮按用户确认的 `deepseek-flash` 配置纳入；服务端模型 ID 未回报，且 Run-01 模型目录哈希与新两轮不同，已在评分材料披露。豆包工作已有 3 个有效 T4 交付观察，但 Run-02/03 原生轨迹和阶段一中间快照未回收，过程型 H 项仍按证据边界处理；元宝目前有 1 个有效 T4 Run。豆包、元宝均不进入本地轨排名。详细证据见[本地轨排名](preflight/phase4-evidence/mainline-ranking-20261220.md)、[豆包 T4 Run-02/03 验收](preflight/Doubao/trials/2026-12-20-T4-runs/acceptance.md)、[Codex 评分](preflight/phase4-evidence/Codex-T4-DeepSeek-reruns-20261220/h-score.md)、[WorkBuddy 评分](preflight/phase4-evidence/WorkBuddy-T4-three-runs-20261219/h-score-20261219.md)和[DSH 评分](preflight/phase4-evidence/DSH-T4-three-runs-20261220/h-score.md)。
+
 
 
 
