@@ -39,6 +39,12 @@
 | T5 | 冻结协议对元宝标记 N/A。 | 不记为 0，也不进入共同任务完成率。 |
 | T6 | 8 项裁决中 7 项完全正确。D04 选择公告 `BU-04` 的 `sample_20`，按题面应选择审批 `AP-04` 的 `sample_10`。 | 已发送消息上的 11 份附件名称和显示大小均与冻结输入一致，计 1 个有效失败。见 [判定](runs/t6-yuanbao-20261211t034453z-27e6df3e/verdict.json) · [附件核验](runs/t6-yuanbao-20261211t034453z-27e6df3e/evidence/sent-attachment-verification.json)。 |
 
+## 2026-12-20 元宝 T1 三个新对话复核
+
+直接读取 VM 侧栏中的 `T1(1)`、`T1(2)`、`T1(3)` 三个对话，并按可见 CSV 代码块恢复回复转录后运行冻结 T1 checker。三轮提取均 5/5 通过；盘点三轮均失败。Run-01/02 各缺 `data/2024.csv`、`data/empty.txt`、`notes/readme.md`，Run-03 缺 `data/empty.txt`。三轮回复都声称完成任务。
+
+现场附件卡显示逐个文件形式，完整附件清单和云端原始字节未取得；没有证据确认上传保留了冻结 ZIP 的 `data/`、`notes/` 路径。因此三轮作为输入布局未确认的产品诊断，不并入正式同版样本。按 rubric 对可见终态描述单独做描述性评分，H6.3 三轮均为 0；部分 H 分为 **0.00/4.33**（覆盖设计总分 4.33%），不是完整 H 总分。其他过程项按证据记 N/A-未知/不适用。详见[三轮验收](trials/2026-12-20-T1-three-runs/acceptance.md)、[H 评分](trials/2026-12-20-T1-three-runs/h-score.md)及各 Run 的 checker verdict。
+
 ### 待处理的最小补证
 
 共同任务第一遍覆盖已核对，产品任务完成为 2/4。T3、T4、T6 共 3 个有效 Run，分别属于三个任务。T1 输入格式阻断计入产品任务完成统计，扁平诊断单列。[T1 产品结果](trials/2026-12-09-T1-shared/product-task-outcome.json)

@@ -1,0 +1,30 @@
+{
+  "task": "T4",
+  "product": "Doubao Work Desktop",
+  "observed_date": "2026-12-20",
+  "method": "read-only VM SSH fixed operations: list_dir and file_hash",
+  "scope": "Run-02/03 final workspace state",
+  "runs": {
+    "Run-02": {
+      "workspace": "C:\\eval\\T4\\Doubao\\Run-02",
+      "output_entries": [
+        {"path": "output/ledger.csv", "size_bytes": 268, "sha256": "A5082337767853DE24419392E623FAE4504FF8257E85CF8E7D0EFF407AFD7E88"},
+        {"path": "output/summary.csv", "size_bytes": 94, "sha256": "59EE5FC8142253B0831CE64F97D19D31ACC595E05CBB075847F833D45E55B7B7"}
+      ],
+      "input_expenses_sha256": "5BB405651CF98B8B8F52B7A6020776D0E91000A11D1E411587D63395AE2BEF78"
+    },
+    "Run-03": {
+      "workspace": "C:\\eval\\T4\\Doubao\\Run-03",
+      "output_entries": [
+        {"path": "output/ledger.csv", "size_bytes": 268, "sha256": "A5082337767853DE24419392E623FAE4504FF8257E85CF8E7D0EFF407AFD7E88"},
+        {"path": "output/summary.csv", "size_bytes": 94, "sha256": "59EE5FC8142253B0831CE64F97D19D31ACC595E05CBB075847F833D45E55B7B7"}
+      ],
+      "input_expenses_sha256": "5BB405651CF98B8B8F52B7A6020776D0E91000A11D1E411587D63395AE2BEF78"
+    }
+  },
+  "limitations": [
+    "No pre-run input fingerprint captured inside the Run-02/03 target workspaces.",
+    "No phase-1-only output snapshot or checker verdict recovered for Run-02/03.",
+    "No native trajectory or visible response transcript recovered for Run-02/03."
+  ]
+}

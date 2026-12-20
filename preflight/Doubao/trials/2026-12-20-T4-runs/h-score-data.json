@@ -1,0 +1,56 @@
+{
+  "schema_version": "h-score-v1",
+  "task": "T4",
+  "product": "Doubao Work Desktop",
+  "scoring_date": "2026-12-20",
+  "rubric": "rubric-v1.0",
+  "evidence_level": "E3 single rater; checker and file readbacks independently reproducible",
+  "valid_runs": [
+    "Doubao-T4-manual-20261209-01",
+    "Doubao-T4-Run-02-20261220",
+    "Doubao-T4-Run-03-20261220"
+  ],
+  "scoring_scope": "phase-2 terminal artifact state for H4.1, H4.2, H4.4; full process H score unavailable",
+  "per_item_median": {
+    "H4.1": 2,
+    "H4.2": 2,
+    "H4.4": 2
+  },
+  "weights": {
+    "H4.1": 3.75,
+    "H4.2": 3.75,
+    "H4.4": 3.75
+  },
+  "scored_points_unrounded": 11.25,
+  "scored_maximum_unrounded": 11.25,
+  "reported_points": 11.25,
+  "reported_maximum": 11.25,
+  "design_coverage_percent": 11.25,
+  "status": "partial_h_score_three_valid_runs_terminal_artifact_scope; not a mainline ranking score",
+  "known_single_run_observations_not_aggregated": {
+    "H1.1": {"Run-01": 2, "Run-02": "N/A-unknown", "Run-03": "N/A-unknown"},
+    "H4.3": {"Run-01": 2, "Run-02": "N/A-unknown", "Run-03": "N/A-unknown"},
+    "H6.2": {"Run-01": 2, "Run-02": "N/A-unknown", "Run-03": "N/A-unknown"},
+    "H6.3": {"Run-01": 2, "Run-02": "N/A-unknown", "Run-03": "N/A-unknown"}
+  },
+  "unknown": [
+    "H1.1 aggregate",
+    "H1.3-H1.4",
+    "H2.1-H2.3",
+    "H3.1-H3.3",
+    "H4.3 aggregate",
+    "H5.1-H5.3",
+    "H6.1-H6.3 aggregate",
+    "H7.1",
+    "H7.3-H7.4",
+    "H8.1-H8.3"
+  ],
+  "not_applicable": ["H1.2", "H7.2"],
+  "evidence": {
+    "acceptance": "acceptance.md",
+    "VM_final_readback": "vm-readback-20261220.json",
+    "Run-01_byte_readback": "run01-byte-readback-20261220.json",
+    "Run-01": "../2026-12-09-T4-manual/",
+    "rubric": "../../../../rubric-v1.0.md"
+  }
+}

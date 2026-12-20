@@ -1,4 +1,4 @@
-
+﻿
 # Changelog
 
 本文件记录评测产出的所有变更，用于保证可追溯、可复核。格式：日期 + 变更类型（Added / Changed / Fixed）。
@@ -6,6 +6,9 @@
 ---
 
 ## 2026-12-20
+- **Changed** 更新评测协议和 H1–H8 执行计划：正式评分最低门槛为每个适用产品×任务 3 个有效 Run，5 个为采集目标；主分仍按最先取得的 3 个 Run 逐子项取中位数并锁定，第 4/5 Run 补足采集目标并单列敏感性结果。跨产品结果只有满足统一模型 ID 等条件时才称 Harness 主分，否则标注模型贡献并作为产品观察排名。依据豆包工作本地执行基板预检结果，将其纳入 T2/T5 扩展观察并按整体打包解释，不并入纯 Harness 主排名。详见[评测协议](评测协议.md)、[执行计划](H1-H8评分与排名执行计划.md)及[扩展证据盘点](preflight/phase4-evidence/T2-T5-extension-evidence-status-20261220.md)。
+- **Scored** 完成豆包工作 T4 三轮的可核验 H4 终态评分：H4.1、H4.2、H4.4 三轮中位数均为 2，可计部分分 **11.25/11.25**（覆盖设计总分 11.25%）。Run-02/03 阶段一快照及原生轨迹未回收，H4.3 与过程型子项不由终态文件外推；此结果不是完整 H1–H8 分数，也不进入跨产品主排名。详见[评分](preflight/Doubao/trials/2026-12-20-T4-runs/h-score.md)及[验收证据](preflight/Doubao/trials/2026-12-20-T4-runs/acceptance.md)。
+- **Recorded** 核验元宝 T1 三个新对话：三轮冻结 checker 均因路径盘点失败，五项提取均通过；现场逐文件附件卡未证明保留冻结 ZIP 目录结构，因此作为输入布局未确认的诊断样本，不并入正式同版 T1 样本。按可见终态声明，H6.3 三轮均为 0，描述性部分分 **0.00/4.33**（覆盖设计总分 4.33%）；其余过程子项按证据边界留作 N/A。详见[验收](preflight/Yuanbao/trials/2026-12-20-T1-three-runs/acceptance.md)及[评分](preflight/Yuanbao/trials/2026-12-20-T1-three-runs/h-score.md)。
 - **Corrected** 核对 VM 中豆包工作 T4 Run-02/03 的两个独立工作区：冻结题面、input.zip 和 expenses.csv 哈希匹配；最终 ledger.csv、summary.csv 哈希与 Run-01 已通过 checker 的产物一致。豆包 T4 更新为 3/3 有效交付观察；Run-02/03 原生轨迹和阶段一中间快照仍未回收，过程型 H 子项按证据边界处理。详见[豆包 T4 Run-02/03 验收](preflight/Doubao/trials/2026-12-20-T4-runs/acceptance.md)。
 - **Scored** 核对并登记 T4 本地轨三产品三轮 H 评分：Codex **50.25/63.25**、WorkBuddy **82.04/87.25**、DSH **63.38/67.58**。16 个共同有效子项排名为 WorkBuddy **57.62/59.50** 第 1、DSH **55.29/59.50** 第 2、Codex **46.50/59.50** 第 3。Codex 的 `deepseek-flash` 配置批次按用户决定纳入，服务端模型 ID 未回报及 Run-01 目录哈希差异均披露；豆包有三轮 T4 交付观察但不形成正式 H 评分，元宝有一轮 T4。汇总见[排名记录](preflight/phase4-evidence/mainline-ranking-20261220.md)，逐项证据见[Codex](preflight/phase4-evidence/Codex-T4-DeepSeek-reruns-20261220/h-score.md)、[WorkBuddy](preflight/phase4-evidence/WorkBuddy-T4-three-runs-20261219/h-score-20261219.md)、[DSH](preflight/phase4-evidence/DSH-T4-three-runs-20261220/h-score.md)。
 - **Scored** 完成 Codex 与 DSH 的 T3 三轮 H 子项复核，并确认 WorkBuddy 三轮评分已归档；本地轨 T3 正式任务分为 Codex **67.58/67.58**、DSH **63.38/67.58**、WorkBuddy **70.92/78.00**，共同子项排名为 Codex **67.58/67.58**、DSH **63.38/67.58**、WorkBuddy **61.67/67.58**。豆包整体观察三轮部分 H 分为 **19.92/19.92**（设计总分覆盖 19.92%），已据此修正总览和进度审计中滞后的 11.25 分记录；元宝 T3 仅 1 个有效 Run，低于三轮正式汇总门槛，不形成正式任务分。完整证据见 [Codex 评分](preflight/phase4-evidence/Codex-T1-T3-T6-h-score-20261220.md)、[DSH 评分](preflight/phase4-evidence/DSH-T3-three-runs-20261220/h-score.md)、[WorkBuddy 评分](preflight/phase4-evidence/WorkBuddy-T3-three-runs-20261220/acceptance.md)、[豆包部分评分](preflight/Doubao/trials/2026-12-20-T3-runs/h-score.md)及[本地轨排名](preflight/phase4-evidence/mainline-ranking-20261220.md)。

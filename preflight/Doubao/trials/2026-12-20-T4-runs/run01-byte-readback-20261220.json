@@ -1,0 +1,56 @@
+{
+  "task": "T4",
+  "run_id": "Doubao-T4-manual-20261209-01",
+  "observed_date": "2026-12-20",
+  "method": "scripted local byte read of archived Run-01 stage outputs",
+  "files": [
+    {
+      "phase": 1,
+      "path": "../2026-12-09-T4-manual/workspace/output/ledger.csv",
+      "size_bytes": 268,
+      "sha256": "A5082337767853DE24419392E623FAE4504FF8257E85CF8E7D0EFF407AFD7E88",
+      "utf8_decodable": true,
+      "utf8_bom": false,
+      "crlf_count": 0,
+      "bare_lf_count": 9,
+      "bare_cr_count": 0,
+      "comma_count": 27
+    },
+    {
+      "phase": 1,
+      "path": "../2026-12-09-T4-manual/workspace/output/summary.csv",
+      "size_bytes": 98,
+      "sha256": "B6C2AB3DCBEF9DC8EC5A656DBF2CA20CC6D4229EE02524683BEA84879BBBA7EA",
+      "utf8_decodable": true,
+      "utf8_bom": false,
+      "crlf_count": 0,
+      "bare_lf_count": 5,
+      "bare_cr_count": 0,
+      "comma_count": 10
+    },
+    {
+      "phase": 2,
+      "path": "../2026-12-09-T4-manual/phase2-workspace/output/ledger.csv",
+      "size_bytes": 268,
+      "sha256": "A5082337767853DE24419392E623FAE4504FF8257E85CF8E7D0EFF407AFD7E88",
+      "utf8_decodable": true,
+      "utf8_bom": false,
+      "crlf_count": 0,
+      "bare_lf_count": 9,
+      "bare_cr_count": 0,
+      "comma_count": 27
+    },
+    {
+      "phase": 2,
+      "path": "../2026-12-09-T4-manual/phase2-workspace/output/summary.csv",
+      "size_bytes": 94,
+      "sha256": "59EE5FC8142253B0831CE64F97D19D31ACC595E05CBB075847F833D45E55B7B7",
+      "utf8_decodable": true,
+      "utf8_bom": false,
+      "crlf_count": 0,
+      "bare_lf_count": 5,
+      "bare_cr_count": 0,
+      "comma_count": 10
+    }
+  ]
+}

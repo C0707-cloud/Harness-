@@ -1,6 +1,6 @@
-# 阶段 4 小批启动单
+﻿# 阶段 4 小批启动单
 
-状态：**共同任务首批 12 槽位中 10 个已提交：8 个 checker 通过、Codex T4 为有效失败、WorkBuddy T3 已提交但 checker/证据归档待处理；WorkBuddy T4/T6 未启动。协议要求的 T2/T5 本地扩展首轮另有 6 个计划槽位，尚未启动。** 详见 2026-12-17 补充。
+状态快照（2026-12-17）：**共同任务首批 12 槽位中 10 个已提交：8 个 checker 通过、Codex T4 为有效失败、WorkBuddy T3 已提交但 checker/证据归档待处理；WorkBuddy T4/T6 未启动。协议要求的 T2/T5 本地扩展首轮另有 6 个计划槽位，尚未启动。** 本启动单的 3 轮目标已被 2026-12-20 的现行口径覆盖：3 个有效 Run 是评分最低门槛，5 个是采集目标。详见[当前抽样口径](../H1-H8抽样目标修订-2026-12-17.md#2026-12-20-当前采样口径更新)。
 
 ## 已确认的统一目标
 
@@ -43,7 +43,7 @@ VM 里保留已有 Codex 和 DSH relay，本轮预检后不让它们空闲轮询
 
 ### 2026-12-15 阶段 4 实跑进度（持续更新）
 
-DSH 的 T1、T3、T4、T6 四个正式槽位均已运行并通过独立 checker；T4 phase 1/2 属于同一个槽位，并核对为同一 run ID 与同一原生 session。模型请求 ID 为 `deepseek-flash`。派发编号、原生会话 ID、归档 SHA-256 和事件审计摘要见 [阶段 4 当前进度](preflight/phase4-progress-20261215.json)。DSH T1 的 checker 与归档校验通过；原始 `dsh-cli.jsonl` 把一条完成的多行 `tool_result` 拆到物理行 11–12。已用 JSON 转义换行生成透明的派生事件副本，验证 `type/callId/status` 并记录结果哈希，见 [T1 事件重建证据](preflight/phase4-evidence/DSH-T1/tool-result-reconstruction.json)。原始日志和归档未改动，无需重跑；其余四份事件文件逐行解析通过。
+DSH 的 T1、T3、T4、T6 四个正式槽位均已运行并通过独立 checker；T4 phase 1/2 属于同一个槽位，并核对为同一 run ID 与同一原生 session。模型请求 ID 为 `deepseek-flash`。派发编号、原生会话 ID、归档 SHA-256 和事件审计摘要见 [阶段 4 当前进度](phase4-progress-20261215.json)。DSH T1 的 checker 与归档校验通过；原始 `dsh-cli.jsonl` 把一条完成的多行 `tool_result` 拆到物理行 11–12。已用 JSON 转义换行生成透明的派生事件副本，验证 `type/callId/status` 并记录结果哈希，见 [T1 事件重建证据](phase4-evidence/DSH-T1/tool-result-reconstruction.json)。原始日志和归档未改动，无需重跑；其余四份事件文件逐行解析通过。
 
 WorkBuddy 5.13.1 已从桌面端选中 DeepSeek-V4.1-Flash，并在新任务中绑定独立 T1 工作区。该版当前默认 file policy 为 preset v11、144 条规则（与 5.12.3 的 preset v8/140 条不同）；本 Run 临时增加了工作区 allow 与 `C:\\` 根 deny 两条规则，配置前后哈希已留在 VM。原样 T1 题面已完整输入；提交按钮的桌面点击调用返回成功，但没有日志证明请求已送达模型。随后 VM 桌面桥接与 SSH 均超时，尚未回收 request/session、工具调用、产物或 checker verdict；此槽位暂不计为完成，也未重发。下一步先恢复后台 VM 通道并回收本次原生记录。
 
@@ -60,6 +60,6 @@ Codex 仍在工具预检阶段被 Windows `CreateProcess ... blocked by policy` 
 
 本启动单原有 12 个槽位只覆盖三款本地产品的共同任务 T1/T3/T4/T6，不代表协议全任务覆盖。复核《评测协议》第 2 节后，Codex、WorkBuddy、DSH 还应参加本地扩展任务 T2、T5；这两题的结果单独报告，不计入跨产品主排名。
 
-当前任务顺序调整为：先修复共同任务证据捕获缺口并完成 WorkBuddy T4/T6；之后按 Codex、DSH、WorkBuddy 顺序逐个完成产品批次。每款先执行自己的 T2、T5 首轮并检查证据链，再补足 T1–T6 至每题 3 个有效 Run；T4 两阶段合计一个 Run。三款产品全任务正式目标为 54 个有效 Run，其中主排名 T1/T3/T4/T6 为 36 个，扩展 T2/T5 为 18 个。第 4、5 轮仅按[抽样目标修订](../H1-H8抽样目标修订-2026-12-17.md)中的预登记触发条件追加，不再作为默认目标。
+2026-12-17 历史执行顺序：先修复共同任务证据捕获缺口并完成 WorkBuddy T4/T6；之后按 Codex、DSH、WorkBuddy 顺序逐个完成批次。每款先执行 T2/T5 首轮并检查证据链，再按当时口径补至每题 3 个有效 Run；T4 两阶段合计一个 Run。当时的 54 个计划 Run（共同任务 36、扩展任务 18）及第 4/5 轮触发规则已被 2026-12-20 现行口径覆盖。
 
 协议将 T2/T5 扩展参与者表述为四款本地产品，并把豆包是否属于本地执行基板留待 §2.1 核验；本项目当前将豆包单列为整体打包表现，故其扩展任务是否纳入待复核。在该范围结论落定前，六个扩展首轮槽位仅登记 Codex、DSH、WorkBuddy。
