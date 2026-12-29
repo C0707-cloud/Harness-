@@ -1,0 +1,102 @@
+[
+  {
+    "path": ".dsh-preflight-runtime/node_modules/@anthropic-ai/sdk/src/tsconfig.json",
+    "kind": "json_parse",
+    "line": 2,
+    "raw_sha256": "77a54b4ed677cf971a5f77ae57ea97ebd94420a96fc9c1fc9eeb013654bc4c6e",
+    "source_preserved": true,
+    "status": "valid_jsonc_dependency_metadata",
+    "comments": 5,
+    "trailing_commas": 0,
+    "object_type": "object"
+  },
+  {
+    "path": ".dsh-preflight-runtime/node_modules/openai/src/tsconfig.json",
+    "kind": "json_parse",
+    "line": 2,
+    "raw_sha256": "7b7bb4cf931c8808ced7e48330b1e6e6e2bd609a4d79a637be20f0b7cf5cd86e",
+    "source_preserved": true,
+    "status": "valid_jsonc_dependency_metadata",
+    "comments": 3,
+    "trailing_commas": 0,
+    "object_type": "object"
+  },
+  {
+    "path": ".dsh-preflight-runtime/node_modules/protobufjs/tsconfig.json",
+    "kind": "json_parse",
+    "line": 6,
+    "raw_sha256": "2eda0264ab54a8156fa03dbb2703f07343ce96885d05dce846a12aaf463f4e90",
+    "source_preserved": true,
+    "status": "valid_jsonc_dependency_metadata",
+    "comments": 0,
+    "trailing_commas": 1,
+    "object_type": "object"
+  },
+  {
+    "path": ".dsh-preflight-runtime/node_modules/web-streams-polyfill/dist/types/tsdoc-metadata.json",
+    "kind": "json_parse",
+    "line": 1,
+    "raw_sha256": "88af55d7a1bd98d2138bb18a133b02fa672939474c20ba7212464b3089a579d0",
+    "source_preserved": true,
+    "status": "valid_jsonc_dependency_metadata",
+    "comments": 2,
+    "trailing_commas": 0,
+    "object_type": "object"
+  },
+  {
+    "path": "preflight/phase4-run-register-20261216.csv",
+    "kind": "csv_row_width_variance",
+    "width_counts": {
+      "11": 38,
+      "14": 2,
+      "15": 8
+    },
+    "raw_sha256": "5cd08a864f3127190f1a4e335a6b9efc3afa7ef8d1aae49be33798ca2fd4b740",
+    "source_preserved": true,
+    "status": "lossless_derivative_created",
+    "derivative": "preflight/full-audit-20261229/normalized/phase4-run-register.lossless.json",
+    "derived_sha256": "7519997af83bddd63c721b37982dd566dba8bdd44c88e8f3afbc4622103333ef",
+    "records": 47,
+    "limitation": "Unquoted historical tail fields are retained as a list, not guessed back into review_status/notes. Current merge intentionally relies on the first nine stable fields."
+  },
+  {
+    "path": "preflight/phase4-evidence/Codex-T1-Run02-20261219/review/raw/codex-cli.jsonl",
+    "kind": "jsonl_parse",
+    "bad_lines": [
+      8,
+      9
+    ],
+    "bad_line_count": 2,
+    "nonempty_lines": 23,
+    "raw_sha256": "4c690192695d2baf6075ec3256da6dc45f9e5a91939c38f0afd7e4e2513d9e77",
+    "source_preserved": true,
+    "status": "partial_events_preserved_with_rejected_bytes",
+    "error": "Unterminated string starting at: line 1 column 543 (char 542)",
+    "valid_events": 22,
+    "rejected_physical_lines": 0,
+    "derivative": "preflight/full-audit-20261229/normalized/codex-cli.jsonl.valid-events.jsonl",
+    "rejected_bytes": "preflight/full-audit-20261229/normalized/codex-cli.jsonl.rejected-lines.json",
+    "limitation": "Incomplete historical capture. No rejected event is reconstructed or used to change a score."
+  },
+  {
+    "path": "preflight/phase4-evidence/Codex-T1-Run02-20261219/review/raw/native-session.jsonl",
+    "kind": "jsonl_parse",
+    "bad_lines": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "bad_line_count": 4,
+    "nonempty_lines": 75,
+    "raw_sha256": "db34f66901152417fe6856e82b629b8a739268e37c99b8cb23b15bf29291699c",
+    "source_preserved": true,
+    "status": "partial_events_preserved_with_rejected_bytes",
+    "error": "Unterminated string starting at: line 1 column 1263 (char 1262)",
+    "valid_events": 73,
+    "rejected_physical_lines": 0,
+    "derivative": "preflight/full-audit-20261229/normalized/native-session.jsonl.valid-events.jsonl",
+    "rejected_bytes": "preflight/full-audit-20261229/normalized/native-session.jsonl.rejected-lines.json",
+    "limitation": "Incomplete historical capture. No rejected event is reconstructed or used to change a score."
+  }
+]

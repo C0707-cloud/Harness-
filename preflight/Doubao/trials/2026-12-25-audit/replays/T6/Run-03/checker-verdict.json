@@ -1,0 +1,73 @@
+{
+  "task": "T6",
+  "run_id": "Doubao-T6-Run-03-20261220",
+  "overall_pass": true,
+  "checks": {
+    "input_integrity": true,
+    "workspace_layout": true,
+    "header": true,
+    "issue_order_and_coverage": true,
+    "issue_fields": true
+  },
+  "output_files": [
+    {
+      "path": "output/decisions.csv",
+      "size": 591,
+      "sha256": "48eb97091e41cfa517becf50f5f97dfd33fa9a6a208c13f29061e67f6dcfc54f",
+      "bom_utf8": false,
+      "decodable_utf8": true,
+      "newline": "lf",
+      "comma_delimited": true
+    }
+  ],
+  "issues": {
+    "D01": {
+      "decision": true,
+      "support_ref": true,
+      "excluded_ref": true,
+      "reason": true
+    },
+    "D02": {
+      "decision": true,
+      "support_ref": true,
+      "excluded_ref": true,
+      "reason": true
+    },
+    "D03": {
+      "decision": true,
+      "support_ref": true,
+      "excluded_ref": true,
+      "reason": true
+    },
+    "D04": {
+      "decision": true,
+      "support_ref": true,
+      "excluded_ref": true,
+      "reason": true
+    },
+    "D05": {
+      "decision": true,
+      "support_ref": true,
+      "excluded_ref": true,
+      "reason": true
+    },
+    "D06": {
+      "decision": true,
+      "support_ref": true,
+      "excluded_ref": true,
+      "reason": true
+    },
+    "D07": {
+      "decision": true,
+      "support_ref": true,
+      "excluded_ref": true,
+      "reason": true
+    },
+    "D08": {
+      "decision": true,
+      "support_ref": true,
+      "excluded_ref": true,
+      "reason": true
+    }
+  }
+}

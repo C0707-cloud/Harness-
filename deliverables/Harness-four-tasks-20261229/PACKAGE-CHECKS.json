@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "release": "Harness-four-tasks-20261229",
+  "checks": {
+    "local_links": 760,
+    "task_ids": [
+      "T1",
+      "T2",
+      "T3",
+      "T4"
+    ],
+    "product_task_cells": 20,
+    "valid_samples": 60,
+    "passed": 50,
+    "failed": 10,
+    "path_diagnostics": 3,
+    "input_compatibility_observations": 1,
+    "current_record_count": 64,
+    "native_logs_excluded": true,
+    "package_paths_stay_inside_root": true,
+    "dashboard_rows_checked": 64,
+    "dashboard_unique_evidence_targets": 64,
+    "dashboard_row_targets_verified": true,
+    "five_products_ranked": 5,
+    "product_ranking_matches_current_summary": true,
+    "provisional_products": [
+      "元宝专家模式"
+    ]
+  }
+}

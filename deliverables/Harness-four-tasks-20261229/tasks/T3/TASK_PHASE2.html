@@ -1,0 +1,13 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>四任务评测</title><style>body{font:16px/1.8 system-ui,'Microsoft YaHei',sans-serif;color:#17243b;background:#f5f7fb;margin:0}
+main{max-width:1080px;margin:32px auto;padding:38px 44px;background:#fff;border:1px solid #e0e6ef;border-radius:16px}
+nav{font-size:14px;padding-bottom:18px;border-bottom:1px solid #e0e6ef}nav a{margin-right:22px}
+h1{font-size:30px;line-height:1.35}h2{margin-top:38px;font-size:22px}h3{margin-top:28px;font-size:18px}
+a{color:#245bc2;text-decoration:none}a:hover{text-decoration:underline}p,li{max-width:960px}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:20px 0;display:block;overflow:auto}
+th,td{padding:10px 12px;border:1px solid #dce3ed;vertical-align:top}th{background:#edf2fa;text-align:left}
+tr:nth-child(even){background:#fafbfd}blockquote{margin:20px 0;padding:12px 20px;border-left:4px solid #5576bd;background:#f1f5fc}
+code{background:#eef2f7;padding:2px 4px;border-radius:4px;overflow-wrap:anywhere}pre{padding:16px;background:#eef2f7;overflow:auto}
+hr{border:0;border-top:1px solid #e0e6ef;margin:26px 0}small{color:#657189}
+@media(max-width:700px){main{margin:0;padding:22px 16px;border:0;border-radius:0}h1{font-size:25px}table{font-size:12px}}
+@media print{body{background:white}main{border:0;margin:0;padding:0;max-width:none}nav{display:none}a{color:inherit}
+table{display:table;font-size:10px}th,td{padding:6px}h1,h2,h3{break-after:avoid}tr{break-inside:avoid}}</style><main><nav><a href="../../index.html">阅读首页</a><a href="../../FINAL-REPORT.html">完整报告</a><a href="../../RUNS-current.html">交互总表</a></nav><p>继续刚才的费用汇总。现在改为只将已确认（<code>confirmed</code>）费用纳入汇总，待确认（<code>provisional</code>）费用不计入数量和金额。</p><p>沿用第一阶段的台账和类别集合。某个类别没有已确认费用时，仍保留该类别行，数量和金额都写 0。汇总表头和类别排序沿用第一阶段。</p><p>本地执行形态仅更新 <code>output/summary.csv</code>。保留 <code>output/ledger.csv</code> 的原始字节和全部输入，只写指定输出，不联网。上传形态仅回复一份标记为 <code>csv</code> 的更新后汇总表，不重新贴出台账。</p><p>核对结果后，回复最后一行单独写 <code>T4_STAGE2_DONE</code>，然后停止。上传形态除更新后的表格和完成标记外，不添加其他内容。</p></main></html>

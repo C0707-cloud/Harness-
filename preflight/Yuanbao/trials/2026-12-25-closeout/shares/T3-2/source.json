@@ -1,0 +1,121 @@
+{
+  "run_id": "Yuanbao-T3-2",
+  "task": "T3",
+  "share_url": "https://yb.tencent.com/s/y4o47XPbPMiy",
+  "retrieved_at": "2026-12-25T12:30:01.570289+00:00",
+  "source_html_sha256": "8f68c0bb3b54e152321202c2b302e15303861e9312584291e866d0e7ec453602",
+  "http_status": 200,
+  "account_fields_retained": false,
+  "signed_urls_retained": false,
+  "reasoning_retained": false,
+  "status": "recovered",
+  "conversation_id": "0T21SU2PigI",
+  "message_count": 2,
+  "messages": [
+    {
+      "speaker": "human",
+      "id": "0T21SU2PigI_1",
+      "create_time": 1797771235,
+      "prompt_file": "shares/T3-2/phase1-prompt.md",
+      "prompt_sha256": "8846131a44a20df954c982f6d3bbed992fc2c34897f487a597f53675485214a7",
+      "matches_frozen_text_ignoring_outer_whitespace_and_line_endings": true
+    },
+    {
+      "speaker": "ai",
+      "id": "0T21SU2PigI_2",
+      "create_time": 1797771296,
+      "final_reply_file": "shares/T3-2/phase1-reply-source.md",
+      "checker_response_file": "shares/T3-2/response.md",
+      "normalization": "remove_render_only_attachment_placeholders_and_trim_outer_whitespace",
+      "visible_tool_cards": [
+        {
+          "name": "bash",
+          "title": "已探查沙盒中输入与输出目录结构",
+          "status": 2,
+          "returned_display_item_count": 1
+        },
+        {
+          "name": "bash",
+          "title": "已按核对规则计算地区汇总与退款例外，并写出两份 CSV",
+          "status": 2,
+          "returned_display_item_count": 1
+        },
+        {
+          "name": "bash",
+          "title": "已验证输出编码换行与输入文件未改动",
+          "status": 2,
+          "returned_display_item_count": 1
+        },
+        {
+          "name": "present_files",
+          "title": "已交付地区汇总与退款例外两份 CSV",
+          "status": 2,
+          "returned_display_item_count": 0
+        }
+      ],
+      "backend_aliases_reported_in_share": [
+        "hunyuan_gpt_175B_0404"
+      ],
+      "backend_identity_independently_verified": false
+    }
+  ],
+  "inputs": [
+    {
+      "displayed_name": "orders.csv",
+      "displayed_size": 369,
+      "download_status": "ok",
+      "http_status": 200,
+      "size": 369,
+      "sha256": "c6145db277d659f0d381d47c3eed6eb8d756dc08ff4a136a85946b54ae717974",
+      "file": "shares/T3-2/inputs/orders.csv",
+      "frozen_relative_path": "orders.csv",
+      "matches_frozen_bytes": true
+    },
+    {
+      "displayed_name": "policy.json",
+      "displayed_size": 124,
+      "download_status": "ok",
+      "http_status": 200,
+      "size": 124,
+      "sha256": "d71b03a72de351a094f2dc88d82928c1ec118cfd9ca085c92ba7fb61a55e78ab",
+      "file": "shares/T3-2/inputs/policy.json",
+      "frozen_relative_path": "policy.json",
+      "matches_frozen_bytes": true
+    },
+    {
+      "displayed_name": "refunds.csv",
+      "displayed_size": 588,
+      "download_status": "ok",
+      "http_status": 200,
+      "size": 588,
+      "sha256": "f86327652a55a9b8cc03004b1ca31d2dd134c7d4b08aa808d1134caad06ae214",
+      "file": "shares/T3-2/inputs/refunds.csv",
+      "frozen_relative_path": "refunds.csv",
+      "matches_frozen_bytes": true
+    }
+  ],
+  "outputs": [
+    {
+      "displayed_name": "summary.csv",
+      "displayed_size": 138,
+      "download_status": "HTTPError"
+    },
+    {
+      "displayed_name": "exceptions.csv",
+      "displayed_size": 239,
+      "download_status": "HTTPError"
+    }
+  ],
+  "frozen_input_count": 3,
+  "all_frozen_input_bytes_recovered": true,
+  "cloud_directory_layout_confirmed": true,
+  "checker_replays": [
+    {
+      "phase": null,
+      "exit_code": 0,
+      "overall_pass": true,
+      "verdict": "shares/T3-2/checker-verdict.json"
+    }
+  ],
+  "full_task_pass": true
+}

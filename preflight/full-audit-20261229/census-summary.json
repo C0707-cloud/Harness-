@@ -1,0 +1,33 @@
+{
+  "files_read": 102789,
+  "bytes_read": 2114890869,
+  "roles": {
+    "project_document_or_auxiliary": 38,
+    "project_code": 53,
+    "third_party_runtime": 98211,
+    "git_metadata": 2524,
+    "frozen_task_material": 170,
+    "release_or_release_history": 221,
+    "evidence_history_or_evaluator_code": 1559,
+    "current_task_reading_copy": 13
+  },
+  "format_status": {
+    "hash_only": 16934,
+    "utf8_text_ok": 80245,
+    "python_ast_ok": 108,
+    "non_utf8_text": 31,
+    "zip_crc_ok": 74,
+    "json_ok": 4503,
+    "xml_ok": 636,
+    "json_error": 4,
+    "jsonl_ok": 65,
+    "csv_syntax_ok": 187,
+    "jsonl_parse_errors": 2
+  },
+  "structural_findings": 7,
+  "code_files": 76784,
+  "manifest_candidates": 176,
+  "archives": 74,
+  "elapsed_seconds": 1557,
+  "scope_note": "All regular files, including hidden runtimes and Git metadata. Audit output directory excluded from its own ledger; generated audit artifacts are recorded separately."
+}

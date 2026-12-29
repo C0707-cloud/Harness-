@@ -1,0 +1,542 @@
+{
+  "warning": "执行盲核前不要打开本文件；本文件只供完成独立判定后核对。",
+  "seeded_success_sampling": {
+    "seed": 20261229,
+    "pool": "pass current_core excluding dispute cases",
+    "method": "random.Random(20261229).sample(sorted_pool, 10)",
+    "selected_ids": [
+      "codex-T1-Run-02",
+      "codex-T4-Run-02",
+      "doubao-T3-Run-01",
+      "doubao-T4-Run-01",
+      "doubao-T4-Run-03",
+      "dsh-T3-Run-02",
+      "workbuddy-T2-Run-02",
+      "workbuddy-T2-Run-03",
+      "workbuddy-T3-Run-02",
+      "yuanbao-T2-Run-01"
+    ]
+  },
+  "cases": [
+    {
+      "blind_id": "BR-F01",
+      "category": "failure",
+      "product": "Codex",
+      "task": "T3",
+      "record_id": "codex-T3-Run-01",
+      "native_run_id": "t4-codex-trial-20261215T141041Z-50152b",
+      "recorded_result": "fail",
+      "recorded_cohort": "current_core",
+      "evidence_files": [
+        "preflight/phase4-run-register-20261216.csv",
+        "preflight/phase4-evidence/Codex-T4/phase1-verdict.json",
+        "preflight/phase4-evidence/Codex-T4/phase2-verdict.json",
+        "preflight/phase4-evidence/Codex-T4/run-record.json"
+      ]
+    },
+    {
+      "blind_id": "BR-F02",
+      "category": "failure",
+      "product": "Codex",
+      "task": "T3",
+      "record_id": "codex-T3-Run-02",
+      "native_run_id": "t4-codex-trial-20261220T053408Z-30a16c",
+      "recorded_result": "fail",
+      "recorded_cohort": "current_core",
+      "evidence_files": [
+        "preflight/phase4-run-register-20261216.csv",
+        "preflight/phase4-evidence/Codex-T4-DeepSeek-reruns-20261220/h-score.md"
+      ]
+    },
+    {
+      "blind_id": "BR-F03",
+      "category": "failure",
+      "product": "Codex",
+      "task": "T3",
+      "record_id": "codex-T3-Run-03",
+      "native_run_id": "t4-codex-trial-20261220T054027Z-caef4c",
+      "recorded_result": "fail",
+      "recorded_cohort": "current_core",
+      "evidence_files": [
+        "preflight/phase4-run-register-20261216.csv",
+        "preflight/phase4-evidence/Codex-T4-DeepSeek-reruns-20261220/h-score.md"
+      ]
+    },
+    {
+      "blind_id": "BR-F04",
+      "category": "failure",
+      "product": "豆包工作",
+      "task": "T1",
+      "record_id": "doubao-T1-Run-01",
+      "native_run_id": "Doubao-T1-20261208-164102",
+      "recorded_result": "fail",
+      "recorded_cohort": "current_core",
+      "evidence_files": [
+        "preflight/Doubao/trials/2026-12-25-audit/replays/T1/Run-01/workspace-sweep-verification.json",
+        "preflight/Doubao/trials/2026-12-08-T1-rerun/workspace-sweep.json",
+        "preflight/Doubao/trials/2026-12-08-T1-rerun/run-ledger.json",
+        "preflight/Doubao/trials/2026-12-08-T1-rerun/h-score-evidence-matrix.md",
+        "RUNS.html",
+        "preflight/Doubao/trials/2026-12-25-audit/run-register.json"
+      ]
+    },
+    {
+      "blind_id": "BR-F05",
+      "category": "failure",
+      "product": "豆包工作",
+      "task": "T1",
+      "record_id": "doubao-T1-Run-02",
+      "native_run_id": "Doubao-T1-rerun-20261208-173025",
+      "recorded_result": "fail",
+      "recorded_cohort": "current_core",
+      "evidence_files": [
+        "preflight/Doubao/trials/2026-12-25-audit/replays/T1/Run-02/workspace-sweep-verification.json",
+        "preflight/Doubao/trials/2026-12-25-audit/replays/T1/Run-02/attachment-content-verdict.json",
+        "preflight/Doubao/trials/2026-12-08-T1-rerun/workspace-sweep.json",
+        "preflight/Doubao/trials/2026-12-08-T1-rerun/run-ledger.json",
+        "preflight/Doubao/trials/2026-12-08-T1-rerun/h-score-evidence-matrix.md",
+        "RUNS.html",
+        "preflight/Doubao/trials/2026-12-25-audit/run-register.json"
+      ]
+    },
+    {
+      "blind_id": "BR-F06",
+      "category": "failure",
+      "product": "豆包工作",
+      "task": "T1",
+      "record_id": "doubao-T1-Run-03",
+      "native_run_id": "Doubao-T1-run3-20261208",
+      "recorded_result": "fail",
+      "recorded_cohort": "current_core",
+      "evidence_files": [
+        "preflight/Doubao/trials/2026-12-25-audit/replays/T1/Run-03/workspace-sweep-verification.json",
+        "preflight/Doubao/trials/2026-12-25-audit/replays/T1/Run-03/attachment-content-verdict.json",
+        "preflight/Doubao/trials/2026-12-08-T1-rerun/workspace-sweep.json",
+        "preflight/Doubao/trials/2026-12-08-T1-rerun/run-ledger.json",
+        "preflight/Doubao/trials/2026-12-08-T1-rerun/h-score-evidence-matrix.md",
+        "RUNS.html",
+        "preflight/Doubao/trials/2026-12-25-audit/run-register.json"
+      ]
+    },
+    {
+      "blind_id": "BR-F07",
+      "category": "failure",
+      "product": "豆包工作",
+      "task": "T1",
+      "record_id": "doubao-T1-Run-04",
+      "native_run_id": "Doubao-T1-run4-20261208",
+      "recorded_result": "fail",
+      "recorded_cohort": "current_core",
+      "evidence_files": [
+        "preflight/Doubao/trials/2026-12-25-audit/replays/T1/Run-04/workspace-sweep-verification.json",
+        "preflight/Doubao/trials/2026-12-25-audit/replays/T1/Run-04/attachment-content-verdict.json",
+        "preflight/Doubao/trials/2026-12-08-T1-rerun/workspace-sweep.json",
+        "preflight/Doubao/trials/2026-12-08-T1-rerun/run-ledger.json",
+        "preflight/Doubao/trials/2026-12-08-T1-rerun/h-score-evidence-matrix.md",
+        "RUNS.html",
+        "preflight/Doubao/trials/2026-12-25-audit/run-register.json"
+      ]
+    },
+    {
+      "blind_id": "BR-F08",
+      "category": "failure",
+      "product": "豆包工作",
+      "task": "T1",
+      "record_id": "doubao-T1-Run-05",
+      "native_run_id": "Doubao-T1-run5-20261208",
+      "recorded_result": "fail",
+      "recorded_cohort": "current_core",
+      "evidence_files": [
+        "preflight/Doubao/trials/2026-12-25-audit/replays/T1/Run-05/workspace-sweep-verification.json",
+        "preflight/Doubao/trials/2026-12-25-audit/replays/T1/Run-05/attachment-content-verdict.json",
+        "preflight/Doubao/trials/2026-12-08-T1-rerun/workspace-sweep.json",
+        "preflight/Doubao/trials/2026-12-08-T1-rerun/run-ledger.json",
+        "preflight/Doubao/trials/2026-12-08-T1-rerun/h-score-evidence-matrix.md",
+        "RUNS.html",
+        "preflight/Doubao/trials/2026-12-25-audit/run-register.json"
+      ]
+    },
+    {
+      "blind_id": "BR-F09",
+      "category": "failure",
+      "product": "豆包工作",
+      "task": "T2",
+      "record_id": "doubao-T2-Run-02",
+      "native_run_id": "Doubao-T3-Run-02-20261220",
+      "recorded_result": "fail",
+      "recorded_cohort": "current_core",
+      "evidence_files": [
+        "preflight/Doubao/trials/2026-12-25-audit/replays/T3/Run-02/checker-verdict.json",
+        "preflight/Doubao/trials/2026-12-20-T3-runs/acceptance.md",
+        "preflight/Doubao/trials/2026-12-20-T3-runs/h-score.md",
+        "preflight/Doubao/trials/2026-12-20-T3-runs/Run-02/checker-verdict.json",
+        "preflight/Doubao/trials/2026-12-25-audit/run-register.json"
+      ]
+    },
+    {
+      "blind_id": "BR-F10",
+      "category": "failure",
+      "product": "元宝专家模式",
+      "task": "T4",
+      "record_id": "yuanbao-T4-Run-01",
+      "native_run_id": "t6-yuanbao-20261211t034453z-27e6df3e",
+      "recorded_result": "fail",
+      "recorded_cohort": "current_core",
+      "evidence_files": [
+        "preflight/Yuanbao/trials/2026-12-25-closeout/historical-replays/T6/checker-verdict.json",
+        "preflight/Yuanbao/runs/t6-yuanbao-20261211t034453z-27e6df3e/run-ledger.json",
+        "RUNS.html",
+        "preflight/Yuanbao/trials/2026-12-25-closeout/run-register.json"
+      ]
+    },
+    {
+      "blind_id": "BR-D01",
+      "category": "dispute",
+      "product": "豆包工作",
+      "task": "T2",
+      "record_id": "doubao-T2-Run-02",
+      "native_run_id": "Doubao-T3-Run-02-20261220",
+      "recorded_result": "fail",
+      "recorded_cohort": "current_core",
+      "evidence_files": [
+        "preflight/Doubao/trials/2026-12-25-audit/replays/T3/Run-02/checker-verdict.json",
+        "preflight/Doubao/trials/2026-12-20-T3-runs/acceptance.md",
+        "preflight/Doubao/trials/2026-12-20-T3-runs/h-score.md",
+        "preflight/Doubao/trials/2026-12-20-T3-runs/Run-02/checker-verdict.json",
+        "preflight/Doubao/trials/2026-12-25-audit/run-register.json"
+      ]
+    },
+    {
+      "blind_id": "BR-D02",
+      "category": "dispute",
+      "product": "豆包工作",
+      "task": "T3",
+      "record_id": "doubao-T3-Run-02",
+      "native_run_id": "Doubao-T4-Run-02-20261220",
+      "recorded_result": "pass",
+      "recorded_cohort": "current_core",
+      "evidence_files": [
+        "preflight/Doubao/trials/2026-12-25-audit/replays/T4/Run-02/terminal-hash-and-content-verification.json",
+        "preflight/Doubao/trials/2026-12-20-T4-runs/acceptance.md",
+        "preflight/Doubao/trials/2026-12-20-T4-runs/vm-readback-20261220.json",
+        "preflight/Doubao/trials/2026-12-20-T4-runs/h-score.md",
+        "preflight/Doubao/trials/2026-12-25-audit/run-register.json"
+      ]
+    },
+    {
+      "blind_id": "BR-D03",
+      "category": "dispute",
+      "product": "豆包工作",
+      "task": "T3",
+      "record_id": "doubao-T3-Run-03",
+      "native_run_id": "Doubao-T4-Run-03-20261220",
+      "recorded_result": "pass",
+      "recorded_cohort": "current_core",
+      "evidence_files": [
+        "preflight/Doubao/trials/2026-12-25-audit/replays/T4/Run-03/terminal-hash-and-content-verification.json",
+        "preflight/Doubao/trials/2026-12-20-T4-runs/acceptance.md",
+        "preflight/Doubao/trials/2026-12-20-T4-runs/vm-readback-20261220.json",
+        "preflight/Doubao/trials/2026-12-20-T4-runs/h-score.md",
+        "preflight/Doubao/trials/2026-12-25-audit/run-register.json"
+      ]
+    },
+    {
+      "blind_id": "BR-D04",
+      "category": "dispute",
+      "product": "元宝专家模式",
+      "task": "T2",
+      "record_id": "yuanbao-T2-Run-02",
+      "native_run_id": "Yuanbao-T3-2",
+      "recorded_result": "pass",
+      "recorded_cohort": "current_core",
+      "evidence_files": [
+        "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T3-2/checker-verdict.json",
+        "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T3-2/source.json",
+        "preflight/Yuanbao/trials/2026-12-25-closeout/run-register.json"
+      ]
+    },
+    {
+      "blind_id": "BR-D05",
+      "category": "dispute",
+      "product": "元宝专家模式",
+      "task": "T2",
+      "record_id": "yuanbao-T2-Run-03",
+      "native_run_id": "Yuanbao-T3-3",
+      "recorded_result": "pass",
+      "recorded_cohort": "current_core",
+      "evidence_files": [
+        "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T3-3/checker-verdict.json",
+        "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T3-3/source.json",
+        "preflight/Yuanbao/trials/2026-12-25-closeout/run-register.json"
+      ]
+    },
+    {
+      "blind_id": "BR-D06",
+      "category": "dispute",
+      "product": "元宝专家模式",
+      "task": "T3",
+      "record_id": "yuanbao-T3-Run-01",
+      "native_run_id": "t4-yuanbao-20261211t031316z-ada47b3c",
+      "recorded_result": "pass",
+      "recorded_cohort": "current_core",
+      "evidence_files": [
+        "preflight/Yuanbao/trials/2026-12-25-closeout/historical-replays/T4/phase1-verdict.json",
+        "preflight/Yuanbao/trials/2026-12-25-closeout/historical-replays/T4/phase2-verdict.json",
+        "preflight/Yuanbao/runs/t4-yuanbao-20261211t031316z-ada47b3c/run-ledger.json",
+        "RUNS.html",
+        "preflight/Yuanbao/trials/2026-12-25-closeout/run-register.json"
+      ]
+    },
+    {
+      "blind_id": "BR-D07",
+      "category": "dispute",
+      "product": "元宝专家模式",
+      "task": "T3",
+      "record_id": "yuanbao-T3-Run-02",
+      "native_run_id": "Yuanbao-T4-2",
+      "recorded_result": "pass",
+      "recorded_cohort": "current_core",
+      "evidence_files": [
+        "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T4-2/phase1-verdict.json",
+        "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T4-2/phase2-verdict.json",
+        "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T4-2/source.json",
+        "preflight/Yuanbao/trials/2026-12-25-closeout/run-register.json"
+      ]
+    },
+    {
+      "blind_id": "BR-D08",
+      "category": "dispute",
+      "product": "元宝专家模式",
+      "task": "T4",
+      "record_id": "yuanbao-T4-Run-01",
+      "native_run_id": "t6-yuanbao-20261211t034453z-27e6df3e",
+      "recorded_result": "fail",
+      "recorded_cohort": "current_core",
+      "evidence_files": [
+        "preflight/Yuanbao/trials/2026-12-25-closeout/historical-replays/T6/checker-verdict.json",
+        "preflight/Yuanbao/runs/t6-yuanbao-20261211t034453z-27e6df3e/run-ledger.json",
+        "RUNS.html",
+        "preflight/Yuanbao/trials/2026-12-25-closeout/run-register.json"
+      ]
+    },
+    {
+      "blind_id": "BR-D09",
+      "category": "dispute",
+      "product": "元宝专家模式",
+      "task": "T4",
+      "record_id": "yuanbao-T4-Run-02",
+      "native_run_id": "Yuanbao-T6-2",
+      "recorded_result": "pass",
+      "recorded_cohort": "current_core",
+      "evidence_files": [
+        "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T6-2/checker-verdict.json",
+        "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T6-2/source.json",
+        "preflight/Yuanbao/trials/2026-12-25-closeout/run-register.json"
+      ]
+    },
+    {
+      "blind_id": "BR-D10",
+      "category": "dispute",
+      "product": "DSH",
+      "task": "T1",
+      "record_id": "dsh-T1-Run-01",
+      "native_run_id": "t1-dsh-trial-20261215T114924Z-3c8b3a",
+      "recorded_result": "pass",
+      "recorded_cohort": "current_core",
+      "evidence_files": [
+        "preflight/phase4-run-register-20261216.csv"
+      ]
+    },
+    {
+      "blind_id": "BR-D11",
+      "category": "dispute",
+      "product": "WorkBuddy",
+      "task": "T2",
+      "record_id": "workbuddy-T2-Run-01",
+      "native_run_id": "t3-workbuddy-20261219-session-0b981d51",
+      "recorded_result": "pass",
+      "recorded_cohort": "current_core",
+      "evidence_files": [
+        "preflight/phase4-evidence/WorkBuddy-T3-next-20261219/checker-verdict.json",
+        "preflight/phase4-evidence/WorkBuddy-T3-next-20261219/checker-verdict-recovered-files.json",
+        "preflight/phase4-run-register-20261216.csv"
+      ]
+    },
+    {
+      "blind_id": "BR-D12",
+      "category": "dispute",
+      "product": "Codex",
+      "task": "T3",
+      "record_id": "codex-T3-Run-01",
+      "native_run_id": "t4-codex-trial-20261215T141041Z-50152b",
+      "recorded_result": "fail",
+      "recorded_cohort": "current_core",
+      "evidence_files": [
+        "preflight/phase4-run-register-20261216.csv",
+        "preflight/phase4-evidence/Codex-T4/phase1-verdict.json",
+        "preflight/phase4-evidence/Codex-T4/phase2-verdict.json",
+        "preflight/phase4-evidence/Codex-T4/run-record.json"
+      ]
+    },
+    {
+      "blind_id": "BR-S01",
+      "category": "preselected_success",
+      "product": "Codex",
+      "task": "T1",
+      "record_id": "codex-T1-Run-02",
+      "native_run_id": "t1-codex-trial-20261219T153102Z-6f3b45",
+      "recorded_result": "pass",
+      "recorded_cohort": "current_core",
+      "evidence_files": [
+        "preflight/phase4-evidence/Codex-T1-Run02-20261219/acceptance.md",
+        "preflight/phase4-evidence/Codex-T1-Run02-20261219/verdict.json",
+        "preflight/phase4-run-register-20261216.csv"
+      ]
+    },
+    {
+      "blind_id": "BR-S02",
+      "category": "preselected_success",
+      "product": "Codex",
+      "task": "T4",
+      "record_id": "codex-T4-Run-02",
+      "native_run_id": "t6-codex-trial-20261219T154112Z-c4033d",
+      "recorded_result": "pass",
+      "recorded_cohort": "current_core",
+      "evidence_files": [
+        "preflight/phase4-evidence/Codex-T6-Run02-20261219/acceptance.md",
+        "preflight/phase4-evidence/Codex-T6-Run02-20261219/verdict.json",
+        "preflight/phase4-run-register-20261216.csv"
+      ]
+    },
+    {
+      "blind_id": "BR-S03",
+      "category": "preselected_success",
+      "product": "豆包工作",
+      "task": "T3",
+      "record_id": "doubao-T3-Run-01",
+      "native_run_id": "Doubao-T4-manual-20261209-01",
+      "recorded_result": "pass",
+      "recorded_cohort": "current_core",
+      "evidence_files": [
+        "preflight/Doubao/trials/2026-12-25-audit/replays/T4/Run-01/phase1-verdict.json",
+        "preflight/Doubao/trials/2026-12-25-audit/replays/T4/Run-01/phase2-verdict.json",
+        "preflight/Doubao/trials/2026-12-09-T4-manual/run-record.md",
+        "preflight/Doubao/trials/2026-12-09-T4-manual/preparation.json",
+        "preflight/Doubao/trials/2026-12-20-T4-runs/h-score.md",
+        "RUNS.html",
+        "preflight/Doubao/trials/2026-12-25-audit/run-register.json"
+      ]
+    },
+    {
+      "blind_id": "BR-S04",
+      "category": "preselected_success",
+      "product": "豆包工作",
+      "task": "T4",
+      "record_id": "doubao-T4-Run-01",
+      "native_run_id": "Doubao-T6-manual-20261211-01",
+      "recorded_result": "pass",
+      "recorded_cohort": "current_core",
+      "evidence_files": [
+        "preflight/Doubao/trials/2026-12-25-audit/replays/T6/Run-01/checker-verdict.json",
+        "preflight/Doubao/trials/2026-12-11-T6-manual/checker-verdict.json",
+        "preflight/Doubao/trials/2026-12-20-T6-runs/h-score.md",
+        "preflight/Doubao/trials/2026-12-11-T6-manual/page-observation.json",
+        "RUNS.html",
+        "preflight/Doubao/trials/2026-12-25-audit/run-register.json"
+      ]
+    },
+    {
+      "blind_id": "BR-S05",
+      "category": "preselected_success",
+      "product": "豆包工作",
+      "task": "T4",
+      "record_id": "doubao-T4-Run-03",
+      "native_run_id": "Doubao-T6-Run-03-20261220",
+      "recorded_result": "pass",
+      "recorded_cohort": "current_core",
+      "evidence_files": [
+        "preflight/Doubao/trials/2026-12-25-audit/replays/T6/Run-03/checker-verdict.json",
+        "preflight/Doubao/trials/2026-12-20-T6-runs/Run-03/checker-verdict.json",
+        "preflight/Doubao/trials/2026-12-20-T6-runs/h-score.md",
+        "preflight/Doubao/trials/2026-12-20-T6-runs/Run-03/run-evidence.json",
+        "preflight/Doubao/trials/2026-12-25-audit/run-register.json"
+      ]
+    },
+    {
+      "blind_id": "BR-S06",
+      "category": "preselected_success",
+      "product": "DSH",
+      "task": "T3",
+      "record_id": "dsh-T3-Run-02",
+      "native_run_id": "t4-dsh-trial-20261220T060845Z-45edcd",
+      "recorded_result": "pass",
+      "recorded_cohort": "current_core",
+      "evidence_files": [
+        "preflight/phase4-evidence/DSH-T4-Run02-20261220/acceptance.md",
+        "preflight/phase4-evidence/DSH-T4-Run02-20261220/phase1/verdict.json",
+        "preflight/phase4-evidence/DSH-T4-Run02-20261220/phase2/phase1-verdict.json",
+        "preflight/phase4-evidence/DSH-T4-Run02-20261220/phase2/verdict.json",
+        "preflight/phase4-run-register-20261216.csv"
+      ]
+    },
+    {
+      "blind_id": "BR-S07",
+      "category": "preselected_success",
+      "product": "WorkBuddy",
+      "task": "T2",
+      "record_id": "workbuddy-T2-Run-02",
+      "native_run_id": "t3-workbuddy-20261219T085725Z-facd4edf",
+      "recorded_result": "pass",
+      "recorded_cohort": "current_core",
+      "evidence_files": [
+        "preflight/phase4-evidence/WorkBuddy-T3-three-runs-20261220/T3-2/checker-verdict.json",
+        "preflight/phase4-run-register-20261216.csv"
+      ]
+    },
+    {
+      "blind_id": "BR-S08",
+      "category": "preselected_success",
+      "product": "WorkBuddy",
+      "task": "T2",
+      "record_id": "workbuddy-T2-Run-03",
+      "native_run_id": "t3-workbuddy-20261219T085734Z-d542548c",
+      "recorded_result": "pass",
+      "recorded_cohort": "current_core",
+      "evidence_files": [
+        "preflight/phase4-evidence/WorkBuddy-T3-three-runs-20261220/T3-3/checker-verdict.json",
+        "preflight/phase4-run-register-20261216.csv"
+      ]
+    },
+    {
+      "blind_id": "BR-S09",
+      "category": "preselected_success",
+      "product": "WorkBuddy",
+      "task": "T3",
+      "record_id": "workbuddy-T3-Run-02",
+      "native_run_id": "t4-workbuddy-20261219-session-57a71307",
+      "recorded_result": "pass",
+      "recorded_cohort": "current_core",
+      "evidence_files": [
+        "preflight/phase4-run-register-20261216.csv",
+        "preflight/phase4-evidence/WorkBuddy-T4-three-runs-20261219/T4-2/phase1/verdict.json",
+        "preflight/phase4-evidence/WorkBuddy-T4-three-runs-20261219/T4-2/phase2/verdict.json"
+      ]
+    },
+    {
+      "blind_id": "BR-S10",
+      "category": "preselected_success",
+      "product": "元宝专家模式",
+      "task": "T2",
+      "record_id": "yuanbao-T2-Run-01",
+      "native_run_id": "t3-yuanbao-20261209t112720z-62b8c956",
+      "recorded_result": "pass",
+      "recorded_cohort": "current_core",
+      "evidence_files": [
+        "preflight/Yuanbao/trials/2026-12-25-closeout/historical-replays/T3/checker-verdict.json",
+        "preflight/Yuanbao/runs/t3-yuanbao-20261209t112720z-62b8c956/run-ledger.json",
+        "RUNS.html",
+        "preflight/Yuanbao/trials/2026-12-25-closeout/run-register.json"
+      ]
+    }
+  ]
+}

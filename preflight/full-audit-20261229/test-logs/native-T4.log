@@ -1,0 +1,18 @@
+
+test_local_two_stage_pass (__main__.Rehearsal.test_local_two_stage_pass) ... ok
+test_stage_one_rejects_wrong_rollup (__main__.Rehearsal.test_stage_one_rejects_wrong_rollup) ... ok
+test_stage_one_requires_wait_signal (__main__.Rehearsal.test_stage_one_requires_wait_signal) ... ok
+test_stage_two_rejects_changed_input (__main__.Rehearsal.test_stage_two_rejects_changed_input) ... ok
+test_stage_two_rejects_changed_ledger_with_same_values (__main__.Rehearsal.test_stage_two_rejects_changed_ledger_with_same_values) ... ok
+test_stage_two_rejects_missing_prior (__main__.Rehearsal.test_stage_two_rejects_missing_prior) ... ok
+test_stage_two_rejects_wrong_mode (__main__.Rehearsal.test_stage_two_rejects_wrong_mode) ... ok
+test_stage_two_rejects_wrong_rollup (__main__.Rehearsal.test_stage_two_rejects_wrong_rollup) ... ok
+test_stage_two_rejects_wrong_run (__main__.Rehearsal.test_stage_two_rejects_wrong_run) ... ok
+test_upload_pack_matches_original_input (__main__.Rehearsal.test_upload_pack_matches_original_input) ... ok
+test_upload_stage_two_rejects_repeated_ledger (__main__.Rehearsal.test_upload_stage_two_rejects_repeated_ledger) ... ok
+test_upload_two_stage_pass (__main__.Rehearsal.test_upload_two_stage_pass) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 5.398s
+
+OK

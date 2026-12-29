@@ -1,0 +1,14 @@
+{
+  "run_id": "Yuanbao-T6-2",
+  "task": "T6",
+  "share_url": "https://yb.tencent.com/s/iRcnQ",
+  "retrieved_at": "2026-12-25T12:30:06.652910+00:00",
+  "source_html_sha256": "04454edd372f2a7ff652b6784541aabf43b7859705c11df82f5c2270db521dc0",
+  "http_status": 200,
+  "account_fields_retained": false,
+  "signed_urls_retained": false,
+  "reasoning_retained": false,
+  "status": "share_unavailable",
+  "reason": "share_page_contains_no_conversation",
+  "error_page": true
+}

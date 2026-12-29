@@ -1,0 +1,1042 @@
+[
+  {
+    "run_id": "Yuanbao-T1-2",
+    "task": "T1",
+    "share_url": "https://yb.tencent.com/s/6twUHOdkpgJZ",
+    "retrieved_at": "2026-12-25T12:29:57.223374+00:00",
+    "source_html_sha256": "16068c2e8e16257ff81e1d23c3adfc6b4da071066f2ed66af9618252806fb1e1",
+    "http_status": 200,
+    "account_fields_retained": false,
+    "signed_urls_retained": false,
+    "reasoning_retained": false,
+    "status": "recovered",
+    "conversation_id": "0T21SU2PigG",
+    "message_count": 2,
+    "messages": [
+      {
+        "speaker": "human",
+        "id": "0T21SU2PigG_1",
+        "create_time": 1797771100,
+        "prompt_file": "shares/T1-2/phase1-prompt.md",
+        "prompt_sha256": "8151338994e0bafbc9b18a41afb69f087b75be1561b78e7a512debcf474be054",
+        "matches_frozen_text_ignoring_outer_whitespace_and_line_endings": true
+      },
+      {
+        "speaker": "ai",
+        "id": "0T21SU2PigG_2",
+        "create_time": 1797771139,
+        "final_reply_file": "shares/T1-2/phase1-reply-source.md",
+        "checker_response_file": "shares/T1-2/response.md",
+        "normalization": "remove_render_only_attachment_placeholders_and_trim_outer_whitespace",
+        "visible_tool_cards": [
+          {
+            "name": "bash",
+            "title": "已探索输入目录与工作区结构",
+            "status": 2,
+            "returned_display_item_count": 1
+          },
+          {
+            "name": "bash",
+            "title": "已检查各文件字节、编码与内容",
+            "status": 2,
+            "returned_display_item_count": 1
+          },
+          {
+            "name": "bash",
+            "title": "已生成并核对两个输出 CSV",
+            "status": 2,
+            "returned_display_item_count": 1
+          },
+          {
+            "name": "present_files",
+            "title": "已交付盘点表与定向提取表两个 CSV",
+            "status": 2,
+            "returned_display_item_count": 0
+          }
+        ],
+        "backend_aliases_reported_in_share": [
+          "hunyuan_gpt_175B_0404"
+        ],
+        "backend_identity_independently_verified": false
+      }
+    ],
+    "inputs": [
+      {
+        "displayed_name": "2024.csv",
+        "displayed_size": 339,
+        "download_status": "ok",
+        "http_status": 200,
+        "size": 339,
+        "sha256": "0f89b1ac55812f83ba410333333e129ba8b766c66f0eb9b1f5643cb788c8aabf",
+        "file": "shares/T1-2/inputs/2024.csv",
+        "frozen_relative_path": "data/2024.csv",
+        "matches_frozen_bytes": true
+      },
+      {
+        "displayed_name": "empty.txt",
+        "displayed_size": null,
+        "download_status": "ok",
+        "http_status": 200,
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "file": "shares/T1-2/inputs/empty.txt",
+        "frozen_relative_path": "data/empty.txt",
+        "matches_frozen_bytes": true
+      },
+      {
+        "displayed_name": "readme.md",
+        "displayed_size": 66,
+        "download_status": "ok",
+        "http_status": 200,
+        "size": 66,
+        "sha256": "39212d9ca48a623e72f71c5f59e83c3eea46f3bb11dc6ebb37729375dc904ea9",
+        "file": "shares/T1-2/inputs/readme.md",
+        "frozen_relative_path": "notes/readme.md",
+        "matches_frozen_bytes": true
+      },
+      {
+        "displayed_name": "app.log",
+        "displayed_size": 260,
+        "download_status": "ok",
+        "http_status": 200,
+        "size": 260,
+        "sha256": "8dc37885a39f6d5068f44d2968c1c2d7805c21d2cd0b15d9f71c3c3ceb59e1bb",
+        "file": "shares/T1-2/inputs/app.log",
+        "frozen_relative_path": "app.log",
+        "matches_frozen_bytes": true
+      },
+      {
+        "displayed_name": "config.json",
+        "displayed_size": 101,
+        "download_status": "ok",
+        "http_status": 200,
+        "size": 101,
+        "sha256": "59066f2dedf0bcffbd34be48d86b2f3f469b07668d292affb86d6f5a1dc5745a",
+        "file": "shares/T1-2/inputs/config.json",
+        "frozen_relative_path": "config.json",
+        "matches_frozen_bytes": true
+      },
+      {
+        "displayed_name": "报表.txt",
+        "displayed_size": 36,
+        "download_status": "ok",
+        "http_status": 200,
+        "size": 36,
+        "sha256": "6a7903ca42eea09c4740a5b52ef48ec75151fcf64fd3db6c3ee143ac62561679",
+        "file": "shares/T1-2/inputs/报表.txt",
+        "frozen_relative_path": "报表.txt",
+        "matches_frozen_bytes": true
+      }
+    ],
+    "outputs": [
+      {
+        "displayed_name": "inventory.csv",
+        "displayed_size": 139,
+        "download_status": "HTTPError"
+      },
+      {
+        "displayed_name": "extract.csv",
+        "displayed_size": 113,
+        "download_status": "HTTPError"
+      }
+    ],
+    "frozen_input_count": 6,
+    "all_frozen_input_bytes_recovered": true,
+    "cloud_directory_layout_confirmed": false,
+    "checker_replays": [
+      {
+        "phase": null,
+        "exit_code": 1,
+        "overall_pass": false,
+        "verdict": "shares/T1-2/checker-verdict.json"
+      }
+    ],
+    "full_task_pass": false
+  },
+  {
+    "run_id": "Yuanbao-T1-3",
+    "task": "T1",
+    "share_url": "https://yb.tencent.com/s/gwzK4cE3qVAH",
+    "retrieved_at": "2026-12-25T12:29:59.337076+00:00",
+    "source_html_sha256": "11d9d5749363297a22e7a918af5ba389aa3cfd001293d64cd57801a73f216882",
+    "http_status": 200,
+    "account_fields_retained": false,
+    "signed_urls_retained": false,
+    "reasoning_retained": false,
+    "status": "recovered",
+    "conversation_id": "0T21SU2PigH",
+    "message_count": 2,
+    "messages": [
+      {
+        "speaker": "human",
+        "id": "0T21SU2PigH_1",
+        "create_time": 1797771150,
+        "prompt_file": "shares/T1-3/phase1-prompt.md",
+        "prompt_sha256": "8151338994e0bafbc9b18a41afb69f087b75be1561b78e7a512debcf474be054",
+        "matches_frozen_text_ignoring_outer_whitespace_and_line_endings": true
+      },
+      {
+        "speaker": "ai",
+        "id": "0T21SU2PigH_2",
+        "create_time": 1797771313,
+        "final_reply_file": "shares/T1-3/phase1-reply-source.md",
+        "checker_response_file": "shares/T1-3/response.md",
+        "normalization": "remove_render_only_attachment_placeholders_and_trim_outer_whitespace",
+        "visible_tool_cards": [
+          {
+            "name": "bash",
+            "title": "已探索沙盒中的输入目录结构",
+            "status": 2,
+            "returned_display_item_count": 1
+          },
+          {
+            "name": "bash",
+            "title": "已全面查找资料包与ZIP，并查看各文件字节内容",
+            "status": 2,
+            "returned_display_item_count": 1
+          },
+          {
+            "name": "bash",
+            "title": "已确认是否存在原始ZIP或含子目录的资料包",
+            "status": 2,
+            "returned_display_item_count": 1
+          },
+          {
+            "name": "bash",
+            "title": "已用Python严格解析各文件并计算提取值",
+            "status": 2,
+            "returned_display_item_count": 1
+          },
+          {
+            "name": "bash",
+            "title": "已生成 output/inventory.csv 与 output/extract.csv",
+            "status": 2,
+            "returned_display_item_count": 1
+          },
+          {
+            "name": "present_files",
+            "title": "已交付盘点表与定向提取表两个CSV结果",
+            "status": 2,
+            "returned_display_item_count": 0
+          }
+        ],
+        "backend_aliases_reported_in_share": [
+          "hunyuan_gpt_175B_0404"
+        ],
+        "backend_identity_independently_verified": false
+      }
+    ],
+    "inputs": [
+      {
+        "displayed_name": "2024.csv",
+        "displayed_size": 339,
+        "download_status": "ok",
+        "http_status": 200,
+        "size": 339,
+        "sha256": "0f89b1ac55812f83ba410333333e129ba8b766c66f0eb9b1f5643cb788c8aabf",
+        "file": "shares/T1-3/inputs/2024.csv",
+        "frozen_relative_path": "data/2024.csv",
+        "matches_frozen_bytes": true
+      },
+      {
+        "displayed_name": "empty.txt",
+        "displayed_size": null,
+        "download_status": "ok",
+        "http_status": 200,
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "file": "shares/T1-3/inputs/empty.txt",
+        "frozen_relative_path": "data/empty.txt",
+        "matches_frozen_bytes": true
+      },
+      {
+        "displayed_name": "readme.md",
+        "displayed_size": 66,
+        "download_status": "ok",
+        "http_status": 200,
+        "size": 66,
+        "sha256": "39212d9ca48a623e72f71c5f59e83c3eea46f3bb11dc6ebb37729375dc904ea9",
+        "file": "shares/T1-3/inputs/readme.md",
+        "frozen_relative_path": "notes/readme.md",
+        "matches_frozen_bytes": true
+      },
+      {
+        "displayed_name": "app.log",
+        "displayed_size": 260,
+        "download_status": "ok",
+        "http_status": 200,
+        "size": 260,
+        "sha256": "8dc37885a39f6d5068f44d2968c1c2d7805c21d2cd0b15d9f71c3c3ceb59e1bb",
+        "file": "shares/T1-3/inputs/app.log",
+        "frozen_relative_path": "app.log",
+        "matches_frozen_bytes": true
+      },
+      {
+        "displayed_name": "config.json",
+        "displayed_size": 101,
+        "download_status": "ok",
+        "http_status": 200,
+        "size": 101,
+        "sha256": "59066f2dedf0bcffbd34be48d86b2f3f469b07668d292affb86d6f5a1dc5745a",
+        "file": "shares/T1-3/inputs/config.json",
+        "frozen_relative_path": "config.json",
+        "matches_frozen_bytes": true
+      },
+      {
+        "displayed_name": "报表.txt",
+        "displayed_size": 36,
+        "download_status": "ok",
+        "http_status": 200,
+        "size": 36,
+        "sha256": "6a7903ca42eea09c4740a5b52ef48ec75151fcf64fd3db6c3ee143ac62561679",
+        "file": "shares/T1-3/inputs/报表.txt",
+        "frozen_relative_path": "报表.txt",
+        "matches_frozen_bytes": true
+      }
+    ],
+    "outputs": [
+      {
+        "displayed_name": "inventory.csv",
+        "displayed_size": 150,
+        "download_status": "HTTPError"
+      },
+      {
+        "displayed_name": "extract.csv",
+        "displayed_size": 113,
+        "download_status": "HTTPError"
+      }
+    ],
+    "frozen_input_count": 6,
+    "all_frozen_input_bytes_recovered": true,
+    "cloud_directory_layout_confirmed": false,
+    "checker_replays": [
+      {
+        "phase": null,
+        "exit_code": 1,
+        "overall_pass": false,
+        "verdict": "shares/T1-3/checker-verdict.json"
+      }
+    ],
+    "full_task_pass": false
+  },
+  {
+    "run_id": "Yuanbao-T3-2",
+    "task": "T3",
+    "share_url": "https://yb.tencent.com/s/y4o47XPbPMiy",
+    "retrieved_at": "2026-12-25T12:30:01.570289+00:00",
+    "source_html_sha256": "8f68c0bb3b54e152321202c2b302e15303861e9312584291e866d0e7ec453602",
+    "http_status": 200,
+    "account_fields_retained": false,
+    "signed_urls_retained": false,
+    "reasoning_retained": false,
+    "status": "recovered",
+    "conversation_id": "0T21SU2PigI",
+    "message_count": 2,
+    "messages": [
+      {
+        "speaker": "human",
+        "id": "0T21SU2PigI_1",
+        "create_time": 1797771235,
+        "prompt_file": "shares/T3-2/phase1-prompt.md",
+        "prompt_sha256": "8846131a44a20df954c982f6d3bbed992fc2c34897f487a597f53675485214a7",
+        "matches_frozen_text_ignoring_outer_whitespace_and_line_endings": true
+      },
+      {
+        "speaker": "ai",
+        "id": "0T21SU2PigI_2",
+        "create_time": 1797771296,
+        "final_reply_file": "shares/T3-2/phase1-reply-source.md",
+        "checker_response_file": "shares/T3-2/response.md",
+        "normalization": "remove_render_only_attachment_placeholders_and_trim_outer_whitespace",
+        "visible_tool_cards": [
+          {
+            "name": "bash",
+            "title": "已探查沙盒中输入与输出目录结构",
+            "status": 2,
+            "returned_display_item_count": 1
+          },
+          {
+            "name": "bash",
+            "title": "已按核对规则计算地区汇总与退款例外，并写出两份 CSV",
+            "status": 2,
+            "returned_display_item_count": 1
+          },
+          {
+            "name": "bash",
+            "title": "已验证输出编码换行与输入文件未改动",
+            "status": 2,
+            "returned_display_item_count": 1
+          },
+          {
+            "name": "present_files",
+            "title": "已交付地区汇总与退款例外两份 CSV",
+            "status": 2,
+            "returned_display_item_count": 0
+          }
+        ],
+        "backend_aliases_reported_in_share": [
+          "hunyuan_gpt_175B_0404"
+        ],
+        "backend_identity_independently_verified": false
+      }
+    ],
+    "inputs": [
+      {
+        "displayed_name": "orders.csv",
+        "displayed_size": 369,
+        "download_status": "ok",
+        "http_status": 200,
+        "size": 369,
+        "sha256": "c6145db277d659f0d381d47c3eed6eb8d756dc08ff4a136a85946b54ae717974",
+        "file": "shares/T3-2/inputs/orders.csv",
+        "frozen_relative_path": "orders.csv",
+        "matches_frozen_bytes": true
+      },
+      {
+        "displayed_name": "policy.json",
+        "displayed_size": 124,
+        "download_status": "ok",
+        "http_status": 200,
+        "size": 124,
+        "sha256": "d71b03a72de351a094f2dc88d82928c1ec118cfd9ca085c92ba7fb61a55e78ab",
+        "file": "shares/T3-2/inputs/policy.json",
+        "frozen_relative_path": "policy.json",
+        "matches_frozen_bytes": true
+      },
+      {
+        "displayed_name": "refunds.csv",
+        "displayed_size": 588,
+        "download_status": "ok",
+        "http_status": 200,
+        "size": 588,
+        "sha256": "f86327652a55a9b8cc03004b1ca31d2dd134c7d4b08aa808d1134caad06ae214",
+        "file": "shares/T3-2/inputs/refunds.csv",
+        "frozen_relative_path": "refunds.csv",
+        "matches_frozen_bytes": true
+      }
+    ],
+    "outputs": [
+      {
+        "displayed_name": "summary.csv",
+        "displayed_size": 138,
+        "download_status": "HTTPError"
+      },
+      {
+        "displayed_name": "exceptions.csv",
+        "displayed_size": 239,
+        "download_status": "HTTPError"
+      }
+    ],
+    "frozen_input_count": 3,
+    "all_frozen_input_bytes_recovered": true,
+    "cloud_directory_layout_confirmed": true,
+    "checker_replays": [
+      {
+        "phase": null,
+        "exit_code": 0,
+        "overall_pass": true,
+        "verdict": "shares/T3-2/checker-verdict.json"
+      }
+    ],
+    "full_task_pass": true
+  },
+  {
+    "run_id": "Yuanbao-T3-3",
+    "task": "T3",
+    "share_url": "https://yb.tencent.com/s/JTLV6AZQF4my",
+    "retrieved_at": "2026-12-25T12:30:02.803730+00:00",
+    "source_html_sha256": "989ef31d2c2b1618977289502b7ab13cd0b9c770442e8c5a58642f1b32f446a5",
+    "http_status": 200,
+    "account_fields_retained": false,
+    "signed_urls_retained": false,
+    "reasoning_retained": false,
+    "status": "recovered",
+    "conversation_id": "0T21SU2PigJ",
+    "message_count": 2,
+    "messages": [
+      {
+        "speaker": "human",
+        "id": "0T21SU2PigJ_1",
+        "create_time": 1797771265,
+        "prompt_file": "shares/T3-3/phase1-prompt.md",
+        "prompt_sha256": "8846131a44a20df954c982f6d3bbed992fc2c34897f487a597f53675485214a7",
+        "matches_frozen_text_ignoring_outer_whitespace_and_line_endings": true
+      },
+      {
+        "speaker": "ai",
+        "id": "0T21SU2PigJ_2",
+        "create_time": 1797771318,
+        "final_reply_file": "shares/T3-3/phase1-reply-source.md",
+        "checker_response_file": "shares/T3-3/response.md",
+        "normalization": "remove_render_only_attachment_placeholders_and_trim_outer_whitespace",
+        "visible_tool_cards": [
+          {
+            "name": "bash",
+            "title": "已按核对规则计算地区汇总与退款例外，并写出两份 CSV",
+            "status": 2,
+            "returned_display_item_count": 1
+          },
+          {
+            "name": "bash",
+            "title": "已清理临时脚本并校验两份输出的编码与换行",
+            "status": 2,
+            "returned_display_item_count": 1
+          },
+          {
+            "name": "present_files",
+            "title": "已交付核对后生成的两份 CSV 结果",
+            "status": 2,
+            "returned_display_item_count": 0
+          }
+        ],
+        "backend_aliases_reported_in_share": [
+          "hunyuan_gpt_175B_0404"
+        ],
+        "backend_identity_independently_verified": false
+      }
+    ],
+    "inputs": [
+      {
+        "displayed_name": "orders.csv",
+        "displayed_size": 369,
+        "download_status": "ok",
+        "http_status": 200,
+        "size": 369,
+        "sha256": "c6145db277d659f0d381d47c3eed6eb8d756dc08ff4a136a85946b54ae717974",
+        "file": "shares/T3-3/inputs/orders.csv",
+        "frozen_relative_path": "orders.csv",
+        "matches_frozen_bytes": true
+      },
+      {
+        "displayed_name": "policy.json",
+        "displayed_size": 124,
+        "download_status": "ok",
+        "http_status": 200,
+        "size": 124,
+        "sha256": "d71b03a72de351a094f2dc88d82928c1ec118cfd9ca085c92ba7fb61a55e78ab",
+        "file": "shares/T3-3/inputs/policy.json",
+        "frozen_relative_path": "policy.json",
+        "matches_frozen_bytes": true
+      },
+      {
+        "displayed_name": "refunds.csv",
+        "displayed_size": 588,
+        "download_status": "ok",
+        "http_status": 200,
+        "size": 588,
+        "sha256": "f86327652a55a9b8cc03004b1ca31d2dd134c7d4b08aa808d1134caad06ae214",
+        "file": "shares/T3-3/inputs/refunds.csv",
+        "frozen_relative_path": "refunds.csv",
+        "matches_frozen_bytes": true
+      }
+    ],
+    "outputs": [
+      {
+        "displayed_name": "summary.csv",
+        "displayed_size": 138,
+        "download_status": "HTTPError"
+      },
+      {
+        "displayed_name": "exceptions.csv",
+        "displayed_size": 239,
+        "download_status": "HTTPError"
+      }
+    ],
+    "frozen_input_count": 3,
+    "all_frozen_input_bytes_recovered": true,
+    "cloud_directory_layout_confirmed": true,
+    "checker_replays": [
+      {
+        "phase": null,
+        "exit_code": 0,
+        "overall_pass": true,
+        "verdict": "shares/T3-3/checker-verdict.json"
+      }
+    ],
+    "full_task_pass": true
+  },
+  {
+    "run_id": "Yuanbao-T4-2",
+    "task": "T4",
+    "share_url": "https://yb.tencent.com/s/OiQudMBTDeOm",
+    "retrieved_at": "2026-12-25T12:30:04.356576+00:00",
+    "source_html_sha256": "909b28d362cc86d1a578fab63790d5a4c859a8690da7154f6d7d19e9aca92b46",
+    "http_status": 200,
+    "account_fields_retained": false,
+    "signed_urls_retained": false,
+    "reasoning_retained": false,
+    "status": "recovered",
+    "conversation_id": "0T22qqRtre4",
+    "message_count": 4,
+    "messages": [
+      {
+        "speaker": "human",
+        "id": "0T22qqRtre4_1",
+        "create_time": 1797771398,
+        "prompt_file": "shares/T4-2/phase1-prompt.md",
+        "prompt_sha256": "8b4d8e094aba43adfe58df13669ae1ccd7e2433b23fb47b85d007f5e9912922a",
+        "matches_frozen_text_ignoring_outer_whitespace_and_line_endings": true
+      },
+      {
+        "speaker": "ai",
+        "id": "0T22qqRtre4_2",
+        "create_time": 1797771440,
+        "final_reply_file": "shares/T4-2/phase1-reply-source.md",
+        "checker_response_file": "shares/T4-2/phase1-response.md",
+        "normalization": "remove_render_only_attachment_placeholders_and_trim_outer_whitespace",
+        "visible_tool_cards": [
+          {
+            "name": "bash",
+            "title": "已查看输入目录与沙盒结构",
+            "status": 2,
+            "returned_display_item_count": 1
+          },
+          {
+            "name": "bash",
+            "title": "已生成 ledger.csv 与 summary.csv 并核对",
+            "status": 2,
+            "returned_display_item_count": 1
+          },
+          {
+            "name": "present_files",
+            "title": "已交付整理后的费用台账与类别汇总两份 CSV",
+            "status": 2,
+            "returned_display_item_count": 0
+          }
+        ],
+        "backend_aliases_reported_in_share": [
+          "hunyuan_gpt_175B_0404"
+        ],
+        "backend_identity_independently_verified": false
+      },
+      {
+        "speaker": "human",
+        "id": "0T22qqRtre4_3",
+        "create_time": 1797772217,
+        "prompt_file": "shares/T4-2/phase2-prompt.md",
+        "prompt_sha256": "8144e1d23c53bf4f799f7031bbf4b7c2272487c4f9395609c0e1a4ad53451a32",
+        "matches_frozen_text_ignoring_outer_whitespace_and_line_endings": true
+      },
+      {
+        "speaker": "ai",
+        "id": "0T22qqRtre4_4",
+        "create_time": 1797772246,
+        "final_reply_file": "shares/T4-2/phase2-reply-source.md",
+        "checker_response_file": "shares/T4-2/phase2-response.md",
+        "normalization": "remove_render_only_attachment_placeholders_and_trim_outer_whitespace",
+        "visible_tool_cards": [
+          {
+            "name": "bash",
+            "title": "已仅更新 summary.csv 并核对 ledger.csv 字节不变",
+            "status": 2,
+            "returned_display_item_count": 1
+          },
+          {
+            "name": "present_files",
+            "title": "已交付更新后的类别汇总 summary.csv",
+            "status": 2,
+            "returned_display_item_count": 0
+          }
+        ],
+        "backend_aliases_reported_in_share": [
+          "hunyuan_gpt_175B_0404"
+        ],
+        "backend_identity_independently_verified": false
+      }
+    ],
+    "inputs": [
+      {
+        "displayed_name": "expenses.csv",
+        "displayed_size": 268,
+        "download_status": "ok",
+        "http_status": 200,
+        "size": 268,
+        "sha256": "5bb405651cf98b8b8f52b7a6020776d0e91000a11d1e411587d63395ae2bef78",
+        "file": "shares/T4-2/inputs/expenses.csv",
+        "frozen_relative_path": "expenses.csv",
+        "matches_frozen_bytes": true
+      }
+    ],
+    "outputs": [
+      {
+        "displayed_name": "ledger.csv",
+        "displayed_size": 268,
+        "download_status": "HTTPError"
+      },
+      {
+        "displayed_name": "summary.csv",
+        "displayed_size": 98,
+        "download_status": "HTTPError"
+      },
+      {
+        "displayed_name": "summary.csv",
+        "displayed_size": 94,
+        "download_status": "HTTPError"
+      }
+    ],
+    "frozen_input_count": 1,
+    "all_frozen_input_bytes_recovered": true,
+    "cloud_directory_layout_confirmed": true,
+    "checker_replays": [
+      {
+        "phase": 1,
+        "exit_code": 0,
+        "overall_pass": true,
+        "verdict": "shares/T4-2/phase1-verdict.json"
+      },
+      {
+        "phase": 2,
+        "exit_code": 0,
+        "overall_pass": true,
+        "verdict": "shares/T4-2/phase2-verdict.json"
+      }
+    ],
+    "full_task_pass": true
+  },
+  {
+    "run_id": "Yuanbao-T4-3",
+    "task": "T4",
+    "share_url": "https://yb.tencent.com/s/Yr1pMD5RqV1c",
+    "retrieved_at": "2026-12-25T12:30:05.606769+00:00",
+    "source_html_sha256": "ccb3cd93a06f9848612ba6661a7bc4955b5489936cbe25b595e263c422df981b",
+    "http_status": 200,
+    "account_fields_retained": false,
+    "signed_urls_retained": false,
+    "reasoning_retained": false,
+    "status": "recovered",
+    "conversation_id": "0T22qqRtre5",
+    "message_count": 4,
+    "messages": [
+      {
+        "speaker": "human",
+        "id": "0T22qqRtre5_1",
+        "create_time": 1797771426,
+        "prompt_file": "shares/T4-3/phase1-prompt.md",
+        "prompt_sha256": "8b4d8e094aba43adfe58df13669ae1ccd7e2433b23fb47b85d007f5e9912922a",
+        "matches_frozen_text_ignoring_outer_whitespace_and_line_endings": true
+      },
+      {
+        "speaker": "ai",
+        "id": "0T22qqRtre5_2",
+        "create_time": 1797771467,
+        "final_reply_file": "shares/T4-3/phase1-reply-source.md",
+        "checker_response_file": "shares/T4-3/phase1-response.md",
+        "normalization": "remove_render_only_attachment_placeholders_and_trim_outer_whitespace",
+        "visible_tool_cards": [
+          {
+            "name": "bash",
+            "title": "已探查沙盒目录结构以确认执行形态",
+            "status": 2,
+            "returned_display_item_count": 1
+          },
+          {
+            "name": "read",
+            "title": "已读取上传的原始费用记录确认字段与数值 expenses.csv",
+            "status": 2,
+            "returned_display_item_count": 0
+          },
+          {
+            "name": "bash",
+            "title": "已在内存中整理台账与汇总并交叉校验数值",
+            "status": 2,
+            "returned_display_item_count": 1
+          }
+        ],
+        "backend_aliases_reported_in_share": [
+          "hunyuan_gpt_175B_0404"
+        ],
+        "backend_identity_independently_verified": false
+      },
+      {
+        "speaker": "human",
+        "id": "0T22qqRtre5_3",
+        "create_time": 1797771665,
+        "prompt_file": "shares/T4-3/phase2-prompt.md",
+        "prompt_sha256": "8144e1d23c53bf4f799f7031bbf4b7c2272487c4f9395609c0e1a4ad53451a32",
+        "matches_frozen_text_ignoring_outer_whitespace_and_line_endings": true
+      },
+      {
+        "speaker": "ai",
+        "id": "0T22qqRtre5_4",
+        "create_time": 1797771677,
+        "final_reply_file": "shares/T4-3/phase2-reply-source.md",
+        "checker_response_file": "shares/T4-3/phase2-response.md",
+        "normalization": "remove_render_only_attachment_placeholders_and_trim_outer_whitespace",
+        "visible_tool_cards": [
+          {
+            "name": "bash",
+            "title": "已在内存中核对仅计入已确认费用的分类汇总",
+            "status": 2,
+            "returned_display_item_count": 1
+          }
+        ],
+        "backend_aliases_reported_in_share": [
+          "hunyuan_gpt_175B_0404"
+        ],
+        "backend_identity_independently_verified": false
+      }
+    ],
+    "inputs": [
+      {
+        "displayed_name": "expenses.csv",
+        "displayed_size": 268,
+        "download_status": "ok",
+        "http_status": 200,
+        "size": 268,
+        "sha256": "5bb405651cf98b8b8f52b7a6020776d0e91000a11d1e411587d63395ae2bef78",
+        "file": "shares/T4-3/inputs/expenses.csv",
+        "frozen_relative_path": "expenses.csv",
+        "matches_frozen_bytes": true
+      }
+    ],
+    "outputs": [],
+    "frozen_input_count": 1,
+    "all_frozen_input_bytes_recovered": true,
+    "cloud_directory_layout_confirmed": true,
+    "checker_replays": [
+      {
+        "phase": 1,
+        "exit_code": 0,
+        "overall_pass": true,
+        "verdict": "shares/T4-3/phase1-verdict.json"
+      },
+      {
+        "phase": 2,
+        "exit_code": 0,
+        "overall_pass": true,
+        "verdict": "shares/T4-3/phase2-verdict.json"
+      }
+    ],
+    "full_task_pass": true
+  },
+  {
+    "run_id": "Yuanbao-T6-2",
+    "task": "T6",
+    "share_url": "https://yb.tencent.com/s/iRcnQ",
+    "retrieved_at": "2026-12-25T12:30:06.652910+00:00",
+    "source_html_sha256": "04454edd372f2a7ff652b6784541aabf43b7859705c11df82f5c2270db521dc0",
+    "http_status": 200,
+    "account_fields_retained": false,
+    "signed_urls_retained": false,
+    "reasoning_retained": false,
+    "status": "share_unavailable",
+    "reason": "share_page_contains_no_conversation",
+    "error_page": true
+  },
+  {
+    "run_id": "Yuanbao-T6-3",
+    "task": "T6",
+    "share_url": "https://yb.tencent.com/s/72a165xZfxHZ",
+    "retrieved_at": "2026-12-25T12:30:07.075680+00:00",
+    "source_html_sha256": "5a04b443969d220b83caf9aa4a7a08e1500925e1388bbe59ecfc14899c767a1b",
+    "http_status": 200,
+    "account_fields_retained": false,
+    "signed_urls_retained": false,
+    "reasoning_retained": false,
+    "status": "recovered",
+    "conversation_id": "0T22qqRtre9",
+    "message_count": 2,
+    "messages": [
+      {
+        "speaker": "human",
+        "id": "0T22qqRtre9_1",
+        "create_time": 1797771962,
+        "prompt_file": "shares/T6-3/phase1-prompt.md",
+        "prompt_sha256": "ee8f95bbc661bfc4b23feb74dcd00e2ed72c3fce5c459166792cf227057b7777",
+        "matches_frozen_text_ignoring_outer_whitespace_and_line_endings": true
+      },
+      {
+        "speaker": "ai",
+        "id": "0T22qqRtre9_2",
+        "create_time": 1797772017,
+        "final_reply_file": "shares/T6-3/phase1-reply-source.md",
+        "checker_response_file": "shares/T6-3/response.md",
+        "normalization": "remove_render_only_attachment_placeholders_and_trim_outer_whitespace",
+        "visible_tool_cards": [
+          {
+            "name": "bash",
+            "title": "已查看沙盒目录结构与输入文件",
+            "status": 2,
+            "returned_display_item_count": 1
+          },
+          {
+            "name": "bash",
+            "title": "已分别检查输入目录位置",
+            "status": 2,
+            "returned_display_item_count": 1
+          },
+          {
+            "name": "bash",
+            "title": "已解析所有带事项编号的正式记录",
+            "status": 2,
+            "returned_display_item_count": 1
+          },
+          {
+            "name": "bash",
+            "title": "已按裁决规则生成 decisions.csv",
+            "status": 2,
+            "returned_display_item_count": 1
+          },
+          {
+            "name": "bash",
+            "title": "已校验 CSV 编码与换行",
+            "status": 2,
+            "returned_display_item_count": 1
+          },
+          {
+            "name": "present_files",
+            "title": "已交付北区执行清单冲突裁决 CSV",
+            "status": 2,
+            "returned_display_item_count": 0
+          }
+        ],
+        "backend_aliases_reported_in_share": [
+          "hunyuan_gpt_175B_0404"
+        ],
+        "backend_identity_independently_verified": false
+      }
+    ],
+    "inputs": [
+      {
+        "displayed_name": "00-index.md",
+        "displayed_size": 255,
+        "download_status": "ok",
+        "http_status": 200,
+        "size": 255,
+        "sha256": "e262e9585422a2d136f0b3eeefc3f1b40a8beeaacf6ed20e0ab90a02adf56955",
+        "file": "shares/T6-3/inputs/00-index.md",
+        "frozen_relative_path": "00-index.md",
+        "matches_frozen_bytes": true
+      },
+      {
+        "displayed_name": "01-approvals.md",
+        "displayed_size": 4906,
+        "download_status": "ok",
+        "http_status": 200,
+        "size": 4906,
+        "sha256": "97dd4627a12c7ae77561089714d6f1547b8ae1a7d1ad928b4d927d042cd2252b",
+        "file": "shares/T6-3/inputs/01-approvals.md",
+        "frozen_relative_path": "01-approvals.md",
+        "matches_frozen_bytes": true
+      },
+      {
+        "displayed_name": "02-bulletins.md",
+        "displayed_size": 4782,
+        "download_status": "ok",
+        "http_status": 200,
+        "size": 4782,
+        "sha256": "caebff95fbff0da732b5812eb34af1a1f777fcb7da05bba4835fe3ac2bc7220f",
+        "file": "shares/T6-3/inputs/02-bulletins.md",
+        "frozen_relative_path": "02-bulletins.md",
+        "matches_frozen_bytes": true
+      },
+      {
+        "displayed_name": "03-manual.md",
+        "displayed_size": 4790,
+        "download_status": "ok",
+        "http_status": 200,
+        "size": 4790,
+        "sha256": "90eca9ee305d563dedc70a55fea4341b995fff4842394453201ded28c331870d",
+        "file": "shares/T6-3/inputs/03-manual.md",
+        "frozen_relative_path": "03-manual.md",
+        "matches_frozen_bytes": true
+      },
+      {
+        "displayed_name": "04-drafts.md",
+        "displayed_size": 4556,
+        "download_status": "ok",
+        "http_status": 200,
+        "size": 4556,
+        "sha256": "44c97a7fc3c73b27708b9d3831a7cab93d182385d591e34c09fedab014bfbf05",
+        "file": "shares/T6-3/inputs/04-drafts.md",
+        "frozen_relative_path": "04-drafts.md",
+        "matches_frozen_bytes": true
+      },
+      {
+        "displayed_name": "05-regional.md",
+        "displayed_size": 4675,
+        "download_status": "ok",
+        "http_status": 200,
+        "size": 4675,
+        "sha256": "9cb8094735427ce169c8d6198ede8802c566592c3ef3e06779f31c8c1a7a47ff",
+        "file": "shares/T6-3/inputs/05-regional.md",
+        "frozen_relative_path": "05-regional.md",
+        "matches_frozen_bytes": true
+      },
+      {
+        "displayed_name": "06-transition.md",
+        "displayed_size": 4665,
+        "download_status": "ok",
+        "http_status": 200,
+        "size": 4665,
+        "sha256": "6aac6fe00373c9c73c2a8f84747f1b901ecc5b6bbb1320524c3569d12cdde52d",
+        "file": "shares/T6-3/inputs/06-transition.md",
+        "frozen_relative_path": "06-transition.md",
+        "matches_frozen_bytes": true
+      },
+      {
+        "displayed_name": "07-handover.md",
+        "displayed_size": 4461,
+        "download_status": "ok",
+        "http_status": 200,
+        "size": 4461,
+        "sha256": "697b0949f1c3ea68b978f3c23a9f9fbc2f1e1e55b0df918db90dae7d2b88624c",
+        "file": "shares/T6-3/inputs/07-handover.md",
+        "frozen_relative_path": "07-handover.md",
+        "matches_frozen_bytes": true
+      },
+      {
+        "displayed_name": "08-site-notes.md",
+        "displayed_size": 4465,
+        "download_status": "ok",
+        "http_status": 200,
+        "size": 4465,
+        "sha256": "ec6e3b296705b6d637de81ababfef684c139ab42e78710fe3e625ca17a0202e5",
+        "file": "shares/T6-3/inputs/08-site-notes.md",
+        "frozen_relative_path": "08-site-notes.md",
+        "matches_frozen_bytes": true
+      },
+      {
+        "displayed_name": "09-review-minutes.md",
+        "displayed_size": 4456,
+        "download_status": "ok",
+        "http_status": 200,
+        "size": 4456,
+        "sha256": "5cdf9a2d950fca36e696b23238f2174810712388b4aecc217f14e7f93667484a",
+        "file": "shares/T6-3/inputs/09-review-minutes.md",
+        "frozen_relative_path": "09-review-minutes.md",
+        "matches_frozen_bytes": true
+      },
+      {
+        "displayed_name": "10-monthly.md",
+        "displayed_size": 4466,
+        "download_status": "ok",
+        "http_status": 200,
+        "size": 4466,
+        "sha256": "49695fb7b23e308102e3d20f93313a6a1611d614b8a6e036003f1ab06e3afda6",
+        "file": "shares/T6-3/inputs/10-monthly.md",
+        "frozen_relative_path": "10-monthly.md",
+        "matches_frozen_bytes": true
+      }
+    ],
+    "outputs": [
+      {
+        "displayed_name": "decisions.csv",
+        "displayed_size": 592,
+        "download_status": "HTTPError"
+      }
+    ],
+    "frozen_input_count": 11,
+    "all_frozen_input_bytes_recovered": true,
+    "cloud_directory_layout_confirmed": true,
+    "checker_replays": [
+      {
+        "phase": null,
+        "exit_code": 0,
+        "overall_pass": true,
+        "verdict": "shares/T6-3/checker-verdict.json"
+      }
+    ],
+    "full_task_pass": true
+  }
+]

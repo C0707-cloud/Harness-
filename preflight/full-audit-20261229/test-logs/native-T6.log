@@ -1,0 +1,11 @@
+
+test_local_and_upload (__main__.Rehearsal.test_local_and_upload) ... ok
+test_modified_input_rejected (__main__.Rehearsal.test_modified_input_rejected) ... ok
+test_reordered_issues_rejected (__main__.Rehearsal.test_reordered_issues_rejected) ... ok
+test_wrong_decision_and_reference_identified (__main__.Rehearsal.test_wrong_decision_and_reference_identified) ... ok
+test_zip_matches_local (__main__.Rehearsal.test_zip_matches_local) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.389s
+
+OK

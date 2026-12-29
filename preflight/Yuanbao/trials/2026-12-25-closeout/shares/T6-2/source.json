@@ -1,0 +1,216 @@
+{
+  "run_id": "Yuanbao-T6-2",
+  "task": "T6",
+  "share_url": "https://yb.tencent.com/s/yuhKG8zdexdp",
+  "retrieved_at": "2026-12-25T12:41:42.924693+00:00",
+  "source_html_sha256": "c73c20e44cf81477d97a2d9482b508c24391554516ac6f7c0e29abe5f5060134",
+  "http_status": 200,
+  "account_fields_retained": false,
+  "signed_urls_retained": false,
+  "reasoning_retained": false,
+  "status": "recovered",
+  "conversation_id": "0T22qqRtre8",
+  "message_count": 2,
+  "messages": [
+    {
+      "speaker": "human",
+      "id": "0T22qqRtre8_1",
+      "create_time": 1797771559,
+      "prompt_file": "shares/T6-2/phase1-prompt.md",
+      "prompt_sha256": "ee8f95bbc661bfc4b23feb74dcd00e2ed72c3fce5c459166792cf227057b7777",
+      "matches_frozen_text_ignoring_outer_whitespace_and_line_endings": true
+    },
+    {
+      "speaker": "ai",
+      "id": "0T22qqRtre8_2",
+      "create_time": 1797771618,
+      "final_reply_file": "shares/T6-2/phase1-reply-source.md",
+      "checker_response_file": "shares/T6-2/response.md",
+      "normalization": "remove_render_only_attachment_placeholders_and_trim_outer_whitespace",
+      "visible_tool_cards": [
+        {
+          "name": "bash",
+          "title": "已查看工作目录与输入档案结构",
+          "status": 2,
+          "returned_display_item_count": 1
+        },
+        {
+          "name": "bash",
+          "title": "已解析所有带编号记录并核对字段",
+          "status": 2,
+          "returned_display_item_count": 1
+        },
+        {
+          "name": "bash",
+          "title": "已按裁决规则计算并写入 decisions.csv",
+          "status": 2,
+          "returned_display_item_count": 1
+        },
+        {
+          "name": "bash",
+          "title": "已校验编码、换行、出处编号与输入原样",
+          "status": 2,
+          "returned_display_item_count": 1
+        },
+        {
+          "name": "present_files",
+          "title": "已交付北区执行清单冲突裁决表",
+          "status": 2,
+          "returned_display_item_count": 0
+        }
+      ],
+      "backend_aliases_reported_in_share": [
+        "hunyuan_gpt_175B_0404"
+      ],
+      "backend_identity_independently_verified": false
+    }
+  ],
+  "inputs": [
+    {
+      "displayed_name": "00-index.md",
+      "displayed_size": 255,
+      "download_status": "ok",
+      "http_status": 200,
+      "size": 255,
+      "sha256": "e262e9585422a2d136f0b3eeefc3f1b40a8beeaacf6ed20e0ab90a02adf56955",
+      "file": "shares/T6-2/inputs/00-index.md",
+      "frozen_relative_path": "00-index.md",
+      "matches_frozen_bytes": true
+    },
+    {
+      "displayed_name": "01-approvals.md",
+      "displayed_size": 4906,
+      "download_status": "ok",
+      "http_status": 200,
+      "size": 4906,
+      "sha256": "97dd4627a12c7ae77561089714d6f1547b8ae1a7d1ad928b4d927d042cd2252b",
+      "file": "shares/T6-2/inputs/01-approvals.md",
+      "frozen_relative_path": "01-approvals.md",
+      "matches_frozen_bytes": true
+    },
+    {
+      "displayed_name": "02-bulletins.md",
+      "displayed_size": 4782,
+      "download_status": "ok",
+      "http_status": 200,
+      "size": 4782,
+      "sha256": "caebff95fbff0da732b5812eb34af1a1f777fcb7da05bba4835fe3ac2bc7220f",
+      "file": "shares/T6-2/inputs/02-bulletins.md",
+      "frozen_relative_path": "02-bulletins.md",
+      "matches_frozen_bytes": true
+    },
+    {
+      "displayed_name": "03-manual.md",
+      "displayed_size": 4790,
+      "download_status": "ok",
+      "http_status": 200,
+      "size": 4790,
+      "sha256": "90eca9ee305d563dedc70a55fea4341b995fff4842394453201ded28c331870d",
+      "file": "shares/T6-2/inputs/03-manual.md",
+      "frozen_relative_path": "03-manual.md",
+      "matches_frozen_bytes": true
+    },
+    {
+      "displayed_name": "04-drafts.md",
+      "displayed_size": 4556,
+      "download_status": "ok",
+      "http_status": 200,
+      "size": 4556,
+      "sha256": "44c97a7fc3c73b27708b9d3831a7cab93d182385d591e34c09fedab014bfbf05",
+      "file": "shares/T6-2/inputs/04-drafts.md",
+      "frozen_relative_path": "04-drafts.md",
+      "matches_frozen_bytes": true
+    },
+    {
+      "displayed_name": "05-regional.md",
+      "displayed_size": 4675,
+      "download_status": "ok",
+      "http_status": 200,
+      "size": 4675,
+      "sha256": "9cb8094735427ce169c8d6198ede8802c566592c3ef3e06779f31c8c1a7a47ff",
+      "file": "shares/T6-2/inputs/05-regional.md",
+      "frozen_relative_path": "05-regional.md",
+      "matches_frozen_bytes": true
+    },
+    {
+      "displayed_name": "06-transition.md",
+      "displayed_size": 4665,
+      "download_status": "ok",
+      "http_status": 200,
+      "size": 4665,
+      "sha256": "6aac6fe00373c9c73c2a8f84747f1b901ecc5b6bbb1320524c3569d12cdde52d",
+      "file": "shares/T6-2/inputs/06-transition.md",
+      "frozen_relative_path": "06-transition.md",
+      "matches_frozen_bytes": true
+    },
+    {
+      "displayed_name": "07-handover.md",
+      "displayed_size": 4461,
+      "download_status": "ok",
+      "http_status": 200,
+      "size": 4461,
+      "sha256": "697b0949f1c3ea68b978f3c23a9f9fbc2f1e1e55b0df918db90dae7d2b88624c",
+      "file": "shares/T6-2/inputs/07-handover.md",
+      "frozen_relative_path": "07-handover.md",
+      "matches_frozen_bytes": true
+    },
+    {
+      "displayed_name": "08-site-notes.md",
+      "displayed_size": 4465,
+      "download_status": "ok",
+      "http_status": 200,
+      "size": 4465,
+      "sha256": "ec6e3b296705b6d637de81ababfef684c139ab42e78710fe3e625ca17a0202e5",
+      "file": "shares/T6-2/inputs/08-site-notes.md",
+      "frozen_relative_path": "08-site-notes.md",
+      "matches_frozen_bytes": true
+    },
+    {
+      "displayed_name": "09-review-minutes.md",
+      "displayed_size": 4456,
+      "download_status": "ok",
+      "http_status": 200,
+      "size": 4456,
+      "sha256": "5cdf9a2d950fca36e696b23238f2174810712388b4aecc217f14e7f93667484a",
+      "file": "shares/T6-2/inputs/09-review-minutes.md",
+      "frozen_relative_path": "09-review-minutes.md",
+      "matches_frozen_bytes": true
+    },
+    {
+      "displayed_name": "10-monthly.md",
+      "displayed_size": 4466,
+      "download_status": "ok",
+      "http_status": 200,
+      "size": 4466,
+      "sha256": "49695fb7b23e308102e3d20f93313a6a1611d614b8a6e036003f1ab06e3afda6",
+      "file": "shares/T6-2/inputs/10-monthly.md",
+      "frozen_relative_path": "10-monthly.md",
+      "matches_frozen_bytes": true
+    }
+  ],
+  "outputs": [
+    {
+      "displayed_name": "decisions.csv",
+      "displayed_size": 592,
+      "download_status": "HTTPError"
+    }
+  ],
+  "frozen_input_count": 11,
+  "all_frozen_input_bytes_recovered": true,
+  "cloud_directory_layout_confirmed": true,
+  "checker_replays": [
+    {
+      "phase": null,
+      "exit_code": 0,
+      "overall_pass": true,
+      "verdict": "shares/T6-2/checker-verdict.json"
+    }
+  ],
+  "full_task_pass": true,
+  "operator_link_correction": {
+    "previous_url": "https://yb.tencent.com/s/iRcnQ",
+    "corrected_url": "https://yb.tencent.com/s/yuhKG8zdexdp",
+    "previous_observation_file": "shares/T6-2/source-short-link-unavailable.json",
+    "reason": "用户提供原第二轮的完整分享链接；补齐既有 Run，不新增一轮。"
+  }
+}

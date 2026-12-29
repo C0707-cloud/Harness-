@@ -1,0 +1,32 @@
+{
+  "release": "Harness-four-tasks-20261229",
+  "version": "1.4",
+  "date": "2026-12-29",
+  "scope": "four_task_product_observation_reader",
+  "tasks": {
+    "T1": "文件盘点与定向提取",
+    "T2": "多文件数据核对与产出",
+    "T3": "中断、改规与已有成果保留",
+    "T4": "长上下文冲突资料裁决"
+  },
+  "statistics": {
+    "registered_records_deduplicated": 64,
+    "current_core_valid_runs": 60,
+    "core_delivery_passed": 50,
+    "core_delivery_failed": 10,
+    "current_path_diagnostics": 3,
+    "input_compatibility_observations": 1,
+    "product_task_cells": 20,
+    "core_cells_meeting_minimum": 19,
+    "core_cells_total": 20,
+    "cohort_record_counts": {
+      "current_core": 60,
+      "diagnostic_current": 3,
+      "input_incompatible": 1
+    }
+  },
+  "raw_native_logs_included": false,
+  "new_product_runs": 0,
+  "rescoring": false,
+  "project_manifest_sha256": "850c3a520c134f0a70b7d903ff97e63e99186bb1f55c86dba06fdd3f92dd098e"
+}

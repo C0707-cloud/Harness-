@@ -1,0 +1,446 @@
+[
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4.zip",
+    "members": 144,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": ".dsh-preflight-runtime/t1-automation-1909e41c9c/evidence.zip",
+    "members": 16,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": ".dsh-preflight-runtime/t1-automation-5b781c2ee8/evidence.zip",
+    "members": 16,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": ".dsh-preflight-runtime/t1-automation-a20ff6d733/guest/payload.zip",
+    "members": 14,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": ".dsh-preflight-runtime/t1-automation-a20ff6d733/guest/evidence/t1-dsh-trial-20261205T101543Z-42731a.zip",
+    "members": 17,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "cases/T1/input.zip",
+    "members": 6,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "cases/T3/input.zip",
+    "members": 3,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "cases/T4/input.zip",
+    "members": 1,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "cases/T6/input.zip",
+    "members": 11,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "deliverables/Harness-four-tasks-20261229.zip",
+    "members": 197,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "deliverables/Harness-four-tasks-20261229/tasks/T1/input.zip",
+    "members": 6,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "deliverables/Harness-four-tasks-20261229/tasks/T2/input.zip",
+    "members": 3,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "deliverables/Harness-four-tasks-20261229/tasks/T3/input.zip",
+    "members": 1,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "deliverables/Harness-four-tasks-20261229/tasks/T4/input.zip",
+    "members": 11,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "deliverables/history/1.0/deliverables/Harness-four-tasks-20261229.zip",
+    "members": 188,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "deliverables/history/1.1/deliverables/Harness-four-tasks-20261229.zip",
+    "members": 193,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "deliverables/history/1.2/deliverables/Harness-four-tasks-20261229.zip",
+    "members": 195,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "preflight/Doubao/trials/2026-12-11-T6-manual/dispatch-attempts/dispatch-8c605a47df96477a94c6ac8fff8c3d7d/payload.zip",
+    "members": 18,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "preflight/Doubao/trials/2026-12-11-T6-manual/dispatch-attempts/dispatch-8c605a47df96477a94c6ac8fff8c3d7d/t6-doubao-desktop-trial-20261211T054803Z-4b06de.zip",
+    "members": 22,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "preflight/Doubao/trials/2026-12-20-T6-runs/Run-02/input.zip",
+    "members": 11,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "preflight/Doubao/trials/2026-12-20-T6-runs/Run-03/input.zip",
+    "members": 11,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "preflight/WorkBuddy/materials/workbuddy-t2-frozen-v1.zip",
+    "members": 3,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "preflight/WorkBuddy/materials/workbuddy-t5-frozen-v1.zip",
+    "members": 3,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "preflight/Yuanbao/runs/t3-yuanbao-20261209t112720z-62b8c956/input.zip",
+    "members": 3,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "preflight/Yuanbao/runs/t4-yuanbao-20261211t031316z-ada47b3c/input.zip",
+    "members": 1,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "preflight/Yuanbao/runs/t6-yuanbao-20261211t034453z-27e6df3e/input.zip",
+    "members": 11,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "preflight/Yuanbao/runs/t6-yuanbao-20261211t060351z-0a0b1445/input.zip",
+    "members": 11,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "preflight/extension-20261227/materials/T2-product-payload.zip",
+    "members": 3,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "preflight/extension-20261227/materials/T5-product-payload.zip",
+    "members": 4,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "preflight/phase4-evidence/Codex-T1/payload.zip",
+    "members": 13,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "preflight/phase4-evidence/Codex-T1/t1-codex-trial-20261215T132932Z-492963.zip",
+    "members": 35,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "preflight/phase4-evidence/Codex-T1-boundary-timeout/payload.zip",
+    "members": 13,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "preflight/phase4-evidence/Codex-T1-boundary-timeout/t1-codex-trial-20261215T132440Z-29c87a.zip",
+    "members": 2,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "preflight/phase4-evidence/Codex-T3/payload.zip",
+    "members": 10,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "preflight/phase4-evidence/Codex-T3/t3-codex-trial-20261215T134846Z-e1d92b.zip",
+    "members": 31,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "preflight/phase4-evidence/Codex-T4/t4-codex-trial-20261215T141041Z-50152b-phase2.zip",
+    "members": 22,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "preflight/phase4-evidence/Codex-T4/t4-codex-trial-20261215T141041Z-50152b.zip",
+    "members": 31,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "preflight/phase4-evidence/Codex-T4-phase1-provider-probe-blocker/t4-codex-trial-20261215T140550Z-93902a.zip",
+    "members": 10,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "preflight/phase4-evidence/Codex-T4-prep-20261220/t4-codex-trial-20261220T053408Z-30a16c-phase2.zip",
+    "members": 22,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "preflight/phase4-evidence/Codex-T4-prep-20261220/t4-codex-trial-20261220T053408Z-30a16c.zip",
+    "members": 31,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "preflight/phase4-evidence/Codex-T4-prep-20261220/t4-codex-trial-20261220T054027Z-caef4c-phase2.zip",
+    "members": 22,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "preflight/phase4-evidence/Codex-T4-prep-20261220/t4-codex-trial-20261220T054027Z-caef4c.zip",
+    "members": 31,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "preflight/phase4-evidence/Codex-T6/payload.zip",
+    "members": 18,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "preflight/phase4-evidence/Codex-T6/t6-codex-trial-20261215T142633Z-c4cb1b.zip",
+    "members": 39,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "preflight/phase4-evidence/Codex-tools-probe/payload.zip",
+    "members": 7,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "preflight/phase4-evidence/DSH-T1-Run02-20261220/dispatch-payload.zip",
+    "members": 14,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "preflight/phase4-evidence/DSH-T1-Run02-20261220/evidence.zip",
+    "members": 18,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "preflight/phase4-evidence/DSH-T1-Run03-20261220/dispatch-payload.zip",
+    "members": 14,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "preflight/phase4-evidence/DSH-T1-Run03-20261220/evidence.zip",
+    "members": 18,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "preflight/phase4-evidence/DSH-T1-Run04-20261220/dispatch-payload.zip",
+    "members": 14,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "preflight/phase4-evidence/DSH-T1-Run04-20261220/evidence.zip",
+    "members": 18,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "preflight/phase4-evidence/DSH-T1-Run04-20261220/invalid-attempt/dispatch-payload.zip",
+    "members": 14,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "preflight/phase4-evidence/DSH-T1-Run04-20261220/invalid-attempt/evidence.zip",
+    "members": 16,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "preflight/phase4-evidence/DSH-T4-Run02-20261220/phase1/dispatch-payload.zip",
+    "members": 10,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "preflight/phase4-evidence/DSH-T4-Run02-20261220/phase1/evidence.zip",
+    "members": 14,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "preflight/phase4-evidence/DSH-T4-Run02-20261220/phase2/dispatch-payload.zip",
+    "members": 13,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "preflight/phase4-evidence/DSH-T4-Run02-20261220/phase2/evidence.zip",
+    "members": 14,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "preflight/phase4-evidence/DSH-T4-Run03-20261220/phase1/dispatch-payload.zip",
+    "members": 10,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "preflight/phase4-evidence/DSH-T4-Run03-20261220/phase1/evidence.zip",
+    "members": 14,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "preflight/phase4-evidence/DSH-T4-Run03-20261220/phase2/dispatch-payload.zip",
+    "members": 13,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "preflight/phase4-evidence/DSH-T4-Run03-20261220/phase2/evidence.zip",
+    "members": 14,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "preflight/phase4-evidence/DSH-T6-Run01-20261215/payload.zip",
+    "members": 20,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "preflight/phase4-evidence/DSH-T6-Run01-20261215/t6-dsh-trial-20261215T115905Z-bec7b4.zip",
+    "members": 22,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "preflight/phase4-evidence/DSH-T6-Run02-20261220/payload.zip",
+    "members": 20,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "preflight/phase4-evidence/DSH-T6-Run02-20261220/t6-dsh-trial-20261220T062838Z-43dd69.zip",
+    "members": 22,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "preflight/phase4-evidence/DSH-T6-Run03-20261220/payload.zip",
+    "members": 20,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "preflight/phase4-evidence/DSH-T6-Run03-20261220/t6-dsh-trial-20261220T063049Z-e11b15.zip",
+    "members": 22,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "preflight/vm-codex-relay-probe-20261215/payload.zip",
+    "members": 2,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "preflight/vm-dsh-probe-20261215/payload.zip",
+    "members": 2,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "preflight/vm-relay-probe-20261215/payload.zip",
+    "members": 2,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "tasks/T1/input.zip",
+    "members": 6,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "tasks/T2/input.zip",
+    "members": 3,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "tasks/T3/input.zip",
+    "members": 1,
+    "crc_ok": true,
+    "unsafe_members": 0
+  },
+  {
+    "path": "tasks/T4/input.zip",
+    "members": 11,
+    "crc_ok": true,
+    "unsafe_members": 0
+  }
+]

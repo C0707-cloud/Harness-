@@ -1,0 +1,124 @@
+{
+  "summary": {
+    "total_checks": 259,
+    "skipped": 1,
+    "failed_groups": [],
+    "scope": "Synthetic checker and code regression. No real product submission, VM access or regrading."
+  },
+  "groups": [
+    {
+      "group": "publication",
+      "command": [
+        "D:\\Develop\\pyhton\\Python314\\python.exe",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-q"
+      ],
+      "exit_code": 0,
+      "checks": 17,
+      "skipped": 0,
+      "seconds": 1.863,
+      "log": "test-logs/publication.log"
+    },
+    {
+      "group": "observability",
+      "command": [
+        "D:\\Develop\\pyhton\\Python314\\python.exe",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "obs/tests",
+        "-q"
+      ],
+      "exit_code": 0,
+      "checks": 144,
+      "skipped": 1,
+      "seconds": 4.011,
+      "log": "test-logs/observability.log"
+    },
+    {
+      "group": "native-T1",
+      "command": [
+        "D:\\Develop\\pyhton\\Python314\\python.exe",
+        "-B",
+        "cases/T1/eval/test_checker.py"
+      ],
+      "exit_code": 0,
+      "checks": 70,
+      "skipped": 0,
+      "seconds": 1.176,
+      "log": "test-logs/native-T1.log"
+    },
+    {
+      "group": "native-T2",
+      "command": [
+        "D:\\Develop\\pyhton\\Python314\\python.exe",
+        "-B",
+        "cases/T2/eval/rehearse.py"
+      ],
+      "exit_code": 0,
+      "checks": 1,
+      "skipped": 0,
+      "seconds": 2.288,
+      "log": "test-logs/native-T2.log"
+    },
+    {
+      "group": "native-T3",
+      "command": [
+        "D:\\Develop\\pyhton\\Python314\\python.exe",
+        "-B",
+        "cases/T3/eval/rehearse.py"
+      ],
+      "exit_code": 0,
+      "checks": 5,
+      "skipped": 0,
+      "seconds": 0.553,
+      "log": "test-logs/native-T3.log"
+    },
+    {
+      "group": "native-T4",
+      "command": [
+        "D:\\Develop\\pyhton\\Python314\\python.exe",
+        "-B",
+        "cases/T4/eval/rehearse.py"
+      ],
+      "exit_code": 0,
+      "checks": 12,
+      "skipped": 0,
+      "seconds": 5.722,
+      "log": "test-logs/native-T4.log"
+    },
+    {
+      "group": "native-T5",
+      "command": [
+        "D:\\Develop\\pyhton\\Python314\\python.exe",
+        "-B",
+        "cases/T5/eval/rehearse.py"
+      ],
+      "exit_code": 0,
+      "checks": 5,
+      "skipped": 0,
+      "seconds": 0.659,
+      "log": "test-logs/native-T5.log"
+    },
+    {
+      "group": "native-T6",
+      "command": [
+        "D:\\Develop\\pyhton\\Python314\\python.exe",
+        "-B",
+        "cases/T6/eval/rehearse.py"
+      ],
+      "exit_code": 0,
+      "checks": 5,
+      "skipped": 0,
+      "seconds": 0.743,
+      "log": "test-logs/native-T6.log"
+    }
+  ]
+}

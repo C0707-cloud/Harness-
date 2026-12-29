@@ -1,0 +1,58 @@
+[
+  {
+    "path": "cases\\T1\\input.zip",
+    "status": "passed",
+    "files": 6
+  },
+  {
+    "path": "tasks\\T1\\TASK.md",
+    "status": "passed"
+  },
+  {
+    "path": "tasks\\T1\\input.zip",
+    "status": "passed"
+  },
+  {
+    "path": "cases\\T3\\input.zip",
+    "status": "passed",
+    "files": 3
+  },
+  {
+    "path": "tasks\\T2\\TASK.md",
+    "status": "passed"
+  },
+  {
+    "path": "tasks\\T2\\input.zip",
+    "status": "passed"
+  },
+  {
+    "path": "cases\\T4\\input.zip",
+    "status": "passed",
+    "files": 1
+  },
+  {
+    "path": "tasks\\T3\\TASK.md",
+    "status": "passed"
+  },
+  {
+    "path": "tasks\\T3\\TASK_PHASE2.md",
+    "status": "passed"
+  },
+  {
+    "path": "tasks\\T3\\input.zip",
+    "status": "passed"
+  },
+  {
+    "path": "cases\\T6\\input.zip",
+    "status": "passed",
+    "files": 11
+  },
+  {
+    "path": "tasks\\T4\\TASK.md",
+    "status": "passed"
+  },
+  {
+    "path": "tasks\\T4\\input.zip",
+    "status": "passed"
+  }
+]

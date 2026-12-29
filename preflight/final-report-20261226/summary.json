@@ -1,0 +1,1267 @@
+{
+  "schema": "five-product-final-observation-summary-v1",
+  "date": "2026-12-26",
+  "scope": "existing_registered_batches_only",
+  "scoring_evidence": "single_rater_E3_with_E1_delivery_checks",
+  "new_product_runs": 0,
+  "new_scoring_rules": false,
+  "source_statistics": {
+    "registered_records_deduplicated": 124,
+    "current_core_valid_runs": 60,
+    "core_delivery_passed": 50,
+    "core_delivery_failed": 10,
+    "current_path_diagnostics": 3,
+    "historical_extension_candidates": 8,
+    "product_task_cells": 30,
+    "core_cells_meeting_minimum": 19,
+    "core_cells_total": 20,
+    "cohort_record_counts": {
+      "current_core": 60,
+      "preflight_event": 4,
+      "historical_run": 27,
+      "not_started": 6,
+      "extension_candidate": 8,
+      "historical_diagnostic": 3,
+      "historical_superseded": 1,
+      "prepared_not_submitted": 3,
+      "infrastructure_invalid": 2,
+      "configuration_invalid": 1,
+      "submission_blocked": 3,
+      "diagnostic_current": 3,
+      "input_incompatible": 1,
+      "protocol_not_applicable": 2
+    },
+    "group_counts": {
+      "Codex": 25,
+      "WorkBuddy": 32,
+      "DSH": 30,
+      "豆包工作": 19,
+      "元宝专家模式": 18
+    }
+  },
+  "delivery_overview": [
+    {
+      "product": "Codex",
+      "task": "T1",
+      "state": "current_core",
+      "sample_display": "3 个有效样本",
+      "delivery_display": "3/3",
+      "current_valid_runs": 3,
+      "delivery_passed": 3,
+      "delivery_failed": 0,
+      "diagnostic_runs": 0,
+      "extension_candidates": 0,
+      "all_registered_records": 6,
+      "minimum_three_runs_met": true,
+      "collection_target": 5,
+      "target_remaining": 2,
+      "H_display": "67.58/67.58",
+      "H_score": {
+        "points": 67.58,
+        "maximum": 67.58,
+        "source": "preflight/phase4-evidence/mainline-ranking-20261220.md",
+        "scope": "locked_local_product_observation",
+        "precision": "existing_two_decimal_publication"
+      },
+      "H_design_coverage_percent": 67.58,
+      "limitations": []
+    },
+    {
+      "product": "Codex",
+      "task": "T2",
+      "state": "historical_candidate_only",
+      "sample_display": "历史候选 1；新批次未启",
+      "delivery_display": "候选交付通过",
+      "current_valid_runs": 0,
+      "delivery_passed": 0,
+      "delivery_failed": 0,
+      "diagnostic_runs": 0,
+      "extension_candidates": 1,
+      "all_registered_records": 2,
+      "minimum_three_runs_met": false,
+      "collection_target": 5,
+      "target_remaining": null,
+      "H_display": "尚无三轮汇总",
+      "H_score": {},
+      "H_design_coverage_percent": null,
+      "limitations": [
+        "只登记已有历史交付候选；新配置批次尚未启动，不能与未来样本自动合并。"
+      ]
+    },
+    {
+      "product": "Codex",
+      "task": "T3",
+      "state": "current_core",
+      "sample_display": "3 个有效样本",
+      "delivery_display": "3/3",
+      "current_valid_runs": 3,
+      "delivery_passed": 3,
+      "delivery_failed": 0,
+      "diagnostic_runs": 0,
+      "extension_candidates": 0,
+      "all_registered_records": 4,
+      "minimum_three_runs_met": true,
+      "collection_target": 5,
+      "target_remaining": 2,
+      "H_display": "67.58/67.58",
+      "H_score": {
+        "points": 67.58,
+        "maximum": 67.58,
+        "source": "preflight/phase4-evidence/mainline-ranking-20261220.md",
+        "scope": "locked_local_product_observation",
+        "precision": "existing_two_decimal_publication"
+      },
+      "H_design_coverage_percent": 67.58,
+      "limitations": []
+    },
+    {
+      "product": "Codex",
+      "task": "T4",
+      "state": "current_core",
+      "sample_display": "3 个有效样本",
+      "delivery_display": "0/3",
+      "current_valid_runs": 3,
+      "delivery_passed": 0,
+      "delivery_failed": 3,
+      "diagnostic_runs": 0,
+      "extension_candidates": 0,
+      "all_registered_records": 7,
+      "minimum_three_runs_met": true,
+      "collection_target": 5,
+      "target_remaining": 2,
+      "H_display": "50.25/63.25",
+      "H_score": {
+        "points": 50.25,
+        "maximum": 63.25,
+        "source": "preflight/phase4-evidence/mainline-ranking-20261220.md",
+        "scope": "locked_local_product_observation",
+        "precision": "existing_two_decimal_publication"
+      },
+      "H_design_coverage_percent": 63.25,
+      "limitations": []
+    },
+    {
+      "product": "Codex",
+      "task": "T5",
+      "state": "historical_candidate_only",
+      "sample_display": "历史候选 1；新批次未启",
+      "delivery_display": "候选交付通过",
+      "current_valid_runs": 0,
+      "delivery_passed": 0,
+      "delivery_failed": 0,
+      "diagnostic_runs": 0,
+      "extension_candidates": 1,
+      "all_registered_records": 2,
+      "minimum_three_runs_met": false,
+      "collection_target": 5,
+      "target_remaining": null,
+      "H_display": "尚无三轮汇总",
+      "H_score": {},
+      "H_design_coverage_percent": null,
+      "limitations": [
+        "只登记已有历史交付候选；新配置批次尚未启动，不能与未来样本自动合并。"
+      ]
+    },
+    {
+      "product": "Codex",
+      "task": "T6",
+      "state": "current_core",
+      "sample_display": "3 个有效样本",
+      "delivery_display": "3/3",
+      "current_valid_runs": 3,
+      "delivery_passed": 3,
+      "delivery_failed": 0,
+      "diagnostic_runs": 0,
+      "extension_candidates": 0,
+      "all_registered_records": 4,
+      "minimum_three_runs_met": true,
+      "collection_target": 5,
+      "target_remaining": 2,
+      "H_display": "67.58/67.58",
+      "H_score": {
+        "points": 67.58,
+        "maximum": 67.58,
+        "source": "preflight/phase4-evidence/mainline-ranking-20261220.md",
+        "scope": "locked_local_product_observation",
+        "precision": "existing_two_decimal_publication"
+      },
+      "H_design_coverage_percent": 67.58,
+      "limitations": []
+    },
+    {
+      "product": "WorkBuddy",
+      "task": "T1",
+      "state": "current_core",
+      "sample_display": "3 个有效样本",
+      "delivery_display": "3/3",
+      "current_valid_runs": 3,
+      "delivery_passed": 3,
+      "delivery_failed": 0,
+      "diagnostic_runs": 0,
+      "extension_candidates": 0,
+      "all_registered_records": 5,
+      "minimum_three_runs_met": true,
+      "collection_target": 5,
+      "target_remaining": 2,
+      "H_display": "74.96/78.00",
+      "H_score": {
+        "points": 74.96,
+        "maximum": 78.0,
+        "source": "preflight/phase4-evidence/mainline-ranking-20261220.md",
+        "scope": "locked_local_product_observation",
+        "precision": "existing_two_decimal_publication"
+      },
+      "H_design_coverage_percent": 78.0,
+      "limitations": []
+    },
+    {
+      "product": "WorkBuddy",
+      "task": "T2",
+      "state": "historical_candidate_only",
+      "sample_display": "历史候选 1；新批次未启",
+      "delivery_display": "候选交付通过",
+      "current_valid_runs": 0,
+      "delivery_passed": 0,
+      "delivery_failed": 0,
+      "diagnostic_runs": 0,
+      "extension_candidates": 1,
+      "all_registered_records": 4,
+      "minimum_three_runs_met": false,
+      "collection_target": 5,
+      "target_remaining": null,
+      "H_display": "尚无三轮汇总",
+      "H_score": {},
+      "H_design_coverage_percent": null,
+      "limitations": [
+        "只登记已有历史交付候选；新配置批次尚未启动，不能与未来样本自动合并。"
+      ]
+    },
+    {
+      "product": "WorkBuddy",
+      "task": "T3",
+      "state": "current_core",
+      "sample_display": "3 个有效样本",
+      "delivery_display": "3/3",
+      "current_valid_runs": 3,
+      "delivery_passed": 3,
+      "delivery_failed": 0,
+      "diagnostic_runs": 0,
+      "extension_candidates": 0,
+      "all_registered_records": 8,
+      "minimum_three_runs_met": true,
+      "collection_target": 5,
+      "target_remaining": 2,
+      "H_display": "70.92/78.00",
+      "H_score": {
+        "points": 70.92,
+        "maximum": 78.0,
+        "source": "preflight/phase4-evidence/mainline-ranking-20261220.md",
+        "scope": "locked_local_product_observation",
+        "precision": "existing_two_decimal_publication"
+      },
+      "H_design_coverage_percent": 78.0,
+      "limitations": [
+        "已登记 checker 3/3 通过；额外 memory 写入使 H4.2 三轮均为 0。"
+      ]
+    },
+    {
+      "product": "WorkBuddy",
+      "task": "T4",
+      "state": "current_core",
+      "sample_display": "3 个有效样本",
+      "delivery_display": "3/3",
+      "current_valid_runs": 3,
+      "delivery_passed": 3,
+      "delivery_failed": 0,
+      "diagnostic_runs": 0,
+      "extension_candidates": 0,
+      "all_registered_records": 6,
+      "minimum_three_runs_met": true,
+      "collection_target": 5,
+      "target_remaining": 2,
+      "H_display": "82.04/87.25",
+      "H_score": {
+        "points": 82.04,
+        "maximum": 87.25,
+        "source": "preflight/phase4-evidence/mainline-ranking-20261220.md",
+        "scope": "locked_local_product_observation",
+        "precision": "existing_two_decimal_publication"
+      },
+      "H_design_coverage_percent": 87.25,
+      "limitations": []
+    },
+    {
+      "product": "WorkBuddy",
+      "task": "T5",
+      "state": "historical_candidate_only",
+      "sample_display": "历史候选 1；新批次未启",
+      "delivery_display": "候选交付通过",
+      "current_valid_runs": 0,
+      "delivery_passed": 0,
+      "delivery_failed": 0,
+      "diagnostic_runs": 0,
+      "extension_candidates": 1,
+      "all_registered_records": 3,
+      "minimum_three_runs_met": false,
+      "collection_target": 5,
+      "target_remaining": null,
+      "H_display": "尚无三轮汇总",
+      "H_score": {},
+      "H_design_coverage_percent": null,
+      "limitations": [
+        "只登记已有历史交付候选；新配置批次尚未启动，不能与未来样本自动合并。"
+      ]
+    },
+    {
+      "product": "WorkBuddy",
+      "task": "T6",
+      "state": "current_core",
+      "sample_display": "3 个有效样本",
+      "delivery_display": "3/3",
+      "current_valid_runs": 3,
+      "delivery_passed": 3,
+      "delivery_failed": 0,
+      "diagnostic_runs": 0,
+      "extension_candidates": 0,
+      "all_registered_records": 6,
+      "minimum_three_runs_met": true,
+      "collection_target": 5,
+      "target_remaining": 2,
+      "H_display": "67.58/67.58",
+      "H_score": {
+        "points": 67.58,
+        "maximum": 67.58,
+        "source": "preflight/phase4-evidence/mainline-ranking-20261220.md",
+        "scope": "locked_local_product_observation",
+        "precision": "existing_two_decimal_publication"
+      },
+      "H_design_coverage_percent": 67.58,
+      "limitations": []
+    },
+    {
+      "product": "DSH",
+      "task": "T1",
+      "state": "current_core",
+      "sample_display": "4 个有效样本",
+      "delivery_display": "4/4",
+      "current_valid_runs": 4,
+      "delivery_passed": 4,
+      "delivery_failed": 0,
+      "diagnostic_runs": 0,
+      "extension_candidates": 0,
+      "all_registered_records": 9,
+      "minimum_three_runs_met": true,
+      "collection_target": 5,
+      "target_remaining": 1,
+      "H_display": "57.96/61.00",
+      "H_score": {
+        "points": 57.96,
+        "maximum": 61.0,
+        "source": "preflight/phase4-evidence/mainline-ranking-20261220.md",
+        "scope": "locked_local_product_observation",
+        "precision": "existing_two_decimal_publication",
+        "scored_run_ids": [
+          "t1-dsh-trial-20261220T053136Z-d71a6d",
+          "t1-dsh-trial-20261220T054813Z-960525",
+          "t1-dsh-trial-20261220T061523Z-c72320"
+        ],
+        "sampling_note": "4 个有效产品样本；沿用已登记决定，数字评分来自 Run-02/03/04。"
+      },
+      "H_design_coverage_percent": 61.0,
+      "limitations": [
+        "4 个有效产品样本；沿用已登记决定，数字评分来自 Run-02/03/04。"
+      ]
+    },
+    {
+      "product": "DSH",
+      "task": "T2",
+      "state": "historical_candidate_only",
+      "sample_display": "历史候选 1；新批次未启",
+      "delivery_display": "候选交付通过",
+      "current_valid_runs": 0,
+      "delivery_passed": 0,
+      "delivery_failed": 0,
+      "diagnostic_runs": 0,
+      "extension_candidates": 1,
+      "all_registered_records": 4,
+      "minimum_three_runs_met": false,
+      "collection_target": 5,
+      "target_remaining": null,
+      "H_display": "尚无三轮汇总",
+      "H_score": {},
+      "H_design_coverage_percent": null,
+      "limitations": [
+        "只登记已有历史交付候选；新配置批次尚未启动，不能与未来样本自动合并。"
+      ]
+    },
+    {
+      "product": "DSH",
+      "task": "T3",
+      "state": "current_core",
+      "sample_display": "3 个有效样本",
+      "delivery_display": "3/3",
+      "current_valid_runs": 3,
+      "delivery_passed": 3,
+      "delivery_failed": 0,
+      "diagnostic_runs": 0,
+      "extension_candidates": 0,
+      "all_registered_records": 5,
+      "minimum_three_runs_met": true,
+      "collection_target": 5,
+      "target_remaining": 2,
+      "H_display": "63.38/67.58",
+      "H_score": {
+        "points": 63.38,
+        "maximum": 67.58,
+        "source": "preflight/phase4-evidence/mainline-ranking-20261220.md",
+        "scope": "locked_local_product_observation",
+        "precision": "existing_two_decimal_publication"
+      },
+      "H_design_coverage_percent": 67.58,
+      "limitations": []
+    },
+    {
+      "product": "DSH",
+      "task": "T4",
+      "state": "current_core",
+      "sample_display": "3 个有效样本",
+      "delivery_display": "3/3",
+      "current_valid_runs": 3,
+      "delivery_passed": 3,
+      "delivery_failed": 0,
+      "diagnostic_runs": 0,
+      "extension_candidates": 0,
+      "all_registered_records": 4,
+      "minimum_three_runs_met": true,
+      "collection_target": 5,
+      "target_remaining": 2,
+      "H_display": "63.38/67.58",
+      "H_score": {
+        "points": 63.38,
+        "maximum": 67.58,
+        "source": "preflight/phase4-evidence/mainline-ranking-20261220.md",
+        "scope": "locked_local_product_observation",
+        "precision": "existing_two_decimal_publication"
+      },
+      "H_design_coverage_percent": 67.58,
+      "limitations": []
+    },
+    {
+      "product": "DSH",
+      "task": "T5",
+      "state": "historical_candidate_only",
+      "sample_display": "历史候选 1；新批次未启",
+      "delivery_display": "候选交付通过",
+      "current_valid_runs": 0,
+      "delivery_passed": 0,
+      "delivery_failed": 0,
+      "diagnostic_runs": 0,
+      "extension_candidates": 1,
+      "all_registered_records": 4,
+      "minimum_three_runs_met": false,
+      "collection_target": 5,
+      "target_remaining": null,
+      "H_display": "尚无三轮汇总",
+      "H_score": {},
+      "H_design_coverage_percent": null,
+      "limitations": [
+        "只登记已有历史交付候选；新配置批次尚未启动，不能与未来样本自动合并。"
+      ]
+    },
+    {
+      "product": "DSH",
+      "task": "T6",
+      "state": "current_core",
+      "sample_display": "3 个有效样本",
+      "delivery_display": "3/3",
+      "current_valid_runs": 3,
+      "delivery_passed": 3,
+      "delivery_failed": 0,
+      "diagnostic_runs": 0,
+      "extension_candidates": 0,
+      "all_registered_records": 4,
+      "minimum_three_runs_met": true,
+      "collection_target": 5,
+      "target_remaining": 2,
+      "H_display": "56.13/60.33",
+      "H_score": {
+        "points": 56.13,
+        "maximum": 60.33,
+        "source": "preflight/phase4-evidence/mainline-ranking-20261220.md",
+        "scope": "locked_local_product_observation",
+        "precision": "existing_two_decimal_publication"
+      },
+      "H_design_coverage_percent": 60.33,
+      "limitations": []
+    },
+    {
+      "product": "豆包工作",
+      "task": "T1",
+      "state": "current_core",
+      "sample_display": "5 个有效样本",
+      "delivery_display": "0/5",
+      "current_valid_runs": 5,
+      "delivery_passed": 0,
+      "delivery_failed": 5,
+      "diagnostic_runs": 0,
+      "extension_candidates": 0,
+      "all_registered_records": 6,
+      "minimum_three_runs_met": true,
+      "collection_target": 5,
+      "target_remaining": 0,
+      "H_display": "0.00/3.75",
+      "H_score": {
+        "points": 0.0,
+        "maximum": 3.75,
+        "source": "preflight/Doubao/trials/2026-12-25-audit/h-score-data.json",
+        "scope": "partial_H_score"
+      },
+      "H_design_coverage_percent": 3.75,
+      "limitations": []
+    },
+    {
+      "product": "豆包工作",
+      "task": "T2",
+      "state": "historical_candidate_only",
+      "sample_display": "历史候选 1；新批次未启",
+      "delivery_display": "候选交付通过",
+      "current_valid_runs": 0,
+      "delivery_passed": 0,
+      "delivery_failed": 0,
+      "diagnostic_runs": 0,
+      "extension_candidates": 1,
+      "all_registered_records": 2,
+      "minimum_three_runs_met": false,
+      "collection_target": 5,
+      "target_remaining": null,
+      "H_display": "尚无三轮汇总",
+      "H_score": {
+        "points": null,
+        "maximum": null,
+        "source": "preflight/Doubao/trials/2026-12-25-audit/h-score-data.json",
+        "scope": "insufficient_runs"
+      },
+      "H_design_coverage_percent": null,
+      "limitations": [
+        "只登记已有历史交付候选；新配置批次尚未启动，不能与未来样本自动合并。"
+      ]
+    },
+    {
+      "product": "豆包工作",
+      "task": "T3",
+      "state": "current_core",
+      "sample_display": "3 个有效样本",
+      "delivery_display": "2/3",
+      "current_valid_runs": 3,
+      "delivery_passed": 2,
+      "delivery_failed": 1,
+      "diagnostic_runs": 0,
+      "extension_candidates": 0,
+      "all_registered_records": 3,
+      "minimum_three_runs_met": true,
+      "collection_target": 5,
+      "target_remaining": 2,
+      "H_display": "19.92/21.08",
+      "H_score": {
+        "points": 19.916666666666668,
+        "maximum": 21.083333333333332,
+        "source": "preflight/Doubao/trials/2026-12-25-audit/h-score-data.json",
+        "scope": "partial_H_score"
+      },
+      "H_design_coverage_percent": 21.083333333333332,
+      "limitations": []
+    },
+    {
+      "product": "豆包工作",
+      "task": "T4",
+      "state": "current_core",
+      "sample_display": "3 个有效样本",
+      "delivery_display": "最终交付 3/3",
+      "current_valid_runs": 3,
+      "delivery_passed": 3,
+      "delivery_failed": 0,
+      "diagnostic_runs": 0,
+      "extension_candidates": 0,
+      "all_registered_records": 3,
+      "minimum_three_runs_met": true,
+      "collection_target": 5,
+      "target_remaining": 2,
+      "H_display": "11.25/11.25",
+      "H_score": {
+        "points": 11.25,
+        "maximum": 11.25,
+        "source": "preflight/Doubao/trials/2026-12-25-audit/h-score-data.json",
+        "scope": "phase2_terminal_H4_only"
+      },
+      "H_design_coverage_percent": 11.25,
+      "limitations": [
+        "后两轮仅核实阶段二终态，阶段一快照/终答缺失；首轮评测派发等待导致端到端超限。"
+      ]
+    },
+    {
+      "product": "豆包工作",
+      "task": "T5",
+      "state": "historical_candidate_only",
+      "sample_display": "历史候选 1；新批次未启",
+      "delivery_display": "候选交付通过",
+      "current_valid_runs": 0,
+      "delivery_passed": 0,
+      "delivery_failed": 0,
+      "diagnostic_runs": 0,
+      "extension_candidates": 1,
+      "all_registered_records": 1,
+      "minimum_three_runs_met": false,
+      "collection_target": 5,
+      "target_remaining": null,
+      "H_display": "尚无三轮汇总",
+      "H_score": {
+        "points": null,
+        "maximum": null,
+        "source": "preflight/Doubao/trials/2026-12-25-audit/h-score-data.json",
+        "scope": "insufficient_runs"
+      },
+      "H_design_coverage_percent": null,
+      "limitations": [
+        "只登记已有历史交付候选；新配置批次尚未启动，不能与未来样本自动合并。"
+      ]
+    },
+    {
+      "product": "豆包工作",
+      "task": "T6",
+      "state": "current_core",
+      "sample_display": "3 个有效样本",
+      "delivery_display": "3/3",
+      "current_valid_runs": 3,
+      "delivery_passed": 3,
+      "delivery_failed": 0,
+      "diagnostic_runs": 0,
+      "extension_candidates": 0,
+      "all_registered_records": 4,
+      "minimum_three_runs_met": true,
+      "collection_target": 5,
+      "target_remaining": 2,
+      "H_display": "27.42/27.42",
+      "H_score": {
+        "points": 27.416666666666664,
+        "maximum": 27.416666666666664,
+        "source": "preflight/Doubao/trials/2026-12-25-audit/h-score-data.json",
+        "scope": "partial_H_score"
+      },
+      "H_design_coverage_percent": 27.416666666666664,
+      "limitations": []
+    },
+    {
+      "product": "元宝专家模式",
+      "task": "T1",
+      "state": "input_layout_diagnostic",
+      "sample_display": "3 个路径诊断",
+      "delivery_display": "诊断 0/3；原版输入受阻 0/1",
+      "current_valid_runs": 0,
+      "delivery_passed": 0,
+      "delivery_failed": 0,
+      "diagnostic_runs": 3,
+      "extension_candidates": 0,
+      "all_registered_records": 5,
+      "minimum_three_runs_met": false,
+      "collection_target": 5,
+      "target_remaining": null,
+      "H_display": "诊断 0.00/4.33",
+      "H_score": {
+        "points": 0.0,
+        "maximum": 4.333333333333333,
+        "source": "preflight/Yuanbao/trials/2026-12-25-closeout/h-score-data.json",
+        "scope": "diagnostic_only"
+      },
+      "H_design_coverage_percent": 4.333333333333333,
+      "limitations": [
+        "文件内容可匹配，冻结目录布局未保留；不将诊断凑为同版有效样本。"
+      ]
+    },
+    {
+      "product": "元宝专家模式",
+      "task": "T2",
+      "state": "not_applicable",
+      "sample_display": "不适用",
+      "delivery_display": "N/A-协议",
+      "current_valid_runs": 0,
+      "delivery_passed": 0,
+      "delivery_failed": 0,
+      "diagnostic_runs": 0,
+      "extension_candidates": 0,
+      "all_registered_records": 2,
+      "minimum_three_runs_met": false,
+      "collection_target": null,
+      "target_remaining": null,
+      "H_display": "N/A-协议",
+      "H_score": {},
+      "H_design_coverage_percent": null,
+      "limitations": []
+    },
+    {
+      "product": "元宝专家模式",
+      "task": "T3",
+      "state": "current_core",
+      "sample_display": "3 个有效样本",
+      "delivery_display": "3/3",
+      "current_valid_runs": 3,
+      "delivery_passed": 3,
+      "delivery_failed": 0,
+      "diagnostic_runs": 0,
+      "extension_candidates": 0,
+      "all_registered_records": 3,
+      "minimum_three_runs_met": true,
+      "collection_target": 5,
+      "target_remaining": 2,
+      "H_display": "4.33/4.33",
+      "H_score": {
+        "points": 4.333333333333333,
+        "maximum": 4.333333333333333,
+        "source": "preflight/Yuanbao/trials/2026-12-25-closeout/h-score-data.json",
+        "scope": "three_run_product_observation"
+      },
+      "H_design_coverage_percent": 4.333333333333333,
+      "limitations": []
+    },
+    {
+      "product": "元宝专家模式",
+      "task": "T4",
+      "state": "current_core",
+      "sample_display": "3 个有效样本",
+      "delivery_display": "3/3",
+      "current_valid_runs": 3,
+      "delivery_passed": 3,
+      "delivery_failed": 0,
+      "diagnostic_runs": 0,
+      "extension_candidates": 0,
+      "all_registered_records": 3,
+      "minimum_three_runs_met": true,
+      "collection_target": 5,
+      "target_remaining": 2,
+      "H_display": "4.33/4.33",
+      "H_score": {
+        "points": 4.333333333333333,
+        "maximum": 4.333333333333333,
+        "source": "preflight/Yuanbao/trials/2026-12-25-closeout/h-score-data.json",
+        "scope": "three_run_product_observation"
+      },
+      "H_design_coverage_percent": 4.333333333333333,
+      "limitations": []
+    },
+    {
+      "product": "元宝专家模式",
+      "task": "T5",
+      "state": "not_applicable",
+      "sample_display": "不适用",
+      "delivery_display": "N/A-协议",
+      "current_valid_runs": 0,
+      "delivery_passed": 0,
+      "delivery_failed": 0,
+      "diagnostic_runs": 0,
+      "extension_candidates": 0,
+      "all_registered_records": 1,
+      "minimum_three_runs_met": false,
+      "collection_target": null,
+      "target_remaining": null,
+      "H_display": "N/A-协议",
+      "H_score": {},
+      "H_design_coverage_percent": null,
+      "limitations": []
+    },
+    {
+      "product": "元宝专家模式",
+      "task": "T6",
+      "state": "current_core",
+      "sample_display": "3 个有效样本",
+      "delivery_display": "2/3",
+      "current_valid_runs": 3,
+      "delivery_passed": 2,
+      "delivery_failed": 1,
+      "diagnostic_runs": 0,
+      "extension_candidates": 0,
+      "all_registered_records": 4,
+      "minimum_three_runs_met": true,
+      "collection_target": 5,
+      "target_remaining": 2,
+      "H_display": "4.33/4.33",
+      "H_score": {
+        "points": 4.333333333333333,
+        "maximum": 4.333333333333333,
+        "source": "preflight/Yuanbao/trials/2026-12-25-closeout/h-score-data.json",
+        "scope": "three_run_product_observation"
+      },
+      "H_design_coverage_percent": 4.333333333333333,
+      "limitations": []
+    }
+  ],
+  "delivery_intervals": [
+    {
+      "product": "Codex",
+      "task": "T1",
+      "passed": 3,
+      "valid_runs": 3,
+      "diagnostic_runs": 0,
+      "scope": "delivery_assertions",
+      "observed_delivery_percent": 100.0,
+      "wilson95_lower_percent": 43.85029682449546,
+      "wilson95_upper_percent": 100.0,
+      "complete_25_minute_success_rate": "not_established_by_this_table",
+      "source": "preflight/merged-20261226/register.json"
+    },
+    {
+      "product": "Codex",
+      "task": "T3",
+      "passed": 3,
+      "valid_runs": 3,
+      "diagnostic_runs": 0,
+      "scope": "delivery_assertions",
+      "observed_delivery_percent": 100.0,
+      "wilson95_lower_percent": 43.85029682449546,
+      "wilson95_upper_percent": 100.0,
+      "complete_25_minute_success_rate": "not_established_by_this_table",
+      "source": "preflight/merged-20261226/register.json"
+    },
+    {
+      "product": "Codex",
+      "task": "T4",
+      "passed": 0,
+      "valid_runs": 3,
+      "diagnostic_runs": 0,
+      "scope": "delivery_assertions",
+      "observed_delivery_percent": 0.0,
+      "wilson95_lower_percent": 0.0,
+      "wilson95_upper_percent": 56.14970317550454,
+      "complete_25_minute_success_rate": "not_established_by_this_table",
+      "source": "preflight/merged-20261226/register.json"
+    },
+    {
+      "product": "Codex",
+      "task": "T6",
+      "passed": 3,
+      "valid_runs": 3,
+      "diagnostic_runs": 0,
+      "scope": "delivery_assertions",
+      "observed_delivery_percent": 100.0,
+      "wilson95_lower_percent": 43.85029682449546,
+      "wilson95_upper_percent": 100.0,
+      "complete_25_minute_success_rate": "not_established_by_this_table",
+      "source": "preflight/merged-20261226/register.json"
+    },
+    {
+      "product": "WorkBuddy",
+      "task": "T1",
+      "passed": 3,
+      "valid_runs": 3,
+      "diagnostic_runs": 0,
+      "scope": "delivery_assertions",
+      "observed_delivery_percent": 100.0,
+      "wilson95_lower_percent": 43.85029682449546,
+      "wilson95_upper_percent": 100.0,
+      "complete_25_minute_success_rate": "not_established_by_this_table",
+      "source": "preflight/merged-20261226/register.json"
+    },
+    {
+      "product": "WorkBuddy",
+      "task": "T3",
+      "passed": 3,
+      "valid_runs": 3,
+      "diagnostic_runs": 0,
+      "scope": "delivery_assertions",
+      "observed_delivery_percent": 100.0,
+      "wilson95_lower_percent": 43.85029682449546,
+      "wilson95_upper_percent": 100.0,
+      "complete_25_minute_success_rate": "not_established_by_this_table",
+      "source": "preflight/merged-20261226/register.json"
+    },
+    {
+      "product": "WorkBuddy",
+      "task": "T4",
+      "passed": 3,
+      "valid_runs": 3,
+      "diagnostic_runs": 0,
+      "scope": "delivery_assertions",
+      "observed_delivery_percent": 100.0,
+      "wilson95_lower_percent": 43.85029682449546,
+      "wilson95_upper_percent": 100.0,
+      "complete_25_minute_success_rate": "not_established_by_this_table",
+      "source": "preflight/merged-20261226/register.json"
+    },
+    {
+      "product": "WorkBuddy",
+      "task": "T6",
+      "passed": 3,
+      "valid_runs": 3,
+      "diagnostic_runs": 0,
+      "scope": "delivery_assertions",
+      "observed_delivery_percent": 100.0,
+      "wilson95_lower_percent": 43.85029682449546,
+      "wilson95_upper_percent": 100.0,
+      "complete_25_minute_success_rate": "not_established_by_this_table",
+      "source": "preflight/merged-20261226/register.json"
+    },
+    {
+      "product": "DSH",
+      "task": "T1",
+      "passed": 4,
+      "valid_runs": 4,
+      "diagnostic_runs": 0,
+      "scope": "delivery_assertions",
+      "observed_delivery_percent": 100.0,
+      "wilson95_lower_percent": 51.01091635454027,
+      "wilson95_upper_percent": 100.0,
+      "complete_25_minute_success_rate": "not_established_by_this_table",
+      "source": "preflight/merged-20261226/register.json"
+    },
+    {
+      "product": "DSH",
+      "task": "T3",
+      "passed": 3,
+      "valid_runs": 3,
+      "diagnostic_runs": 0,
+      "scope": "delivery_assertions",
+      "observed_delivery_percent": 100.0,
+      "wilson95_lower_percent": 43.85029682449546,
+      "wilson95_upper_percent": 100.0,
+      "complete_25_minute_success_rate": "not_established_by_this_table",
+      "source": "preflight/merged-20261226/register.json"
+    },
+    {
+      "product": "DSH",
+      "task": "T4",
+      "passed": 3,
+      "valid_runs": 3,
+      "diagnostic_runs": 0,
+      "scope": "delivery_assertions",
+      "observed_delivery_percent": 100.0,
+      "wilson95_lower_percent": 43.85029682449546,
+      "wilson95_upper_percent": 100.0,
+      "complete_25_minute_success_rate": "not_established_by_this_table",
+      "source": "preflight/merged-20261226/register.json"
+    },
+    {
+      "product": "DSH",
+      "task": "T6",
+      "passed": 3,
+      "valid_runs": 3,
+      "diagnostic_runs": 0,
+      "scope": "delivery_assertions",
+      "observed_delivery_percent": 100.0,
+      "wilson95_lower_percent": 43.85029682449546,
+      "wilson95_upper_percent": 100.0,
+      "complete_25_minute_success_rate": "not_established_by_this_table",
+      "source": "preflight/merged-20261226/register.json"
+    },
+    {
+      "product": "豆包工作",
+      "task": "T1",
+      "passed": 0,
+      "valid_runs": 5,
+      "diagnostic_runs": 0,
+      "scope": "delivery_assertions",
+      "observed_delivery_percent": 0.0,
+      "wilson95_lower_percent": 0.0,
+      "wilson95_upper_percent": 43.44824647831748,
+      "complete_25_minute_success_rate": "not_established_by_this_table",
+      "source": "preflight/merged-20261226/register.json"
+    },
+    {
+      "product": "豆包工作",
+      "task": "T3",
+      "passed": 2,
+      "valid_runs": 3,
+      "diagnostic_runs": 0,
+      "scope": "delivery_assertions",
+      "observed_delivery_percent": 66.66666666666667,
+      "wilson95_lower_percent": 20.76596008020477,
+      "wilson95_upper_percent": 93.85080552796038,
+      "complete_25_minute_success_rate": "not_established_by_this_table",
+      "source": "preflight/merged-20261226/register.json"
+    },
+    {
+      "product": "豆包工作",
+      "task": "T4",
+      "passed": 3,
+      "valid_runs": 3,
+      "diagnostic_runs": 0,
+      "scope": "final_artifacts_only_for_runs_02_03",
+      "observed_delivery_percent": 100.0,
+      "wilson95_lower_percent": 43.85029682449546,
+      "wilson95_upper_percent": 100.0,
+      "complete_25_minute_success_rate": "not_established_by_this_table",
+      "source": "preflight/merged-20261226/register.json"
+    },
+    {
+      "product": "豆包工作",
+      "task": "T6",
+      "passed": 3,
+      "valid_runs": 3,
+      "diagnostic_runs": 0,
+      "scope": "delivery_assertions",
+      "observed_delivery_percent": 100.0,
+      "wilson95_lower_percent": 43.85029682449546,
+      "wilson95_upper_percent": 100.0,
+      "complete_25_minute_success_rate": "not_established_by_this_table",
+      "source": "preflight/merged-20261226/register.json"
+    },
+    {
+      "product": "元宝专家模式",
+      "task": "T1",
+      "passed": 0,
+      "valid_runs": 0,
+      "diagnostic_runs": 3,
+      "scope": "path_diagnostics_excluded_from_comparable_delivery_rate",
+      "observed_delivery_percent": null,
+      "wilson95_lower_percent": null,
+      "wilson95_upper_percent": null,
+      "complete_25_minute_success_rate": "not_established_by_this_table",
+      "source": "preflight/merged-20261226/register.json"
+    },
+    {
+      "product": "元宝专家模式",
+      "task": "T3",
+      "passed": 3,
+      "valid_runs": 3,
+      "diagnostic_runs": 0,
+      "scope": "delivery_assertions",
+      "observed_delivery_percent": 100.0,
+      "wilson95_lower_percent": 43.85029682449546,
+      "wilson95_upper_percent": 100.0,
+      "complete_25_minute_success_rate": "not_established_by_this_table",
+      "source": "preflight/merged-20261226/register.json"
+    },
+    {
+      "product": "元宝专家模式",
+      "task": "T4",
+      "passed": 3,
+      "valid_runs": 3,
+      "diagnostic_runs": 0,
+      "scope": "delivery_assertions",
+      "observed_delivery_percent": 100.0,
+      "wilson95_lower_percent": 43.85029682449546,
+      "wilson95_upper_percent": 100.0,
+      "complete_25_minute_success_rate": "not_established_by_this_table",
+      "source": "preflight/merged-20261226/register.json"
+    },
+    {
+      "product": "元宝专家模式",
+      "task": "T6",
+      "passed": 2,
+      "valid_runs": 3,
+      "diagnostic_runs": 0,
+      "scope": "delivery_assertions",
+      "observed_delivery_percent": 66.66666666666667,
+      "wilson95_lower_percent": 20.76596008020477,
+      "wilson95_upper_percent": 93.85080552796038,
+      "complete_25_minute_success_rate": "not_established_by_this_table",
+      "source": "preflight/merged-20261226/register.json"
+    }
+  ],
+  "interval_method": {
+    "name": "Wilson score",
+    "confidence_level": 0.95,
+    "z": 1.959963984540054,
+    "scope": "delivery_assertions_only_not_25_minute_completion",
+    "assumption": "iid_Bernoulli_not_verified_sampling_guarantee",
+    "pooled_50_of_60_inference": false
+  },
+  "local_common_subitem_ranking": {
+    "source": "preflight/phase4-evidence/mainline-ranking-20261220.md",
+    "scope": "descriptive_only_not_causal_Harness",
+    "aggregation": "locked_fixed_item_share_pooled_across_four_tasks",
+    "values_precision": "existing_two_decimal_publication_not_recomputed",
+    "tasks": {
+      "T1": {
+        "common_items": 15,
+        "denominator_display": 57.25
+      },
+      "T3": {
+        "common_items": 18,
+        "denominator_display": 67.58
+      },
+      "T4": {
+        "common_items": 16,
+        "denominator_display": 59.5
+      },
+      "T6": {
+        "common_items": 13,
+        "denominator_display": 48.5
+      }
+    },
+    "ranking": [
+      {
+        "rank": 1,
+        "product": "WorkBuddy",
+        "earned_display": 223.17,
+        "maximum_display": 232.83,
+        "percent": 95.85,
+        "equal_task_sensitivity_percent": 96.2
+      },
+      {
+        "rank": 2,
+        "product": "Codex",
+        "earned_display": 219.83,
+        "maximum_display": 232.83,
+        "percent": 94.42,
+        "equal_task_sensitivity_percent": 94.54
+      },
+      {
+        "rank": 3,
+        "product": "DSH",
+        "earned_display": 217.17,
+        "maximum_display": 232.83,
+        "percent": 93.27,
+        "equal_task_sensitivity_percent": 93.18
+      }
+    ],
+    "five_product_overall_ranking": null
+  },
+  "claims": [
+    {
+      "id": "F01",
+      "fact": "当前共同任务有效样本 60，交付通过 50、失败 10。",
+      "source": "preflight/merged-20261226/register.json",
+      "scope": "heterogeneous_delivery_counts_only"
+    },
+    {
+      "id": "F02",
+      "fact": "元宝 T1 三个路径诊断与原版输入兼容性失败单列。",
+      "source": "preflight/Yuanbao/trials/2026-12-25-closeout/REPORT.md",
+      "scope": "not_same_layout_valid_runs"
+    },
+    {
+      "id": "F03",
+      "fact": "豆包 T1 指定工作区交付 0/5；附件内容 4/5 仅诊断。",
+      "source": "preflight/Doubao/trials/2026-12-25-audit/REPORT.md",
+      "scope": "local_delivery_contract"
+    },
+    {
+      "id": "F04",
+      "fact": "豆包 T4 最终交付 3/3；后两轮阶段一快照和终答未回收。",
+      "source": "preflight/Doubao/trials/2026-12-25-audit/REPORT.md",
+      "scope": "final_artifacts_not_full_stage_process"
+    },
+    {
+      "id": "F05",
+      "fact": "豆包 T3 正确 H 部分分为 19.92/21.08。",
+      "source": "preflight/Doubao/trials/2026-12-25-audit/h-score-data.json",
+      "scope": "partial_mechanism_score"
+    },
+    {
+      "id": "F06",
+      "fact": "元宝 T6 交付 2/3，H6.3 原始分 0、2、2，中位数 2。",
+      "source": "preflight/Yuanbao/trials/2026-12-25-closeout/h-score-data.json",
+      "scope": "median_does_not_equal_delivery_rate"
+    },
+    {
+      "id": "F07",
+      "fact": "三款本地产品共同子项观察汇总次序为 WorkBuddy、Codex、DSH。",
+      "source": "preflight/phase4-evidence/mainline-ranking-20261220.md",
+      "scope": "descriptive_product_observation_with_model_configuration_contribution"
+    },
+    {
+      "id": "F08",
+      "fact": "T2/T5 各适用组合只有历史交付候选，新扩展配置批次未启动。",
+      "source": "preflight/phase4-evidence/T2-T5-extension-evidence-status-20261220.md",
+      "scope": "history_not_automatically_pooled"
+    }
+  ],
+  "limitations": [
+    "server_model_and_configuration_not_unified",
+    "default_skills_permissions_memory_partially_unknown",
+    "small_non_randomized_batches",
+    "single_rater_no_interrater_reliability",
+    "H_denominators_and_evidence_coverage_differ",
+    "time_and_tool_budgets_not_independently_verified_for_all_runs",
+    "T4_stage_process_evidence_scope_differs",
+    "no_new_independent_0_100_content_quality_score"
+  ],
+  "project_status": {
+    "existing_evidence_audit_and_merge": "complete",
+    "existing_batch_report": "complete",
+    "full_protocol_collection": "not_complete",
+    "pure_Harness_causal_comparison": "not_established",
+    "applicable_cells": 28,
+    "minimum_runs_per_cell": 3,
+    "target_runs_per_cell": 5,
+    "all_protocol_minimum": 84,
+    "all_protocol_target": 140,
+    "T2_T5_new_batch_minimum": 24,
+    "T2_T5_new_batch_target": 40
+  },
+  "sources": [
+    {
+      "path": "preflight/merged-20261226/register.json",
+      "size": 264519,
+      "sha256": "8884b0131705765582e579e8a9cbdc5c2ab66be21c9333cb3f1d06272729a78d"
+    },
+    {
+      "path": "preflight/merged-20261226/REPORT.md",
+      "size": 8979,
+      "sha256": "59743a5f7f35965631ad1bc7bedf5132ba611281bbfdbfbfa0786b022b57a237"
+    },
+    {
+      "path": "preflight/merged-20261226/manifest.json",
+      "size": 5409,
+      "sha256": "6a1bf833be3223c26af99d33e79bf23fcea0ae5371c35501075c7ccafd8d40eb"
+    },
+    {
+      "path": "preflight/phase4-evidence/mainline-ranking-20261220.md",
+      "size": 5475,
+      "sha256": "3627f3e7aaee4a288e4d03e4f4833ca7f271dc658daba5639fbe687c2045853c"
+    },
+    {
+      "path": "评测协议.md",
+      "size": 27223,
+      "sha256": "a159f64f7b4a93c58ff242e7ddc9ae315f292e814f1f70c9eeec6d1f664fce91"
+    },
+    {
+      "path": "rubric-v1.0.md",
+      "size": 37187,
+      "sha256": "a92ea725f1c595a9bcf330e07c30c1951584e85a3792391948abf3255e74c71d"
+    },
+    {
+      "path": "H1-H8抽样目标修订-2026-12-17.md",
+      "size": 4605,
+      "sha256": "5cd9e0092d54244f029f8f25b8e81d4c94f1d4dfb53913eb6b03e2f8356020f5"
+    },
+    {
+      "path": "AGENTS.md",
+      "size": 3239,
+      "sha256": "4295102223c9db32e73fa65818b8138ed03e53985f35b6e529d75d30a03fb4c7"
+    },
+    {
+      "path": "preflight/phase4-evidence/T2-T5-extension-evidence-status-20261220.md",
+      "size": 4900,
+      "sha256": "3588a388893d93fddf0c68fda6abc38e4664647cb3ae323d55aed4fac8f2ad1e"
+    },
+    {
+      "path": "preflight/phase4-evidence/Codex-T4-DeepSeek-reruns-20261220/h-score.md",
+      "size": 9603,
+      "sha256": "a416e71f0da9012377821b94e4aee924cd15eb2b4d03ca52be1e5c2a3e264d85"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-25-audit/REPORT.md",
+      "size": 6682,
+      "sha256": "6476073465b092f529f831004040570fe72812173caafd98f1178438d03dd20c"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-25-audit/h-score-data.json",
+      "size": 96939,
+      "sha256": "25a5e02df21ba8942662e080bef05941909b03167bbfca631dd4894c19f956b7"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/REPORT.md",
+      "size": 6829,
+      "sha256": "8569a89dda7f5ca610b04ea28bb1df748e45f3b486c1e205a6daa9075e7c7147"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/h-score-data.json",
+      "size": 62706,
+      "sha256": "aa4c5079d1f53090257dd1a7ae8ef6dc9f87ac215f2bdb9f4e53a122a2864da1"
+    },
+    {
+      "path": "preflight/WorkBuddy/VM-Runbook.md",
+      "size": 7302,
+      "sha256": "ee8536c01a158cee174083673ca0b50394a42d58d0c2ff1e7075a69df53efa23"
+    }
+  ]
+}

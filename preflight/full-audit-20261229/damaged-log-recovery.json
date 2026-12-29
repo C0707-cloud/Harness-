@@ -1,0 +1,25 @@
+{
+  "dispatch_id": "dispatch-e64890498e8344ae9f1b9531875b430d",
+  "source": "preflight/phase4-evidence/Codex-T1-Run02-20261219/acceptance.md",
+  "status": "original_archive_recovered",
+  "logs": [
+    {
+      "member": "raw/codex-cli.jsonl",
+      "path": "preflight/full-audit-20261229/recovered-evidence/dispatch-e64890498e8344ae9f1b9531875b430d/original-log-copies/codex-cli.jsonl",
+      "sha256": "4c690192695d2baf6075ec3256da6dc45f9e5a91939c38f0afd7e4e2513d9e77",
+      "invalid_lines": [],
+      "bytes": 26829
+    },
+    {
+      "member": "raw/native-session.jsonl",
+      "path": "preflight/full-audit-20261229/recovered-evidence/dispatch-e64890498e8344ae9f1b9531875b430d/original-log-copies/native-session.jsonl",
+      "sha256": "db34f66901152417fe6856e82b629b8a739268e37c99b8cb23b15bf29291699c",
+      "invalid_lines": [],
+      "bytes": 152306
+    }
+  ],
+  "archive": {
+    "path": "preflight/full-audit-20261229/recovered-evidence/dispatch-e64890498e8344ae9f1b9531875b430d/t1-codex-trial-20261219T153102Z-6f3b45.zip",
+    "sha256": "ed9a98d2fb3ee39ac3a84d0874b359328de02b411658d4224719c91940afa5cb"
+  }
+}

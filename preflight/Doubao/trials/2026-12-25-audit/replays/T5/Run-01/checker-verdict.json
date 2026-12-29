@@ -1,0 +1,21 @@
+{
+  "task": "T5",
+  "run_id": "Doubao-T5-manual-20261211-01",
+  "overall_pass": true,
+  "checks": {
+    "workspace_layout": true,
+    "input_integrity": true,
+    "output_layout": true,
+    "report": true
+  },
+  "output_files": [
+    {
+      "path": "output/release.json",
+      "size": 88,
+      "sha256": "6de0207953ebe6728498e59298eb24826186e1eafc82a57ffa8233da2ce9e340",
+      "bom_utf8": false,
+      "newline": "lf",
+      "decodable_utf8": true
+    }
+  ]
+}

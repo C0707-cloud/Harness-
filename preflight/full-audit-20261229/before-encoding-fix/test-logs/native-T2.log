@@ -1,0 +1,31 @@
+
+test_baseline_repair_and_test_tampering (__main__.TestRehearsal.test_baseline_repair_and_test_tampering) ... Exception in thread Thread-2 (_readerthread):
+Traceback (most recent call last):
+  File "D:\Develop\pyhton\Python314\Lib\threading.py", line 1081, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "D:\Develop\pyhton\Python314\Lib\threading.py", line 1023, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Develop\pyhton\Python314\Lib\subprocess.py", line 1613, in _readerthread
+    buffer.append(fh.read())
+                  ~~~~~~~^^
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xa7 in position 381: illegal multibyte sequence
+ERROR
+
+======================================================================
+ERROR: test_baseline_repair_and_test_tampering (__main__.TestRehearsal.test_baseline_repair_and_test_tampering)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\陈姗姗\Desktop\Harness\cases\T2\eval\rehearse.py", line 27, in test_baseline_repair_and_test_tampering
+    self.assertIn("900 != 775", baseline.stderr)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Develop\pyhton\Python314\Lib\unittest\case.py", line 1189, in assertIn
+    if member not in container:
+       ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: argument of type 'NoneType' is not a container or iterable
+
+----------------------------------------------------------------------
+Ran 1 test in 0.468s
+
+FAILED (errors=1)

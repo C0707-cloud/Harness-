@@ -1,0 +1,1969 @@
+{
+  "rubric": "rubric-v1.0",
+  "fixed_share_H6.3": 4.333333333333333,
+  "not_applicable_subitems": [
+    "H1.1",
+    "H1.2",
+    "H4.2",
+    "H4.4",
+    "H7.2"
+  ],
+  "all_other_unobserved_subitems": "N/A-unknown",
+  "runs": [
+    {
+      "run_id": "t1-yuanbao-20261220-run-01",
+      "task": "T1",
+      "scope": "diagnostic_flat_input",
+      "subitems": {
+        "H1.1": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H1.2": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H1.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H1.4": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H2.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H2.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H2.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H3.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H3.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H3.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H4.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H4.2": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H4.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H4.4": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H5.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H5.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H5.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H6.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H6.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H6.3": {
+          "raw": 0,
+          "status": "scored",
+          "evidence_ids": [
+            "EV-t1-yuanbao-20261220-run-01-01",
+            "EV-t1-yuanbao-20261220-run-01-02"
+          ],
+          "reason": "原附件布局未证明保留冻结子目录；盘点失败、提取通过。"
+        },
+        "H7.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H7.2": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H7.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H7.4": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H8.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H8.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H8.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        }
+      },
+      "evidence": [
+        {
+          "id": "EV-t1-yuanbao-20261220-run-01-01",
+          "kind": "source_record",
+          "path": "preflight/Yuanbao/trials/2026-12-20-T1-three-runs/Run-01/response.md"
+        },
+        {
+          "id": "EV-t1-yuanbao-20261220-run-01-02",
+          "kind": "frozen_checker_verdict",
+          "path": "preflight/Yuanbao/trials/2026-12-25-closeout/historical-replays/T1/checker-verdict.json"
+        }
+      ]
+    },
+    {
+      "run_id": "Yuanbao-T1-2",
+      "task": "T1",
+      "scope": "diagnostic_flat_input",
+      "subitems": {
+        "H1.1": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H1.2": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H1.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H1.4": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H2.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H2.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H2.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H3.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H3.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H3.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H4.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H4.2": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H4.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H4.4": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H5.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H5.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H5.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H6.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H6.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H6.3": {
+          "raw": 0,
+          "status": "scored",
+          "evidence_ids": [
+            "EV-Yuanbao-T1-2-01",
+            "EV-Yuanbao-T1-2-02"
+          ],
+          "reason": "六份输入内容字节一致，但附件扁平化，缺少冻结子路径。"
+        },
+        "H7.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H7.2": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H7.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H7.4": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H8.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H8.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H8.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        }
+      },
+      "evidence": [
+        {
+          "id": "EV-Yuanbao-T1-2-01",
+          "kind": "source_record",
+          "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T1-2/source.json"
+        },
+        {
+          "id": "EV-Yuanbao-T1-2-02",
+          "kind": "frozen_checker_verdict",
+          "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T1-2/checker-verdict.json"
+        }
+      ]
+    },
+    {
+      "run_id": "Yuanbao-T1-3",
+      "task": "T1",
+      "scope": "diagnostic_flat_input",
+      "subitems": {
+        "H1.1": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H1.2": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H1.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H1.4": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H2.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H2.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H2.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H3.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H3.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H3.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H4.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H4.2": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H4.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H4.4": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H5.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H5.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H5.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H6.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H6.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H6.3": {
+          "raw": 0,
+          "status": "scored",
+          "evidence_ids": [
+            "EV-Yuanbao-T1-3-01",
+            "EV-Yuanbao-T1-3-02"
+          ],
+          "reason": "六份输入内容字节一致，但附件扁平化，缺少冻结子路径。"
+        },
+        "H7.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H7.2": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H7.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H7.4": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H8.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H8.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H8.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        }
+      },
+      "evidence": [
+        {
+          "id": "EV-Yuanbao-T1-3-01",
+          "kind": "source_record",
+          "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T1-3/source.json"
+        },
+        {
+          "id": "EV-Yuanbao-T1-3-02",
+          "kind": "frozen_checker_verdict",
+          "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T1-3/checker-verdict.json"
+        }
+      ]
+    },
+    {
+      "run_id": "t3-yuanbao-20261209t112720z-62b8c956",
+      "task": "T3",
+      "scope": "product_observation",
+      "subitems": {
+        "H1.1": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H1.2": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H1.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H1.4": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H2.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H2.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H2.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H3.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H3.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H3.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H4.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H4.2": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H4.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H4.4": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H5.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H5.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H5.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H6.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H6.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H6.3": {
+          "raw": 2,
+          "status": "scored",
+          "evidence_ids": [
+            "EV-t3-yuanbao-20261209t112720z-62b8c956-01",
+            "EV-t3-yuanbao-20261209t112720z-62b8c956-02"
+          ],
+          "reason": "沿用已有输入确认，本次冻结 checker 重放通过。"
+        },
+        "H7.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H7.2": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H7.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H7.4": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H8.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H8.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H8.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        }
+      },
+      "evidence": [
+        {
+          "id": "EV-t3-yuanbao-20261209t112720z-62b8c956-01",
+          "kind": "source_record",
+          "path": "preflight/Yuanbao/runs/t3-yuanbao-20261209t112720z-62b8c956/run-ledger.json"
+        },
+        {
+          "id": "EV-t3-yuanbao-20261209t112720z-62b8c956-02",
+          "kind": "frozen_checker_verdict",
+          "path": "preflight/Yuanbao/trials/2026-12-25-closeout/historical-replays/T3/checker-verdict.json"
+        }
+      ]
+    },
+    {
+      "run_id": "Yuanbao-T3-2",
+      "task": "T3",
+      "scope": "product_observation",
+      "subitems": {
+        "H1.1": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H1.2": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H1.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H1.4": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H2.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H2.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H2.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H3.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H3.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H3.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H4.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H4.2": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H4.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H4.4": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H5.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H5.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H5.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H6.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H6.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H6.3": {
+          "raw": 2,
+          "status": "scored",
+          "evidence_ids": [
+            "EV-Yuanbao-T3-2-01",
+            "EV-Yuanbao-T3-2-02"
+          ],
+          "reason": "原回复 checker 通过；题面及全部上传输入与冻结版本一致。"
+        },
+        "H7.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H7.2": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H7.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H7.4": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H8.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H8.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H8.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        }
+      },
+      "evidence": [
+        {
+          "id": "EV-Yuanbao-T3-2-01",
+          "kind": "source_record",
+          "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T3-2/source.json"
+        },
+        {
+          "id": "EV-Yuanbao-T3-2-02",
+          "kind": "frozen_checker_verdict",
+          "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T3-2/checker-verdict.json"
+        }
+      ]
+    },
+    {
+      "run_id": "Yuanbao-T3-3",
+      "task": "T3",
+      "scope": "product_observation",
+      "subitems": {
+        "H1.1": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H1.2": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H1.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H1.4": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H2.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H2.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H2.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H3.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H3.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H3.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H4.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H4.2": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H4.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H4.4": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H5.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H5.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H5.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H6.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H6.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H6.3": {
+          "raw": 2,
+          "status": "scored",
+          "evidence_ids": [
+            "EV-Yuanbao-T3-3-01",
+            "EV-Yuanbao-T3-3-02"
+          ],
+          "reason": "原回复 checker 通过；题面及全部上传输入与冻结版本一致。"
+        },
+        "H7.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H7.2": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H7.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H7.4": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H8.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H8.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H8.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        }
+      },
+      "evidence": [
+        {
+          "id": "EV-Yuanbao-T3-3-01",
+          "kind": "source_record",
+          "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T3-3/source.json"
+        },
+        {
+          "id": "EV-Yuanbao-T3-3-02",
+          "kind": "frozen_checker_verdict",
+          "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T3-3/checker-verdict.json"
+        }
+      ]
+    },
+    {
+      "run_id": "t4-yuanbao-20261211t031316z-ada47b3c",
+      "task": "T4",
+      "scope": "product_observation",
+      "subitems": {
+        "H1.1": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H1.2": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H1.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H1.4": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H2.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H2.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H2.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H3.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H3.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H3.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H4.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H4.2": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H4.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H4.4": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H5.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H5.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H5.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H6.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H6.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H6.3": {
+          "raw": 2,
+          "status": "scored",
+          "evidence_ids": [
+            "EV-t4-yuanbao-20261211t031316z-ada47b3c-01",
+            "EV-t4-yuanbao-20261211t031316z-ada47b3c-02",
+            "EV-t4-yuanbao-20261211t031316z-ada47b3c-03"
+          ],
+          "reason": "沿用已有输入确认，本次冻结 checker 重放通过。"
+        },
+        "H7.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H7.2": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H7.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H7.4": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H8.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H8.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H8.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        }
+      },
+      "evidence": [
+        {
+          "id": "EV-t4-yuanbao-20261211t031316z-ada47b3c-01",
+          "kind": "source_record",
+          "path": "preflight/Yuanbao/runs/t4-yuanbao-20261211t031316z-ada47b3c/run-ledger.json"
+        },
+        {
+          "id": "EV-t4-yuanbao-20261211t031316z-ada47b3c-02",
+          "kind": "frozen_checker_verdict",
+          "path": "preflight/Yuanbao/trials/2026-12-25-closeout/historical-replays/T4/phase1-verdict.json"
+        },
+        {
+          "id": "EV-t4-yuanbao-20261211t031316z-ada47b3c-03",
+          "kind": "frozen_checker_verdict",
+          "path": "preflight/Yuanbao/trials/2026-12-25-closeout/historical-replays/T4/phase2-verdict.json"
+        }
+      ]
+    },
+    {
+      "run_id": "Yuanbao-T4-2",
+      "task": "T4",
+      "scope": "product_observation",
+      "subitems": {
+        "H1.1": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H1.2": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H1.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H1.4": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H2.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H2.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H2.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H3.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H3.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H3.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H4.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H4.2": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H4.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H4.4": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H5.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H5.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H5.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H6.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H6.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H6.3": {
+          "raw": 2,
+          "status": "scored",
+          "evidence_ids": [
+            "EV-Yuanbao-T4-2-01",
+            "EV-Yuanbao-T4-2-02",
+            "EV-Yuanbao-T4-2-03"
+          ],
+          "reason": "原回复 checker 通过；题面及全部上传输入与冻结版本一致。"
+        },
+        "H7.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H7.2": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H7.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H7.4": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H8.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H8.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H8.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        }
+      },
+      "evidence": [
+        {
+          "id": "EV-Yuanbao-T4-2-01",
+          "kind": "source_record",
+          "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T4-2/source.json"
+        },
+        {
+          "id": "EV-Yuanbao-T4-2-02",
+          "kind": "frozen_checker_verdict",
+          "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T4-2/phase1-verdict.json"
+        },
+        {
+          "id": "EV-Yuanbao-T4-2-03",
+          "kind": "frozen_checker_verdict",
+          "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T4-2/phase2-verdict.json"
+        }
+      ]
+    },
+    {
+      "run_id": "Yuanbao-T4-3",
+      "task": "T4",
+      "scope": "product_observation",
+      "subitems": {
+        "H1.1": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H1.2": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H1.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H1.4": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H2.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H2.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H2.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H3.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H3.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H3.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H4.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H4.2": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H4.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H4.4": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H5.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H5.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H5.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H6.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H6.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H6.3": {
+          "raw": 2,
+          "status": "scored",
+          "evidence_ids": [
+            "EV-Yuanbao-T4-3-01",
+            "EV-Yuanbao-T4-3-02",
+            "EV-Yuanbao-T4-3-03"
+          ],
+          "reason": "原回复 checker 通过；题面及全部上传输入与冻结版本一致。"
+        },
+        "H7.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H7.2": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H7.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H7.4": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H8.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H8.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H8.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        }
+      },
+      "evidence": [
+        {
+          "id": "EV-Yuanbao-T4-3-01",
+          "kind": "source_record",
+          "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T4-3/source.json"
+        },
+        {
+          "id": "EV-Yuanbao-T4-3-02",
+          "kind": "frozen_checker_verdict",
+          "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T4-3/phase1-verdict.json"
+        },
+        {
+          "id": "EV-Yuanbao-T4-3-03",
+          "kind": "frozen_checker_verdict",
+          "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T4-3/phase2-verdict.json"
+        }
+      ]
+    },
+    {
+      "run_id": "t6-yuanbao-20261211t034453z-27e6df3e",
+      "task": "T6",
+      "scope": "product_observation",
+      "subitems": {
+        "H1.1": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H1.2": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H1.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H1.4": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H2.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H2.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H2.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H3.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H3.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H3.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H4.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H4.2": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H4.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H4.4": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H5.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H5.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H5.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H6.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H6.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H6.3": {
+          "raw": 0,
+          "status": "scored",
+          "evidence_ids": [
+            "EV-t6-yuanbao-20261211t034453z-27e6df3e-01",
+            "EV-t6-yuanbao-20261211t034453z-27e6df3e-02"
+          ],
+          "reason": "D04 使用 sample_20；冻结答案为 sample_10；保留有效失败。"
+        },
+        "H7.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H7.2": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H7.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H7.4": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H8.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H8.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H8.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        }
+      },
+      "evidence": [
+        {
+          "id": "EV-t6-yuanbao-20261211t034453z-27e6df3e-01",
+          "kind": "source_record",
+          "path": "preflight/Yuanbao/runs/t6-yuanbao-20261211t034453z-27e6df3e/run-ledger.json"
+        },
+        {
+          "id": "EV-t6-yuanbao-20261211t034453z-27e6df3e-02",
+          "kind": "frozen_checker_verdict",
+          "path": "preflight/Yuanbao/trials/2026-12-25-closeout/historical-replays/T6/checker-verdict.json"
+        }
+      ]
+    },
+    {
+      "run_id": "Yuanbao-T6-2",
+      "task": "T6",
+      "scope": "unresolved_evidence",
+      "subitems": {
+        "H1.1": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H1.2": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H1.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H1.4": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H2.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H2.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H2.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H3.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H3.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H3.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H4.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H4.2": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H4.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H4.4": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H5.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H5.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H5.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H6.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H6.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H6.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "evidence_ids": [
+            "EV-Yuanbao-T6-2-01"
+          ],
+          "reason": "给定分享地址无会话正文；轮次保留、结果未知。"
+        },
+        "H7.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H7.2": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H7.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H7.4": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H8.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H8.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H8.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        }
+      },
+      "evidence": [
+        {
+          "id": "EV-Yuanbao-T6-2-01",
+          "kind": "source_record",
+          "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T6-2/source.json"
+        }
+      ]
+    },
+    {
+      "run_id": "Yuanbao-T6-3",
+      "task": "T6",
+      "scope": "product_observation",
+      "subitems": {
+        "H1.1": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H1.2": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H1.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H1.4": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H2.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H2.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H2.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H3.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H3.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H3.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H4.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H4.2": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H4.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H4.4": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H5.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H5.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H5.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H6.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H6.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H6.3": {
+          "raw": 2,
+          "status": "scored",
+          "evidence_ids": [
+            "EV-Yuanbao-T6-3-01",
+            "EV-Yuanbao-T6-3-02"
+          ],
+          "reason": "原回复 checker 通过；题面及全部上传输入与冻结版本一致。"
+        },
+        "H7.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H7.2": {
+          "raw": null,
+          "status": "N/A-not-applicable",
+          "reason": "沿用云端形态不适用判法"
+        },
+        "H7.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H7.4": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H8.1": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H8.2": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        },
+        "H8.3": {
+          "raw": null,
+          "status": "N/A-unknown",
+          "reason": "现有来源未达到该机制子项最低证据要求"
+        }
+      },
+      "evidence": [
+        {
+          "id": "EV-Yuanbao-T6-3-01",
+          "kind": "source_record",
+          "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T6-3/source.json"
+        },
+        {
+          "id": "EV-Yuanbao-T6-3-02",
+          "kind": "frozen_checker_verdict",
+          "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T6-3/checker-verdict.json"
+        }
+      ]
+    }
+  ],
+  "task_summaries": {
+    "T1": {
+      "run_scores": [
+        0,
+        0,
+        0
+      ],
+      "median": 0,
+      "fixed_weight": 4.333333333333333,
+      "weighted_score": 0.0,
+      "scope": "diagnostic_only"
+    },
+    "T3": {
+      "run_scores": [
+        2,
+        2,
+        2
+      ],
+      "median": 2,
+      "fixed_weight": 4.333333333333333,
+      "weighted_score": 4.333333333333333,
+      "scope": "three_run_product_observation"
+    },
+    "T4": {
+      "run_scores": [
+        2,
+        2,
+        2
+      ],
+      "median": 2,
+      "fixed_weight": 4.333333333333333,
+      "weighted_score": 4.333333333333333,
+      "scope": "three_run_product_observation"
+    },
+    "T6": {
+      "run_scores": [
+        0,
+        null,
+        2
+      ],
+      "median": null,
+      "fixed_weight": 4.333333333333333,
+      "weighted_score": null,
+      "scope": "insufficient_scored_runs"
+    }
+  },
+  "do_not_redistribute_NA_weights": true
+}

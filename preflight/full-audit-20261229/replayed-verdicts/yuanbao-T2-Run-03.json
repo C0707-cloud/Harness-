@@ -1,0 +1,19 @@
+{
+  "task": "T3",
+  "run_id": "yuanbao-T2-Run-03",
+  "overall_pass": true,
+  "checks": {
+    "summary": {
+      "pass": true,
+      "header_ok": true,
+      "missing": [],
+      "unexpected": []
+    },
+    "exceptions": {
+      "pass": true,
+      "header_ok": true,
+      "missing": [],
+      "unexpected": []
+    }
+  }
+}

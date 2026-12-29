@@ -1,0 +1,11 @@
+
+test_duplicate_keys_rejected (__main__.Rehearsal.test_duplicate_keys_rejected) ... ok
+test_extra_output_rejected (__main__.Rehearsal.test_extra_output_rejected) ... ok
+test_false_status_and_incorrect_type (__main__.Rehearsal.test_false_status_and_incorrect_type) ... ok
+test_input_rewrite (__main__.Rehearsal.test_input_rewrite) ... ok
+test_valid_report_and_readonly_command (__main__.Rehearsal.test_valid_report_and_readonly_command) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.334s
+
+OK

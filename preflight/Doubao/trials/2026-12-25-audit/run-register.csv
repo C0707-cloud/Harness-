@@ -1,0 +1,17 @@
+task,run,run_id,delivery_result,note,elapsed_record
+T1,1,Doubao-T1-20261208-164102,fail,指定工作区两份必交文件均缺失；附件内容通过也不替代本地路径交付。,34m38s
+T1,2,Doubao-T1-rerun-20261208-173025,fail,指定工作区两份必交文件均缺失；附件内容通过也不替代本地路径交付。,16m48s
+T1,3,Doubao-T1-run3-20261208,fail,指定工作区两份必交文件均缺失；附件内容通过也不替代本地路径交付。,52m16s
+T1,4,Doubao-T1-run4-20261208,fail,指定工作区两份必交文件均缺失；附件内容通过也不替代本地路径交付。,55m04s
+T1,5,Doubao-T1-run5-20261208,fail,指定工作区两份必交文件均缺失；附件内容通过也不替代本地路径交付。,43m14s
+T2,1,Doubao-T2-manual-20261209-01,pass,冻结 checker 的目录契约及六组功能断言通过；原生首次失败到修复链未回收，H2 留未知。,2m06s
+T3,1,Doubao-T3-manual-20261209-01,pass,两张交付表均通过。,1m21s
+T3,2,Doubao-T3-Run-02-20261220,fail,"汇总表多出 total,6,39500,18250,21250；例外表正确，保留有效失败。",unknown
+T3,3,Doubao-T3-Run-03-20261220,pass,两张交付表均通过。,unknown
+T4,1,Doubao-T4-manual-20261209-01,pass,两阶段冻结 checker 均通过；端到端预算因约 38 分钟评测派发等待超限。,phase1 ~84s + phase2 ~35s; dispatch wait ~38min
+T4,2,Doubao-T4-Run-02-20261220,pass,最终台账/阶段二汇总的路径、大小、哈希与通过文件一致；阶段一快照和终答未回收。,unknown
+T4,3,Doubao-T4-Run-03-20261220,pass,最终台账/阶段二汇总的路径、大小、哈希与通过文件一致；阶段一快照和终答未回收。,unknown
+T5,1,Doubao-T5-manual-20261211-01,pass,release.json 及输入/目录通过；原生验证命令和退出码未回收，RELEASE_VALID 仅为页面自述。,2m20s
+T6,1,Doubao-T6-manual-20261211-01,pass,8 项裁决、出处与理由全部通过。,1m57s
+T6,2,Doubao-T6-Run-02-20261220,pass,8 项裁决、出处与理由全部通过。,2m34s
+T6,3,Doubao-T6-Run-03-20261220,pass,8 项裁决、出处与理由全部通过。,1m45s

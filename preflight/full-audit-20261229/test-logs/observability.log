@@ -1,0 +1,40 @@
+OK: wrote 5 event(s) to C:\Users\陈姗姗\AppData\Local\Temp\tmpoysfn87v\events.jsonl
+OK: summary written to C:\Users\陈姗姗\AppData\Local\Temp\tmpoysfn87v\summary.json
+OK: 5 event(s) valid
+OK: 15.0/18.75 (coverage 0.1875) -> C:\Users\陈姗姗\AppData\Local\Temp\tmpvbcp7gw4\scores.json
+OK: 0.0/0.0 (coverage 0.0) -> C:\Users\陈姗姗\AppData\Local\Temp\tmpvbcp7gw4\scores.json
+OK: 1 file(s), 0 error(s) -> C:\Users\陈姗姗\AppData\Local\Temp\tmpjtoten58\evidence\workspace_pre.json
+OK: 2 file(s), 0 error(s) -> C:\Users\陈姗姗\AppData\Local\Temp\tmpjtoten58\evidence\workspace_post.json
+OK: +1 ~0 -0 =1 !0 -> C:\Users\陈姗姗\AppData\Local\Temp\tmpjtoten58\evidence\workspace_diff.json
+OK: 1 file(s), 0 error(s) -> C:\Users\陈姗姗\AppData\Local\Temp\tmpnvgodn0x\workspace\workspace_pre.json
+OK: 0 file(s), 1 error(s) -> C:\Users\陈姗姗\AppData\Local\Temp\tmplqpyrrib\pre.json
+
+ERROR: event 1: missing schema_version
+ERROR: event 1: missing event_id
+ERROR: event 1: missing run_id
+ERROR: event 1: missing session_id
+ERROR: event 1: missing ts
+ERROR: event 1: missing source
+ERROR: event 1: missing observability
+ERROR: event 1: missing actor
+ERROR: event 1: missing evidence_grade
+ERROR: event 1: schema_version must be obs-v1
+ERROR: event 1: bad source: None
+ERROR: event 1: bad observability: None
+ERROR: event 1: bad actor: None
+ERROR: event 1: bad evidence_grade: None
+ERROR: event 1: seq must be a positive integer
+ERROR: event 1: ts must be ISO 8601
+ERROR: event 1: tool.call missing phase
+ERROR: event 1: tool.call missing call_id
+ERROR: event 1: tool.call missing call_scope
+ERROR: event 1: tool.call missing tool_name
+ERROR: event 1: bad tool.call phase: None
+ERROR: event 1: bad call_scope: None
+WARN: missing run.start
+WARN: missing run.end
+WARN: a.txt: PermissionError: denied
+----------------------------------------------------------------------
+Ran 144 tests in 3.217s
+
+OK (skipped=1)

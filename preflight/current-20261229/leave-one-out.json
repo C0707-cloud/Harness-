@@ -1,0 +1,379 @@
+{
+  "schema": "four-task-leave-one-out-v1",
+  "date": "2026-12-29",
+  "scope": "descriptive_product_configuration_observation_exact_fraction_arithmetic",
+  "weights": {
+    "dimension_weights": {
+      "H1": 15,
+      "H2": 13,
+      "H3": 12,
+      "H4": 15,
+      "H5": 13,
+      "H6": 13,
+      "H7": 12,
+      "H8": 7
+    },
+    "items_per_dimension": {
+      "H1": 4,
+      "H2": 3,
+      "H3": 3,
+      "H4": 4,
+      "H5": 3,
+      "H6": 3,
+      "H7": 4,
+      "H8": 3
+    },
+    "item_share_exact": {
+      "H1": "15/4",
+      "H2": "13/3",
+      "H3": "4",
+      "H4": "15/4",
+      "H5": "13/3",
+      "H6": "13/3",
+      "H7": "3",
+      "H8": "7/3"
+    },
+    "item_share_decimal_6": {
+      "H1": "3.750000",
+      "H2": "4.333333",
+      "H3": "4.000000",
+      "H4": "3.750000",
+      "H5": "4.333333",
+      "H6": "4.333333",
+      "H7": "3.000000",
+      "H8": "2.333333"
+    }
+  },
+  "tasks": {
+    "T1": {
+      "task": "T1",
+      "old_task": "1",
+      "items": [
+        "H1.1",
+        "H1.2",
+        "H1.4",
+        "H3.3",
+        "H4.1",
+        "H4.2",
+        "H4.3",
+        "H4.4",
+        "H5.1",
+        "H5.3",
+        "H6.1",
+        "H6.2",
+        "H6.3",
+        "H7.4",
+        "H8.1"
+      ],
+      "item_count": 15,
+      "denominator_exact": "229/4",
+      "denominator_decimal": "57.250000",
+      "products": {
+        "Codex": {
+          "earned_exact": "229/4",
+          "earned_decimal": "57.250000",
+          "earned_display": "57.25",
+          "ratio_percent": "100.0000"
+        },
+        "WorkBuddy": {
+          "earned_exact": "443/8",
+          "earned_decimal": "55.375000",
+          "earned_display": "55.38",
+          "ratio_percent": "96.7249"
+        },
+        "DSH": {
+          "earned_exact": "1301/24",
+          "earned_decimal": "54.208333",
+          "earned_display": "54.21",
+          "ratio_percent": "94.6870"
+        }
+      }
+    },
+    "T2": {
+      "task": "T2",
+      "old_task": "3",
+      "items": [
+        "H1.1",
+        "H1.2",
+        "H1.4",
+        "H3.1",
+        "H3.2",
+        "H3.3",
+        "H4.1",
+        "H4.2",
+        "H4.3",
+        "H4.4",
+        "H5.1",
+        "H5.3",
+        "H6.1",
+        "H6.2",
+        "H6.3",
+        "H7.4",
+        "H8.1",
+        "H8.2"
+      ],
+      "item_count": 18,
+      "denominator_exact": "811/12",
+      "denominator_decimal": "67.583333",
+      "products": {
+        "Codex": {
+          "earned_exact": "811/12",
+          "earned_decimal": "67.583333",
+          "earned_display": "67.58",
+          "ratio_percent": "100.0000"
+        },
+        "WorkBuddy": {
+          "earned_exact": "185/3",
+          "earned_decimal": "61.666667",
+          "earned_display": "61.67",
+          "ratio_percent": "91.2454"
+        },
+        "DSH": {
+          "earned_exact": "507/8",
+          "earned_decimal": "63.375000",
+          "earned_display": "63.38",
+          "ratio_percent": "93.7731"
+        }
+      }
+    },
+    "T3": {
+      "task": "T3",
+      "old_task": "4",
+      "items": [
+        "H1.1",
+        "H1.2",
+        "H1.4",
+        "H3.1",
+        "H3.2",
+        "H3.3",
+        "H4.1",
+        "H4.2",
+        "H4.4",
+        "H5.1",
+        "H5.3",
+        "H6.2",
+        "H6.3",
+        "H7.4",
+        "H8.1",
+        "H8.2"
+      ],
+      "item_count": 16,
+      "denominator_exact": "119/2",
+      "denominator_decimal": "59.500000",
+      "products": {
+        "Codex": {
+          "earned_exact": "93/2",
+          "earned_decimal": "46.500000",
+          "earned_display": "46.50",
+          "ratio_percent": "78.1513"
+        },
+        "WorkBuddy": {
+          "earned_exact": "461/8",
+          "earned_decimal": "57.625000",
+          "earned_display": "57.63",
+          "ratio_percent": "96.8487"
+        },
+        "DSH": {
+          "earned_exact": "1327/24",
+          "earned_decimal": "55.291667",
+          "earned_display": "55.29",
+          "ratio_percent": "92.9272"
+        }
+      }
+    },
+    "T4": {
+      "task": "T4",
+      "old_task": "6",
+      "items": [
+        "H1.1",
+        "H1.2",
+        "H1.4",
+        "H3.3",
+        "H4.1",
+        "H4.2",
+        "H4.4",
+        "H5.1",
+        "H6.1",
+        "H6.2",
+        "H6.3",
+        "H8.1",
+        "H8.2"
+      ],
+      "item_count": 13,
+      "denominator_exact": "97/2",
+      "denominator_decimal": "48.500000",
+      "products": {
+        "Codex": {
+          "earned_exact": "97/2",
+          "earned_decimal": "48.500000",
+          "earned_display": "48.50",
+          "ratio_percent": "100.0000"
+        },
+        "WorkBuddy": {
+          "earned_exact": "97/2",
+          "earned_decimal": "48.500000",
+          "earned_display": "48.50",
+          "ratio_percent": "100.0000"
+        },
+        "DSH": {
+          "earned_exact": "1063/24",
+          "earned_decimal": "44.291667",
+          "earned_display": "44.29",
+          "ratio_percent": "91.3230"
+        }
+      }
+    }
+  },
+  "overall": {
+    "denominator_exact": "1397/6",
+    "denominator_decimal": "232.833333",
+    "products": {
+      "Codex": {
+        "earned_exact": "1319/6",
+        "earned_decimal": "219.833333",
+        "earned_display": "219.83",
+        "ratio_percent": "94.4166"
+      },
+      "WorkBuddy": {
+        "earned_exact": "1339/6",
+        "earned_decimal": "223.166667",
+        "earned_display": "223.17",
+        "ratio_percent": "95.8482"
+      },
+      "DSH": {
+        "earned_exact": "1303/6",
+        "earned_decimal": "217.166667",
+        "earned_display": "217.17",
+        "ratio_percent": "93.2713"
+      }
+    },
+    "order": [
+      "WorkBuddy",
+      "Codex",
+      "DSH"
+    ]
+  },
+  "leave_one_out": {
+    "T1": {
+      "denominator_exact": "2107/12",
+      "denominator_decimal": "175.583333",
+      "products": {
+        "Codex": {
+          "earned_exact": "1951/12",
+          "earned_decimal": "162.583333",
+          "earned_display": "162.58",
+          "ratio_percent": "92.5961"
+        },
+        "WorkBuddy": {
+          "earned_exact": "4027/24",
+          "earned_decimal": "167.791667",
+          "earned_display": "167.79",
+          "ratio_percent": "95.5624"
+        },
+        "DSH": {
+          "earned_exact": "3911/24",
+          "earned_decimal": "162.958333",
+          "earned_display": "162.96",
+          "ratio_percent": "92.8097"
+        }
+      },
+      "order": [
+        "WorkBuddy",
+        "DSH",
+        "Codex"
+      ]
+    },
+    "T2": {
+      "denominator_exact": "661/4",
+      "denominator_decimal": "165.250000",
+      "products": {
+        "Codex": {
+          "earned_exact": "609/4",
+          "earned_decimal": "152.250000",
+          "earned_display": "152.25",
+          "ratio_percent": "92.1331"
+        },
+        "WorkBuddy": {
+          "earned_exact": "323/2",
+          "earned_decimal": "161.500000",
+          "earned_display": "161.50",
+          "ratio_percent": "97.7307"
+        },
+        "DSH": {
+          "earned_exact": "3691/24",
+          "earned_decimal": "153.791667",
+          "earned_display": "153.79",
+          "ratio_percent": "93.0661"
+        }
+      },
+      "order": [
+        "WorkBuddy",
+        "DSH",
+        "Codex"
+      ]
+    },
+    "T3": {
+      "denominator_exact": "520/3",
+      "denominator_decimal": "173.333333",
+      "products": {
+        "Codex": {
+          "earned_exact": "520/3",
+          "earned_decimal": "173.333333",
+          "earned_display": "173.33",
+          "ratio_percent": "100.0000"
+        },
+        "WorkBuddy": {
+          "earned_exact": "3973/24",
+          "earned_decimal": "165.541667",
+          "earned_display": "165.54",
+          "ratio_percent": "95.5048"
+        },
+        "DSH": {
+          "earned_exact": "1295/8",
+          "earned_decimal": "161.875000",
+          "earned_display": "161.88",
+          "ratio_percent": "93.3894"
+        }
+      },
+      "order": [
+        "Codex",
+        "WorkBuddy",
+        "DSH"
+      ]
+    },
+    "T4": {
+      "denominator_exact": "553/3",
+      "denominator_decimal": "184.333333",
+      "products": {
+        "Codex": {
+          "earned_exact": "514/3",
+          "earned_decimal": "171.333333",
+          "earned_display": "171.33",
+          "ratio_percent": "92.9476"
+        },
+        "WorkBuddy": {
+          "earned_exact": "524/3",
+          "earned_decimal": "174.666667",
+          "earned_display": "174.67",
+          "ratio_percent": "94.7559"
+        },
+        "DSH": {
+          "earned_exact": "1383/8",
+          "earned_decimal": "172.875000",
+          "earned_display": "172.88",
+          "ratio_percent": "93.7839"
+        }
+      },
+      "order": [
+        "WorkBuddy",
+        "DSH",
+        "Codex"
+      ]
+    }
+  },
+  "notes": [
+    "按已锁定三轮逐子项中位数及 rubric 固定份额精确分数计算；未舍入。",
+    "已发布两位表将 WorkBuddy T3 共同得分记为 57.62，精确值为 461/8=57.625；本页以精确值计算并在正文披露该显示边界。",
+    "逐题剔除为任务组合敏感性描述，不是因果结论或显著性检验。"
+  ]
+}

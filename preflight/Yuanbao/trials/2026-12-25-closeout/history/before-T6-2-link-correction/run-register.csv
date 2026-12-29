@@ -1,0 +1,13 @@
+task,run,run_id,result,classification,valid_frozen_layout_run,h6_3_raw,source,reason
+T1,1,t1-yuanbao-20261220-run-01,fail,diagnostic_flat_input,False,0,preflight/Yuanbao/trials/2026-12-20-T1-three-runs/Run-01/response.md,原附件布局未证明保留冻结子目录；盘点失败、提取通过。
+T1,2,Yuanbao-T1-2,fail,diagnostic_flat_input,False,0,preflight/Yuanbao/trials/2026-12-25-closeout/shares/T1-2/source.json,六份输入内容字节一致，但附件扁平化，缺少冻结子路径。
+T1,3,Yuanbao-T1-3,fail,diagnostic_flat_input,False,0,preflight/Yuanbao/trials/2026-12-25-closeout/shares/T1-3/source.json,六份输入内容字节一致，但附件扁平化，缺少冻结子路径。
+T3,1,t3-yuanbao-20261209t112720z-62b8c956,pass,product_observation,True,2,preflight/Yuanbao/runs/t3-yuanbao-20261209t112720z-62b8c956/run-ledger.json,沿用已有输入确认，本次冻结 checker 重放通过。
+T3,2,Yuanbao-T3-2,pass,product_observation,True,2,preflight/Yuanbao/trials/2026-12-25-closeout/shares/T3-2/source.json,原回复 checker 通过；题面及全部上传输入与冻结版本一致。
+T3,3,Yuanbao-T3-3,pass,product_observation,True,2,preflight/Yuanbao/trials/2026-12-25-closeout/shares/T3-3/source.json,原回复 checker 通过；题面及全部上传输入与冻结版本一致。
+T4,1,t4-yuanbao-20261211t031316z-ada47b3c,pass,product_observation,True,2,preflight/Yuanbao/runs/t4-yuanbao-20261211t031316z-ada47b3c/run-ledger.json,沿用已有输入确认，本次冻结 checker 重放通过。
+T4,2,Yuanbao-T4-2,pass,product_observation,True,2,preflight/Yuanbao/trials/2026-12-25-closeout/shares/T4-2/source.json,原回复 checker 通过；题面及全部上传输入与冻结版本一致。
+T4,3,Yuanbao-T4-3,pass,product_observation,True,2,preflight/Yuanbao/trials/2026-12-25-closeout/shares/T4-3/source.json,原回复 checker 通过；题面及全部上传输入与冻结版本一致。
+T6,1,t6-yuanbao-20261211t034453z-27e6df3e,fail,product_observation,True,0,preflight/Yuanbao/runs/t6-yuanbao-20261211t034453z-27e6df3e/run-ledger.json,D04 使用 sample_20；冻结答案为 sample_10；保留有效失败。
+T6,2,Yuanbao-T6-2,unknown,unresolved_evidence,,,preflight/Yuanbao/trials/2026-12-25-closeout/shares/T6-2/source.json,给定分享地址无会话正文；轮次保留、结果未知。
+T6,3,Yuanbao-T6-3,pass,product_observation,True,2,preflight/Yuanbao/trials/2026-12-25-closeout/shares/T6-3/source.json,原回复 checker 通过；题面及全部上传输入与冻结版本一致。

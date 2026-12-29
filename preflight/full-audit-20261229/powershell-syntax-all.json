@@ -1,0 +1,184 @@
+﻿[
+    {
+        "path":  ".doubao-preflight-runtime/node_modules/.bin/doubao.ps1",
+        "errors":  [
+
+                   ],
+        "status":  "passed"
+    },
+    {
+        "path":  ".dsh-preflight-runtime/node_modules/.bin/acorn.ps1",
+        "errors":  [
+
+                   ],
+        "status":  "passed"
+    },
+    {
+        "path":  ".dsh-preflight-runtime/node_modules/.bin/anthropic-ai-sdk.ps1",
+        "errors":  [
+
+                   ],
+        "status":  "passed"
+    },
+    {
+        "path":  ".dsh-preflight-runtime/node_modules/.bin/cordis.ps1",
+        "errors":  [
+
+                   ],
+        "status":  "passed"
+    },
+    {
+        "path":  ".dsh-preflight-runtime/node_modules/.bin/dsh.ps1",
+        "errors":  [
+
+                   ],
+        "status":  "passed"
+    },
+    {
+        "path":  ".dsh-preflight-runtime/node_modules/.bin/dsoffice.ps1",
+        "errors":  [
+
+                   ],
+        "status":  "passed"
+    },
+    {
+        "path":  ".dsh-preflight-runtime/node_modules/.bin/is-docker.ps1",
+        "errors":  [
+
+                   ],
+        "status":  "passed"
+    },
+    {
+        "path":  ".dsh-preflight-runtime/node_modules/.bin/is-inside-container.ps1",
+        "errors":  [
+
+                   ],
+        "status":  "passed"
+    },
+    {
+        "path":  ".dsh-preflight-runtime/node_modules/.bin/js-yaml.ps1",
+        "errors":  [
+
+                   ],
+        "status":  "passed"
+    },
+    {
+        "path":  ".dsh-preflight-runtime/node_modules/.bin/node-which.ps1",
+        "errors":  [
+
+                   ],
+        "status":  "passed"
+    },
+    {
+        "path":  ".dsh-preflight-runtime/node_modules/.bin/pi-ai.ps1",
+        "errors":  [
+
+                   ],
+        "status":  "passed"
+    },
+    {
+        "path":  ".dsh-preflight-runtime/node_modules/.bin/semver.ps1",
+        "errors":  [
+
+                   ],
+        "status":  "passed"
+    },
+    {
+        "path":  ".dsh-preflight-runtime/node_modules/.bin/which-command.ps1",
+        "errors":  [
+
+                   ],
+        "status":  "passed"
+    },
+    {
+        "path":  ".dsh-preflight-runtime/node_modules/.bin/yaml.ps1",
+        "errors":  [
+
+                   ],
+        "status":  "passed"
+    },
+    {
+        "path":  ".dsh-preflight-runtime/node_modules/@deepseek-ai/dsh-sandbox-windows-acl/assets/diagnose-windows-sandbox-acl/scripts/diagnose-windows-sandbox-acl.ps1",
+        "errors":  [
+
+                   ],
+        "status":  "passed"
+    },
+    {
+        "path":  ".dsh-preflight-runtime/node_modules/@deepseek-ai/libreoffice-kit-win32-x64/sources/engine/native/bootstrap-windows.ps1",
+        "errors":  [
+
+                   ],
+        "status":  "passed"
+    },
+    {
+        "path":  "preflight/Doubao/desktop-composer.ps1",
+        "errors":  [
+
+                   ],
+        "status":  "passed"
+    },
+    {
+        "path":  "preflight/Doubao/desktop-driver.ps1",
+        "errors":  [
+
+                   ],
+        "status":  "passed"
+    },
+    {
+        "path":  "preflight/Doubao/run-cli-probe.ps1",
+        "errors":  [
+
+                   ],
+        "status":  "passed"
+    },
+    {
+        "path":  "preflight/Doubao/ui-discovery-probe.ps1",
+        "errors":  [
+
+                   ],
+        "status":  "passed"
+    },
+    {
+        "path":  "preflight/WorkBuddy/start-relay.ps1",
+        "errors":  [
+
+                   ],
+        "status":  "passed"
+    },
+    {
+        "path":  "preflight/Yuanbao/ui-probe.ps1",
+        "errors":  [
+
+                   ],
+        "status":  "passed"
+    },
+    {
+        "path":  "preflight/phase4-evidence/WorkBuddy-T1/ui-diagnostic-capture.ps1",
+        "errors":  [
+
+                   ],
+        "status":  "passed"
+    },
+    {
+        "path":  "preflight/phase4-evidence/WorkBuddy-T1/ui-diagnostic-uia.ps1",
+        "errors":  [
+
+                   ],
+        "status":  "passed"
+    },
+    {
+        "path":  "preflight/phase4-evidence/WorkBuddy-T1/ui-session1-click-new-task-debug.ps1",
+        "errors":  [
+
+                   ],
+        "status":  "passed"
+    },
+    {
+        "path":  "preflight/phase4-evidence/WorkBuddy-T1/ui-session1-click-new-task.ps1",
+        "errors":  [
+
+                   ],
+        "status":  "passed"
+    }
+]

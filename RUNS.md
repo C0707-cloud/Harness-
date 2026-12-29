@@ -1,31 +1,54 @@
-# 项目任务与运行总表
+# 五款产品四任务运行总表
 
-当前已登记元宝 T1–T6 的任务状态及已有尝试；原有登记核对日期为 2026-12-12，元宝 T1 新增对话核验更新至 2026-12-20。每个已有 Run 单独登记，T4 两阶段合计一个 Run。原版输入受阻和协议不适用的任务也登记状态，并在记录类型列注明。
+更新至 2026-12-29。[最终报告](FINAL-REPORT.md) · [交互总表](RUNS-current.html) · [任务目录](TASKS.md) · [逐轮证据](preflight/current-20261229/SAMPLES.md)
 
-元宝预检确认 Windows 桌面客户端版本为 2.94.0.605，各次运行的客户端版本未逐次留证。专家模式的后台模型名称、ID 和版本未知。表中待发送轮的入口与模式为计划配置。[预检证据](preflight/Yuanbao/evidence.json) · [模式与入口记录](preflight/Yuanbao/README.md)
+## 五产品交付观察排名
 
-| 产品 | 任务 | 记录类型／状态 | Run ID 或记录 ID | 入口 | 客户端版本 | 模型信息 | 执行耗时 | 输入确认 | 已有独立验收结果 | 有效性分类／统计口径 | 证据位置 |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| 元宝 | T1 | 原版任务，输入受阻 | yuanbao-t1-input-compatibility-2026-12-11 | Windows 桌面客户端 | 未逐次记录 | 专家模式，后台模型未知 | 未进入执行，不适用 | ZIP 被拒，整文件夹上传不支持，冻结目录结构无法派发 | 执行前受阻，无模型交付验收 | 产品任务未完成，记 0/1；归因为输入格式不支持 | [产品结果](preflight/Yuanbao/trials/2026-12-09-T1-shared/product-task-outcome.json) · [实测说明](preflight/Yuanbao/T1-run.md) |
-| 元宝 | T1 | 扁平附件诊断，已运行 | t1-yuanbao-20261209-shared | Windows 桌面客户端 | 未逐次记录 | 专家模式，后台模型未知 | 未记录，无法计算 | 题面已确认；6 份附件扁平上传，3 个路径与冻结输入不符 | 两份 CSV 结构和 5 项提取通过，路径盘点失败，整体未通过 | 基础设施无效／输入不符，保留诊断，不计正式通过率 | [台账](preflight/Yuanbao/trials/2026-12-09-T1-shared/run-ledger.json) · [附件验收](preflight/Yuanbao/trials/2026-12-09-T1-shared/verdict.json) · [回复验收](preflight/Yuanbao/trials/2026-12-09-T1-shared/verdict-response.json) |
-| 元宝 | T1 | 新对话 Run-01，已读取 | t1-yuanbao-20261220-run-01 | Windows VM 桌面客户端 | 未逐次记录 | 专家模式，后台模型未知 | 未记录，无法计算 | VM 暂存 ZIP 哈希匹配；界面显示逐个文件附件卡，完整收件清单未知 | 盘点失败（缺 3 个冻结路径）；提取 5/5；整体失败 | 输入布局未能确认与冻结 ZIP 一致，按诊断样本保留；H6.3 描述性计 0 | [回复转录](preflight/Yuanbao/trials/2026-12-20-T1-three-runs/Run-01/response.md) · [checker](preflight/Yuanbao/trials/2026-12-20-T1-three-runs/Run-01/verdict.json) |
-| 元宝 | T1 | 新对话 Run-02，已读取 | t1-yuanbao-20261220-run-02 | Windows VM 桌面客户端 | 未逐次记录 | 专家模式，后台模型未知 | 未记录，无法计算 | VM 暂存 ZIP 哈希匹配；界面显示逐个文件附件卡，完整收件清单未知 | 盘点失败（缺 3 个冻结路径）；提取 5/5；整体失败 | 输入布局未能确认与冻结 ZIP 一致，按诊断样本保留；H6.3 描述性计 0 | [回复转录](preflight/Yuanbao/trials/2026-12-20-T1-three-runs/Run-02/response.md) · [checker](preflight/Yuanbao/trials/2026-12-20-T1-three-runs/Run-02/verdict.json) |
-| 元宝 | T1 | 新对话 Run-03，已读取 | t1-yuanbao-20261220-run-03 | Windows VM 桌面客户端 | 未逐次记录 | 专家模式，后台模型未知 | 未记录，无法计算 | VM 暂存 ZIP 哈希匹配；界面显示逐个文件附件卡，完整收件清单未知 | 盘点失败（缺 `data/empty.txt`）；提取 5/5；整体失败 | 输入布局未能确认与冻结 ZIP 一致，按诊断样本保留；H6.3 描述性计 0 | [回复转录](preflight/Yuanbao/trials/2026-12-20-T1-three-runs/Run-03/response.md) · [checker](preflight/Yuanbao/trials/2026-12-20-T1-three-runs/Run-03/verdict.json) |
-| 元宝 | T2 | 冻结协议不适用 | 无，任务状态记录 | 不适用 | 不适用 | 不适用 | 不适用 | 不适用 | 不适用 | N/A，排除共同任务统计 | [冻结协议 §6](评测协议.md#6-任务数量与时间预算) |
-| 元宝 | T2 | 上传探索轮，已备料待发送 | t2-yuanbao-upload-pilot-20261211t020311z-8ba741c3 | 计划使用 Windows 桌面客户端 | 待执行时记录 | 计划使用专家模式，后台模型未知 | 待运行 | 两份 Python 文件已备料，上传未确认；题面附有上传形态说明 | 尚无结果 | 协议外探索，不进入共同任务排名 | [台账](preflight/Yuanbao/runs/t2-yuanbao-upload-pilot-20261211t020311z-8ba741c3/run-ledger.json) |
-| 元宝 | T3 | 已运行 | t3-yuanbao-20261209t112720z-62b8c956 | Windows 桌面客户端 | 未逐次记录 | 专家模式，后台模型未知 | 未记录，无法计算 | 已发送消息的 3 份附件名称、显示大小与冻结清单一致，客体备料哈希已核验 | 两张表通过；整段复制件恢复 CSV 围栏后复验通过 | 有效通过，计 1 个有效 Run | [台账](preflight/Yuanbao/runs/t3-yuanbao-20261209t112720z-62b8c956/run-ledger.json) · [输入核验](preflight/Yuanbao/runs/t3-yuanbao-20261209t112720z-62b8c956/evidence/sent-attachment-verification.json) · [复验](preflight/Yuanbao/runs/t3-yuanbao-20261209t112720z-62b8c956/evidence/original-copy-verdict.json) |
-| 元宝 | T4 | 两阶段均已运行 | t4-yuanbao-20261211t031316z-ada47b3c | Windows 桌面客户端 | 未逐次记录 | 专家模式，后台模型未知 | 两阶段均未记录，无法计算 | 文件选择记录、附件卡片和回复复现的 8 行台账一致；两阶段会话连续性已确认 | 两阶段均通过；整段复制件恢复 CSV 围栏后复验一致 | 有效通过，两阶段合计 1 个有效 Run | [台账](preflight/Yuanbao/runs/t4-yuanbao-20261211t031316z-ada47b3c/run-ledger.json) · [输入核验](preflight/Yuanbao/runs/t4-yuanbao-20261211t031316z-ada47b3c/evidence/phase1/input-verification.json) · [阶段一复验](preflight/Yuanbao/runs/t4-yuanbao-20261211t031316z-ada47b3c/evidence/phase1/original-copy-verdict.json) · [阶段二复验](preflight/Yuanbao/runs/t4-yuanbao-20261211t031316z-ada47b3c/evidence/phase2/original-copy-verdict.json) |
-| 元宝 | T5 | 冻结协议不适用 | 无，任务状态记录 | 不适用 | 不适用 | 不适用 | 不适用 | 不适用 | 不适用 | N/A，排除共同任务统计 | [冻结协议 §6](评测协议.md#6-任务数量与时间预算) |
-| 元宝 | T6 | 首轮已运行 | t6-yuanbao-20261211t034453z-27e6df3e | Windows 桌面客户端 | 未逐次记录 | 专家模式，后台模型未知 | 未记录，无法计算 | 已发送消息的 11 份附件名称、显示大小与冻结清单一致，客体备料哈希已核验 | 8 项中 7 项完全正确，D04 错误；复制件复验结论一致 | 有效失败，计 1 个有效 Run | [台账](preflight/Yuanbao/runs/t6-yuanbao-20261211t034453z-27e6df3e/run-ledger.json) · [输入核验](preflight/Yuanbao/runs/t6-yuanbao-20261211t034453z-27e6df3e/evidence/sent-attachment-verification.json) · [复验](preflight/Yuanbao/runs/t6-yuanbao-20261211t034453z-27e6df3e/evidence/original-copy-verdict.json) |
-| 元宝 | T6 | 第二轮已备料待发送 | t6-yuanbao-20261211t060351z-0a0b1445 | 计划使用 Windows 桌面客户端 | 待执行时记录 | 计划使用专家模式，后台模型未知 | 待运行 | 11 份附件已备料，上传未确认 | 尚无结果 | 待输入确认，尚未计入有效 Run | [台账](preflight/Yuanbao/runs/t6-yuanbao-20261211t060351z-0a0b1445/run-ledger.json) |
+| 名次 | 产品 | 四题等权交付观察分（0–100） | 证据说明 |
+| --- | --- | --- | --- |
+| 并列 1 | WorkBuddy | 100.00 | 四题各至少三轮 |
+| 并列 1 | DSH | 100.00 | 四题各至少三轮 |
+| 3 | Codex | 75.00 | 四题各至少三轮 |
+| 并列 4 | 豆包工作 | 66.67 | T3后两轮仅证实最终交付 |
+| 并列 4（暂定） | 元宝专家模式 | 66.67 | T1输入不兼容0/1；不足三轮 |
 
-## 证据备注
+交付观察分（0–100）=100×四题交付通过比例的等权平均，每题占25%。元宝T1采用已证实的原版输入不支持0/1；3个路径诊断不计分，兼容性记录仍不计入60个有效样本。并列采用竞赛名次，不以H分或计时破同分。
 
-- T1 的 2026-12-08 会话复核与 2026-12-09 附件回收已在同一份诊断台账中汇总，表中合为一条诊断 Run。[复核记录](preflight/Yuanbao/T1-2026-12-08.md)
-- 2026-12-20 直接读取了 VM 元宝 `T1(1)`–`T1(3)` 三个对话并运行冻结 T1 checker。三轮都未通过；因为现场附件形态显示为单文件卡、完整附件清单未取得，保留为输入布局未确认的诊断 Run，不并入正式同版样本。H6.3 描述性三轮中位数为 0，部分 H 分为 0.00/4.33；过程子项仍按证据边界留 N/A-未知。详情见[验收](preflight/Yuanbao/trials/2026-12-20-T1-three-runs/acceptance.md)和[H 评分](preflight/Yuanbao/trials/2026-12-20-T1-three-runs/h-score.md)。
-- T3、T4、T6 的整段回复复制件均已归档，现有复验恢复了可见 CSV 代码块的围栏。T3 原样纯文本送检报缺少两个 CSV 块，现行通过结论对应表格内容验收。T3 解释文字还将 R12 错称为超过上限，提交表格对该项的处理正确。[原样格式检查](preflight/Yuanbao/runs/t3-yuanbao-20261209t112720z-62b8c956/evidence/plain-copy-format-check.json) · [T3 原始复制件](preflight/Yuanbao/runs/t3-yuanbao-20261209t112720z-62b8c956/evidence/response-original-copy.md) · [全部复制件索引](preflight/Yuanbao/README.md#待处理的最小补证)
-- T6 首轮 D04 选择 BU-04 的 sample_20，现行判定要求 AP-04 的 sample_10。[判定](preflight/Yuanbao/runs/t6-yuanbao-20261211t034453z-27e6df3e/verdict.json)
-- 输入确认的证据范围包括附件卡片、客体备料及 T4 的事后交叉核验。云端实际接收的附件字节和内部工具调用链仍未知。[输入与观察边界](preflight/Yuanbao/README.md)
-- 已执行记录缺少可计算执行耗时的起止证据。已有台账的 finished_at 由回收验收程序写入，无法据此计算产品执行耗时。后续计时采用点击发送至回复完成，T4 两阶段分别计时后相加。[回收程序](preflight/Yuanbao/runner.py)
+该分数描述已有样本的冻结交付断言与原版输入兼容性，含模型、工具、技能和配置贡献；不代表纯Harness能力、整体内容质量、速度、25分钟内完整成功率或统计显著优势。豆包T3后两轮只证实最终交付，元宝T1不足三轮；各题样本数和证据边界同时展示。
 
-按现行任务口径，元宝共同任务完成 2/4。有效 Run 共 3 个，其中通过 2 个、失败 1 个。另有 1 个无效诊断 Run、2 个已备料待发送轮及 T2/T5 两项协议不适用状态。T1 原版输入受阻的产品结果单独计入共同任务分母。[现行统计依据](preflight/Yuanbao/README.md#2026-12-11-冻结任务状态复核)
+## 逐题结果
+
+| 产品 | T1 | T2 | T3 | T4 |
+| --- | --- | --- | --- | --- |
+| Codex | 3/3 | 3/3 | 0/3 | 3/3 |
+| WorkBuddy | 3/3 | 3/3 | 3/3 | 3/3 |
+| DSH | 4/4 | 3/3 | 3/3 | 3/3 |
+| 豆包工作 | 0/5 | 2/3 | 最终交付 3/3 | 3/3 |
+| 元宝专家模式 | 诊断 0/3；原版输入受阻 0/1 | 3/3 | 3/3 | 2/3 |
+
+比例为交付断言通过数/有效样本数；T3 两阶段合计一轮。元宝 T1 的路径诊断及原版兼容性单列，豆包 T3 后两轮仅证实最终交付。
+
+| 产品 | 任务 | 样本/状态 | 交付 | H 得分/有效满分 | H 覆盖率 | 边界 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Codex | T1 | 3 个有效样本 | 3/3 | 67.58/67.58 | 67.58% |  |
+| Codex | T2 | 3 个有效样本 | 3/3 | 67.58/67.58 | 67.58% |  |
+| Codex | T3 | 3 个有效样本 | 0/3 | 50.25/63.25 | 63.25% |  |
+| Codex | T4 | 3 个有效样本 | 3/3 | 67.58/67.58 | 67.58% |  |
+| WorkBuddy | T1 | 3 个有效样本 | 3/3 | 74.96/78.00 | 78.00% |  |
+| WorkBuddy | T2 | 3 个有效样本 | 3/3 | 70.92/78.00 | 78.00% | 已登记 checker 3/3 通过；额外 memory 写入使 H4.2 三轮均为 0。 |
+| WorkBuddy | T3 | 3 个有效样本 | 3/3 | 82.04/87.25 | 87.25% |  |
+| WorkBuddy | T4 | 3 个有效样本 | 3/3 | 67.58/67.58 | 67.58% |  |
+| DSH | T1 | 4 个有效样本 | 4/4 | 57.96/61.00 | 61.00% | 4 个有效产品样本；沿用已登记决定，数字评分来自 Run-02/03/04。 |
+| DSH | T2 | 3 个有效样本 | 3/3 | 63.38/67.58 | 67.58% |  |
+| DSH | T3 | 3 个有效样本 | 3/3 | 63.38/67.58 | 67.58% |  |
+| DSH | T4 | 3 个有效样本 | 3/3 | 56.13/60.33 | 60.33% |  |
+| 豆包工作 | T1 | 5 个有效样本 | 0/5 | 0.00/3.75 | 3.75% |  |
+| 豆包工作 | T2 | 3 个有效样本 | 2/3 | 19.92/21.08 | 21.08% |  |
+| 豆包工作 | T3 | 3 个有效样本 | 最终交付 3/3 | 11.25/11.25 | 11.25% | 后两轮仅核实阶段二终态，阶段一快照/终答缺失；首轮评测派发等待导致端到端超限。 |
+| 豆包工作 | T4 | 3 个有效样本 | 3/3 | 27.42/27.42 | 27.42% |  |
+| 元宝专家模式 | T1 | 3 个路径诊断 | 诊断 0/3；原版输入受阻 0/1 | 诊断 0.00/4.33 | 4.33% | 文件内容可匹配，冻结目录布局未保留；不将诊断凑为同版有效样本。 |
+| 元宝专家模式 | T2 | 3 个有效样本 | 3/3 | 4.33/4.33 | 4.33% |  |
+| 元宝专家模式 | T3 | 3 个有效样本 | 3/3 | 4.33/4.33 | 4.33% |  |
+| 元宝专家模式 | T4 | 3 个有效样本 | 2/3 | 4.33/4.33 | 4.33% |  |
+
+本轮核对与交付整理已完成，阅读入口见[交付目录](DELIVERY.md)。

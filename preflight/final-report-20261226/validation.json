@@ -1,0 +1,27 @@
+{
+  "schema": "final-report-validation-v1",
+  "validated_at": "2026-12-26T05:33:40.148289+00:00",
+  "status": "passed",
+  "new_product_runs": 0,
+  "checks": {
+    "upstream_hash_entries_before_and_after": 390,
+    "source_dataset_unchanged_excluding_regenerated_timestamp": true,
+    "unique_product_task_cells": 30,
+    "unique_registered_ids": 124,
+    "current_valid_samples": 60,
+    "passed": 50,
+    "failed": 10,
+    "current_diagnostics": 3,
+    "historical_extension_candidates": 8,
+    "core_cells_at_minimum": 19,
+    "interval_csv_rows": 20,
+    "local_ranking_values_present_in_locked_source": true,
+    "markdown_links_checked": 51,
+    "html_json_matches_register": true,
+    "dashboard_runtime_javascript_syntax": "passed",
+    "browser_visual_test": "not_performed_html_only_gained_report_link",
+    "report_and_merge_script_ast": "passed",
+    "frozen_cases_protocol_rubric_git_diff": "empty"
+  },
+  "scope": "Artifact, source and calculation verification; no new mechanism evidence or app execution."
+}

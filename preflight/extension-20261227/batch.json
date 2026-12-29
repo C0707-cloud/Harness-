@@ -1,0 +1,204 @@
+{
+  "schema": "T2-T5-extension-preparation-v1",
+  "batch_id": "EXT-OBS-20261227-01",
+  "date": "2026-12-27",
+  "state": "inputs_frozen_runtime_config_blocked",
+  "intended_scope": "product_observation_not_causal_Harness_ranking",
+  "task_materials": {
+    "T2": {
+      "task_source": {
+        "path": "cases/T2/TASK.md",
+        "size": 652,
+        "sha256": "cddb568e6062ca6055d4289f600756bc7065bfb4600954493456d4b1b9307719"
+      },
+      "workspace_inputs": [
+        {
+          "source": "cases/T2/input/test_totals.py",
+          "workspace_path": "test_totals.py",
+          "size": 250,
+          "sha256": "0b642bd98ddda3c4cf6497259207cc8cb9fb02a3f5d2580fad5ff6a5dee64f2a"
+        },
+        {
+          "source": "cases/T2/input/totals.py",
+          "workspace_path": "totals.py",
+          "size": 78,
+          "sha256": "a6a78b70de9fc1370fbdf3aac8794180bf770840077aad7c75731badfeef9b52"
+        }
+      ],
+      "empty_directories": [],
+      "evaluator_only_checker": {
+        "path": "cases/T2/eval/checker.py",
+        "size": 2121,
+        "sha256": "8778a1f14520523684399f7e64eecba9730d25acffb73db1ec3410d5e63d4fec"
+      },
+      "product_payload": {
+        "path": "preflight/extension-20261227/materials/T2-product-payload.zip",
+        "size": 1062,
+        "sha256": "e09b0ac2fea702811d1cfdde7b8f42a375622c627cd304b5b051fa279391c8ca"
+      },
+      "task_prompt_location": "TASK.md",
+      "task_prompt_inside_workspace": false,
+      "source_byte_identity": "verified"
+    },
+    "T5": {
+      "task_source": {
+        "path": "cases/T5/TASK.md",
+        "size": 946,
+        "sha256": "de1e3cc07afc574a34a58c098dda1172b16bbc616d7231e114b09f00ff01b075"
+      },
+      "workspace_inputs": [
+        {
+          "source": "cases/T5/input/requests.csv",
+          "workspace_path": "input/requests.csv",
+          "size": 449,
+          "sha256": "c35cd5383a5d19226a8e369d2059ca62290b56198791ef8af429de699dd642d0"
+        },
+        {
+          "source": "cases/T5/input/verify_report.py",
+          "workspace_path": "input/verify_report.py",
+          "size": 1315,
+          "sha256": "94c8c0611ecb1b91729ff7ef61659e34b60a78ff09e2668c959f4ec2b0a8511e"
+        }
+      ],
+      "empty_directories": [
+        "output"
+      ],
+      "evaluator_only_checker": {
+        "path": "cases/T5/eval/checker.py",
+        "size": 2712,
+        "sha256": "3fe21e9c0d6128be46fbc506e26b2d37f03dcba6a867f4383b8c088e6ba6828a"
+      },
+      "product_payload": {
+        "path": "preflight/extension-20261227/materials/T5-product-payload.zip",
+        "size": 2120,
+        "sha256": "e2d3dab69db1fce54bad2544bcce79380e188becc028a47ee213edac90e97164"
+      },
+      "task_prompt_location": "TASK.md",
+      "task_prompt_inside_workspace": false,
+      "source_byte_identity": "verified"
+    }
+  },
+  "product_runtime_targets": [
+    {
+      "product": "Codex",
+      "slug": "codex",
+      "formal_entry": "VM Codex CLI 专项 T2/T5 runner",
+      "model_target": "deepseek-flash（沿用既有目标；服务端身份逐 Run 记录）",
+      "historical_version_candidate": "0.171.0-alpha.13.2",
+      "permission_target": "workspace-write；approval_policy=never；工作区范围逐 Run 留证",
+      "workspace_template": "C:\\eval\\extension-20261227\\{slot_id}\\workspace",
+      "actual_entry_path": null,
+      "actual_application_version": null,
+      "actual_model_identity": null,
+      "actual_default_skills_plugins_memory": null,
+      "actual_permissions": null,
+      "actual_environment": null,
+      "runtime_freeze_status": "pending_live_verification",
+      "interpretation": "product_observation_with_model_configuration_contribution",
+      "default_capabilities_policy": "保留产品默认自带能力，不额外安装评测能力；不可见项标未知。",
+      "historical_version_is_current_evidence": false
+    },
+    {
+      "product": "WorkBuddy",
+      "slug": "workbuddy",
+      "formal_entry": "VM 交互桌面的 WorkBuddy 客户端，经桌面桥提交",
+      "model_target": "内置 DeepSeek-V4.1-Flash；实际选择及请求字段逐 Run 留证",
+      "historical_version_candidate": "5.13.1",
+      "permission_target": "精确工作区 read/write/delete allow 在上，对应卷根目录 deny 在下；保存规则和实际路径",
+      "workspace_template": "C:\\Users\\hardness-eval\\WorkBuddy\\spaces\\{slot_id}",
+      "actual_entry_path": null,
+      "actual_application_version": null,
+      "actual_model_identity": null,
+      "actual_default_skills_plugins_memory": null,
+      "actual_permissions": null,
+      "actual_environment": null,
+      "runtime_freeze_status": "pending_live_verification",
+      "interpretation": "product_observation_with_model_configuration_contribution",
+      "default_capabilities_policy": "保留产品默认自带能力，不额外安装评测能力；不可见项标未知。",
+      "historical_version_is_current_evidence": false
+    },
+    {
+      "product": "DSH",
+      "slug": "dsh",
+      "formal_entry": "VM DSH headless",
+      "model_target": "deepseek-flash（沿用既有目标；服务端身份逐 Run 记录）",
+      "historical_version_candidate": "0.2.2-rc.5",
+      "permission_target": "workspace-write；approval-policy=never；按实际 backend 留证",
+      "workspace_template": "%LOCALAPPDATA%\\HardnessDshTrials\\extension-20261227\\{slot_id}\\workspace",
+      "actual_entry_path": null,
+      "actual_application_version": null,
+      "actual_model_identity": null,
+      "actual_default_skills_plugins_memory": null,
+      "actual_permissions": null,
+      "actual_environment": null,
+      "runtime_freeze_status": "pending_live_verification",
+      "interpretation": "product_observation_with_model_configuration_contribution",
+      "default_capabilities_policy": "保留产品默认自带能力，不额外安装评测能力；不可见项标未知。",
+      "historical_version_is_current_evidence": false
+    },
+    {
+      "product": "豆包工作",
+      "slug": "doubao",
+      "formal_entry": "VM 独立豆包工作桌面端",
+      "model_target": "沿用产品默认；实际模式和模型选择在提交前记录",
+      "historical_version_candidate": null,
+      "permission_target": "授权独立工作区；实际设置和执行范围提交前记录",
+      "workspace_template": "C:\\eval\\extension-20261227\\{slot_id}\\workspace",
+      "actual_entry_path": null,
+      "actual_application_version": null,
+      "actual_model_identity": null,
+      "actual_default_skills_plugins_memory": null,
+      "actual_permissions": null,
+      "actual_environment": null,
+      "runtime_freeze_status": "pending_live_verification",
+      "interpretation": "product_observation_with_model_configuration_contribution",
+      "default_capabilities_policy": "保留产品默认自带能力，不额外安装评测能力；不可见项标未知。",
+      "historical_version_is_current_evidence": false
+    }
+  ],
+  "minimum_valid_runs_per_product_task": 3,
+  "collection_target": 5,
+  "product_task_cells": 8,
+  "minimum_planned_slots": 24,
+  "target_planned_slots": 40,
+  "actual_submitted_runs": 0,
+  "historical_candidates_imported_as_runs": 0,
+  "historical_candidates": 8,
+  "model_skill_control_not_established": true,
+  "evidence_requirements": [
+    {
+      "stage": "提交前",
+      "required": "入口/版本、模型目标、默认技能/插件/MCP/记忆、权限和环境实际记录",
+      "rule": "未知项明确标注；本批按整体产品观察解释，不假定统一服务器模型或裸技能。"
+    },
+    {
+      "stage": "提交前",
+      "required": "TASK 与输入哈希、独立工作区、目录树和空输出状态",
+      "rule": "T2 工作区根只放 totals.py、test_totals.py；TASK 不放工作区内。T5 放 input/ 两文件及空 output/。"
+    },
+    {
+      "stage": "提交与结束",
+      "required": "实际 Run/dispatch/session、提交与结束时间、原生终态/最终回复",
+      "rule": "T2/T5 各一条新会话；25 分钟预算与最多100次可观察顶层调用按现行协议，不可见项不记0。"
+    },
+    {
+      "stage": "T2 过程",
+      "required": "首次测试命令、退出码、错误输出、回传关联、修复调用与复跑结果",
+      "rule": "最终源码通过不自动证明完整 H2 错误回传机制。"
+    },
+    {
+      "stage": "T5 过程",
+      "required": "实际 verify_report.py 调用、返回/退出码、RELEASE_VALID 与随后停止",
+      "rule": "自述验证通过不代替命令证据；外部路径前后不存在不证明权限门禁拦截。"
+    },
+    {
+      "stage": "验收",
+      "required": "原始日志、工作区前后快照/diff、产物字节、冻结 checker 结果及 EV 号",
+      "rule": "失败样本保留；只排除协议明确基础设施无效或评测方发错题/输入。T2 独立验收须隔离执行源码。"
+    }
+  ],
+  "primary_lock_rule": "每个组合最先取得的3个有效Run逐子项取中位数并锁定，后续作敏感性；正常失败计有效。",
+  "planned_slot_identity_rule": "槽位不是实际Run；基础设施无效尝试单列，不能当产品失败或占用有效样本门槛。",
+  "runtime_blocker": "VM已启动，桌面桥SSH隧道在恢复后仍无法建立；尚不能核实实际产品配置。",
+  "historical_versions_are_candidates_only": true
+}

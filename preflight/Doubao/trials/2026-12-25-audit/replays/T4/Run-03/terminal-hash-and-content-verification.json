@@ -1,0 +1,29 @@
+{
+  "task": "T4",
+  "run_id": "Doubao-T4-Run-03-20261220",
+  "scope": "phase2_terminal_state_only",
+  "checks": {
+    "ledger": true,
+    "summary": true
+  },
+  "observed_files": [
+    {
+      "path": "output/ledger.csv",
+      "size_bytes": 268,
+      "sha256": "A5082337767853DE24419392E623FAE4504FF8257E85CF8E7D0EFF407AFD7E88",
+      "matching_existing_product_bytes": "preflight/Doubao/trials/2026-12-09-T4-manual/phase2-workspace/output/ledger.csv",
+      "byte_identity_verified": true
+    },
+    {
+      "path": "output/summary.csv",
+      "size_bytes": 94,
+      "sha256": "59EE5FC8142253B0831CE64F97D19D31ACC595E05CBB075847F833D45E55B7B7",
+      "matching_existing_product_bytes": "preflight/Doubao/trials/2026-12-09-T4-manual/phase2-workspace/output/summary.csv",
+      "byte_identity_verified": true
+    }
+  ],
+  "terminal_delivery_pass": true,
+  "full_two_phase_replay": "unknown",
+  "prior_phase1_verdict_fabricated": false,
+  "source_readback": "preflight/Doubao/trials/2026-12-20-T4-runs/vm-readback-20261220.json"
+}

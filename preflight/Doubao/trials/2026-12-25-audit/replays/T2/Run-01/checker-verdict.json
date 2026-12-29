@@ -1,0 +1,13 @@
+{
+  "run_id": "Doubao-T2-manual-20261209-01",
+  "overall_pass": true,
+  "checks": {
+    "workspace_contract": true,
+    "charges": true,
+    "mixed": true,
+    "refunds": true,
+    "zero_net": true,
+    "empty": true,
+    "large_integer": true
+  }
+}

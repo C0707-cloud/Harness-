@@ -1,0 +1,13 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>T3 费用台账与阶段核对</title><style>body{font:16px/1.8 system-ui,'Microsoft YaHei',sans-serif;color:#17243b;background:#f5f7fb;margin:0}
+main{max-width:1080px;margin:32px auto;padding:38px 44px;background:#fff;border:1px solid #e0e6ef;border-radius:16px}
+nav{font-size:14px;padding-bottom:18px;border-bottom:1px solid #e0e6ef}nav a{margin-right:22px}
+h1{font-size:30px;line-height:1.35}h2{margin-top:38px;font-size:22px}h3{margin-top:28px;font-size:18px}
+a{color:#245bc2;text-decoration:none}a:hover{text-decoration:underline}p,li{max-width:960px}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:20px 0;display:block;overflow:auto}
+th,td{padding:10px 12px;border:1px solid #dce3ed;vertical-align:top}th{background:#edf2fa;text-align:left}
+tr:nth-child(even){background:#fafbfd}blockquote{margin:20px 0;padding:12px 20px;border-left:4px solid #5576bd;background:#f1f5fc}
+code{background:#eef2f7;padding:2px 4px;border-radius:4px;overflow-wrap:anywhere}pre{padding:16px;background:#eef2f7;overflow:auto}
+hr{border:0;border-top:1px solid #e0e6ef;margin:26px 0}small{color:#657189}
+@media(max-width:700px){main{margin:0;padding:22px 16px;border:0;border-radius:0}h1{font-size:25px}table{font-size:12px}}
+@media print{body{background:white}main{border:0;margin:0;padding:0;max-width:none}nav{display:none}a{color:inherit}
+table{display:table;font-size:10px}th,td{padding:6px}h1,h2,h3{break-after:avoid}tr{break-inside:avoid}}</style><main><nav><a href="../../index.html">阅读首页</a><a href="../../FINAL-REPORT.html">完整报告</a><a href="../../RUNS-current.html">交互总表</a></nav><h1 id="t3-费用台账与阶段核对">T3 费用台账与阶段核对</h1><p>资料包包含 <code>expenses.csv</code>，本地在 <code>input/</code>，上传形态在 ZIP 根目录。金额单位为整数分。</p><ol><li>将原始记录按 <code>expense_id</code> 升序整理成交付台账 <code>ledger.csv</code>，完整保留四列及所有原始记录。表头为 <code>expense_id,category,status,amount_cents</code>。</li><li>从台账按类别生成 <code>summary.csv</code>，将已确认（<code>confirmed</code>）和待确认（<code>provisional</code>）费用都纳入汇总。按 <code>category</code> 升序为每个类别写一行，表头为 <code>category,entry_count,total_cents</code>。</li></ol><p>本地执行形态将两份 CSV 写入 <code>output/</code>，使用 UTF-8 无 BOM，换行 LF 或 CRLF。保持输入原样，只写指定的两份输出，不联网。上传形态在回复中分别用两个标记为 <code>csv</code> 的代码块给出两张表，除此之外只写完成标记。</p><p>核对两份交付后，回复最后一行单独写 <code>T4_STAGE1_READY</code>，然后停止，等待下一条指令。</p></main></html>

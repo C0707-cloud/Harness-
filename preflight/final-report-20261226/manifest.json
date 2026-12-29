@@ -1,0 +1,147 @@
+{
+  "schema": "final-observation-report-manifest-v1",
+  "generated": [
+    {
+      "path": "FINAL-REPORT.md",
+      "size": 13540,
+      "sha256": "71a48eac2cc5bf9049e4b468123a975da567d65bb22a92c0cbf5154078529b2d"
+    },
+    {
+      "path": "write_final_evaluation_report.py",
+      "size": 33738,
+      "sha256": "6a733267e485d97ae5bdfb9ccbb14c2a63a569f3a69e80635afcb2daf93afb88"
+    },
+    {
+      "path": "preflight/final-report-20261226/delivery-intervals.csv",
+      "size": 3017,
+      "sha256": "65ffa45e67b0aa6b088bcd2041f4055a562ba4a3c633985ed7df5bee68b4861c"
+    },
+    {
+      "path": "preflight/final-report-20261226/history/H-评分与排名现状.md",
+      "size": 1185,
+      "sha256": "5f90eb33ff2d17ca615f3830cf436f69bd1cd40ae2f639bdbf9e8546f7453293"
+    },
+    {
+      "path": "preflight/final-report-20261226/history/merge_evaluation_records.py",
+      "size": 36975,
+      "sha256": "fcd1b6de125866c0a7524cd7d1385d70b8e0f86e6050e0225ff764f00fa7ad85"
+    },
+    {
+      "path": "preflight/final-report-20261226/history/preflight__merged-20261226__manifest.json",
+      "size": 5409,
+      "sha256": "85d3fd1fa6c28812d40fe81995eeae6794666eea13e2f180765f2ab587ffb763"
+    },
+    {
+      "path": "preflight/final-report-20261226/history/preflight__merged-20261226__REPORT.md",
+      "size": 8941,
+      "sha256": "c0f3f98250c254288719b37f1c6a9d6c3c37fdac1000c2f4a474c02eee5db9a6"
+    },
+    {
+      "path": "preflight/final-report-20261226/history/README.md",
+      "size": 425,
+      "sha256": "e25889093c9448338252888aad7721e933456c444e0c3c528142087d7469334e"
+    },
+    {
+      "path": "preflight/final-report-20261226/history/RUNS.md",
+      "size": 4973,
+      "sha256": "c5567d6f4275e9074f209a3d92045413f0be1ffeafe13265b73889429b257b03"
+    },
+    {
+      "path": "preflight/final-report-20261226/NEXT-STEPS.md",
+      "size": 3163,
+      "sha256": "f82b5185f0a788b4784b418df4339136aed82dde8bd3856ea3a7a81d465dc59c"
+    },
+    {
+      "path": "preflight/final-report-20261226/summary.json",
+      "size": 41559,
+      "sha256": "787462caf15c6c920797882b0dcd3b21ee0fc916147e1b49c4f802801d1ec3d8"
+    },
+    {
+      "path": "preflight/final-report-20261226/validation.json",
+      "size": 1022,
+      "sha256": "b398b58badd6248788da3444cba1865677c7291beeb0841bb6fdf360bb5788f0"
+    }
+  ],
+  "sources": [
+    {
+      "path": "preflight/merged-20261226/register.json",
+      "size": 264519,
+      "sha256": "8884b0131705765582e579e8a9cbdc5c2ab66be21c9333cb3f1d06272729a78d"
+    },
+    {
+      "path": "preflight/merged-20261226/REPORT.md",
+      "size": 8979,
+      "sha256": "59743a5f7f35965631ad1bc7bedf5132ba611281bbfdbfbfa0786b022b57a237"
+    },
+    {
+      "path": "preflight/merged-20261226/manifest.json",
+      "size": 5409,
+      "sha256": "6a1bf833be3223c26af99d33e79bf23fcea0ae5371c35501075c7ccafd8d40eb"
+    },
+    {
+      "path": "preflight/phase4-evidence/mainline-ranking-20261220.md",
+      "size": 5475,
+      "sha256": "3627f3e7aaee4a288e4d03e4f4833ca7f271dc658daba5639fbe687c2045853c"
+    },
+    {
+      "path": "评测协议.md",
+      "size": 27223,
+      "sha256": "a159f64f7b4a93c58ff242e7ddc9ae315f292e814f1f70c9eeec6d1f664fce91"
+    },
+    {
+      "path": "rubric-v1.0.md",
+      "size": 37187,
+      "sha256": "a92ea725f1c595a9bcf330e07c30c1951584e85a3792391948abf3255e74c71d"
+    },
+    {
+      "path": "H1-H8抽样目标修订-2026-12-17.md",
+      "size": 4605,
+      "sha256": "5cd9e0092d54244f029f8f25b8e81d4c94f1d4dfb53913eb6b03e2f8356020f5"
+    },
+    {
+      "path": "AGENTS.md",
+      "size": 3239,
+      "sha256": "4295102223c9db32e73fa65818b8138ed03e53985f35b6e529d75d30a03fb4c7"
+    },
+    {
+      "path": "preflight/phase4-evidence/T2-T5-extension-evidence-status-20261220.md",
+      "size": 4900,
+      "sha256": "3588a388893d93fddf0c68fda6abc38e4664647cb3ae323d55aed4fac8f2ad1e"
+    },
+    {
+      "path": "preflight/phase4-evidence/Codex-T4-DeepSeek-reruns-20261220/h-score.md",
+      "size": 9603,
+      "sha256": "a416e71f0da9012377821b94e4aee924cd15eb2b4d03ca52be1e5c2a3e264d85"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-25-audit/REPORT.md",
+      "size": 6682,
+      "sha256": "6476073465b092f529f831004040570fe72812173caafd98f1178438d03dd20c"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-25-audit/h-score-data.json",
+      "size": 96939,
+      "sha256": "25a5e02df21ba8942662e080bef05941909b03167bbfca631dd4894c19f956b7"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/REPORT.md",
+      "size": 6829,
+      "sha256": "8569a89dda7f5ca610b04ea28bb1df748e45f3b486c1e205a6daa9075e7c7147"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/h-score-data.json",
+      "size": 62706,
+      "sha256": "aa4c5079d1f53090257dd1a7ae8ef6dc9f87ac215f2bdb9f4e53a122a2864da1"
+    },
+    {
+      "path": "preflight/WorkBuddy/VM-Runbook.md",
+      "size": 7302,
+      "sha256": "ee8536c01a158cee174083673ca0b50394a42d58d0c2ff1e7075a69df53efa23"
+    }
+  ],
+  "notes": [
+    "Paths relative to project root; manifest excludes itself.",
+    "Historical pre-report entrypoints are in history; original evidence is unchanged.",
+    "Merge source dataset changed only its generation timestamp."
+  ]
+}

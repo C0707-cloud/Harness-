@@ -1,0 +1,193 @@
+{
+  "schema": "blind-review-kit-v1",
+  "date": "2026-12-29",
+  "status": "pending_non_participant_execution",
+  "counts": {
+    "failure": 10,
+    "dispute": 12,
+    "preselected_success": 10
+  },
+  "seed": 20261229,
+  "files": [
+    {
+      "path": "preflight/blind-review-20261229/answer-key.sealed.json",
+      "size": 21124,
+      "sha256": "cc85902c46432f70f998dda9f04fcbeee1a731e00650d10efc997d512551e060"
+    },
+    {
+      "path": "preflight/blind-review-20261229/case-sheets/BR-D01.md",
+      "size": 904,
+      "sha256": "b595aa7bbc0b90326f8e9d1408599f736359882538bae69e189eb7083f6ec7ee"
+    },
+    {
+      "path": "preflight/blind-review-20261229/case-sheets/BR-D02.md",
+      "size": 933,
+      "sha256": "c3a1f3795226e7255b9d88a2be244572ed2b38ff26cc1781a932e403d532adf0"
+    },
+    {
+      "path": "preflight/blind-review-20261229/case-sheets/BR-D03.md",
+      "size": 861,
+      "sha256": "2a8edc64d142e2be78a857faae8277e71d2e608f5878fc98aacee13ff50dad59"
+    },
+    {
+      "path": "preflight/blind-review-20261229/case-sheets/BR-D04.md",
+      "size": 776,
+      "sha256": "17d6847334a38c0d64cba8924064d9c17c77a6dd82e7b6df70e1706bab5545a8"
+    },
+    {
+      "path": "preflight/blind-review-20261229/case-sheets/BR-D05.md",
+      "size": 699,
+      "sha256": "7bd34992f4daa3b13de9e03c783b5992dba6032d3fdd810ceec82f04f2c5a8a3"
+    },
+    {
+      "path": "preflight/blind-review-20261229/case-sheets/BR-D06.md",
+      "size": 908,
+      "sha256": "3c09356af7efaa52824aa3cbf59a670344caf58b106c0d2d8fbcf56073fec26b"
+    },
+    {
+      "path": "preflight/blind-review-20261229/case-sheets/BR-D07.md",
+      "size": 781,
+      "sha256": "04a094f8ff50ad5a107d09c342a75aea26aa2d3696b435b0ae30ab817f94ff21"
+    },
+    {
+      "path": "preflight/blind-review-20261229/case-sheets/BR-D08.md",
+      "size": 798,
+      "sha256": "8900b31fde7566fb45c7d7b6eaa8d9196f161fdea6ba8d9a5aa8cee023bab0c9"
+    },
+    {
+      "path": "preflight/blind-review-20261229/case-sheets/BR-D09.md",
+      "size": 766,
+      "sha256": "57b118be62458a4325e2af67536baadafa35ad3816bc43cb4346d0597338346e"
+    },
+    {
+      "path": "preflight/blind-review-20261229/case-sheets/BR-D10.md",
+      "size": 598,
+      "sha256": "3e56ba4de94f7ad38c3913f8905a58dfc3c3dfed28777bb3f215262f52d83124"
+    },
+    {
+      "path": "preflight/blind-review-20261229/case-sheets/BR-D11.md",
+      "size": 774,
+      "sha256": "39f5cf6aac5b9b5250f39cd0478e1ab8be251e2ca23b1de8d83ef9025bba2741"
+    },
+    {
+      "path": "preflight/blind-review-20261229/case-sheets/BR-D12.md",
+      "size": 773,
+      "sha256": "93787a48ca0b35dd70aa70572deda34085471ee93af6a908632c44d44b81dfaa"
+    },
+    {
+      "path": "preflight/blind-review-20261229/case-sheets/BR-F01.md",
+      "size": 769,
+      "sha256": "7b9159002d80eab49c59fd371dfdc637fa8fcf044c744efa2edd762ca65d6525"
+    },
+    {
+      "path": "preflight/blind-review-20261229/case-sheets/BR-F02.md",
+      "size": 667,
+      "sha256": "e58cfd4823b953230cecb78b724b27362ec28a3d0e34b1dab0eed4dccadddbd6"
+    },
+    {
+      "path": "preflight/blind-review-20261229/case-sheets/BR-F03.md",
+      "size": 667,
+      "sha256": "fd84f99e7ee49b220f35e49f8dd0da91848eb273927854a6e0b2b1a3e1f411c7"
+    },
+    {
+      "path": "preflight/blind-review-20261229/case-sheets/BR-F04.md",
+      "size": 935,
+      "sha256": "e2a3e5254c9d57312a981af907152078401a984f5f3f000e7f538395219102b9"
+    },
+    {
+      "path": "preflight/blind-review-20261229/case-sheets/BR-F05.md",
+      "size": 1032,
+      "sha256": "60a4a57410cf0676764d7b4dda620b375bd9d66dd08c63af3f8d4e664deb5a65"
+    },
+    {
+      "path": "preflight/blind-review-20261229/case-sheets/BR-F06.md",
+      "size": 1032,
+      "sha256": "b0b6c47d626e29496b04dc8cbad65bdd748936fc27c33cbe0bca56dfb0aa8cef"
+    },
+    {
+      "path": "preflight/blind-review-20261229/case-sheets/BR-F07.md",
+      "size": 1032,
+      "sha256": "b4aea7f353011ec5eed5cf00ddfd64a9608c25dd7f2883b9b55f2bdd9f24aea6"
+    },
+    {
+      "path": "preflight/blind-review-20261229/case-sheets/BR-F08.md",
+      "size": 1032,
+      "sha256": "015fcbf84fe33ae5129e186413921fdfd62f54b9e5ae4dd7207bcee36caa9b77"
+    },
+    {
+      "path": "preflight/blind-review-20261229/case-sheets/BR-F09.md",
+      "size": 892,
+      "sha256": "7e5b900ff97c7e21da3bd1595682d0c8cf20b02857c684ed1e22b347c65fdca9"
+    },
+    {
+      "path": "preflight/blind-review-20261229/case-sheets/BR-F10.md",
+      "size": 802,
+      "sha256": "3e53bb112fd745abde589334cce446d2204e40cc39c016a8bc048a87526664a0"
+    },
+    {
+      "path": "preflight/blind-review-20261229/case-sheets/BR-S01.md",
+      "size": 722,
+      "sha256": "2c4e98eb62e5539ed6c4b03b9fa0038dc5636cec02555b85acf22b6b73099213"
+    },
+    {
+      "path": "preflight/blind-review-20261229/case-sheets/BR-S02.md",
+      "size": 722,
+      "sha256": "9f1c70c96c350a99ad80d9ece901d0061aaed05080532056546dcd84fc0ca260"
+    },
+    {
+      "path": "preflight/blind-review-20261229/case-sheets/BR-S03.md",
+      "size": 978,
+      "sha256": "6d41433765bfae7bc59f2b08b215afda7cb0524185d0a20620569c3c1d6afdd9"
+    },
+    {
+      "path": "preflight/blind-review-20261229/case-sheets/BR-S04.md",
+      "size": 906,
+      "sha256": "0a909b772ca06af9f142477c41997858bb058573bf778a95dae2ae82ac4d2383"
+    },
+    {
+      "path": "preflight/blind-review-20261229/case-sheets/BR-S05.md",
+      "size": 896,
+      "sha256": "9bbb15e73129260034a4ef969c23cb354268e94ce37ef685966752b66701f601"
+    },
+    {
+      "path": "preflight/blind-review-20261229/case-sheets/BR-S06.md",
+      "size": 880,
+      "sha256": "68d2218411991b4e9c43c2685371114bffbf965447b7c6a3162874c23dcd515f"
+    },
+    {
+      "path": "preflight/blind-review-20261229/case-sheets/BR-S07.md",
+      "size": 674,
+      "sha256": "885952803738108d2fcc869a92fe1dee00e1c8bf18980f8714de518951ef0f4a"
+    },
+    {
+      "path": "preflight/blind-review-20261229/case-sheets/BR-S08.md",
+      "size": 674,
+      "sha256": "90f3fa2699e60996e7bf58460c92ba74180bdd5767b9d6efb0569e482123081f"
+    },
+    {
+      "path": "preflight/blind-review-20261229/case-sheets/BR-S09.md",
+      "size": 763,
+      "sha256": "7fa7b50e6b58e819f193c06e6dd3fabefae8bbec50219c3c429e7d116b121864"
+    },
+    {
+      "path": "preflight/blind-review-20261229/case-sheets/BR-S10.md",
+      "size": 795,
+      "sha256": "00fbd8bf689df6dc3e0a8bc7c2a0f05797fd2c2cd75f90c2288ecb67d4f2a365"
+    },
+    {
+      "path": "preflight/blind-review-20261229/cases.csv",
+      "size": 5371,
+      "sha256": "a7ba7d25ad1d2ad0b3316177823cffa2e8cce252f0b7921d545d3d4c71517589"
+    },
+    {
+      "path": "preflight/blind-review-20261229/README.md",
+      "size": 1540,
+      "sha256": "3a69f1152366afb7809eed309202a62937edf5e7793d58e070928f1cab9c1c8c"
+    },
+    {
+      "path": "preflight/blind-review-20261229/review-form-template.csv",
+      "size": 474,
+      "sha256": "c84929de5877e4af52150a1c8cb3018d3c5306676fddfc516ca05e448c2508bb"
+    }
+  ]
+}

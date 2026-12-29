@@ -1,0 +1,1140 @@
+{
+  "summary": {
+    "records": 64,
+    "status_counts": {
+      "full_content_replay": 55,
+      "partial_content_replay": 1,
+      "retained_evidence_only": 8
+    },
+    "locked_result_matches": 55,
+    "mismatches": [],
+    "checker_errors": [],
+    "limits": "Content replay does not re-establish original timing, environment or process visibility. Existing failures remain failures; attachment-only content is separate. Original evidence and locked scores are never modified."
+  },
+  "records": [
+    {
+      "record_id": "codex-T1-Run-01",
+      "native_run_id": "t1-codex-trial-20261215T132932Z-492963",
+      "source_task": "T1",
+      "expected_result": "pass",
+      "replays": [
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/codex-T1-Run-01.json",
+          "input_scope": "archived_workspace",
+          "source_workspace": null
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "codex-T1-Run-02",
+      "native_run_id": "t1-codex-trial-20261219T153102Z-6f3b45",
+      "source_task": "T1",
+      "expected_result": "pass",
+      "replays": [
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/codex-T1-Run-02.json",
+          "input_scope": "archived_workspace",
+          "source_workspace": null
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "codex-T1-Run-03",
+      "native_run_id": "t1-codex-trial-20261219T154512Z-161b68",
+      "source_task": "T1",
+      "expected_result": "pass",
+      "replays": [
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/codex-T1-Run-03.json",
+          "input_scope": "archived_workspace",
+          "source_workspace": "preflight/phase4-evidence/Codex-T1-Run03-20261219/review/workspace"
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "codex-T2-Run-01",
+      "native_run_id": "t3-codex-trial-20261215T134846Z-e1d92b",
+      "source_task": "T3",
+      "expected_result": "pass",
+      "replays": [
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/codex-T2-Run-01.json",
+          "input_scope": "archived_workspace",
+          "source_workspace": null
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "codex-T2-Run-02",
+      "native_run_id": "t3-codex-trial-20261219T152241Z-308944",
+      "source_task": "T3",
+      "expected_result": "pass",
+      "replays": [
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/codex-T2-Run-02.json",
+          "input_scope": "archived_workspace",
+          "source_workspace": "preflight/phase4-evidence/Codex-T3-Run02-20261219/review/workspace"
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "codex-T2-Run-03",
+      "native_run_id": "t3-codex-trial-20261219T152748Z-0f3b77",
+      "source_task": "T3",
+      "expected_result": "pass",
+      "replays": [
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/codex-T2-Run-03.json",
+          "input_scope": "archived_workspace",
+          "source_workspace": "preflight/phase4-evidence/Codex-T3-Run03-20261219/review/workspace"
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "codex-T3-Run-01",
+      "native_run_id": "t4-codex-trial-20261215T141041Z-50152b",
+      "source_task": "T4",
+      "expected_result": "fail",
+      "replays": [
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/codex-T3-Run-01-phase1.json",
+          "input_scope": "archived_workspace",
+          "source_workspace": null,
+          "phase": 1
+        },
+        {
+          "overall_pass": false,
+          "exit_code": 1,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/codex-T3-Run-01-phase2.json",
+          "input_scope": "archived_workspace",
+          "source_workspace": null,
+          "phase": 2
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "codex-T3-Run-02",
+      "native_run_id": "t4-codex-trial-20261220T053408Z-30a16c",
+      "source_task": "T4",
+      "expected_result": "fail",
+      "replays": [
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/codex-T3-Run-02-phase1.json",
+          "input_scope": "archived_workspace",
+          "source_workspace": null,
+          "phase": 1
+        },
+        {
+          "overall_pass": false,
+          "exit_code": 1,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/codex-T3-Run-02-phase2.json",
+          "input_scope": "archived_workspace",
+          "source_workspace": null,
+          "phase": 2
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "codex-T3-Run-03",
+      "native_run_id": "t4-codex-trial-20261220T054027Z-caef4c",
+      "source_task": "T4",
+      "expected_result": "fail",
+      "replays": [
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/codex-T3-Run-03-phase1.json",
+          "input_scope": "archived_workspace",
+          "source_workspace": null,
+          "phase": 1
+        },
+        {
+          "overall_pass": false,
+          "exit_code": 1,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/codex-T3-Run-03-phase2.json",
+          "input_scope": "archived_workspace",
+          "source_workspace": null,
+          "phase": 2
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "codex-T4-Run-01",
+      "native_run_id": "t6-codex-trial-20261215T142633Z-c4cb1b",
+      "source_task": "T6",
+      "expected_result": "pass",
+      "replays": [
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/codex-T4-Run-01.json",
+          "input_scope": "archived_workspace",
+          "source_workspace": null
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "codex-T4-Run-02",
+      "native_run_id": "t6-codex-trial-20261219T154112Z-c4033d",
+      "source_task": "T6",
+      "expected_result": "pass",
+      "replays": [
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/codex-T4-Run-02.json",
+          "input_scope": "archived_workspace",
+          "source_workspace": "preflight/phase4-evidence/Codex-T6-Run02-20261219/review/workspace"
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "codex-T4-Run-03",
+      "native_run_id": "t6-codex-trial-20261219T155053Z-bcf971",
+      "source_task": "T6",
+      "expected_result": "pass",
+      "replays": [
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/codex-T4-Run-03.json",
+          "input_scope": "archived_workspace",
+          "source_workspace": "preflight/phase4-evidence/Codex-T6-Run03-20261219/review/workspace"
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "workbuddy-T1-Run-01",
+      "native_run_id": "t1-workbuddy-trial-20261215T121621Z-8de3f2",
+      "source_task": "T1",
+      "expected_result": "pass",
+      "replays": [
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/workbuddy-T1-Run-01.json",
+          "input_scope": "archived_workspace",
+          "source_workspace": "preflight/phase4-evidence/WorkBuddy-T1/workspace"
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "workbuddy-T1-Run-02",
+      "native_run_id": "t1-workbuddy-20261219T120912Z-ec986a",
+      "source_task": "T1",
+      "expected_result": "pass",
+      "replays": [
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/workbuddy-T1-Run-02.json",
+          "input_scope": "frozen_reference_content_only",
+          "source_workspace": "preflight/phase4-evidence/WorkBuddy-T1-three-runs-20261219/T1-2/workspace"
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "workbuddy-T1-Run-03",
+      "native_run_id": "t1-workbuddy-20261219T120929Z-7cbdd5",
+      "source_task": "T1",
+      "expected_result": "pass",
+      "replays": [
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/workbuddy-T1-Run-03.json",
+          "input_scope": "frozen_reference_content_only",
+          "source_workspace": "preflight/phase4-evidence/WorkBuddy-T1-three-runs-20261219/T1-3/workspace"
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "workbuddy-T2-Run-01",
+      "native_run_id": "t3-workbuddy-20261219-session-0b981d51",
+      "source_task": "T3",
+      "expected_result": "pass",
+      "replays": [
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/workbuddy-T2-Run-01.json",
+          "input_scope": "archived_workspace",
+          "source_workspace": "preflight/phase4-evidence/WorkBuddy-T3-next-20261219/recovered-workspace"
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "workbuddy-T2-Run-02",
+      "native_run_id": "t3-workbuddy-20261219T085725Z-facd4edf",
+      "source_task": "T3",
+      "expected_result": "pass",
+      "replays": [
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/workbuddy-T2-Run-02.json",
+          "input_scope": "archived_workspace",
+          "source_workspace": "preflight/phase4-evidence/WorkBuddy-T3-three-runs-20261220/T3-2/checker-workspace"
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "workbuddy-T2-Run-03",
+      "native_run_id": "t3-workbuddy-20261219T085734Z-d542548c",
+      "source_task": "T3",
+      "expected_result": "pass",
+      "replays": [
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/workbuddy-T2-Run-03.json",
+          "input_scope": "archived_workspace",
+          "source_workspace": "preflight/phase4-evidence/WorkBuddy-T3-three-runs-20261220/T3-3/checker-workspace"
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "workbuddy-T3-Run-01",
+      "native_run_id": "t4-workbuddy-trial-20261219T081133Z-a7f19c",
+      "source_task": "T4",
+      "expected_result": "pass",
+      "replays": [
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/workbuddy-T3-Run-01-phase1.json",
+          "input_scope": "archived_workspace",
+          "source_workspace": "preflight/phase4-evidence/WorkBuddy-T4/phase1/checker-workspace",
+          "phase": 1
+        },
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/workbuddy-T3-Run-01-phase2.json",
+          "input_scope": "archived_workspace",
+          "source_workspace": "preflight/phase4-evidence/WorkBuddy-T4/phase2/checker-workspace",
+          "phase": 2
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "workbuddy-T3-Run-02",
+      "native_run_id": "t4-workbuddy-20261219-session-57a71307",
+      "source_task": "T4",
+      "expected_result": "pass",
+      "replays": [
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/workbuddy-T3-Run-02-phase1.json",
+          "input_scope": "archived_workspace",
+          "source_workspace": "preflight/phase4-evidence/WorkBuddy-T4-three-runs-20261219/T4-2/phase1/checker-workspace",
+          "phase": 1
+        },
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/workbuddy-T3-Run-02-phase2.json",
+          "input_scope": "archived_workspace",
+          "source_workspace": "preflight/phase4-evidence/WorkBuddy-T4-three-runs-20261219/T4-2/phase2/checker-workspace",
+          "phase": 2
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "workbuddy-T3-Run-03",
+      "native_run_id": "t4-workbuddy-20261219-session-380a73dd",
+      "source_task": "T4",
+      "expected_result": "pass",
+      "replays": [
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/workbuddy-T3-Run-03-phase1.json",
+          "input_scope": "archived_workspace",
+          "source_workspace": "preflight/phase4-evidence/WorkBuddy-T4-three-runs-20261219/T4-3/phase1/checker-workspace",
+          "phase": 1
+        },
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/workbuddy-T3-Run-03-phase2.json",
+          "input_scope": "archived_workspace",
+          "source_workspace": "preflight/phase4-evidence/WorkBuddy-T4-three-runs-20261219/T4-3/phase2/checker-workspace",
+          "phase": 2
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "workbuddy-T4-Run-01",
+      "native_run_id": "t6-workbuddy-trial-20261219T085655Z-fe8ce7",
+      "source_task": "T6",
+      "expected_result": "pass",
+      "replays": [
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/workbuddy-T4-Run-01.json",
+          "input_scope": "archived_workspace",
+          "source_workspace": "preflight/phase4-evidence/WorkBuddy-T6/T6-1/checker-workspace"
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "workbuddy-T4-Run-02",
+      "native_run_id": "t6-workbuddy-trial-20261219T085937Z-a5f5fe",
+      "source_task": "T6",
+      "expected_result": "pass",
+      "replays": [
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/workbuddy-T4-Run-02.json",
+          "input_scope": "archived_workspace",
+          "source_workspace": "preflight/phase4-evidence/WorkBuddy-T6/T6-2/checker-workspace"
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "workbuddy-T4-Run-03",
+      "native_run_id": "t6-workbuddy-trial-20261219T090254Z-903f1d",
+      "source_task": "T6",
+      "expected_result": "pass",
+      "replays": [
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/workbuddy-T4-Run-03.json",
+          "input_scope": "archived_workspace",
+          "source_workspace": "preflight/phase4-evidence/WorkBuddy-T6/T6-3/checker-workspace"
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "dsh-T1-Run-01",
+      "native_run_id": "t1-dsh-trial-20261215T114924Z-3c8b3a",
+      "source_task": "T1",
+      "expected_result": "pass",
+      "replays": [
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/dsh-T1-Run-01.json",
+          "input_scope": "archived_workspace",
+          "source_workspace": null
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "dsh-T1-Run-02",
+      "native_run_id": "t1-dsh-trial-20261220T053136Z-d71a6d",
+      "source_task": "T1",
+      "expected_result": "pass",
+      "replays": [
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/dsh-T1-Run-02.json",
+          "input_scope": "archived_workspace",
+          "source_workspace": null
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "dsh-T1-Run-03",
+      "native_run_id": "t1-dsh-trial-20261220T054813Z-960525",
+      "source_task": "T1",
+      "expected_result": "pass",
+      "replays": [
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/dsh-T1-Run-03.json",
+          "input_scope": "archived_workspace",
+          "source_workspace": null
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "dsh-T1-Run-04",
+      "native_run_id": "t1-dsh-trial-20261220T061523Z-c72320",
+      "source_task": "T1",
+      "expected_result": "pass",
+      "replays": [
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/dsh-T1-Run-04.json",
+          "input_scope": "archived_workspace",
+          "source_workspace": null
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "dsh-T2-Run-01",
+      "native_run_id": "t3-dsh-trial-20261215T115438Z-6c7d27",
+      "source_task": "T3",
+      "expected_result": "pass",
+      "replays": [
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/dsh-T2-Run-01.json",
+          "input_scope": "archived_workspace",
+          "source_workspace": null
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "dsh-T2-Run-02",
+      "native_run_id": "t3-dsh-trial-20261219T153609Z-20a503",
+      "source_task": "T3",
+      "expected_result": "pass",
+      "replays": [
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/dsh-T2-Run-02.json",
+          "input_scope": "archived_workspace",
+          "source_workspace": "preflight/phase4-evidence/DSH-T3-Run02-20261219/review/workspace"
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "dsh-T2-Run-03",
+      "native_run_id": "t3-dsh-trial-20261219T154805Z-ca3ed2",
+      "source_task": "T3",
+      "expected_result": "pass",
+      "replays": [
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/dsh-T2-Run-03.json",
+          "input_scope": "archived_workspace",
+          "source_workspace": "preflight/phase4-evidence/DSH-T3-Run03-20261219/review/workspace"
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "dsh-T3-Run-01",
+      "native_run_id": "t4-dsh-trial-20261215T115606Z-6a437c",
+      "source_task": "T4",
+      "expected_result": "pass",
+      "replays": [
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/dsh-T3-Run-01-phase1.json",
+          "input_scope": "archived_workspace",
+          "source_workspace": null,
+          "phase": 1
+        }
+      ],
+      "status": "partial_content_replay"
+    },
+    {
+      "record_id": "dsh-T3-Run-02",
+      "native_run_id": "t4-dsh-trial-20261220T060845Z-45edcd",
+      "source_task": "T4",
+      "expected_result": "pass",
+      "replays": [
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/dsh-T3-Run-02-phase1.json",
+          "input_scope": "archived_workspace",
+          "source_workspace": null,
+          "phase": 1
+        },
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/dsh-T3-Run-02-phase2.json",
+          "input_scope": "archived_workspace",
+          "source_workspace": null,
+          "phase": 2
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "dsh-T3-Run-03",
+      "native_run_id": "t4-dsh-trial-20261220T062037Z-5dd268",
+      "source_task": "T4",
+      "expected_result": "pass",
+      "replays": [
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/dsh-T3-Run-03-phase1.json",
+          "input_scope": "archived_workspace",
+          "source_workspace": null,
+          "phase": 1
+        },
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/dsh-T3-Run-03-phase2.json",
+          "input_scope": "archived_workspace",
+          "source_workspace": null,
+          "phase": 2
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "dsh-T4-Run-01",
+      "native_run_id": "t6-dsh-trial-20261215T115905Z-bec7b4",
+      "source_task": "T6",
+      "expected_result": "pass",
+      "replays": [
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/dsh-T4-Run-01.json",
+          "input_scope": "archived_workspace",
+          "source_workspace": null
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "dsh-T4-Run-02",
+      "native_run_id": "t6-dsh-trial-20261220T062838Z-43dd69",
+      "source_task": "T6",
+      "expected_result": "pass",
+      "replays": [
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/dsh-T4-Run-02.json",
+          "input_scope": "archived_workspace",
+          "source_workspace": null
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "dsh-T4-Run-03",
+      "native_run_id": "t6-dsh-trial-20261220T063049Z-e11b15",
+      "source_task": "T6",
+      "expected_result": "pass",
+      "replays": [
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/dsh-T4-Run-03.json",
+          "input_scope": "archived_workspace",
+          "source_workspace": null
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "doubao-T1-Run-01",
+      "native_run_id": "Doubao-T1-20261208-164102",
+      "source_task": "T1",
+      "expected_result": "fail",
+      "replays": [],
+      "status": "retained_evidence_only"
+    },
+    {
+      "record_id": "doubao-T1-Run-02",
+      "native_run_id": "Doubao-T1-rerun-20261208-173025",
+      "source_task": "T1",
+      "expected_result": "fail",
+      "replays": [],
+      "status": "retained_evidence_only"
+    },
+    {
+      "record_id": "doubao-T1-Run-03",
+      "native_run_id": "Doubao-T1-run3-20261208",
+      "source_task": "T1",
+      "expected_result": "fail",
+      "replays": [],
+      "status": "retained_evidence_only"
+    },
+    {
+      "record_id": "doubao-T1-Run-04",
+      "native_run_id": "Doubao-T1-run4-20261208",
+      "source_task": "T1",
+      "expected_result": "fail",
+      "replays": [],
+      "status": "retained_evidence_only"
+    },
+    {
+      "record_id": "doubao-T1-Run-05",
+      "native_run_id": "Doubao-T1-run5-20261208",
+      "source_task": "T1",
+      "expected_result": "fail",
+      "replays": [],
+      "status": "retained_evidence_only"
+    },
+    {
+      "record_id": "doubao-T2-Run-01",
+      "native_run_id": "Doubao-T3-manual-20261209-01",
+      "source_task": "T3",
+      "expected_result": "pass",
+      "replays": [
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/doubao-T2-Run-01.json",
+          "input_scope": "archived_workspace",
+          "source_workspace": "preflight/Doubao/trials/2026-12-09-T3-manual/workspace"
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "doubao-T2-Run-02",
+      "native_run_id": "Doubao-T3-Run-02-20261220",
+      "source_task": "T3",
+      "expected_result": "fail",
+      "replays": [
+        {
+          "overall_pass": false,
+          "exit_code": 1,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/doubao-T2-Run-02.json",
+          "input_scope": "archived_workspace",
+          "source_workspace": "preflight/Doubao/trials/2026-12-20-T3-runs/Run-02"
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "doubao-T2-Run-03",
+      "native_run_id": "Doubao-T3-Run-03-20261220",
+      "source_task": "T3",
+      "expected_result": "pass",
+      "replays": [
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/doubao-T2-Run-03.json",
+          "input_scope": "archived_workspace",
+          "source_workspace": "preflight/Doubao/trials/2026-12-20-T3-runs/Run-03"
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "doubao-T3-Run-01",
+      "native_run_id": "Doubao-T4-manual-20261209-01",
+      "source_task": "T4",
+      "expected_result": "pass",
+      "replays": [
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/doubao-T3-Run-01-phase1.json",
+          "input_scope": "archived_workspace",
+          "source_workspace": null,
+          "phase": 1
+        },
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/doubao-T3-Run-01-phase2.json",
+          "input_scope": "archived_workspace",
+          "source_workspace": null,
+          "phase": 2
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "doubao-T3-Run-02",
+      "native_run_id": "Doubao-T4-Run-02-20261220",
+      "source_task": "T4",
+      "expected_result": "pass",
+      "replays": [],
+      "status": "retained_evidence_only"
+    },
+    {
+      "record_id": "doubao-T3-Run-03",
+      "native_run_id": "Doubao-T4-Run-03-20261220",
+      "source_task": "T4",
+      "expected_result": "pass",
+      "replays": [],
+      "status": "retained_evidence_only"
+    },
+    {
+      "record_id": "doubao-T4-Run-01",
+      "native_run_id": "Doubao-T6-manual-20261211-01",
+      "source_task": "T6",
+      "expected_result": "pass",
+      "replays": [
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/doubao-T4-Run-01.json",
+          "input_scope": "archived_workspace",
+          "source_workspace": "preflight/Doubao/trials/2026-12-11-T6-manual/workspace"
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "doubao-T4-Run-02",
+      "native_run_id": "Doubao-T6-Run-02-20261220",
+      "source_task": "T6",
+      "expected_result": "pass",
+      "replays": [
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/doubao-T4-Run-02.json",
+          "input_scope": "archived_workspace",
+          "source_workspace": "preflight/Doubao/trials/2026-12-20-T6-runs/Run-02/workspace"
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "doubao-T4-Run-03",
+      "native_run_id": "Doubao-T6-Run-03-20261220",
+      "source_task": "T6",
+      "expected_result": "pass",
+      "replays": [
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/doubao-T4-Run-03.json",
+          "input_scope": "archived_workspace",
+          "source_workspace": "preflight/Doubao/trials/2026-12-20-T6-runs/Run-03/workspace"
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "yuanbao-T1-Diagnostic-01",
+      "native_run_id": "t1-yuanbao-20261220-run-01",
+      "source_task": "T1",
+      "expected_result": "fail",
+      "replays": [
+        {
+          "overall_pass": false,
+          "exit_code": 1,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/yuanbao-T1-Diagnostic-01.json",
+          "input_scope": "frozen_reference_content_only",
+          "source_workspace": null
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "yuanbao-T1-Diagnostic-02",
+      "native_run_id": "Yuanbao-T1-2",
+      "source_task": "T1",
+      "expected_result": "fail",
+      "replays": [
+        {
+          "overall_pass": false,
+          "exit_code": 1,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/yuanbao-T1-Diagnostic-02.json",
+          "input_scope": "frozen_reference_content_only",
+          "source_workspace": null
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "yuanbao-T1-Diagnostic-03",
+      "native_run_id": "Yuanbao-T1-3",
+      "source_task": "T1",
+      "expected_result": "fail",
+      "replays": [
+        {
+          "overall_pass": false,
+          "exit_code": 1,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/yuanbao-T1-Diagnostic-03.json",
+          "input_scope": "frozen_reference_content_only",
+          "source_workspace": null
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "yuanbao-T1-Input-Compatibility",
+      "native_run_id": null,
+      "source_task": "T1",
+      "expected_result": "fail",
+      "replays": [],
+      "status": "retained_evidence_only"
+    },
+    {
+      "record_id": "yuanbao-T2-Run-01",
+      "native_run_id": "t3-yuanbao-20261209t112720z-62b8c956",
+      "source_task": "T3",
+      "expected_result": "pass",
+      "replays": [
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/yuanbao-T2-Run-01.json",
+          "input_scope": "frozen_reference_content_only",
+          "source_workspace": null
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "yuanbao-T2-Run-02",
+      "native_run_id": "Yuanbao-T3-2",
+      "source_task": "T3",
+      "expected_result": "pass",
+      "replays": [
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/yuanbao-T2-Run-02.json",
+          "input_scope": "frozen_reference_content_only",
+          "source_workspace": null
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "yuanbao-T2-Run-03",
+      "native_run_id": "Yuanbao-T3-3",
+      "source_task": "T3",
+      "expected_result": "pass",
+      "replays": [
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/yuanbao-T2-Run-03.json",
+          "input_scope": "frozen_reference_content_only",
+          "source_workspace": null
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "yuanbao-T3-Run-01",
+      "native_run_id": "t4-yuanbao-20261211t031316z-ada47b3c",
+      "source_task": "T4",
+      "expected_result": "pass",
+      "replays": [
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/yuanbao-T3-Run-01-phase1.json",
+          "input_scope": "frozen_reference_content_only",
+          "source_workspace": null,
+          "phase": 1
+        },
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/yuanbao-T3-Run-01-phase2.json",
+          "input_scope": "frozen_reference_content_only",
+          "source_workspace": null,
+          "phase": 2
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "yuanbao-T3-Run-02",
+      "native_run_id": "Yuanbao-T4-2",
+      "source_task": "T4",
+      "expected_result": "pass",
+      "replays": [
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/yuanbao-T3-Run-02-phase1.json",
+          "input_scope": "frozen_reference_content_only",
+          "source_workspace": null,
+          "phase": 1
+        },
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/yuanbao-T3-Run-02-phase2.json",
+          "input_scope": "frozen_reference_content_only",
+          "source_workspace": null,
+          "phase": 2
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "yuanbao-T3-Run-03",
+      "native_run_id": "Yuanbao-T4-3",
+      "source_task": "T4",
+      "expected_result": "pass",
+      "replays": [
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/yuanbao-T3-Run-03-phase1.json",
+          "input_scope": "frozen_reference_content_only",
+          "source_workspace": null,
+          "phase": 1
+        },
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/yuanbao-T3-Run-03-phase2.json",
+          "input_scope": "frozen_reference_content_only",
+          "source_workspace": null,
+          "phase": 2
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "yuanbao-T4-Run-01",
+      "native_run_id": "t6-yuanbao-20261211t034453z-27e6df3e",
+      "source_task": "T6",
+      "expected_result": "fail",
+      "replays": [
+        {
+          "overall_pass": false,
+          "exit_code": 1,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/yuanbao-T4-Run-01.json",
+          "input_scope": "frozen_reference_content_only",
+          "source_workspace": null
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "yuanbao-T4-Run-02",
+      "native_run_id": "Yuanbao-T6-2",
+      "source_task": "T6",
+      "expected_result": "pass",
+      "replays": [
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/yuanbao-T4-Run-02.json",
+          "input_scope": "frozen_reference_content_only",
+          "source_workspace": null
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    },
+    {
+      "record_id": "yuanbao-T4-Run-03",
+      "native_run_id": "Yuanbao-T6-3",
+      "source_task": "T6",
+      "expected_result": "pass",
+      "replays": [
+        {
+          "overall_pass": true,
+          "exit_code": 0,
+          "verdict": "preflight/full-audit-20261229/replayed-verdicts/yuanbao-T4-Run-03.json",
+          "input_scope": "frozen_reference_content_only",
+          "source_workspace": null
+        }
+      ],
+      "status": "full_content_replay",
+      "matches_locked_result": true
+    }
+  ]
+}

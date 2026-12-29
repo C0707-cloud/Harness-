@@ -1,0 +1,53 @@
+[
+  {
+    "path": ".dsh-preflight-runtime/node_modules/@anthropic-ai/sdk/src/tsconfig.json",
+    "kind": "json_parse",
+    "line": 2
+  },
+  {
+    "path": ".dsh-preflight-runtime/node_modules/openai/src/tsconfig.json",
+    "kind": "json_parse",
+    "line": 2
+  },
+  {
+    "path": ".dsh-preflight-runtime/node_modules/protobufjs/tsconfig.json",
+    "kind": "json_parse",
+    "line": 6
+  },
+  {
+    "path": ".dsh-preflight-runtime/node_modules/web-streams-polyfill/dist/types/tsdoc-metadata.json",
+    "kind": "json_parse",
+    "line": 1
+  },
+  {
+    "path": "preflight/phase4-run-register-20261216.csv",
+    "kind": "csv_row_width_variance",
+    "width_counts": {
+      "11": 38,
+      "14": 2,
+      "15": 8
+    }
+  },
+  {
+    "path": "preflight/phase4-evidence/Codex-T1-Run02-20261219/review/raw/codex-cli.jsonl",
+    "kind": "jsonl_parse",
+    "bad_lines": [
+      8,
+      9
+    ],
+    "bad_line_count": 2,
+    "nonempty_lines": 23
+  },
+  {
+    "path": "preflight/phase4-evidence/Codex-T1-Run02-20261219/review/raw/native-session.jsonl",
+    "kind": "jsonl_parse",
+    "bad_lines": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "bad_line_count": 4,
+    "nonempty_lines": 75
+  }
+]

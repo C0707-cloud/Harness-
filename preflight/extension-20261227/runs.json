@@ -1,0 +1,6 @@
+{
+  "batch_id": "EXT-OBS-20261227-01",
+  "submitted_runs": [],
+  "valid_run_count": 0,
+  "note": "计划槽位不等于 Run。只有真正提交后才登记实际 Run/dispatch/session；当前未提交。"
+}

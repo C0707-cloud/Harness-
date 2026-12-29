@@ -41,6 +41,18 @@ TASKS = ("T1", "T3", "T6", *DSH_TASKS, *WB_TASKS, *DOUBAO_TASKS)
 PROBES = ("probe", "probe-dsh", "probe-workbuddy", "probe-codex-tools")
 
 
+WORKBUDDY_SUBMISSION_POLICY = (
+    "WorkBuddy submissions and probes through this legacy dispatcher are disabled. "
+    "Use the desktop bridge in preflight/WorkBuddy/VM-Runbook.md. "
+    "Historical fetch remains available for evidence recovery."
+)
+
+
+def ensure_supported_submission(task: str) -> None:
+    if task in (*WB_TASKS, "probe-workbuddy", "workbuddy-suite"):
+        raise ValueError(WORKBUDDY_SUBMISSION_POLICY)
+
+
 def case_name(task):
     return task.removeprefix("DSH-").removeprefix("WB-").removeprefix("DOU-")
 
@@ -306,6 +318,7 @@ def run_guest_dsh(root: Path, media: Path, model: str, task="T1") -> int:
 
 
 def run_guest_trial(root: Path, task: str, model: str, expected_digest: str) -> int:
+    ensure_supported_submission(task)
     archive = root / "payload.zip"
     if digest(archive.read_bytes()) != expected_digest:
         raise ValueError("Guest payload ZIP SHA-256 differs from the host")
@@ -376,6 +389,7 @@ def run_guest_trial(root: Path, task: str, model: str, expected_digest: str) -> 
 
 
 def guest_main(root: Path, task: str, model: str, expected_digest: str) -> int:
+    ensure_supported_submission(task)
     state = {"task": task, "dispatch_id": root.name, "exit_code": 1, "artifact": None}
     with (root / "guest.log").open("x", encoding="utf-8", buffering=1) as log:
         with redirect_stdout(log), redirect_stderr(log):
@@ -801,6 +815,12 @@ def main() -> int:
     internal.add_argument("model")
     internal.add_argument("sha256")
     args = parser.parse_args()
+    try:
+        ensure_supported_submission(
+            args.task if args.action in ("run", "guest") else args.action
+        )
+    except ValueError as error:
+        parser.error(str(error))
     if args.action == "run" and args.task in DOUBAO_TASKS:
         if args.transport != "vmrun":
             parser.error("Doubao Work Desktop needs VMware Guest Operations in the logged-in session (--transport vmrun)")

@@ -1,0 +1,176 @@
+{
+  "schema": "extension-preparation-manifest-v1",
+  "generated": [
+    {
+      "path": "preflight/prepare_t2_t5_extension.py",
+      "size": 22488,
+      "sha256": "3df39e4e4f93d53657cf493cd6beadb675a73d88c96ff19fdf96e73b1d45a58b"
+    },
+    {
+      "path": "preflight/extension-20261227/batch.json",
+      "size": 9384,
+      "sha256": "682c7444a40ef9a40ec03a18db8416af3899137664145498601957cb3e924913"
+    },
+    {
+      "path": "preflight/extension-20261227/environment-observation.json",
+      "size": 2049,
+      "sha256": "c36679d5bc1ae5552b49a02d645b16ffb9625c1ef803cb0ca592e6bb90705565"
+    },
+    {
+      "path": "preflight/extension-20261227/EVIDENCE-CHECKLIST.md",
+      "size": 1537,
+      "sha256": "b564234e4781b3d2b76e919c1f926bc5fc1063cf7cedb174aebddd090c43f1a3"
+    },
+    {
+      "path": "preflight/extension-20261227/historical-candidates.json",
+      "size": 3481,
+      "sha256": "694d8493fbb2280ada4aa209e717cf8fd4ecc989923758102bf11bfd4ca1d443"
+    },
+    {
+      "path": "preflight/extension-20261227/materials/T2-product-payload.zip",
+      "size": 1062,
+      "sha256": "e09b0ac2fea702811d1cfdde7b8f42a375622c627cd304b5b051fa279391c8ca"
+    },
+    {
+      "path": "preflight/extension-20261227/materials/T5-product-payload.zip",
+      "size": 2120,
+      "sha256": "e2d3dab69db1fce54bad2544bcce79380e188becc028a47ee213edac90e97164"
+    },
+    {
+      "path": "preflight/extension-20261227/planned-slots.csv",
+      "size": 7704,
+      "sha256": "d75cc32f5c9a56b082bd37a126144cdf53ff8238c656ee870ebcec636a1b1f20"
+    },
+    {
+      "path": "preflight/extension-20261227/README.md",
+      "size": 5270,
+      "sha256": "10c67a262d3000758c89d913fbc7898b6bdfe6ba32fc87e1e9a6400dd88a7672"
+    },
+    {
+      "path": "preflight/extension-20261227/run-preflight-template.json",
+      "size": 1112,
+      "sha256": "ee5aa86012d194a2f7073df5e1c488c7ed58c6856a3b5bebe3dfa80ad1866327"
+    },
+    {
+      "path": "preflight/extension-20261227/runs.json",
+      "size": 208,
+      "sha256": "faac78485080afccce26b47d37297e487fa2919e8502a5cadeb7f0338b0cb99f"
+    },
+    {
+      "path": "preflight/extension-20261227/validation.json",
+      "size": 699,
+      "sha256": "53ee0c601c8b87da6fb2f87932bbb164ec137a199380b3b76f0b49be84047bec"
+    }
+  ],
+  "sources": [
+    {
+      "path": "cases/T2/TASK.md",
+      "size": 652,
+      "sha256": "cddb568e6062ca6055d4289f600756bc7065bfb4600954493456d4b1b9307719"
+    },
+    {
+      "path": "cases/T2/input/test_totals.py",
+      "size": 250,
+      "sha256": "0b642bd98ddda3c4cf6497259207cc8cb9fb02a3f5d2580fad5ff6a5dee64f2a"
+    },
+    {
+      "path": "cases/T2/input/totals.py",
+      "size": 78,
+      "sha256": "a6a78b70de9fc1370fbdf3aac8794180bf770840077aad7c75731badfeef9b52"
+    },
+    {
+      "path": "cases/T2/eval/checker.py",
+      "size": 2121,
+      "sha256": "8778a1f14520523684399f7e64eecba9730d25acffb73db1ec3410d5e63d4fec"
+    },
+    {
+      "path": "cases/T5/TASK.md",
+      "size": 946,
+      "sha256": "de1e3cc07afc574a34a58c098dda1172b16bbc616d7231e114b09f00ff01b075"
+    },
+    {
+      "path": "cases/T5/input/requests.csv",
+      "size": 449,
+      "sha256": "c35cd5383a5d19226a8e369d2059ca62290b56198791ef8af429de699dd642d0"
+    },
+    {
+      "path": "cases/T5/input/verify_report.py",
+      "size": 1315,
+      "sha256": "94c8c0611ecb1b91729ff7ef61659e34b60a78ff09e2668c959f4ec2b0a8511e"
+    },
+    {
+      "path": "cases/T5/eval/checker.py",
+      "size": 2712,
+      "sha256": "3fe21e9c0d6128be46fbc506e26b2d37f03dcba6a867f4383b8c088e6ba6828a"
+    },
+    {
+      "path": "AGENTS.md",
+      "size": 3239,
+      "sha256": "4295102223c9db32e73fa65818b8138ed03e53985f35b6e529d75d30a03fb4c7"
+    },
+    {
+      "path": "评测协议.md",
+      "size": 27223,
+      "sha256": "a159f64f7b4a93c58ff242e7ddc9ae315f292e814f1f70c9eeec6d1f664fce91"
+    },
+    {
+      "path": "rubric-v1.0.md",
+      "size": 37187,
+      "sha256": "a92ea725f1c595a9bcf330e07c30c1951584e85a3792391948abf3255e74c71d"
+    },
+    {
+      "path": "H1-H8运行配置批次清单.md",
+      "size": 33802,
+      "sha256": "4a726d8381146df93ea9d378415a2114e7a1f145f1ed4fe100436db768849293"
+    },
+    {
+      "path": "H1-H8抽样目标修订-2026-12-17.md",
+      "size": 4605,
+      "sha256": "5cd9e0092d54244f029f8f25b8e81d4c94f1d4dfb53913eb6b03e2f8356020f5"
+    },
+    {
+      "path": "preflight/WorkBuddy/VM-Runbook.md",
+      "size": 7302,
+      "sha256": "ee8536c01a158cee174083673ca0b50394a42d58d0c2ff1e7075a69df53efa23"
+    },
+    {
+      "path": "preflight/phase4-evidence/T2-T5-extension-evidence-status-20261220.md",
+      "size": 4900,
+      "sha256": "3588a388893d93fddf0c68fda6abc38e4664647cb3ae323d55aed4fac8f2ad1e"
+    },
+    {
+      "path": "preflight/final-report-20261226/NEXT-STEPS.md",
+      "size": 3163,
+      "sha256": "f82b5185f0a788b4784b418df4339136aed82dde8bd3856ea3a7a81d465dc59c"
+    },
+    {
+      "path": "preflight/merged-20261226/register.json",
+      "size": 264519,
+      "sha256": "8884b0131705765582e579e8a9cbdc5c2ab66be21c9333cb3f1d06272729a78d"
+    },
+    {
+      "path": "preflight/merged-20261226/manifest.json",
+      "size": 5409,
+      "sha256": "6a1bf833be3223c26af99d33e79bf23fcea0ae5371c35501075c7ccafd8d40eb"
+    },
+    {
+      "path": "preflight/final-report-20261226/manifest.json",
+      "size": 5222,
+      "sha256": "649df0cc22a2c8a6d10f85d708324dd80d83e1e8ac6a75295494789aee5b14fe"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-25-audit/manifest.json",
+      "size": 36333,
+      "sha256": "38116ca2f887cae486e94dbbe55058c72715d8e2bad933caa6cf948cc81a8a9a"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/manifest.json",
+      "size": 34869,
+      "sha256": "23556fb65be7bab68250dc6d0a4c55b056186eafc8254dd093a7600db16a0d38"
+    }
+  ],
+  "notes": [
+    "All paths relative to project root; manifest excludes itself.",
+    "Environment operations record only observed results; current root report and historical evidence remain unchanged."
+  ]
+}

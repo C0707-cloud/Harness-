@@ -1,0 +1,6 @@
+rank,product,score,score_exact,provisional,T1,T2,T3,T4
+1,WorkBuddy,100.00,1,False,3/3,3/3,3/3,3/3
+1,DSH,100.00,1,False,4/4,3/3,3/3,3/3
+3,Codex,75.00,3/4,False,3/3,3/3,0/3,3/3
+4,豆包工作,66.67,2/3,False,0/5,2/3,3/3,3/3
+4,元宝专家模式,66.67,2/3,True,0/1 (input incompatible),3/3,3/3,2/3

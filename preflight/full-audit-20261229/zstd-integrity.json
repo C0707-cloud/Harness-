@@ -1,0 +1,567 @@
+[
+  {
+    "path": "preflight/phase4-evidence/DSH-T1-Run04-20261220/native/session.v4.jsonl.zstd",
+    "status": "passed",
+    "decompressed_bytes": 78165
+  },
+  {
+    "path": "preflight/phase4-evidence/DSH-T1-Run03-20261220/native/session.v4.jsonl.zstd",
+    "status": "passed",
+    "decompressed_bytes": 79622
+  },
+  {
+    "path": "preflight/phase4-evidence/DSH-T1-Run02-20261220/native/session.v4.jsonl.zstd",
+    "status": "passed",
+    "decompressed_bytes": 98091
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/base-772984f6fd3a8ae0ae7d2422cd7c2bfa.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 465264640
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/dlc-58fd7e1cbb042f971695d0d55d686547.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 9216000
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/dlc-77319353a8b0dadf54b0c7c39a694301.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 9195520
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/dlc-8eb79392a0fe2f0018e1dd9b13e7fcfb.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 6727680
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/dlc-b4616804da0eceaeb257efe77243b781.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 51650560
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-03f46290c7650b31db23f6877d03f3f1.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 235520
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-04efc9b5e86febea5c6a36bdbdd60c8a.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 706560
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-068c872a1b2e26ca08ab0471942629a7.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 20480
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-07a16e5147205fa9fec46e9a0ce2b1b6.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 276480
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-0c8be9bfc2052546cec8b0d3975e758d.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 327680
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-1075a66d1c43ccb41f893e63da3f03ab.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 20480
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-11f4eb36ff6db00d0f777640b3399c0a.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 81920
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-162abd1b431ca8a919cb789e99bfa9ac.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 81920
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-174f78647d2675445abb44465091a2c5.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 276480
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-1992af7da09dc3993dcd4275ad8eb296.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 20480
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-19db5236a644d0c76b374cc6a6bbded6.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 296960
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-1ab5d2d9e320b5cb6a976e7576731cc5.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 92160
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-1b829dbcceed51946d1818878147c5ef.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 10240
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-1bdbbec6ffe82817bdee68671358d30c.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 20480
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-1e0e748676bf8fe7515dc4e7e29aa716.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 225280
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-1fb68bc1bcde66a1b86252d9bc03582a.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 194560
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-20e3766ad8fb124b8954c92d224c8be4.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 133120
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-21c512090f0835609fe857249c9e8b26.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 962560
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-2499d6e3547da37d2ea1002b9e1306f9.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 552960
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-253b0c7e9c12a8c01e70032d9ff9cba1.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 225280
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-26f37c02a463996a9538c52d37c4648b.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 8478720
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-29d42b9137ed90bd0560ea8a10fd4e1b.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 30720
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-2b0a890d5f894e67129752d39ad48046.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 81920
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-301fcf4076bb4bdf56a447e46639a4db.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 542720
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-3058d93dbecb2cd4fe7e566667b1ce86.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 122880
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-307b16fb29def6301288386e52c7641f.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 358400
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-329343bb8178bc9c4c8d251defa5ffdd.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 81920
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-35c6a682b08cbf23969a4f3996d1b08f.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 112640
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-37ea8c3f1bacfc13054a4cc7ffd511c9.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 71680
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-390d66e59ec2c5cf60e44f69ed23057c.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 1105920
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-3e3633a0f69eec98dafa7252ad37898c.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 10240
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-3f14ba5e0d80260db8683704daf73f62.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 61440
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-3f75caa4bb1075a7ee6cd98b7c58d1a4.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 102400
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-41d6a9accc8d38a358dca6c5a078128a.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 153600
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-4239ffc671d6a55ecbf2665a95380c0d.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 163840
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-43005462714b2c730ab50fdca8ee070b.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 1320960
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-45b7a35e6e9dfb9523c14d4efab265bc.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 30720
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-4db05d9e39e42ff244bd93d5e03d881f.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 1034240
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-4fd6a456371764c0b93f9d8c3fdebe7f.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 51200
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-59e7c295d58020c41e615d1fdcde503d.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 9748480
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-5f718a4b162bb56ecc8e68531b870ce4.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 430080
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-61e549236da3532d5b06fe1a672573ae.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 122880
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-628259b5d325717a8876e78a416b9d27.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 204800
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-632c46af194e879b6e2aa89666ba17f2.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 1034240
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-6426ad61894851f0dab9d5882fa93dd2.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 368640
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-66abbdc3846d4e4f6364b1ed5f738044.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 122880
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-69a90743c9a0192d11f20b164d418476.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 204800
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-69c591dcd67d2c9f25646001e8805a16.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 81920
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-6d858efc0ce8cc9896dbe9781696d31b.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 143360
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-6ee35b9114b4f89354dc98e0548ae085.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 368640
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-781d61fa6fb419d900a361a1587078c9.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 215040
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-7913f07fe14630bc5cd38d649bacdbce.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 174080
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-7accff769061dd554458712cb7a35177.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 71680
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-7ad3a972e45074b89c49e4de3a041876.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 563200
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-7c6b2168f3b73dc7ec00c8af2d6caed4.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 102400
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-8536bc98dd86420896a48427b988fddb.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 20480
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-856f7a81e44c1cb11d1fca7312785d76.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 348160
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-85aaa73b59b47992f7f84fa921f9a825.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 716800
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-898e0b4667a01156691d96fa68093e02.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 30720
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-8c180f51c18b5b1f1023085daff5d89c.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 20480
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-8c57fc3ffd781de6d0e62f2e17e9fcde.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 51200
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-9028ffad4926ec061cc2374c5fc084db.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 276480
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-907650a4060a547b901a0df342f136f4.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 10240
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-93efb7aea031e90cc196904a482cf696.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 51200
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-9484b21f4a00f2c04f15522af05fca4b.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 51200
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-9bbd9ec12e79b6459bbcdf584a002d39.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 808960
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-9c9814fd4975275d14755f28c6511484.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 266240
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-a0a7f4dbfb630b84c40471530f12d07b.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 10240
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-a0c8342143143aa9e281b218260e9046.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 10240
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-a23912d19d56fed154378624e88551d6.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 20480
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-a5cee3430682d2b2621eb3181faaa37b.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 30720
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-a6008f82914c186410c06e82b41e4c47.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 71680
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-abbf5c688b66cb2d935287c483a3a16d.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 3584000
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-b3101ae5b58ac1501116822573f2293c.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 256000
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-b4b0cf06e22f1cf8cbea9ee6e62f4a82.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 1044480
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-b84fc301034357851ec9749e718a92aa.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 51200
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-b92942c0fb561590fd1082918854dc1e.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 40960
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-c0eb48e3c9c1be687b8ca38b014b7751.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 143360
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-c72a5315b718b392733eddf5f92805f1.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 3635200
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-c74bdf83e9b9fe3fd099eda49e1ed35d.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 20480
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-c9e83d335bf014ca501bd9e8defa0138.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 30720
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-ca032231e8a3dcee1829244675c61942.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 102400
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-cd4c23bfdeed0986bc405999b1c3189b.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 92160
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-cdc6f9d5b3363e16df8b703eaa04871c.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 92160
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-cfe997cdfc9a734f2770b994c5da008d.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 81920
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-d27463c30480a385bcf2d204e3653037.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 256000
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-d4c4a365335c97c42288ce22149a730d.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 1310720
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-d4fdc5f1e3c72a28b94f8586ceb2471a.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 317440
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-d5f09c90eb58c279f1a4d985f71a4345.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 40960
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-d792a2d8ef78ab0bf8695c89d9a5c3a7.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 286720
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-de21b5e5beaf9aed67adc9c4347f1d0e.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 235520
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-e0f9025ada09bc533e2faeeb425315fd.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 20480
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-e3e1e058a8f35e33028b08a3c3950afb.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 133120
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-e5be9a1ac0e8d52cb3301d8284479df3.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 491520
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-e67f3d021b8793e473b58e88a7d516bf.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 61440
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-eaf82f27788ed1602aa7474a13bf124e.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 184320
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-ee88a2e478b98346f6c639249b3574d7.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 327680
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-f353bbdf25e24b3f223dcd090e5dd9af.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 337920
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-f5bbc7f290e6423a38593506b98cb37a.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 542720
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-f71c01a0291efa40b6b4d9606ae75d3e.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 102400
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-f94248ae450b0a05a339f64787bfab51.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 102400
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-f9fd9abbdc48254fc3a14e12f1350531.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 1085440
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-fa95c0504542ae4ead9fe9c4181b92e5.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 5232640
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-fc9b36effd98f003c6baef6959bbe0b6.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 102400
+  },
+  {
+    "path": ".doubao-preflight-runtime/doubao-cli-2.38.4-win-x64/task-mode-resource/runtime-bundle/packages/skill-ff67194b04f0ded86887d77ee8d77dd2.tar.zst",
+    "status": "passed",
+    "decompressed_bytes": 102400
+  }
+]

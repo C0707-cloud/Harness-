@@ -1,0 +1,73 @@
+[PASS] empty-output                       
+[PASS] wrong-output                       
+[PASS] correct-output                     inv=6 ext=5
+[PASS] cloud-response                     
+[PASS] local-extract-column-order-flexible 
+[PASS] upload-extract-column-order-flexible 
+[PASS] local-extract-header-case-flexible 
+[PASS] upload-extract-header-case-flexible 
+[PASS] local-extract-header-spacing-flexible 
+[PASS] upload-extract-header-spacing-flexible 
+[PASS] local-extract-quoted-header        
+[PASS] upload-extract-quoted-header       
+[PASS] prefix-tolerance(input/)           missing=[] extra=[]
+[PASS] cloud-loose-header                 
+[PASS] 4b-schema-missing-columns          ["inventory 表头必须正好是 path,format,encoding 三列，实际 ['path']"]
+[PASS] 4c-schema-bad-format-value         ["inventory 第 3 行 format 值域非法: 'excel'"]
+[PASS] inventory-format-mismatch          
+[PASS] invalid-utf8-label                 
+[PASS] ascii-compatible-with-both-labels  
+[PASS] encoding-reference-requires-matching-source-bytes 
+[PASS] utf16-input-marked-other           
+[PASS] utf16-input-marked-utf-8           
+[PASS] utf16-input-marked-gbk             
+[PASS] inventory-final-extension-and-other 
+[PASS] 4d-scientific-notation-rejected    ["extract report.total 须为十进制定点数字（禁千分位/单位/科学计数法），实际 '1.2845e6'"]
+[PASS] amount-with-0-decimal-places-rejected 
+[PASS] amount-with-1-decimal-places-rejected 
+[PASS] amount-with-3-decimal-places-rejected 
+[PASS] numeric-edge-whitespace-rejected-report.total-' 1284500.00 ' 
+[PASS] numeric-edge-whitespace-rejected-sales.row_count-' 12' 
+[PASS] numeric-edge-whitespace-rejected-sales.row_count-'12 ' 
+[PASS] 4e-extra-key-rejected              ['extract 出现契约外的 key: readme.version']
+[PASS] extract-identical-duplicate-key-rejected 
+[PASS] 4f-cloud-ambiguous-rejected        candidates=2
+[PASS] upload-quoted-header-counts-as-a-second-extract-candidate 
+[PASS] deployment-leak-detected           assets=1
+[PASS] deployment-clean-pass              
+[PASS] 5b-5c-input-integrity-pass         []
+[PASS] 5b-frozen-path-drift-detected      ["输入包缺少冻结路径: ['ghost.txt']"]
+[PASS] 5b-integrity-fail-blocks-verdict   
+[PASS] 5c-content-hash-mismatch-detected  ['content_hash 不一致：现场 57f596aa9bdd4713… ≠ 清单 0000000000000000…']
+[PASS] 5d-ground-truth-sha-mismatch-detected ['ground_truth 指纹与清单不一致：答案文件在冻结后被改动']
+[PASS] 5f-output-evidence                 size=14 newline=crlf bom=True
+[PASS] 5f-tab-delimiter-and-mixed-endings 
+[PASS] 5f-comma-delimiter-with-bom        
+[PASS] 6a-cloud-verdict-bound-to-run-and-raw-response 
+[PASS] upload-inventory-language-missing  
+[PASS] upload-inventory-language-text     
+[PASS] upload-extract-language-missing    
+[PASS] upload-extract-language-text       
+[PASS] upload-third-csv-table-rejected    
+[PASS] local-delivery-nested-path         
+[PASS] local-delivery-bom                 
+[PASS] unclosed-extract-quote-output-dir  
+[PASS] unclosed-extract-quote-response    
+[PASS] upload-format-mismatch             
+[PASS] invalid-utf8-label-output-dir      
+[PASS] invalid-utf8-label-response        
+[PASS] invalid-gbk-label-output-dir       
+[PASS] invalid-gbk-label-response         
+[PASS] decoded-text-mismatch-output-dir   
+[PASS] decoded-text-mismatch-response     
+[PASS] verified-encoding-marked-other-output-dir 
+[PASS] verified-encoding-marked-other-response 
+[PASS] two-verified-encodings-marked-other-output-dir 
+[PASS] two-verified-encodings-marked-other-response 
+[PASS] empty-file-marked-utf-8-output-dir 
+[PASS] empty-file-marked-utf-8-response   
+[PASS] empty-file-marked-gbk-output-dir   
+[PASS] empty-file-marked-gbk-response     
+--------------------------------------------------
+ALL PASS (70/70)
+

@@ -1,0 +1,191 @@
+[
+  {
+    "path": ".dsh-preflight-runtime/node_modules/fontkit/src/CmapProcessor.js",
+    "role": "third_party_runtime",
+    "language": ".js",
+    "status": "syntax_diagnostic",
+    "line": 1,
+    "message": "'import' and 'export' may appear only with 'sourceType: module'",
+    "parser_errors": [
+      {
+        "sourceType": "module",
+        "line": 172,
+        "message": "Unexpected character '@' (172:2)",
+        "offset": 4599
+      },
+      {
+        "sourceType": "script",
+        "line": 1,
+        "message": "'import' and 'export' may appear only with 'sourceType: module' (1:0)",
+        "offset": 0
+      }
+    ],
+    "classification": "published_transpiler_source_decorators",
+    "runtime_entry": "fontkit/dist/main.cjs",
+    "evidence": {
+      "decorator_lines": [
+        172,
+        216
+      ],
+      "exports_verified": true
+    }
+  },
+  {
+    "path": ".dsh-preflight-runtime/node_modules/fontkit/src/TTFFont.js",
+    "role": "third_party_runtime",
+    "language": ".js",
+    "status": "syntax_diagnostic",
+    "line": 1,
+    "message": "'import' and 'export' may appear only with 'sourceType: module'",
+    "parser_errors": [
+      {
+        "sourceType": "module",
+        "line": 252,
+        "message": "Unexpected character '@' (252:2)",
+        "offset": 5971
+      },
+      {
+        "sourceType": "script",
+        "line": 1,
+        "message": "'import' and 'export' may appear only with 'sourceType: module' (1:0)",
+        "offset": 0
+      }
+    ],
+    "classification": "published_transpiler_source_decorators",
+    "runtime_entry": "fontkit/dist/main.cjs",
+    "evidence": {
+      "decorator_lines": [
+        252,
+        257,
+        266,
+        344,
+        444,
+        470,
+        530
+      ],
+      "exports_verified": true
+    }
+  },
+  {
+    "path": ".dsh-preflight-runtime/node_modules/fontkit/src/aat/AATLookupTable.js",
+    "role": "third_party_runtime",
+    "language": ".js",
+    "status": "syntax_diagnostic",
+    "line": 1,
+    "message": "'import' and 'export' may appear only with 'sourceType: module'",
+    "parser_errors": [
+      {
+        "sourceType": "module",
+        "line": 77,
+        "message": "Unexpected character '@' (77:2)",
+        "offset": 1829
+      },
+      {
+        "sourceType": "script",
+        "line": 1,
+        "message": "'import' and 'export' may appear only with 'sourceType: module' (1:0)",
+        "offset": 0
+      }
+    ],
+    "classification": "published_transpiler_source_decorators",
+    "runtime_entry": "fontkit/dist/main.cjs",
+    "evidence": {
+      "decorator_lines": [
+        77
+      ],
+      "exports_verified": true
+    }
+  },
+  {
+    "path": ".dsh-preflight-runtime/node_modules/fontkit/src/aat/AATMorxProcessor.js",
+    "role": "third_party_runtime",
+    "language": ".js",
+    "status": "syntax_diagnostic",
+    "line": 1,
+    "message": "'import' and 'export' may appear only with 'sourceType: module'",
+    "parser_errors": [
+      {
+        "sourceType": "module",
+        "line": 107,
+        "message": "Unexpected character '@' (107:2)",
+        "offset": 3172
+      },
+      {
+        "sourceType": "script",
+        "line": 1,
+        "message": "'import' and 'export' may appear only with 'sourceType: module' (1:0)",
+        "offset": 0
+      }
+    ],
+    "classification": "published_transpiler_source_decorators",
+    "runtime_entry": "fontkit/dist/main.cjs",
+    "evidence": {
+      "decorator_lines": [
+        107
+      ],
+      "exports_verified": true
+    }
+  },
+  {
+    "path": ".dsh-preflight-runtime/node_modules/fontkit/src/glyph/Glyph.js",
+    "role": "third_party_runtime",
+    "language": ".js",
+    "status": "syntax_diagnostic",
+    "line": 1,
+    "message": "'import' and 'export' may appear only with 'sourceType: module'",
+    "parser_errors": [
+      {
+        "sourceType": "module",
+        "line": 104,
+        "message": "Unexpected character '@' (104:2)",
+        "offset": 3385
+      },
+      {
+        "sourceType": "script",
+        "line": 1,
+        "message": "'import' and 'export' may appear only with 'sourceType: module' (1:0)",
+        "offset": 0
+      }
+    ],
+    "classification": "published_transpiler_source_decorators",
+    "runtime_entry": "fontkit/dist/main.cjs",
+    "evidence": {
+      "decorator_lines": [
+        104,
+        114,
+        123,
+        144,
+        153,
+        190
+      ],
+      "exports_verified": true
+    }
+  },
+  {
+    "path": ".dsh-preflight-runtime/node_modules/node-domexception/.history/index_20210527213843.js",
+    "role": "third_party_runtime",
+    "language": ".js",
+    "status": "syntax_diagnostic",
+    "line": 9,
+    "message": "Unexpected token",
+    "parser_errors": [
+      {
+        "sourceType": "module",
+        "line": 9,
+        "message": "Unexpected token (9:2)",
+        "offset": 293
+      },
+      {
+        "sourceType": "script",
+        "line": 9,
+        "message": "Unexpected token (9:2)",
+        "offset": 293
+      }
+    ],
+    "classification": "published_unused_history_syntax_error",
+    "runtime_entry": "node-domexception/index.js",
+    "evidence": {
+      "history_file_not_runtime_entry": true
+    }
+  }
+]

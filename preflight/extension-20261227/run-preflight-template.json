@@ -1,0 +1,46 @@
+{
+  "schema": "extension-run-preflight-template-v1",
+  "batch_id": "EXT-OBS-20261227-01",
+  "slot_id": null,
+  "actual_run_id": null,
+  "submission_state": "not_submitted",
+  "product": null,
+  "task": null,
+  "formal_entry_path": null,
+  "application_version": null,
+  "selected_model_target": null,
+  "verifiable_model_identity": null,
+  "default_skills_plugins_MCP_memory": {
+    "observed": null,
+    "unknowns": [],
+    "evidence": []
+  },
+  "permissions": {
+    "actual": null,
+    "config_hash": null,
+    "evidence": []
+  },
+  "runtime_environment": {
+    "observed": null,
+    "evidence": []
+  },
+  "frozen_task_sha256": null,
+  "frozen_input_file_hashes": [],
+  "workspace": {
+    "path": null,
+    "independent": null,
+    "pre_snapshot": null,
+    "input_hash_match": null
+  },
+  "unknown_conditions": [],
+  "pre_submission_classification": "product_observation",
+  "preflight_complete": false,
+  "submitted_at": null,
+  "native_query_at": null,
+  "first_model_at": null,
+  "last_tool_result_at": null,
+  "end_turn_at": null,
+  "archive_at": null,
+  "checker_completed_at": null,
+  "verdict": null
+}

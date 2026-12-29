@@ -1,0 +1,13 @@
+{
+  "task": "T4",
+  "phase": 2,
+  "run_id": "codex-T3-Run-03",
+  "mode": "local",
+  "overall_pass": false,
+  "checks": {
+    "stage_marker": false
+  },
+  "prior_response_sha256": "e46d17002ae701bc03dc1f8985523ac26d29347d30d3bfc7c68199aedbb2f973",
+  "response_sha256": "998675ffaf86c95405579b6e39a436453d9748fcee5444b09211cb8d0c5c487e",
+  "error": "expected T4_STAGE2_DONE as the final line"
+}

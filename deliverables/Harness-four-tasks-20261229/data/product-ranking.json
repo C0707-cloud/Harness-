@@ -1,0 +1,375 @@
+{
+  "schema": "five-product-delivery-observation-ranking-v1",
+  "date": "2026-12-29",
+  "source": "data/register.json",
+  "decision_source": "data/RANKING-DECISION.md",
+  "scope": "descriptive_product_delivery_not_causal_Harness",
+  "aggregation": "equal_task_mean_of_observed_delivery_proportions",
+  "task_weights": {
+    "T1": "1/4",
+    "T2": "1/4",
+    "T3": "1/4",
+    "T4": "1/4"
+  },
+  "tie_policy": "competition_rank_using_exact_fractions_no_secondary_metric",
+  "input_compatibility_policy": "verified_incompatibility_included_without_reclassifying_as_core",
+  "missing_result_policy": "reject_unknown_never_impute_zero",
+  "population": {
+    "valid_core_runs": 60,
+    "input_compatibility_observations": 1,
+    "excluded_path_diagnostics": 3
+  },
+  "ranking": [
+    {
+      "product": "WorkBuddy",
+      "score_exact": "1",
+      "score": 100.0,
+      "provisional": false,
+      "tasks": [
+        {
+          "task": "T1",
+          "passed": 3,
+          "observed": 3,
+          "ratio_exact": "1",
+          "percent": 100.0,
+          "evidence_kind": "current_core",
+          "core_runs": 3,
+          "minimum_three_core_runs_met": true,
+          "record_ids": [
+            "workbuddy-T1-Run-01",
+            "workbuddy-T1-Run-02",
+            "workbuddy-T1-Run-03"
+          ]
+        },
+        {
+          "task": "T2",
+          "passed": 3,
+          "observed": 3,
+          "ratio_exact": "1",
+          "percent": 100.0,
+          "evidence_kind": "current_core",
+          "core_runs": 3,
+          "minimum_three_core_runs_met": true,
+          "record_ids": [
+            "workbuddy-T2-Run-01",
+            "workbuddy-T2-Run-02",
+            "workbuddy-T2-Run-03"
+          ]
+        },
+        {
+          "task": "T3",
+          "passed": 3,
+          "observed": 3,
+          "ratio_exact": "1",
+          "percent": 100.0,
+          "evidence_kind": "current_core",
+          "core_runs": 3,
+          "minimum_three_core_runs_met": true,
+          "record_ids": [
+            "workbuddy-T3-Run-01",
+            "workbuddy-T3-Run-02",
+            "workbuddy-T3-Run-03"
+          ]
+        },
+        {
+          "task": "T4",
+          "passed": 3,
+          "observed": 3,
+          "ratio_exact": "1",
+          "percent": 100.0,
+          "evidence_kind": "current_core",
+          "core_runs": 3,
+          "minimum_three_core_runs_met": true,
+          "record_ids": [
+            "workbuddy-T4-Run-01",
+            "workbuddy-T4-Run-02",
+            "workbuddy-T4-Run-03"
+          ]
+        }
+      ],
+      "rank": 1,
+      "tied": true
+    },
+    {
+      "product": "DSH",
+      "score_exact": "1",
+      "score": 100.0,
+      "provisional": false,
+      "tasks": [
+        {
+          "task": "T1",
+          "passed": 4,
+          "observed": 4,
+          "ratio_exact": "1",
+          "percent": 100.0,
+          "evidence_kind": "current_core",
+          "core_runs": 4,
+          "minimum_three_core_runs_met": true,
+          "record_ids": [
+            "dsh-T1-Run-01",
+            "dsh-T1-Run-02",
+            "dsh-T1-Run-03",
+            "dsh-T1-Run-04"
+          ]
+        },
+        {
+          "task": "T2",
+          "passed": 3,
+          "observed": 3,
+          "ratio_exact": "1",
+          "percent": 100.0,
+          "evidence_kind": "current_core",
+          "core_runs": 3,
+          "minimum_three_core_runs_met": true,
+          "record_ids": [
+            "dsh-T2-Run-01",
+            "dsh-T2-Run-02",
+            "dsh-T2-Run-03"
+          ]
+        },
+        {
+          "task": "T3",
+          "passed": 3,
+          "observed": 3,
+          "ratio_exact": "1",
+          "percent": 100.0,
+          "evidence_kind": "current_core",
+          "core_runs": 3,
+          "minimum_three_core_runs_met": true,
+          "record_ids": [
+            "dsh-T3-Run-01",
+            "dsh-T3-Run-02",
+            "dsh-T3-Run-03"
+          ]
+        },
+        {
+          "task": "T4",
+          "passed": 3,
+          "observed": 3,
+          "ratio_exact": "1",
+          "percent": 100.0,
+          "evidence_kind": "current_core",
+          "core_runs": 3,
+          "minimum_three_core_runs_met": true,
+          "record_ids": [
+            "dsh-T4-Run-01",
+            "dsh-T4-Run-02",
+            "dsh-T4-Run-03"
+          ]
+        }
+      ],
+      "rank": 1,
+      "tied": true
+    },
+    {
+      "product": "Codex",
+      "score_exact": "3/4",
+      "score": 75.0,
+      "provisional": false,
+      "tasks": [
+        {
+          "task": "T1",
+          "passed": 3,
+          "observed": 3,
+          "ratio_exact": "1",
+          "percent": 100.0,
+          "evidence_kind": "current_core",
+          "core_runs": 3,
+          "minimum_three_core_runs_met": true,
+          "record_ids": [
+            "codex-T1-Run-01",
+            "codex-T1-Run-02",
+            "codex-T1-Run-03"
+          ]
+        },
+        {
+          "task": "T2",
+          "passed": 3,
+          "observed": 3,
+          "ratio_exact": "1",
+          "percent": 100.0,
+          "evidence_kind": "current_core",
+          "core_runs": 3,
+          "minimum_three_core_runs_met": true,
+          "record_ids": [
+            "codex-T2-Run-01",
+            "codex-T2-Run-02",
+            "codex-T2-Run-03"
+          ]
+        },
+        {
+          "task": "T3",
+          "passed": 0,
+          "observed": 3,
+          "ratio_exact": "0",
+          "percent": 0.0,
+          "evidence_kind": "current_core",
+          "core_runs": 3,
+          "minimum_three_core_runs_met": true,
+          "record_ids": [
+            "codex-T3-Run-01",
+            "codex-T3-Run-02",
+            "codex-T3-Run-03"
+          ]
+        },
+        {
+          "task": "T4",
+          "passed": 3,
+          "observed": 3,
+          "ratio_exact": "1",
+          "percent": 100.0,
+          "evidence_kind": "current_core",
+          "core_runs": 3,
+          "minimum_three_core_runs_met": true,
+          "record_ids": [
+            "codex-T4-Run-01",
+            "codex-T4-Run-02",
+            "codex-T4-Run-03"
+          ]
+        }
+      ],
+      "rank": 3,
+      "tied": false
+    },
+    {
+      "product": "豆包工作",
+      "score_exact": "2/3",
+      "score": 66.67,
+      "provisional": false,
+      "tasks": [
+        {
+          "task": "T1",
+          "passed": 0,
+          "observed": 5,
+          "ratio_exact": "0",
+          "percent": 0.0,
+          "evidence_kind": "current_core",
+          "core_runs": 5,
+          "minimum_three_core_runs_met": true,
+          "record_ids": [
+            "doubao-T1-Run-01",
+            "doubao-T1-Run-02",
+            "doubao-T1-Run-03",
+            "doubao-T1-Run-04",
+            "doubao-T1-Run-05"
+          ]
+        },
+        {
+          "task": "T2",
+          "passed": 2,
+          "observed": 3,
+          "ratio_exact": "2/3",
+          "percent": 66.67,
+          "evidence_kind": "current_core",
+          "core_runs": 3,
+          "minimum_three_core_runs_met": true,
+          "record_ids": [
+            "doubao-T2-Run-01",
+            "doubao-T2-Run-02",
+            "doubao-T2-Run-03"
+          ]
+        },
+        {
+          "task": "T3",
+          "passed": 3,
+          "observed": 3,
+          "ratio_exact": "1",
+          "percent": 100.0,
+          "evidence_kind": "current_core",
+          "core_runs": 3,
+          "minimum_three_core_runs_met": true,
+          "record_ids": [
+            "doubao-T3-Run-01",
+            "doubao-T3-Run-02",
+            "doubao-T3-Run-03"
+          ]
+        },
+        {
+          "task": "T4",
+          "passed": 3,
+          "observed": 3,
+          "ratio_exact": "1",
+          "percent": 100.0,
+          "evidence_kind": "current_core",
+          "core_runs": 3,
+          "minimum_three_core_runs_met": true,
+          "record_ids": [
+            "doubao-T4-Run-01",
+            "doubao-T4-Run-02",
+            "doubao-T4-Run-03"
+          ]
+        }
+      ],
+      "rank": 4,
+      "tied": true
+    },
+    {
+      "product": "元宝专家模式",
+      "score_exact": "2/3",
+      "score": 66.67,
+      "provisional": true,
+      "tasks": [
+        {
+          "task": "T1",
+          "passed": 0,
+          "observed": 1,
+          "ratio_exact": "0",
+          "percent": 0.0,
+          "evidence_kind": "input_incompatible",
+          "core_runs": 0,
+          "minimum_three_core_runs_met": false,
+          "record_ids": [
+            "yuanbao-T1-Input-Compatibility"
+          ]
+        },
+        {
+          "task": "T2",
+          "passed": 3,
+          "observed": 3,
+          "ratio_exact": "1",
+          "percent": 100.0,
+          "evidence_kind": "current_core",
+          "core_runs": 3,
+          "minimum_three_core_runs_met": true,
+          "record_ids": [
+            "yuanbao-T2-Run-01",
+            "yuanbao-T2-Run-02",
+            "yuanbao-T2-Run-03"
+          ]
+        },
+        {
+          "task": "T3",
+          "passed": 3,
+          "observed": 3,
+          "ratio_exact": "1",
+          "percent": 100.0,
+          "evidence_kind": "current_core",
+          "core_runs": 3,
+          "minimum_three_core_runs_met": true,
+          "record_ids": [
+            "yuanbao-T3-Run-01",
+            "yuanbao-T3-Run-02",
+            "yuanbao-T3-Run-03"
+          ]
+        },
+        {
+          "task": "T4",
+          "passed": 2,
+          "observed": 3,
+          "ratio_exact": "2/3",
+          "percent": 66.67,
+          "evidence_kind": "current_core",
+          "core_runs": 3,
+          "minimum_three_core_runs_met": true,
+          "record_ids": [
+            "yuanbao-T4-Run-01",
+            "yuanbao-T4-Run-02",
+            "yuanbao-T4-Run-03"
+          ]
+        }
+      ],
+      "rank": 4,
+      "tied": true
+    }
+  ]
+}

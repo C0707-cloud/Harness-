@@ -1,0 +1,414 @@
+[
+  {
+    "path": "audit_repository.py",
+    "status": "passed"
+  },
+  {
+    "path": "build_current_evaluation.py",
+    "status": "passed"
+  },
+  {
+    "path": "delivery_package.py",
+    "status": "passed"
+  },
+  {
+    "path": "merge_evaluation_records.py",
+    "status": "passed"
+  },
+  {
+    "path": "publication_checks.py",
+    "status": "passed"
+  },
+  {
+    "path": "write_final_evaluation_report.py",
+    "status": "passed"
+  },
+  {
+    "path": "cases/T1/eval/build_input.py",
+    "status": "passed"
+  },
+  {
+    "path": "cases/T1/eval/checker.py",
+    "status": "passed"
+  },
+  {
+    "path": "cases/T1/eval/inputpkg.py",
+    "status": "passed"
+  },
+  {
+    "path": "cases/T1/eval/run_codex_cli.py",
+    "status": "passed"
+  },
+  {
+    "path": "cases/T1/eval/test_checker.py",
+    "status": "passed"
+  },
+  {
+    "path": "cases/T2/eval/checker.py",
+    "status": "passed"
+  },
+  {
+    "path": "cases/T2/eval/rehearse.py",
+    "status": "passed"
+  },
+  {
+    "path": "cases/T2/input/test_totals.py",
+    "status": "passed"
+  },
+  {
+    "path": "cases/T2/input/totals.py",
+    "status": "passed"
+  },
+  {
+    "path": "cases/T3/eval/checker.py",
+    "status": "passed"
+  },
+  {
+    "path": "cases/T3/eval/rehearse.py",
+    "status": "passed"
+  },
+  {
+    "path": "cases/T4/eval/checker.py",
+    "status": "passed"
+  },
+  {
+    "path": "cases/T4/eval/rehearse.py",
+    "status": "passed"
+  },
+  {
+    "path": "cases/T5/eval/checker.py",
+    "status": "passed"
+  },
+  {
+    "path": "cases/T5/eval/rehearse.py",
+    "status": "passed"
+  },
+  {
+    "path": "cases/T5/input/verify_report.py",
+    "status": "passed"
+  },
+  {
+    "path": "cases/T6/eval/build_input.py",
+    "status": "passed"
+  },
+  {
+    "path": "cases/T6/eval/checker.py",
+    "status": "passed"
+  },
+  {
+    "path": "cases/T6/eval/rehearse.py",
+    "status": "passed"
+  },
+  {
+    "path": "deliverables/history/1.0/delivery_package.py",
+    "status": "passed"
+  },
+  {
+    "path": "deliverables/history/1.1/delivery_package.py",
+    "status": "passed"
+  },
+  {
+    "path": "deliverables/history/1.2/build_current_evaluation.py",
+    "status": "passed"
+  },
+  {
+    "path": "deliverables/history/1.2/delivery_package.py",
+    "status": "passed"
+  },
+  {
+    "path": "obs/capture_codex.py",
+    "status": "passed"
+  },
+  {
+    "path": "obs/capture_desktop.py",
+    "status": "passed"
+  },
+  {
+    "path": "obs/capture_manual.py",
+    "status": "passed"
+  },
+  {
+    "path": "obs/capture_terminal.py",
+    "status": "passed"
+  },
+  {
+    "path": "obs/capture_upload.py",
+    "status": "passed"
+  },
+  {
+    "path": "obs/cli.py",
+    "status": "passed"
+  },
+  {
+    "path": "obs/io_csv.py",
+    "status": "passed"
+  },
+  {
+    "path": "obs/io_jsonl.py",
+    "status": "passed"
+  },
+  {
+    "path": "obs/parser.py",
+    "status": "passed"
+  },
+  {
+    "path": "obs/scoring.py",
+    "status": "passed"
+  },
+  {
+    "path": "obs/summarize.py",
+    "status": "passed"
+  },
+  {
+    "path": "obs/workspace.py",
+    "status": "passed"
+  },
+  {
+    "path": "obs/__init__.py",
+    "status": "passed"
+  },
+  {
+    "path": "obs/tests/report.py",
+    "status": "passed"
+  },
+  {
+    "path": "obs/tests/test_adapters.py",
+    "status": "passed"
+  },
+  {
+    "path": "obs/tests/test_io.py",
+    "status": "passed"
+  },
+  {
+    "path": "obs/tests/test_parser.py",
+    "status": "passed"
+  },
+  {
+    "path": "obs/tests/test_scoring.py",
+    "status": "passed"
+  },
+  {
+    "path": "obs/tests/test_workspace.py",
+    "status": "passed"
+  },
+  {
+    "path": "obs/tests/__init__.py",
+    "status": "passed"
+  },
+  {
+    "path": "preflight/build-t4-media.py",
+    "status": "passed"
+  },
+  {
+    "path": "preflight/check-t2-trial.py",
+    "status": "passed"
+  },
+  {
+    "path": "preflight/codex-boundary-probe.py",
+    "status": "passed"
+  },
+  {
+    "path": "preflight/deepseek-probe.py",
+    "status": "passed"
+  },
+  {
+    "path": "preflight/dispatch-codex-vm.py",
+    "status": "passed"
+  },
+  {
+    "path": "preflight/prepare-t1-trial.py",
+    "status": "passed"
+  },
+  {
+    "path": "preflight/prepare_t2_t5_extension.py",
+    "status": "passed"
+  },
+  {
+    "path": "preflight/review-t4-archive.py",
+    "status": "passed"
+  },
+  {
+    "path": "preflight/run-t1-trial.py",
+    "status": "passed"
+  },
+  {
+    "path": "preflight/run-t2-trial.py",
+    "status": "passed"
+  },
+  {
+    "path": "preflight/run-t4-phase2.py",
+    "status": "passed"
+  },
+  {
+    "path": "preflight/same-model-readback.py",
+    "status": "passed"
+  },
+  {
+    "path": "preflight/stage-ranking-direct-vm.py",
+    "status": "passed"
+  },
+  {
+    "path": "preflight/stage-t4-direct-vm.py",
+    "status": "passed"
+  },
+  {
+    "path": "preflight/vm-workbuddy-relay-probe-20261213.py",
+    "status": "passed"
+  },
+  {
+    "path": "preflight/vm-workbuddy-reverse-relay-probe-20261214.py",
+    "status": "passed"
+  },
+  {
+    "path": "preflight/Doubao/audit_existing_runs.py",
+    "status": "passed"
+  },
+  {
+    "path": "preflight/Doubao/run-desktop-probe.py",
+    "status": "passed"
+  },
+  {
+    "path": "preflight/Doubao/run-desktop.py",
+    "status": "passed"
+  },
+  {
+    "path": "preflight/Doubao/run-ui-discovery-probe.py",
+    "status": "passed"
+  },
+  {
+    "path": "preflight/Doubao/trials/2026-12-09-T2-manual/workspace/test_totals.py",
+    "status": "passed"
+  },
+  {
+    "path": "preflight/Doubao/trials/2026-12-09-T2-manual/workspace/totals.py",
+    "status": "passed"
+  },
+  {
+    "path": "preflight/Doubao/trials/2026-12-11-T5-manual/vm-input-readback/verify_report.py",
+    "status": "passed"
+  },
+  {
+    "path": "preflight/Doubao/trials/2026-12-11-T5-manual/vm-input-readback-final/verify_report.py",
+    "status": "passed"
+  },
+  {
+    "path": "preflight/Doubao/trials/2026-12-11-T5-manual/workspace/input/verify_report.py",
+    "status": "passed"
+  },
+  {
+    "path": "preflight/DSH/probe.py",
+    "status": "passed"
+  },
+  {
+    "path": "preflight/DSH/run-acl-probe.py",
+    "status": "passed"
+  },
+  {
+    "path": "preflight/DSH/run-t1.py",
+    "status": "passed"
+  },
+  {
+    "path": "preflight/DSH/setup-guest.py",
+    "status": "passed"
+  },
+  {
+    "path": "preflight/final-report-20261226/history/merge_evaluation_records.py",
+    "status": "passed"
+  },
+  {
+    "path": "preflight/phase4-evidence/Codex-T4-prep-20261220/collect_phase1.py",
+    "status": "passed"
+  },
+  {
+    "path": "preflight/phase4-evidence/Codex-T4-prep-20261220/collect_phase2.py",
+    "status": "passed"
+  },
+  {
+    "path": "preflight/phase4-evidence/Codex-T4-prep-20261220/prepare_phase1_iso.py",
+    "status": "passed"
+  },
+  {
+    "path": "preflight/phase4-evidence/Codex-T4-prep-20261220/run_phase1.py",
+    "status": "passed"
+  },
+  {
+    "path": "preflight/phase4-evidence/Codex-T4-prep-20261220/run_phase2.py",
+    "status": "passed"
+  },
+  {
+    "path": "preflight/renumber-20261229/add_briefing.py",
+    "status": "passed"
+  },
+  {
+    "path": "preflight/renumber-20261229/apply_public_wording.py",
+    "status": "passed"
+  },
+  {
+    "path": "preflight/renumber-20261229/fix_link_validation.py",
+    "status": "passed"
+  },
+  {
+    "path": "preflight/renumber-20261229/fix_project_audit.py",
+    "status": "passed"
+  },
+  {
+    "path": "preflight/renumber-20261229/history/merge_evaluation_records.py",
+    "status": "passed"
+  },
+  {
+    "path": "preflight/renumber-20261229/history/write_final_evaluation_report.py",
+    "status": "passed"
+  },
+  {
+    "path": "preflight/WorkBuddy/build-input-media.py",
+    "status": "passed"
+  },
+  {
+    "path": "preflight/WorkBuddy/desktop-evidence.py",
+    "status": "passed"
+  },
+  {
+    "path": "preflight/WorkBuddy/freeze-extension-materials.py",
+    "status": "passed"
+  },
+  {
+    "path": "preflight/WorkBuddy/run.py",
+    "status": "passed"
+  },
+  {
+    "path": "preflight/Yuanbao/collect_share_evidence.py",
+    "status": "passed"
+  },
+  {
+    "path": "preflight/Yuanbao/complete_t6_run02.py",
+    "status": "passed"
+  },
+  {
+    "path": "preflight/Yuanbao/finalize_closeout.py",
+    "status": "passed"
+  },
+  {
+    "path": "preflight/Yuanbao/prepare-t2-upload.py",
+    "status": "passed"
+  },
+  {
+    "path": "preflight/Yuanbao/runner.py",
+    "status": "passed"
+  },
+  {
+    "path": "preflight/Yuanbao/ui_probe.py",
+    "status": "passed"
+  },
+  {
+    "path": "preflight/Yuanbao/runs/t2-yuanbao-upload-pilot-20261211t020311z-8ba741c3/attachments/test_totals.py",
+    "status": "passed"
+  },
+  {
+    "path": "preflight/Yuanbao/runs/t2-yuanbao-upload-pilot-20261211t020311z-8ba741c3/attachments/totals.py",
+    "status": "passed"
+  },
+  {
+    "path": "tests/test_publication.py",
+    "status": "passed"
+  }
+]

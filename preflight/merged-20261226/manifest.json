@@ -1,0 +1,157 @@
+{
+  "schema": "five-product-merge-manifest-v1",
+  "generated": [
+    {
+      "path": "preflight/merged-20261226/all-records.csv",
+      "size": 51510,
+      "sha256": "1ff3704c2626969317edc9e59d9de2f23dd78d2bf817d9ea818ae77a871cd0c8"
+    },
+    {
+      "path": "preflight/merged-20261226/overview.csv",
+      "size": 3968,
+      "sha256": "e63052fe4aef30c04bbea17aad12e43a32c773791af0fa4bde86dc7d4ffa02f8"
+    },
+    {
+      "path": "preflight/merged-20261226/previous-H-评分与排名现状.md",
+      "size": 19458,
+      "sha256": "67f41f05cd3c63ae5962080901e956300148094abe04f41fe31aaf67ffdf1463"
+    },
+    {
+      "path": "preflight/merged-20261226/previous-README.md",
+      "size": 163,
+      "sha256": "93cf43558cc85c920e14372dc6f28d62fa1470f08debc4b12f1c62df5a8489c7"
+    },
+    {
+      "path": "preflight/merged-20261226/previous-RUNS.md",
+      "size": 5101,
+      "sha256": "e7f60e79c391e7018ae7c2b2897760607390105a053247daf5ac0970ad467919"
+    },
+    {
+      "path": "preflight/merged-20261226/register.json",
+      "size": 264519,
+      "sha256": "8884b0131705765582e579e8a9cbdc5c2ab66be21c9333cb3f1d06272729a78d"
+    },
+    {
+      "path": "preflight/merged-20261226/REPORT.md",
+      "size": 8979,
+      "sha256": "59743a5f7f35965631ad1bc7bedf5132ba611281bbfdbfbfa0786b022b57a237"
+    },
+    {
+      "path": "preflight/merged-20261226/SAMPLES.md",
+      "size": 41710,
+      "sha256": "25f005ef84e0da2eec705b6f534846e5569c37753fc17053efb503dd8b9c6c56"
+    },
+    {
+      "path": "RUNS.md",
+      "size": 5027,
+      "sha256": "aed71146a582bd590665b1f8bf7e46520b96812b0ec8e124df9627fc27407cd8"
+    },
+    {
+      "path": "H-评分与排名现状.md",
+      "size": 1226,
+      "sha256": "30dc077fbff59d911161b6f920559f61ee2ea54ea6005176c5de6b28fd91c2cb"
+    },
+    {
+      "path": "README.md",
+      "size": 480,
+      "sha256": "d3f83fa4601126d766fdb987396a71a4831d6200a70516cba7b8206955d0868c"
+    },
+    {
+      "path": "RUNS-current.html",
+      "size": 225386,
+      "sha256": "5e998dc029e891caef2f0f32551bc4db04528d6a805f7250804d6304bd8b13f7"
+    }
+  ],
+  "sources": [
+    {
+      "path": "AGENTS.md",
+      "size": 3239,
+      "sha256": "4295102223c9db32e73fa65818b8138ed03e53985f35b6e529d75d30a03fb4c7"
+    },
+    {
+      "path": "merge_evaluation_records.py",
+      "size": 37222,
+      "sha256": "2cffb2b9bd8d3776251e1adc6e04d06c43f2af58ca1a77c7dcfdc88f9b993935"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-25-audit/h-score-data.json",
+      "size": 96939,
+      "sha256": "25a5e02df21ba8942662e080bef05941909b03167bbfca631dd4894c19f956b7"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-25-audit/run-register.json",
+      "size": 46518,
+      "sha256": "2c705241b679d01df4360d1b5db006edf46dadd59aaff2a6ea7a20bdda9be833"
+    },
+    {
+      "path": "preflight/phase4-evidence/Codex-T1-boundary-timeout/failure-record.json",
+      "size": 1007,
+      "sha256": "ed427742a273f14f4666cb81b703fc703028c64008b90393051c6230bc2969f8"
+    },
+    {
+      "path": "preflight/phase4-evidence/Codex-T4-phase1-login-blocker/preflight-blocker.json",
+      "size": 350,
+      "sha256": "91e08e971b2fa62c94347b03e0ff7b9c7d75389c4d6a2a7ebbc3f528defa2a37"
+    },
+    {
+      "path": "preflight/phase4-evidence/DSH-T1/h-score-data-20261220.json",
+      "size": 10845,
+      "sha256": "325552a9f87707866a415c759435bdd59b43be4bc586d733823263f75725e4da"
+    },
+    {
+      "path": "preflight/phase4-evidence/DSH-T1-Run04-20261220/invalid-attempt/review/trial.json",
+      "size": 459,
+      "sha256": "03c0a0660b4cf1c49f88546192e2a4e22caf0139c31e99021ee7ed106656f9cc"
+    },
+    {
+      "path": "preflight/phase4-evidence/DSH-T3-dispatch-blocker-20261219.json",
+      "size": 1027,
+      "sha256": "cdbfa146fe2de180eca87ab35bf0e76acf259c6abf2429473f579f4f8125677e"
+    },
+    {
+      "path": "preflight/phase4-evidence/mainline-ranking-20261220.md",
+      "size": 5475,
+      "sha256": "3627f3e7aaee4a288e4d03e4f4833ca7f271dc658daba5639fbe687c2045853c"
+    },
+    {
+      "path": "preflight/phase4-evidence/T2-T5-extension-evidence-status-20261220.md",
+      "size": 4900,
+      "sha256": "3588a388893d93fddf0c68fda6abc38e4664647cb3ae323d55aed4fac8f2ad1e"
+    },
+    {
+      "path": "preflight/phase4-evidence/WorkBuddy-T3-preflight-blocked.json",
+      "size": 1100,
+      "sha256": "2f3b21791be28397cc4e6f8ca8055eee5644a17f8426b3843e8abb5fb56d6f84"
+    },
+    {
+      "path": "preflight/phase4-run-register-20261216.csv",
+      "size": 24998,
+      "sha256": "5cd08a864f3127190f1a4e335a6b9efc3afa7ef8d1aae49be33798ca2fd4b740"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/h-score-data.json",
+      "size": 62706,
+      "sha256": "aa4c5079d1f53090257dd1a7ae8ef6dc9f87ac215f2bdb9f4e53a122a2864da1"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/run-register.json",
+      "size": 16802,
+      "sha256": "d0545774682c00673fc83a5cf745d63f21cc697af5737af41d58c033f0aadebe"
+    },
+    {
+      "path": "rubric-v1.0.md",
+      "size": 37187,
+      "sha256": "a92ea725f1c595a9bcf330e07c30c1951584e85a3792391948abf3255e74c71d"
+    },
+    {
+      "path": "RUNS.html",
+      "size": 74936,
+      "sha256": "fca58dd8b4419941e5f41645e9e05990ff22d0a92fc432b8efbcb3249f02ebb1"
+    },
+    {
+      "path": "评测协议.md",
+      "size": 27223,
+      "sha256": "a159f64f7b4a93c58ff242e7ddc9ae315f292e814f1f70c9eeec6d1f664fce91"
+    }
+  ]
+}

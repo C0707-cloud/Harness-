@@ -1,0 +1,52 @@
+{
+  "recorded_at": "2026-12-27T11:18:26.983880+00:00",
+  "timestamp_scope": "本文件归档时间；操作只保留本轮观测顺序，不补造逐步起止时间。",
+  "target_vm": "Hardness-T1-Win11",
+  "target_vmx": "D:\\Hardness-VM\\T1-Win11\\Hardness-T1-Win11.vmx",
+  "desktop_bridge_cli": "C:\\Users\\陈姗姗\\Documents\\Codex\\tools\\windows-vm-agent\\host\\cli.cjs",
+  "operations": [
+    {
+      "sequence": 1,
+      "operation": "desktop_bridge_health",
+      "exit_code": 1,
+      "result": "SSH tunnel did not start",
+      "scope": "当前桌面桥通道检查失败；未读取产品配置。"
+    },
+    {
+      "sequence": 2,
+      "operation": "vmrun list",
+      "exit_code": 0,
+      "result": "Total running VMs: 0",
+      "scope": "该次 vmrun 枚举结果；宿主存在 VMware 进程不等同于目标 VM 可用。"
+    },
+    {
+      "sequence": 3,
+      "operation": "start_existing_target_VM_without_decryption_argument",
+      "exit_code": 1,
+      "result": "此操作需要输入密码",
+      "scope": "未启动产品；随后仅修正同一启动命令的凭据参数。"
+    },
+    {
+      "sequence": 4,
+      "operation": "start_existing_target_VM_with_saved_Windows_credential",
+      "exit_code": 0,
+      "result": "vmrun start succeeded",
+      "scope": "使用既有安全存储；未保存密码或命令中的凭据参数。"
+    },
+    {
+      "sequence": 5,
+      "operation": "desktop_bridge_health_after_VM_start",
+      "exit_code": 1,
+      "result": "SSH tunnel did not start",
+      "scope": "恢复后仅复核失败通道一次；停止进一步 VM 试探，无产品提交。"
+    }
+  ],
+  "VM_start_command_succeeded": true,
+  "guest_login_state": "unknown",
+  "bridge_usable": false,
+  "live_product_config_read": false,
+  "raw_accumulated_tunnel_log_copied": false,
+  "log_note": "累计 tunnel.log 含重置/超时/认证错误，但未将旧日志逐条绑定本轮，故不据此断定当前根因。",
+  "new_product_runs": 0,
+  "additional_channel_probes_after_failed_recheck": 0
+}

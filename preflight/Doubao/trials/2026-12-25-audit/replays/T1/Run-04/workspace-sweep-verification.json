@@ -1,0 +1,16 @@
+{
+  "run_id": "Doubao-T1-run4-20261208",
+  "delivery_pass": false,
+  "scope": "historical_VM_workspace_observation",
+  "source": "preflight/Doubao/trials/2026-12-08-T1-rerun/workspace-sweep.json",
+  "source_observation": {
+    "run": 4,
+    "workspace": "C:\\eval\\Doubao-T1-run4-20261208",
+    "found_files": [],
+    "required_files_found": "0/2",
+    "workspace_delivery_pass": false,
+    "evidence_id": "EV-run4-01",
+    "evidence_grade": "E1"
+  },
+  "current_VM_rechecked": false
+}

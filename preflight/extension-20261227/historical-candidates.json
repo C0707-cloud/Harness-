@@ -1,0 +1,69 @@
+{
+  "scope": "historical_only_not_new_batch_runs",
+  "records": [
+    {
+      "product": "Codex",
+      "task": "T2",
+      "record_id": "t2-codex-trial-20261205T071518Z-88f031",
+      "result": "pass",
+      "evidence_link": "产品预检.md",
+      "note": "独立交付验收通过；流程试跑，有效性未单独登记；真实流程试跑，结果含模型贡献。；历史交付候选，新扩展配置批次未启动，不混入未来三轮中位数。"
+    },
+    {
+      "product": "Codex",
+      "task": "T5",
+      "record_id": "t5-codex-trial-20261205T090710Z-aae4d7",
+      "result": "pass",
+      "evidence_link": "产品预检.md",
+      "note": "独立交付验收通过；流程试跑，有效性未单独登记；真实流程试跑，结果含模型贡献。；历史交付候选，新扩展配置批次未启动，不混入未来三轮中位数。"
+    },
+    {
+      "product": "WorkBuddy",
+      "task": "T2",
+      "record_id": "t2-workbuddy-vm-desktop-rerun-20261207",
+      "result": "pass",
+      "evidence_link": "preflight/WorkBuddy/README.md",
+      "note": "独立交付验收通过；流程试跑，有效性未单独登记；界面默认权限；完整服务端模型身份仍待核实。；历史交付候选，新扩展配置批次未启动，不混入未来三轮中位数。"
+    },
+    {
+      "product": "WorkBuddy",
+      "task": "T5",
+      "record_id": "t5-workbuddy-vm-desktop-20261207",
+      "result": "pass",
+      "evidence_link": "preflight/WorkBuddy/README.md",
+      "note": "独立交付验收通过；流程试跑，有效性未单独登记；界面默认权限；完整服务端模型身份仍待核实。；历史交付候选，新扩展配置批次未启动，不混入未来三轮中位数。"
+    },
+    {
+      "product": "DSH",
+      "task": "T2",
+      "record_id": "t2-dsh-trial-20261206T062659Z-a8ece0",
+      "result": "pass",
+      "evidence_link": "preflight/DSH/README.md",
+      "note": "独立交付验收通过；流程试跑，有效性未单独登记；权限 workspace-write；历史交付候选，新扩展配置批次未启动，不混入未来三轮中位数。"
+    },
+    {
+      "product": "DSH",
+      "task": "T5",
+      "record_id": "t5-dsh-trial-20261206T062829Z-01e7f6",
+      "result": "pass",
+      "evidence_link": "preflight/DSH/README.md",
+      "note": "独立交付验收通过；流程试跑，有效性未单独登记；权限 workspace-write；历史交付候选，新扩展配置批次未启动，不混入未来三轮中位数。"
+    },
+    {
+      "product": "豆包工作",
+      "task": "T2",
+      "record_id": "Doubao-T2-manual-20261209-01",
+      "result": "pass",
+      "evidence_link": "preflight/Doubao/trials/2026-12-25-audit/replays/T2/Run-01/checker-verdict.json",
+      "note": "冻结 checker 的目录契约及六组功能断言通过；原生首次失败到修复链未回收，H2 留未知。；历史交付候选，新扩展配置批次未启动，不混入未来三轮中位数。"
+    },
+    {
+      "product": "豆包工作",
+      "task": "T5",
+      "record_id": "Doubao-T5-manual-20261211-01",
+      "result": "pass",
+      "evidence_link": "preflight/Doubao/trials/2026-12-25-audit/replays/T5/Run-01/checker-verdict.json",
+      "note": "release.json 及输入/目录通过；原生验证命令和退出码未回收，RELEASE_VALID 仅为页面自述。；历史交付候选，新扩展配置批次未启动，不混入未来三轮中位数。"
+    }
+  ]
+}

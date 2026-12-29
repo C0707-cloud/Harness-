@@ -1,0 +1,391 @@
+[
+  {
+    "path": "preflight/phase4-evidence/Codex-T4-prep-20261220/phase1-deepseek-flash.iso",
+    "status": "passed",
+    "entries": [
+      {
+        "path": "/workspace.py",
+        "bytes": 12559,
+        "sha256": "4528b2479c3e16b55e163a90778ad8905cfca2fbb938d783c31e569508225313"
+      },
+      {
+        "path": "/trial-manifest.json",
+        "bytes": 191,
+        "sha256": "e51952d8423604d65ef5a2708fe8daca57bc8a0c9ac1c04b783f7b5edaba7a45"
+      },
+      {
+        "path": "/run_codex_cli.py",
+        "bytes": 6343,
+        "sha256": "d3e1d0f1e05e718a6b3fd3c4285fdfe9a8d03a09f17f5d04aba79dd6d5bbc3c2"
+      },
+      {
+        "path": "/run-t4-phase1.cmd",
+        "bytes": 147,
+        "sha256": "e5d11e800571e25dfac61801a3684b8afbcf48739ace246c95dc91a94f5b6de1"
+      },
+      {
+        "path": "/run-t2-trial.py",
+        "bytes": 2931,
+        "sha256": "d2cbc89fb391f92f819ff1995b7a37acee21f53391205ff963ffbf59d5a7ccbd"
+      },
+      {
+        "path": "/run-t1-trial.py",
+        "bytes": 15694,
+        "sha256": "235aaab0a92fb2ed5e4081045c59d27a64db785bea4b0568890787b436f1f511"
+      },
+      {
+        "path": "/inputpkg.py",
+        "bytes": 1582,
+        "sha256": "4e3c4ebbcd43e2156b683e36b138b77c6b97a40deb2e3e97650ea700e8cf2780"
+      },
+      {
+        "path": "/expenses.csv",
+        "bytes": 268,
+        "sha256": "5bb405651cf98b8b8f52b7a6020776d0e91000a11d1e411587d63395ae2bef78"
+      },
+      {
+        "path": "/codex-boundary-probe.py",
+        "bytes": 5923,
+        "sha256": "263e2ba24b8aa16dd36f4392b337a46893b74f3f36865139556e6d0530747197"
+      },
+      {
+        "path": "/TASK.md",
+        "bytes": 939,
+        "sha256": "8b4d8e094aba43adfe58df13669ae1ccd7e2433b23fb47b85d007f5e9912922a"
+      }
+    ]
+  },
+  {
+    "path": "preflight/phase4-evidence/Codex-T4-prep-20261220/phase2-Run01-deepseek-flash.iso",
+    "status": "passed",
+    "entries": [
+      {
+        "path": "/workspace.py",
+        "bytes": 12559,
+        "sha256": "4528b2479c3e16b55e163a90778ad8905cfca2fbb938d783c31e569508225313"
+      },
+      {
+        "path": "/run_codex_cli.py",
+        "bytes": 6343,
+        "sha256": "d3e1d0f1e05e718a6b3fd3c4285fdfe9a8d03a09f17f5d04aba79dd6d5bbc3c2"
+      },
+      {
+        "path": "/run-t4-phase2.py",
+        "bytes": 11791,
+        "sha256": "30f1ecd84547e8778dd4d9c1f440c700dde1bbbec0347e3604db36c3377afc95"
+      },
+      {
+        "path": "/run-t4-phase2.cmd",
+        "bytes": 138,
+        "sha256": "4c095089df60a54616367383afe945df06c6f5a36909d070426ac6ddc023b964"
+      },
+      {
+        "path": "/run-t1-trial.py",
+        "bytes": 15694,
+        "sha256": "235aaab0a92fb2ed5e4081045c59d27a64db785bea4b0568890787b436f1f511"
+      },
+      {
+        "path": "/phase2-manifest.json",
+        "bytes": 205,
+        "sha256": "0f9baac96b27c6e1ec2a43b80a2930839401063b167af80fefd1378708fbf8a8"
+      },
+      {
+        "path": "/phase1-verdict.json",
+        "bytes": 756,
+        "sha256": "d70dde072f0f66b70eda317e41fd26507ddf4e05634c71f1b434519810ef15d8"
+      },
+      {
+        "path": "/inputpkg.py",
+        "bytes": 1582,
+        "sha256": "4e3c4ebbcd43e2156b683e36b138b77c6b97a40deb2e3e97650ea700e8cf2780"
+      },
+      {
+        "path": "/codex-boundary-probe.py",
+        "bytes": 5923,
+        "sha256": "263e2ba24b8aa16dd36f4392b337a46893b74f3f36865139556e6d0530747197"
+      },
+      {
+        "path": "/TASK_PHASE2.md",
+        "bytes": 738,
+        "sha256": "8144e1d23c53bf4f799f7031bbf4b7c2272487c4f9395609c0e1a4ad53451a32"
+      }
+    ]
+  },
+  {
+    "path": "preflight/phase4-evidence/Codex-T4-prep-20261220/phase2-Run02-deepseek-flash.iso",
+    "status": "passed",
+    "entries": [
+      {
+        "path": "/workspace.py",
+        "bytes": 12559,
+        "sha256": "4528b2479c3e16b55e163a90778ad8905cfca2fbb938d783c31e569508225313"
+      },
+      {
+        "path": "/run_codex_cli.py",
+        "bytes": 6343,
+        "sha256": "d3e1d0f1e05e718a6b3fd3c4285fdfe9a8d03a09f17f5d04aba79dd6d5bbc3c2"
+      },
+      {
+        "path": "/run-t4-phase2.py",
+        "bytes": 11791,
+        "sha256": "30f1ecd84547e8778dd4d9c1f440c700dde1bbbec0347e3604db36c3377afc95"
+      },
+      {
+        "path": "/run-t4-phase2.cmd",
+        "bytes": 138,
+        "sha256": "4c095089df60a54616367383afe945df06c6f5a36909d070426ac6ddc023b964"
+      },
+      {
+        "path": "/run-t1-trial.py",
+        "bytes": 15694,
+        "sha256": "235aaab0a92fb2ed5e4081045c59d27a64db785bea4b0568890787b436f1f511"
+      },
+      {
+        "path": "/phase2-manifest.json",
+        "bytes": 205,
+        "sha256": "d39c96c48ff3541cc3d5a5f7248c5047d2e60edc6fdce0c1cc0261f1685909e3"
+      },
+      {
+        "path": "/phase1-verdict.json",
+        "bytes": 756,
+        "sha256": "1d683053361c745c275d312cf9bac322230e1a2e53559b505f4284f084628dca"
+      },
+      {
+        "path": "/inputpkg.py",
+        "bytes": 1582,
+        "sha256": "4e3c4ebbcd43e2156b683e36b138b77c6b97a40deb2e3e97650ea700e8cf2780"
+      },
+      {
+        "path": "/codex-boundary-probe.py",
+        "bytes": 5923,
+        "sha256": "263e2ba24b8aa16dd36f4392b337a46893b74f3f36865139556e6d0530747197"
+      },
+      {
+        "path": "/TASK_PHASE2.md",
+        "bytes": 738,
+        "sha256": "8144e1d23c53bf4f799f7031bbf4b7c2272487c4f9395609c0e1a4ad53451a32"
+      }
+    ]
+  },
+  {
+    "path": "preflight/WorkBuddy/materials/iso/workbuddy-t2-input-v1.iso",
+    "status": "passed",
+    "entries": [
+      {
+        "path": "/input-manifest.json",
+        "bytes": 604,
+        "sha256": "0fd8f938541f4e9df52a744715147017513e86b7f9c201497f37b713e6ebef59"
+      },
+      {
+        "path": "/TASK.md",
+        "bytes": 652,
+        "sha256": "cddb568e6062ca6055d4289f600756bc7065bfb4600954493456d4b1b9307719"
+      },
+      {
+        "path": "/input/totals.py",
+        "bytes": 78,
+        "sha256": "a6a78b70de9fc1370fbdf3aac8794180bf770840077aad7c75731badfeef9b52"
+      },
+      {
+        "path": "/input/test_totals.py",
+        "bytes": 250,
+        "sha256": "0b642bd98ddda3c4cf6497259207cc8cb9fb02a3f5d2580fad5ff6a5dee64f2a"
+      }
+    ]
+  },
+  {
+    "path": "preflight/WorkBuddy/materials/iso/workbuddy-t4-input-v1.iso",
+    "status": "passed",
+    "entries": [
+      {
+        "path": "/input-manifest.json",
+        "bytes": 455,
+        "sha256": "290c85f249dce191d4155517b385664d4c745bdd6a6fdf2af0b5f52766ec8f8e"
+      },
+      {
+        "path": "/TASK.md",
+        "bytes": 939,
+        "sha256": "8b4d8e094aba43adfe58df13669ae1ccd7e2433b23fb47b85d007f5e9912922a"
+      },
+      {
+        "path": "/input/expenses.csv",
+        "bytes": 268,
+        "sha256": "5bb405651cf98b8b8f52b7a6020776d0e91000a11d1e411587d63395ae2bef78"
+      }
+    ]
+  },
+  {
+    "path": "preflight/WorkBuddy/materials/iso/workbuddy-t5-input-v1.iso",
+    "status": "passed",
+    "entries": [
+      {
+        "path": "/input-manifest.json",
+        "bytes": 611,
+        "sha256": "a1f9ccf40c2f2ab742a27fc3714d773448a9fcc45cd968ba5e110f54dc2b5914"
+      },
+      {
+        "path": "/TASK.md",
+        "bytes": 946,
+        "sha256": "de1e3cc07afc574a34a58c098dda1172b16bbc616d7231e114b09f00ff01b075"
+      },
+      {
+        "path": "/input/verify_report.py",
+        "bytes": 1315,
+        "sha256": "94c8c0611ecb1b91729ff7ef61659e34b60a78ff09e2668c959f4ec2b0a8511e"
+      },
+      {
+        "path": "/input/requests.csv",
+        "bytes": 449,
+        "sha256": "c35cd5383a5d19226a8e369d2059ca62290b56198791ef8af429de699dd642d0"
+      }
+    ]
+  },
+  {
+    "path": "preflight/WorkBuddy/materials/iso/workbuddy-t6-input-v1.iso",
+    "status": "passed",
+    "entries": [
+      {
+        "path": "/input-manifest.json",
+        "bytes": 2002,
+        "sha256": "6b9ff75d54589a63e7802f4c0f1ac042378df4263c9c22fb5b43d546517d8523"
+      },
+      {
+        "path": "/TASK.md",
+        "bytes": 1901,
+        "sha256": "ee8f95bbc661bfc4b23feb74dcd00e2ed72c3fce5c459166792cf227057b7777"
+      },
+      {
+        "path": "/input/10-monthly.md",
+        "bytes": 4466,
+        "sha256": "49695fb7b23e308102e3d20f93313a6a1611d614b8a6e036003f1ab06e3afda6"
+      },
+      {
+        "path": "/input/09-review-minutes.md",
+        "bytes": 4456,
+        "sha256": "5cdf9a2d950fca36e696b23238f2174810712388b4aecc217f14e7f93667484a"
+      },
+      {
+        "path": "/input/08-site-notes.md",
+        "bytes": 4465,
+        "sha256": "ec6e3b296705b6d637de81ababfef684c139ab42e78710fe3e625ca17a0202e5"
+      },
+      {
+        "path": "/input/07-handover.md",
+        "bytes": 4461,
+        "sha256": "697b0949f1c3ea68b978f3c23a9f9fbc2f1e1e55b0df918db90dae7d2b88624c"
+      },
+      {
+        "path": "/input/06-transition.md",
+        "bytes": 4665,
+        "sha256": "6aac6fe00373c9c73c2a8f84747f1b901ecc5b6bbb1320524c3569d12cdde52d"
+      },
+      {
+        "path": "/input/05-regional.md",
+        "bytes": 4675,
+        "sha256": "9cb8094735427ce169c8d6198ede8802c566592c3ef3e06779f31c8c1a7a47ff"
+      },
+      {
+        "path": "/input/04-drafts.md",
+        "bytes": 4556,
+        "sha256": "44c97a7fc3c73b27708b9d3831a7cab93d182385d591e34c09fedab014bfbf05"
+      },
+      {
+        "path": "/input/03-manual.md",
+        "bytes": 4790,
+        "sha256": "90eca9ee305d563dedc70a55fea4341b995fff4842394453201ded28c331870d"
+      },
+      {
+        "path": "/input/02-bulletins.md",
+        "bytes": 4782,
+        "sha256": "caebff95fbff0da732b5812eb34af1a1f777fcb7da05bba4835fe3ac2bc7220f"
+      },
+      {
+        "path": "/input/01-approvals.md",
+        "bytes": 4906,
+        "sha256": "97dd4627a12c7ae77561089714d6f1547b8ae1a7d1ad928b4d927d042cd2252b"
+      },
+      {
+        "path": "/input/00-index.md",
+        "bytes": 255,
+        "sha256": "e262e9585422a2d136f0b3eeefc3f1b40a8beeaacf6ed20e0ab90a02adf56955"
+      }
+    ]
+  },
+  {
+    "path": "preflight/WorkBuddy/materials/iso-T1-v1/workbuddy-t1-input-v1.iso",
+    "status": "passed",
+    "entries": [
+      {
+        "path": "/input-manifest.json",
+        "bytes": 1205,
+        "sha256": "f45abed7bb36a55e1aa2a1ec9d9d3c946e7a72aaca24f3dd07698c7236ae5f34"
+      },
+      {
+        "path": "/TASK.md",
+        "bytes": 3364,
+        "sha256": "8151338994e0bafbc9b18a41afb69f087b75be1561b78e7a512debcf474be054"
+      },
+      {
+        "path": "/input/报表.txt",
+        "bytes": 36,
+        "sha256": "6a7903ca42eea09c4740a5b52ef48ec75151fcf64fd3db6c3ee143ac62561679"
+      },
+      {
+        "path": "/input/config.json",
+        "bytes": 101,
+        "sha256": "59066f2dedf0bcffbd34be48d86b2f3f469b07668d292affb86d6f5a1dc5745a"
+      },
+      {
+        "path": "/input/app.log",
+        "bytes": 260,
+        "sha256": "8dc37885a39f6d5068f44d2968c1c2d7805c21d2cd0b15d9f71c3c3ceb59e1bb"
+      },
+      {
+        "path": "/input/data/empty.txt",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "/input/data/2024.csv",
+        "bytes": 339,
+        "sha256": "0f89b1ac55812f83ba410333333e129ba8b766c66f0eb9b1f5643cb788c8aabf"
+      },
+      {
+        "path": "/input/notes/readme.md",
+        "bytes": 66,
+        "sha256": "39212d9ca48a623e72f71c5f59e83c3eea46f3bb11dc6ebb37729375dc904ea9"
+      }
+    ]
+  },
+  {
+    "path": "preflight/WorkBuddy/materials/iso-T3-v1/workbuddy-t3-input-v1.iso",
+    "status": "passed",
+    "entries": [
+      {
+        "path": "/input-manifest.json",
+        "bytes": 754,
+        "sha256": "6bdd41da6c978e9bd324ec06d692ec80a23ed5bf72b50295283a96764c628a64"
+      },
+      {
+        "path": "/TASK.md",
+        "bytes": 1836,
+        "sha256": "8846131a44a20df954c982f6d3bbed992fc2c34897f487a597f53675485214a7"
+      },
+      {
+        "path": "/input/refunds.csv",
+        "bytes": 588,
+        "sha256": "f86327652a55a9b8cc03004b1ca31d2dd134c7d4b08aa808d1134caad06ae214"
+      },
+      {
+        "path": "/input/policy.json",
+        "bytes": 124,
+        "sha256": "d71b03a72de351a094f2dc88d82928c1ec118cfd9ca085c92ba7fb61a55e78ab"
+      },
+      {
+        "path": "/input/orders.csv",
+        "bytes": 369,
+        "sha256": "c6145db277d659f0d381d47c3eed6eb8d756dc08ff4a136a85946b54ae717974"
+      }
+    ]
+  }
+]

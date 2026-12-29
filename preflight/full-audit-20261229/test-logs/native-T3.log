@@ -1,0 +1,11 @@
+
+test_duplicate_upload_block_fails (__main__.Rehearsal.test_duplicate_upload_block_fails) ... ok
+test_input_tamper_and_extra_output_fail (__main__.Rehearsal.test_input_tamper_and_extra_output_fail) ... ok
+test_local_and_upload_pass (__main__.Rehearsal.test_local_and_upload_pass) ... ok
+test_wrong_total_and_reason_fail (__main__.Rehearsal.test_wrong_total_and_reason_fail) ... ok
+test_zip_matches_local_inputs (__main__.Rehearsal.test_zip_matches_local_inputs) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.161s
+
+OK

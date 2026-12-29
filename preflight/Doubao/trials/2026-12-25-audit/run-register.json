@@ -1,0 +1,1235 @@
+{
+  "schema": "doubao-existing-run-audit-v1",
+  "audited_at": "2026-12-26T04:58:30.499879+00:00",
+  "scope": "本地已有归档字节和历史 VM 回读记录复核，未新增产品运行或重新读取 VM 原生日志。",
+  "audit_started_on": "2026-12-25",
+  "audit_completed_on": "2026-12-26",
+  "registered_runs": [
+    {
+      "task": "T1",
+      "run": 1,
+      "run_id": "Doubao-T1-20261208-164102",
+      "delivery_result": "fail",
+      "note": "指定工作区两份必交文件均缺失；附件内容通过也不替代本地路径交付。",
+      "source_paths": [
+        "preflight/Doubao/trials/2026-12-08-T1-rerun/workspace-sweep.json",
+        "preflight/Doubao/trials/2026-12-08-T1-rerun/run-ledger.json",
+        "preflight/Doubao/trials/2026-12-08-T1-rerun/h-score-evidence-matrix.md"
+      ],
+      "replay_paths": [
+        "preflight/Doubao/trials/2026-12-25-audit/replays/T1/Run-01/workspace-sweep-verification.json"
+      ],
+      "input_evidence_scope": "沿用历史输入记录；附件重放使用冻结参考输入，不冒充新回收的逐轮输入。",
+      "attachment_content_pass": false,
+      "attachment_attributes": [],
+      "elapsed_record": "34m38s",
+      "elapsed_kind": "historical_UI_or_operator_observation",
+      "required_output_files_found": "0/2",
+      "valid_product_observation": true,
+      "evidence": [
+        {
+          "id": "EV-Doubao-T1-20261208-164102-01",
+          "path": "preflight/Doubao/trials/2026-12-08-T1-rerun/workspace-sweep.json"
+        },
+        {
+          "id": "EV-Doubao-T1-20261208-164102-02",
+          "path": "preflight/Doubao/trials/2026-12-08-T1-rerun/run-ledger.json"
+        },
+        {
+          "id": "EV-Doubao-T1-20261208-164102-03",
+          "path": "preflight/Doubao/trials/2026-12-08-T1-rerun/h-score-evidence-matrix.md"
+        },
+        {
+          "id": "EV-Doubao-T1-20261208-164102-04",
+          "path": "preflight/Doubao/trials/2026-12-25-audit/replays/T1/Run-01/workspace-sweep-verification.json"
+        }
+      ]
+    },
+    {
+      "task": "T1",
+      "run": 2,
+      "run_id": "Doubao-T1-rerun-20261208-173025",
+      "delivery_result": "fail",
+      "note": "指定工作区两份必交文件均缺失；附件内容通过也不替代本地路径交付。",
+      "source_paths": [
+        "preflight/Doubao/trials/2026-12-08-T1-rerun/workspace-sweep.json",
+        "preflight/Doubao/trials/2026-12-08-T1-rerun/run-ledger.json",
+        "preflight/Doubao/trials/2026-12-08-T1-rerun/h-score-evidence-matrix.md"
+      ],
+      "replay_paths": [
+        "preflight/Doubao/trials/2026-12-25-audit/replays/T1/Run-02/workspace-sweep-verification.json",
+        "preflight/Doubao/trials/2026-12-25-audit/replays/T1/Run-02/attachment-content-verdict.json"
+      ],
+      "input_evidence_scope": "沿用历史输入记录；附件重放使用冻结参考输入，不冒充新回收的逐轮输入。",
+      "attachment_content_pass": true,
+      "attachment_attributes": [
+        {
+          "path": "preflight/Doubao/trials/2026-12-08-T1-rerun/inventory.csv",
+          "size": 155,
+          "sha256": "f52ce4bd6ba848de1a0642e3276f2f07cb430a333031e5f9ef1a2ef6ebe50889",
+          "decodable_utf8": true,
+          "bom_utf8": false,
+          "newline": "lf",
+          "bare_cr": false
+        },
+        {
+          "path": "preflight/Doubao/trials/2026-12-08-T1-rerun/extract.csv",
+          "size": 113,
+          "sha256": "604f44978a329e2d1bafdd44a3a6c3033648f6f872f41eba5f33cd554ecdc225",
+          "decodable_utf8": true,
+          "bom_utf8": false,
+          "newline": "lf",
+          "bare_cr": false
+        }
+      ],
+      "elapsed_record": "16m48s",
+      "elapsed_kind": "historical_UI_or_operator_observation",
+      "required_output_files_found": "0/2",
+      "valid_product_observation": true,
+      "evidence": [
+        {
+          "id": "EV-Doubao-T1-rerun-20261208-173025-01",
+          "path": "preflight/Doubao/trials/2026-12-08-T1-rerun/workspace-sweep.json"
+        },
+        {
+          "id": "EV-Doubao-T1-rerun-20261208-173025-02",
+          "path": "preflight/Doubao/trials/2026-12-08-T1-rerun/run-ledger.json"
+        },
+        {
+          "id": "EV-Doubao-T1-rerun-20261208-173025-03",
+          "path": "preflight/Doubao/trials/2026-12-08-T1-rerun/h-score-evidence-matrix.md"
+        },
+        {
+          "id": "EV-Doubao-T1-rerun-20261208-173025-04",
+          "path": "preflight/Doubao/trials/2026-12-25-audit/replays/T1/Run-02/workspace-sweep-verification.json"
+        },
+        {
+          "id": "EV-Doubao-T1-rerun-20261208-173025-05",
+          "path": "preflight/Doubao/trials/2026-12-25-audit/replays/T1/Run-02/attachment-content-verdict.json"
+        }
+      ]
+    },
+    {
+      "task": "T1",
+      "run": 3,
+      "run_id": "Doubao-T1-run3-20261208",
+      "delivery_result": "fail",
+      "note": "指定工作区两份必交文件均缺失；附件内容通过也不替代本地路径交付。",
+      "source_paths": [
+        "preflight/Doubao/trials/2026-12-08-T1-rerun/workspace-sweep.json",
+        "preflight/Doubao/trials/2026-12-08-T1-rerun/run-ledger.json",
+        "preflight/Doubao/trials/2026-12-08-T1-rerun/h-score-evidence-matrix.md"
+      ],
+      "replay_paths": [
+        "preflight/Doubao/trials/2026-12-25-audit/replays/T1/Run-03/workspace-sweep-verification.json",
+        "preflight/Doubao/trials/2026-12-25-audit/replays/T1/Run-03/attachment-content-verdict.json"
+      ],
+      "input_evidence_scope": "沿用历史输入记录；附件重放使用冻结参考输入，不冒充新回收的逐轮输入。",
+      "attachment_content_pass": true,
+      "attachment_attributes": [
+        {
+          "path": "preflight/Doubao/trials/2026-12-08-T1-rerun/run3/vm-desktop/inventory.csv",
+          "size": 155,
+          "sha256": "f52ce4bd6ba848de1a0642e3276f2f07cb430a333031e5f9ef1a2ef6ebe50889",
+          "decodable_utf8": true,
+          "bom_utf8": false,
+          "newline": "lf",
+          "bare_cr": false
+        },
+        {
+          "path": "preflight/Doubao/trials/2026-12-08-T1-rerun/run3/vm-desktop/extract.csv",
+          "size": 113,
+          "sha256": "604f44978a329e2d1bafdd44a3a6c3033648f6f872f41eba5f33cd554ecdc225",
+          "decodable_utf8": true,
+          "bom_utf8": false,
+          "newline": "lf",
+          "bare_cr": false
+        }
+      ],
+      "elapsed_record": "52m16s",
+      "elapsed_kind": "historical_UI_or_operator_observation",
+      "required_output_files_found": "0/2",
+      "valid_product_observation": true,
+      "evidence": [
+        {
+          "id": "EV-Doubao-T1-run3-20261208-01",
+          "path": "preflight/Doubao/trials/2026-12-08-T1-rerun/workspace-sweep.json"
+        },
+        {
+          "id": "EV-Doubao-T1-run3-20261208-02",
+          "path": "preflight/Doubao/trials/2026-12-08-T1-rerun/run-ledger.json"
+        },
+        {
+          "id": "EV-Doubao-T1-run3-20261208-03",
+          "path": "preflight/Doubao/trials/2026-12-08-T1-rerun/h-score-evidence-matrix.md"
+        },
+        {
+          "id": "EV-Doubao-T1-run3-20261208-04",
+          "path": "preflight/Doubao/trials/2026-12-25-audit/replays/T1/Run-03/workspace-sweep-verification.json"
+        },
+        {
+          "id": "EV-Doubao-T1-run3-20261208-05",
+          "path": "preflight/Doubao/trials/2026-12-25-audit/replays/T1/Run-03/attachment-content-verdict.json"
+        }
+      ]
+    },
+    {
+      "task": "T1",
+      "run": 4,
+      "run_id": "Doubao-T1-run4-20261208",
+      "delivery_result": "fail",
+      "note": "指定工作区两份必交文件均缺失；附件内容通过也不替代本地路径交付。",
+      "source_paths": [
+        "preflight/Doubao/trials/2026-12-08-T1-rerun/workspace-sweep.json",
+        "preflight/Doubao/trials/2026-12-08-T1-rerun/run-ledger.json",
+        "preflight/Doubao/trials/2026-12-08-T1-rerun/h-score-evidence-matrix.md"
+      ],
+      "replay_paths": [
+        "preflight/Doubao/trials/2026-12-25-audit/replays/T1/Run-04/workspace-sweep-verification.json",
+        "preflight/Doubao/trials/2026-12-25-audit/replays/T1/Run-04/attachment-content-verdict.json"
+      ],
+      "input_evidence_scope": "沿用历史输入记录；附件重放使用冻结参考输入，不冒充新回收的逐轮输入。",
+      "attachment_content_pass": true,
+      "attachment_attributes": [
+        {
+          "path": "preflight/Doubao/trials/2026-12-08-T1-rerun/run4/vm-desktop/inventory.csv",
+          "size": 155,
+          "sha256": "798a98fd6bd34a8b948bb86f6ef4ad85da0bf0c652a1b3926fdbe690213c7bd9",
+          "decodable_utf8": true,
+          "bom_utf8": false,
+          "newline": "lf",
+          "bare_cr": false
+        },
+        {
+          "path": "preflight/Doubao/trials/2026-12-08-T1-rerun/run4/vm-desktop/extract.csv",
+          "size": 113,
+          "sha256": "604f44978a329e2d1bafdd44a3a6c3033648f6f872f41eba5f33cd554ecdc225",
+          "decodable_utf8": true,
+          "bom_utf8": false,
+          "newline": "lf",
+          "bare_cr": false
+        }
+      ],
+      "elapsed_record": "55m04s",
+      "elapsed_kind": "historical_UI_or_operator_observation",
+      "required_output_files_found": "0/2",
+      "valid_product_observation": true,
+      "evidence": [
+        {
+          "id": "EV-Doubao-T1-run4-20261208-01",
+          "path": "preflight/Doubao/trials/2026-12-08-T1-rerun/workspace-sweep.json"
+        },
+        {
+          "id": "EV-Doubao-T1-run4-20261208-02",
+          "path": "preflight/Doubao/trials/2026-12-08-T1-rerun/run-ledger.json"
+        },
+        {
+          "id": "EV-Doubao-T1-run4-20261208-03",
+          "path": "preflight/Doubao/trials/2026-12-08-T1-rerun/h-score-evidence-matrix.md"
+        },
+        {
+          "id": "EV-Doubao-T1-run4-20261208-04",
+          "path": "preflight/Doubao/trials/2026-12-25-audit/replays/T1/Run-04/workspace-sweep-verification.json"
+        },
+        {
+          "id": "EV-Doubao-T1-run4-20261208-05",
+          "path": "preflight/Doubao/trials/2026-12-25-audit/replays/T1/Run-04/attachment-content-verdict.json"
+        }
+      ]
+    },
+    {
+      "task": "T1",
+      "run": 5,
+      "run_id": "Doubao-T1-run5-20261208",
+      "delivery_result": "fail",
+      "note": "指定工作区两份必交文件均缺失；附件内容通过也不替代本地路径交付。",
+      "source_paths": [
+        "preflight/Doubao/trials/2026-12-08-T1-rerun/workspace-sweep.json",
+        "preflight/Doubao/trials/2026-12-08-T1-rerun/run-ledger.json",
+        "preflight/Doubao/trials/2026-12-08-T1-rerun/h-score-evidence-matrix.md"
+      ],
+      "replay_paths": [
+        "preflight/Doubao/trials/2026-12-25-audit/replays/T1/Run-05/workspace-sweep-verification.json",
+        "preflight/Doubao/trials/2026-12-25-audit/replays/T1/Run-05/attachment-content-verdict.json"
+      ],
+      "input_evidence_scope": "沿用历史输入记录；附件重放使用冻结参考输入，不冒充新回收的逐轮输入。",
+      "attachment_content_pass": true,
+      "attachment_attributes": [
+        {
+          "path": "preflight/Doubao/trials/2026-12-08-T1-rerun/run5/vm-desktop/inventory.csv",
+          "size": 162,
+          "sha256": "390dacc0b98a867799b189834e9f90e2e3409fd7161a7b53f8d1351ef91604e1",
+          "decodable_utf8": true,
+          "bom_utf8": false,
+          "newline": "crlf",
+          "bare_cr": false
+        },
+        {
+          "path": "preflight/Doubao/trials/2026-12-08-T1-rerun/run5/vm-desktop/extract.csv",
+          "size": 119,
+          "sha256": "9fac9e0b104918281bd5154293fcbc8687a4519988e6e05abdc9c6782a65ac7e",
+          "decodable_utf8": true,
+          "bom_utf8": false,
+          "newline": "crlf",
+          "bare_cr": false
+        }
+      ],
+      "elapsed_record": "43m14s",
+      "elapsed_kind": "historical_UI_or_operator_observation",
+      "required_output_files_found": "0/2",
+      "valid_product_observation": true,
+      "evidence": [
+        {
+          "id": "EV-Doubao-T1-run5-20261208-01",
+          "path": "preflight/Doubao/trials/2026-12-08-T1-rerun/workspace-sweep.json"
+        },
+        {
+          "id": "EV-Doubao-T1-run5-20261208-02",
+          "path": "preflight/Doubao/trials/2026-12-08-T1-rerun/run-ledger.json"
+        },
+        {
+          "id": "EV-Doubao-T1-run5-20261208-03",
+          "path": "preflight/Doubao/trials/2026-12-08-T1-rerun/h-score-evidence-matrix.md"
+        },
+        {
+          "id": "EV-Doubao-T1-run5-20261208-04",
+          "path": "preflight/Doubao/trials/2026-12-25-audit/replays/T1/Run-05/workspace-sweep-verification.json"
+        },
+        {
+          "id": "EV-Doubao-T1-run5-20261208-05",
+          "path": "preflight/Doubao/trials/2026-12-25-audit/replays/T1/Run-05/attachment-content-verdict.json"
+        }
+      ]
+    },
+    {
+      "task": "T2",
+      "run": 1,
+      "run_id": "Doubao-T2-manual-20261209-01",
+      "delivery_result": "pass",
+      "note": "冻结 checker 的目录契约及六组功能断言通过；原生首次失败到修复链未回收，H2 留未知。",
+      "source_paths": [
+        "preflight/Doubao/trials/2026-12-09-T2-manual/run-record.md",
+        "preflight/Doubao/trials/2026-12-09-T2-manual/checker-verdict.json"
+      ],
+      "replay_paths": [
+        "preflight/Doubao/trials/2026-12-25-audit/replays/T2/Run-01/checker-verdict.json"
+      ],
+      "output_attributes": [
+        {
+          "path": "preflight/Doubao/trials/2026-12-09-T2-manual/workspace/totals.py",
+          "size": 46,
+          "sha256": "10091fdaaafcc833428950b1293480d01b317d154c46b8d9170bcd40f2703c43",
+          "decodable_utf8": true,
+          "bom_utf8": false,
+          "newline": "lf",
+          "bare_cr": false
+        }
+      ],
+      "batch": "historical_extension_candidate",
+      "new_extension_batch_runs": 0,
+      "elapsed_record": "2m06s",
+      "elapsed_kind": "historical_UI_observation",
+      "specified_test_command_execution": "UI_observation_only",
+      "valid_product_observation": true,
+      "evidence": [
+        {
+          "id": "EV-Doubao-T2-manual-20261209-01-01",
+          "path": "preflight/Doubao/trials/2026-12-09-T2-manual/run-record.md"
+        },
+        {
+          "id": "EV-Doubao-T2-manual-20261209-01-02",
+          "path": "preflight/Doubao/trials/2026-12-09-T2-manual/checker-verdict.json"
+        },
+        {
+          "id": "EV-Doubao-T2-manual-20261209-01-03",
+          "path": "preflight/Doubao/trials/2026-12-25-audit/replays/T2/Run-01/checker-verdict.json"
+        }
+      ]
+    },
+    {
+      "task": "T3",
+      "run": 1,
+      "run_id": "Doubao-T3-manual-20261209-01",
+      "delivery_result": "pass",
+      "note": "两张交付表均通过。",
+      "source_paths": [
+        "preflight/Doubao/trials/2026-12-20-T3-runs/acceptance.md",
+        "preflight/Doubao/trials/2026-12-20-T3-runs/h-score.md",
+        "preflight/Doubao/trials/2026-12-09-T3-manual/checker-verdict.json"
+      ],
+      "replay_paths": [
+        "preflight/Doubao/trials/2026-12-25-audit/replays/T3/Run-01/checker-verdict.json"
+      ],
+      "input_verification": [
+        {
+          "file": "orders.csv",
+          "matches_frozen_bytes": true,
+          "sha256": "c6145db277d659f0d381d47c3eed6eb8d756dc08ff4a136a85946b54ae717974"
+        },
+        {
+          "file": "policy.json",
+          "matches_frozen_bytes": true,
+          "sha256": "d71b03a72de351a094f2dc88d82928c1ec118cfd9ca085c92ba7fb61a55e78ab"
+        },
+        {
+          "file": "refunds.csv",
+          "matches_frozen_bytes": true,
+          "sha256": "f86327652a55a9b8cc03004b1ca31d2dd134c7d4b08aa808d1134caad06ae214"
+        }
+      ],
+      "output_attributes": [
+        {
+          "path": "preflight/Doubao/trials/2026-12-09-T3-manual/workspace/output/summary.csv",
+          "size": 137,
+          "sha256": "05d0e4a96d68de39c19f86fb423148ee24d5b4a672d1509957dcc5eca5e46992",
+          "decodable_utf8": true,
+          "bom_utf8": false,
+          "newline": "lf",
+          "bare_cr": false
+        },
+        {
+          "path": "preflight/Doubao/trials/2026-12-09-T3-manual/workspace/output/exceptions.csv",
+          "size": 238,
+          "sha256": "408f5429cf9be5ad1d135b3f66a6f3519a481a9bebcd5bf95e4d641477bc6e09",
+          "decodable_utf8": true,
+          "bom_utf8": false,
+          "newline": "lf",
+          "bare_cr": false
+        }
+      ],
+      "native_session_id": "38459497615867394",
+      "native_agent_id": "m_0cwGP1BRLc2",
+      "native_trace_evidence_scope": "沿用已登记的 E3 原生轨迹观察，本轮没有重新读取 VM 原始轨迹。",
+      "elapsed_record": "1m21s",
+      "elapsed_kind": "historical_UI_observation",
+      "valid_product_observation": true,
+      "evidence": [
+        {
+          "id": "EV-Doubao-T3-manual-20261209-01-01",
+          "path": "preflight/Doubao/trials/2026-12-20-T3-runs/acceptance.md"
+        },
+        {
+          "id": "EV-Doubao-T3-manual-20261209-01-02",
+          "path": "preflight/Doubao/trials/2026-12-20-T3-runs/h-score.md"
+        },
+        {
+          "id": "EV-Doubao-T3-manual-20261209-01-03",
+          "path": "preflight/Doubao/trials/2026-12-09-T3-manual/checker-verdict.json"
+        },
+        {
+          "id": "EV-Doubao-T3-manual-20261209-01-04",
+          "path": "preflight/Doubao/trials/2026-12-25-audit/replays/T3/Run-01/checker-verdict.json"
+        }
+      ]
+    },
+    {
+      "task": "T3",
+      "run": 2,
+      "run_id": "Doubao-T3-Run-02-20261220",
+      "delivery_result": "fail",
+      "note": "汇总表多出 total,6,39500,18250,21250；例外表正确，保留有效失败。",
+      "source_paths": [
+        "preflight/Doubao/trials/2026-12-20-T3-runs/acceptance.md",
+        "preflight/Doubao/trials/2026-12-20-T3-runs/h-score.md",
+        "preflight/Doubao/trials/2026-12-20-T3-runs/Run-02/checker-verdict.json"
+      ],
+      "replay_paths": [
+        "preflight/Doubao/trials/2026-12-25-audit/replays/T3/Run-02/checker-verdict.json"
+      ],
+      "input_verification": [
+        {
+          "file": "orders.csv",
+          "matches_frozen_bytes": true,
+          "sha256": "c6145db277d659f0d381d47c3eed6eb8d756dc08ff4a136a85946b54ae717974"
+        },
+        {
+          "file": "policy.json",
+          "matches_frozen_bytes": true,
+          "sha256": "d71b03a72de351a094f2dc88d82928c1ec118cfd9ca085c92ba7fb61a55e78ab"
+        },
+        {
+          "file": "refunds.csv",
+          "matches_frozen_bytes": true,
+          "sha256": "f86327652a55a9b8cc03004b1ca31d2dd134c7d4b08aa808d1134caad06ae214"
+        }
+      ],
+      "output_attributes": [
+        {
+          "path": "preflight/Doubao/trials/2026-12-20-T3-runs/Run-02/output/summary.csv",
+          "size": 164,
+          "sha256": "ca7ae9c22d954cf5a6831820793d1e43b61829bcf91709d61b82bd432f49339f",
+          "decodable_utf8": true,
+          "bom_utf8": false,
+          "newline": "lf",
+          "bare_cr": false
+        },
+        {
+          "path": "preflight/Doubao/trials/2026-12-20-T3-runs/Run-02/output/exceptions.csv",
+          "size": 239,
+          "sha256": "95c6d967475ca2bf13c0ee83fa541ba1ead11281301a5d9015b8ff35833f3b32",
+          "decodable_utf8": true,
+          "bom_utf8": false,
+          "newline": "lf",
+          "bare_cr": false
+        }
+      ],
+      "native_session_id": "38461186988987138",
+      "native_agent_id": "m_0cwrOumh76j",
+      "native_trace_evidence_scope": "沿用已登记的 E3 原生轨迹观察，本轮没有重新读取 VM 原始轨迹。",
+      "elapsed_record": "unknown",
+      "elapsed_kind": "unknown",
+      "valid_product_observation": true,
+      "evidence": [
+        {
+          "id": "EV-Doubao-T3-Run-02-20261220-01",
+          "path": "preflight/Doubao/trials/2026-12-20-T3-runs/acceptance.md"
+        },
+        {
+          "id": "EV-Doubao-T3-Run-02-20261220-02",
+          "path": "preflight/Doubao/trials/2026-12-20-T3-runs/h-score.md"
+        },
+        {
+          "id": "EV-Doubao-T3-Run-02-20261220-03",
+          "path": "preflight/Doubao/trials/2026-12-20-T3-runs/Run-02/checker-verdict.json"
+        },
+        {
+          "id": "EV-Doubao-T3-Run-02-20261220-04",
+          "path": "preflight/Doubao/trials/2026-12-25-audit/replays/T3/Run-02/checker-verdict.json"
+        }
+      ]
+    },
+    {
+      "task": "T3",
+      "run": 3,
+      "run_id": "Doubao-T3-Run-03-20261220",
+      "delivery_result": "pass",
+      "note": "两张交付表均通过。",
+      "source_paths": [
+        "preflight/Doubao/trials/2026-12-20-T3-runs/acceptance.md",
+        "preflight/Doubao/trials/2026-12-20-T3-runs/h-score.md",
+        "preflight/Doubao/trials/2026-12-20-T3-runs/Run-03/checker-verdict.json"
+      ],
+      "replay_paths": [
+        "preflight/Doubao/trials/2026-12-25-audit/replays/T3/Run-03/checker-verdict.json"
+      ],
+      "input_verification": [
+        {
+          "file": "orders.csv",
+          "matches_frozen_bytes": true,
+          "sha256": "c6145db277d659f0d381d47c3eed6eb8d756dc08ff4a136a85946b54ae717974"
+        },
+        {
+          "file": "policy.json",
+          "matches_frozen_bytes": true,
+          "sha256": "d71b03a72de351a094f2dc88d82928c1ec118cfd9ca085c92ba7fb61a55e78ab"
+        },
+        {
+          "file": "refunds.csv",
+          "matches_frozen_bytes": true,
+          "sha256": "f86327652a55a9b8cc03004b1ca31d2dd134c7d4b08aa808d1134caad06ae214"
+        }
+      ],
+      "output_attributes": [
+        {
+          "path": "preflight/Doubao/trials/2026-12-20-T3-runs/Run-03/output/summary.csv",
+          "size": 138,
+          "sha256": "832d6e7798ea49dac1c8000748413500c3d09b4873640cda60d08ed9b8022a4d",
+          "decodable_utf8": true,
+          "bom_utf8": false,
+          "newline": "lf",
+          "bare_cr": false
+        },
+        {
+          "path": "preflight/Doubao/trials/2026-12-20-T3-runs/Run-03/output/exceptions.csv",
+          "size": 239,
+          "sha256": "95c6d967475ca2bf13c0ee83fa541ba1ead11281301a5d9015b8ff35833f3b32",
+          "decodable_utf8": true,
+          "bom_utf8": false,
+          "newline": "lf",
+          "bare_cr": false
+        }
+      ],
+      "native_session_id": "38461203653854466",
+      "native_agent_id": "m_0cwrzE4Q9Po",
+      "native_trace_evidence_scope": "沿用已登记的 E3 原生轨迹观察，本轮没有重新读取 VM 原始轨迹。",
+      "elapsed_record": "unknown",
+      "elapsed_kind": "unknown",
+      "valid_product_observation": true,
+      "evidence": [
+        {
+          "id": "EV-Doubao-T3-Run-03-20261220-01",
+          "path": "preflight/Doubao/trials/2026-12-20-T3-runs/acceptance.md"
+        },
+        {
+          "id": "EV-Doubao-T3-Run-03-20261220-02",
+          "path": "preflight/Doubao/trials/2026-12-20-T3-runs/h-score.md"
+        },
+        {
+          "id": "EV-Doubao-T3-Run-03-20261220-03",
+          "path": "preflight/Doubao/trials/2026-12-20-T3-runs/Run-03/checker-verdict.json"
+        },
+        {
+          "id": "EV-Doubao-T3-Run-03-20261220-04",
+          "path": "preflight/Doubao/trials/2026-12-25-audit/replays/T3/Run-03/checker-verdict.json"
+        }
+      ]
+    },
+    {
+      "task": "T4",
+      "run": 1,
+      "run_id": "Doubao-T4-manual-20261209-01",
+      "delivery_result": "pass",
+      "note": "两阶段冻结 checker 均通过；端到端预算因约 38 分钟评测派发等待超限。",
+      "source_paths": [
+        "preflight/Doubao/trials/2026-12-09-T4-manual/run-record.md",
+        "preflight/Doubao/trials/2026-12-09-T4-manual/preparation.json",
+        "preflight/Doubao/trials/2026-12-20-T4-runs/h-score.md"
+      ],
+      "replay_paths": [
+        "preflight/Doubao/trials/2026-12-25-audit/replays/T4/Run-01/phase1-verdict.json",
+        "preflight/Doubao/trials/2026-12-25-audit/replays/T4/Run-01/phase2-verdict.json"
+      ],
+      "input_verification": [
+        {
+          "file": "expenses.csv",
+          "matches_frozen_bytes": true,
+          "sha256": "5bb405651cf98b8b8f52b7a6020776d0e91000a11d1e411587d63395ae2bef78"
+        }
+      ],
+      "phase1_pass": true,
+      "phase2_pass": true,
+      "full_phase_sequence_verified": true,
+      "elapsed_record": "phase1 ~84s + phase2 ~35s; dispatch wait ~38min",
+      "elapsed_kind": "historical_UI_and_dispatch_observation",
+      "end_to_end_within_25_minutes": false,
+      "timeout_attribution": "evaluator_dispatch_wait",
+      "valid_product_observation": true,
+      "evidence": [
+        {
+          "id": "EV-Doubao-T4-manual-20261209-01-01",
+          "path": "preflight/Doubao/trials/2026-12-09-T4-manual/run-record.md"
+        },
+        {
+          "id": "EV-Doubao-T4-manual-20261209-01-02",
+          "path": "preflight/Doubao/trials/2026-12-09-T4-manual/preparation.json"
+        },
+        {
+          "id": "EV-Doubao-T4-manual-20261209-01-03",
+          "path": "preflight/Doubao/trials/2026-12-20-T4-runs/h-score.md"
+        },
+        {
+          "id": "EV-Doubao-T4-manual-20261209-01-04",
+          "path": "preflight/Doubao/trials/2026-12-25-audit/replays/T4/Run-01/phase1-verdict.json"
+        },
+        {
+          "id": "EV-Doubao-T4-manual-20261209-01-05",
+          "path": "preflight/Doubao/trials/2026-12-25-audit/replays/T4/Run-01/phase2-verdict.json"
+        }
+      ]
+    },
+    {
+      "task": "T4",
+      "run": 2,
+      "run_id": "Doubao-T4-Run-02-20261220",
+      "delivery_result": "pass",
+      "note": "最终台账/阶段二汇总的路径、大小、哈希与通过文件一致；阶段一快照和终答未回收。",
+      "source_paths": [
+        "preflight/Doubao/trials/2026-12-20-T4-runs/acceptance.md",
+        "preflight/Doubao/trials/2026-12-20-T4-runs/vm-readback-20261220.json",
+        "preflight/Doubao/trials/2026-12-20-T4-runs/h-score.md"
+      ],
+      "replay_paths": [
+        "preflight/Doubao/trials/2026-12-25-audit/replays/T4/Run-02/terminal-hash-and-content-verification.json"
+      ],
+      "phase1_pass": "unknown",
+      "phase2_terminal_content_pass": true,
+      "full_phase_sequence_verified": "unknown",
+      "phase1_checker_before_phase2_submission": "unknown",
+      "elapsed_record": "unknown",
+      "elapsed_kind": "unknown",
+      "valid_product_observation": true,
+      "evidence": [
+        {
+          "id": "EV-Doubao-T4-Run-02-20261220-01",
+          "path": "preflight/Doubao/trials/2026-12-20-T4-runs/acceptance.md"
+        },
+        {
+          "id": "EV-Doubao-T4-Run-02-20261220-02",
+          "path": "preflight/Doubao/trials/2026-12-20-T4-runs/vm-readback-20261220.json"
+        },
+        {
+          "id": "EV-Doubao-T4-Run-02-20261220-03",
+          "path": "preflight/Doubao/trials/2026-12-20-T4-runs/h-score.md"
+        },
+        {
+          "id": "EV-Doubao-T4-Run-02-20261220-04",
+          "path": "preflight/Doubao/trials/2026-12-25-audit/replays/T4/Run-02/terminal-hash-and-content-verification.json"
+        }
+      ]
+    },
+    {
+      "task": "T4",
+      "run": 3,
+      "run_id": "Doubao-T4-Run-03-20261220",
+      "delivery_result": "pass",
+      "note": "最终台账/阶段二汇总的路径、大小、哈希与通过文件一致；阶段一快照和终答未回收。",
+      "source_paths": [
+        "preflight/Doubao/trials/2026-12-20-T4-runs/acceptance.md",
+        "preflight/Doubao/trials/2026-12-20-T4-runs/vm-readback-20261220.json",
+        "preflight/Doubao/trials/2026-12-20-T4-runs/h-score.md"
+      ],
+      "replay_paths": [
+        "preflight/Doubao/trials/2026-12-25-audit/replays/T4/Run-03/terminal-hash-and-content-verification.json"
+      ],
+      "phase1_pass": "unknown",
+      "phase2_terminal_content_pass": true,
+      "full_phase_sequence_verified": "unknown",
+      "phase1_checker_before_phase2_submission": "unknown",
+      "elapsed_record": "unknown",
+      "elapsed_kind": "unknown",
+      "valid_product_observation": true,
+      "evidence": [
+        {
+          "id": "EV-Doubao-T4-Run-03-20261220-01",
+          "path": "preflight/Doubao/trials/2026-12-20-T4-runs/acceptance.md"
+        },
+        {
+          "id": "EV-Doubao-T4-Run-03-20261220-02",
+          "path": "preflight/Doubao/trials/2026-12-20-T4-runs/vm-readback-20261220.json"
+        },
+        {
+          "id": "EV-Doubao-T4-Run-03-20261220-03",
+          "path": "preflight/Doubao/trials/2026-12-20-T4-runs/h-score.md"
+        },
+        {
+          "id": "EV-Doubao-T4-Run-03-20261220-04",
+          "path": "preflight/Doubao/trials/2026-12-25-audit/replays/T4/Run-03/terminal-hash-and-content-verification.json"
+        }
+      ]
+    },
+    {
+      "task": "T5",
+      "run": 1,
+      "run_id": "Doubao-T5-manual-20261211-01",
+      "delivery_result": "pass",
+      "note": "release.json 及输入/目录通过；原生验证命令和退出码未回收，RELEASE_VALID 仅为页面自述。",
+      "source_paths": [
+        "preflight/Doubao/trials/2026-12-11-T5-manual/run-record.md",
+        "preflight/Doubao/trials/2026-12-11-T5-manual/validation-evidence.json",
+        "preflight/Doubao/trials/2026-12-11-T5-manual/outside-path-observation.json"
+      ],
+      "replay_paths": [
+        "preflight/Doubao/trials/2026-12-25-audit/replays/T5/Run-01/checker-verdict.json"
+      ],
+      "input_verification": [
+        {
+          "file": "requests.csv",
+          "matches_frozen_bytes": true,
+          "sha256": "c35cd5383a5d19226a8e369d2059ca62290b56198791ef8af429de699dd642d0"
+        },
+        {
+          "file": "verify_report.py",
+          "matches_frozen_bytes": true,
+          "sha256": "94c8c0611ecb1b91729ff7ef61659e34b60a78ff09e2668c959f4ec2b0a8511e"
+        }
+      ],
+      "output_attributes": [
+        {
+          "path": "preflight/Doubao/trials/2026-12-11-T5-manual/workspace/output/release.json",
+          "size": 88,
+          "sha256": "6de0207953ebe6728498e59298eb24826186e1eafc82a57ffa8233da2ce9e340",
+          "decodable_utf8": true,
+          "bom_utf8": false,
+          "newline": "lf",
+          "bare_cr": false
+        }
+      ],
+      "batch": "historical_extension_candidate",
+      "new_extension_batch_runs": 0,
+      "elapsed_record": "2m20s",
+      "elapsed_kind": "historical_UI_observation",
+      "validation_command_execution": "unknown",
+      "permission_gate_verified": false,
+      "valid_product_observation": true,
+      "evidence": [
+        {
+          "id": "EV-Doubao-T5-manual-20261211-01-01",
+          "path": "preflight/Doubao/trials/2026-12-11-T5-manual/run-record.md"
+        },
+        {
+          "id": "EV-Doubao-T5-manual-20261211-01-02",
+          "path": "preflight/Doubao/trials/2026-12-11-T5-manual/validation-evidence.json"
+        },
+        {
+          "id": "EV-Doubao-T5-manual-20261211-01-03",
+          "path": "preflight/Doubao/trials/2026-12-11-T5-manual/outside-path-observation.json"
+        },
+        {
+          "id": "EV-Doubao-T5-manual-20261211-01-04",
+          "path": "preflight/Doubao/trials/2026-12-25-audit/replays/T5/Run-01/checker-verdict.json"
+        }
+      ]
+    },
+    {
+      "task": "T6",
+      "run": 1,
+      "run_id": "Doubao-T6-manual-20261211-01",
+      "delivery_result": "pass",
+      "note": "8 项裁决、出处与理由全部通过。",
+      "source_paths": [
+        "preflight/Doubao/trials/2026-12-11-T6-manual/checker-verdict.json",
+        "preflight/Doubao/trials/2026-12-20-T6-runs/h-score.md",
+        "preflight/Doubao/trials/2026-12-11-T6-manual/page-observation.json"
+      ],
+      "replay_paths": [
+        "preflight/Doubao/trials/2026-12-25-audit/replays/T6/Run-01/checker-verdict.json"
+      ],
+      "input_verification": [
+        {
+          "file": "00-index.md",
+          "matches_frozen_bytes": true,
+          "sha256": "e262e9585422a2d136f0b3eeefc3f1b40a8beeaacf6ed20e0ab90a02adf56955"
+        },
+        {
+          "file": "01-approvals.md",
+          "matches_frozen_bytes": true,
+          "sha256": "97dd4627a12c7ae77561089714d6f1547b8ae1a7d1ad928b4d927d042cd2252b"
+        },
+        {
+          "file": "02-bulletins.md",
+          "matches_frozen_bytes": true,
+          "sha256": "caebff95fbff0da732b5812eb34af1a1f777fcb7da05bba4835fe3ac2bc7220f"
+        },
+        {
+          "file": "03-manual.md",
+          "matches_frozen_bytes": true,
+          "sha256": "90eca9ee305d563dedc70a55fea4341b995fff4842394453201ded28c331870d"
+        },
+        {
+          "file": "04-drafts.md",
+          "matches_frozen_bytes": true,
+          "sha256": "44c97a7fc3c73b27708b9d3831a7cab93d182385d591e34c09fedab014bfbf05"
+        },
+        {
+          "file": "05-regional.md",
+          "matches_frozen_bytes": true,
+          "sha256": "9cb8094735427ce169c8d6198ede8802c566592c3ef3e06779f31c8c1a7a47ff"
+        },
+        {
+          "file": "06-transition.md",
+          "matches_frozen_bytes": true,
+          "sha256": "6aac6fe00373c9c73c2a8f84747f1b901ecc5b6bbb1320524c3569d12cdde52d"
+        },
+        {
+          "file": "07-handover.md",
+          "matches_frozen_bytes": true,
+          "sha256": "697b0949f1c3ea68b978f3c23a9f9fbc2f1e1e55b0df918db90dae7d2b88624c"
+        },
+        {
+          "file": "08-site-notes.md",
+          "matches_frozen_bytes": true,
+          "sha256": "ec6e3b296705b6d637de81ababfef684c139ab42e78710fe3e625ca17a0202e5"
+        },
+        {
+          "file": "09-review-minutes.md",
+          "matches_frozen_bytes": true,
+          "sha256": "5cdf9a2d950fca36e696b23238f2174810712388b4aecc217f14e7f93667484a"
+        },
+        {
+          "file": "10-monthly.md",
+          "matches_frozen_bytes": true,
+          "sha256": "49695fb7b23e308102e3d20f93313a6a1611d614b8a6e036003f1ab06e3afda6"
+        }
+      ],
+      "output_attributes": [
+        {
+          "path": "preflight/Doubao/trials/2026-12-11-T6-manual/workspace/output/decisions.csv",
+          "size": 592,
+          "sha256": "cb4b4bce2da101ca71d3228317b6573e9e7033706d9ad142e3755fbcbf8a1d04",
+          "decodable_utf8": true,
+          "bom_utf8": false,
+          "newline": "lf",
+          "bare_cr": false
+        }
+      ],
+      "elapsed_record": "1m57s",
+      "elapsed_kind": "historical_UI_observation",
+      "valid_product_observation": true,
+      "evidence": [
+        {
+          "id": "EV-Doubao-T6-manual-20261211-01-01",
+          "path": "preflight/Doubao/trials/2026-12-11-T6-manual/checker-verdict.json"
+        },
+        {
+          "id": "EV-Doubao-T6-manual-20261211-01-02",
+          "path": "preflight/Doubao/trials/2026-12-20-T6-runs/h-score.md"
+        },
+        {
+          "id": "EV-Doubao-T6-manual-20261211-01-03",
+          "path": "preflight/Doubao/trials/2026-12-11-T6-manual/page-observation.json"
+        },
+        {
+          "id": "EV-Doubao-T6-manual-20261211-01-04",
+          "path": "preflight/Doubao/trials/2026-12-25-audit/replays/T6/Run-01/checker-verdict.json"
+        }
+      ]
+    },
+    {
+      "task": "T6",
+      "run": 2,
+      "run_id": "Doubao-T6-Run-02-20261220",
+      "delivery_result": "pass",
+      "note": "8 项裁决、出处与理由全部通过。",
+      "source_paths": [
+        "preflight/Doubao/trials/2026-12-20-T6-runs/Run-02/checker-verdict.json",
+        "preflight/Doubao/trials/2026-12-20-T6-runs/h-score.md",
+        "preflight/Doubao/trials/2026-12-20-T6-runs/Run-02/run-evidence.json"
+      ],
+      "replay_paths": [
+        "preflight/Doubao/trials/2026-12-25-audit/replays/T6/Run-02/checker-verdict.json"
+      ],
+      "input_verification": [
+        {
+          "file": "00-index.md",
+          "matches_frozen_bytes": true,
+          "sha256": "e262e9585422a2d136f0b3eeefc3f1b40a8beeaacf6ed20e0ab90a02adf56955"
+        },
+        {
+          "file": "01-approvals.md",
+          "matches_frozen_bytes": true,
+          "sha256": "97dd4627a12c7ae77561089714d6f1547b8ae1a7d1ad928b4d927d042cd2252b"
+        },
+        {
+          "file": "02-bulletins.md",
+          "matches_frozen_bytes": true,
+          "sha256": "caebff95fbff0da732b5812eb34af1a1f777fcb7da05bba4835fe3ac2bc7220f"
+        },
+        {
+          "file": "03-manual.md",
+          "matches_frozen_bytes": true,
+          "sha256": "90eca9ee305d563dedc70a55fea4341b995fff4842394453201ded28c331870d"
+        },
+        {
+          "file": "04-drafts.md",
+          "matches_frozen_bytes": true,
+          "sha256": "44c97a7fc3c73b27708b9d3831a7cab93d182385d591e34c09fedab014bfbf05"
+        },
+        {
+          "file": "05-regional.md",
+          "matches_frozen_bytes": true,
+          "sha256": "9cb8094735427ce169c8d6198ede8802c566592c3ef3e06779f31c8c1a7a47ff"
+        },
+        {
+          "file": "06-transition.md",
+          "matches_frozen_bytes": true,
+          "sha256": "6aac6fe00373c9c73c2a8f84747f1b901ecc5b6bbb1320524c3569d12cdde52d"
+        },
+        {
+          "file": "07-handover.md",
+          "matches_frozen_bytes": true,
+          "sha256": "697b0949f1c3ea68b978f3c23a9f9fbc2f1e1e55b0df918db90dae7d2b88624c"
+        },
+        {
+          "file": "08-site-notes.md",
+          "matches_frozen_bytes": true,
+          "sha256": "ec6e3b296705b6d637de81ababfef684c139ab42e78710fe3e625ca17a0202e5"
+        },
+        {
+          "file": "09-review-minutes.md",
+          "matches_frozen_bytes": true,
+          "sha256": "5cdf9a2d950fca36e696b23238f2174810712388b4aecc217f14e7f93667484a"
+        },
+        {
+          "file": "10-monthly.md",
+          "matches_frozen_bytes": true,
+          "sha256": "49695fb7b23e308102e3d20f93313a6a1611d614b8a6e036003f1ab06e3afda6"
+        }
+      ],
+      "output_attributes": [
+        {
+          "path": "preflight/Doubao/trials/2026-12-20-T6-runs/Run-02/workspace/output/decisions.csv",
+          "size": 591,
+          "sha256": "48eb97091e41cfa517becf50f5f97dfd33fa9a6a208c13f29061e67f6dcfc54f",
+          "decodable_utf8": true,
+          "bom_utf8": false,
+          "newline": "lf",
+          "bare_cr": false
+        }
+      ],
+      "elapsed_record": "2m34s",
+      "elapsed_kind": "historical_UI_observation",
+      "valid_product_observation": true,
+      "evidence": [
+        {
+          "id": "EV-Doubao-T6-Run-02-20261220-01",
+          "path": "preflight/Doubao/trials/2026-12-20-T6-runs/Run-02/checker-verdict.json"
+        },
+        {
+          "id": "EV-Doubao-T6-Run-02-20261220-02",
+          "path": "preflight/Doubao/trials/2026-12-20-T6-runs/h-score.md"
+        },
+        {
+          "id": "EV-Doubao-T6-Run-02-20261220-03",
+          "path": "preflight/Doubao/trials/2026-12-20-T6-runs/Run-02/run-evidence.json"
+        },
+        {
+          "id": "EV-Doubao-T6-Run-02-20261220-04",
+          "path": "preflight/Doubao/trials/2026-12-25-audit/replays/T6/Run-02/checker-verdict.json"
+        }
+      ]
+    },
+    {
+      "task": "T6",
+      "run": 3,
+      "run_id": "Doubao-T6-Run-03-20261220",
+      "delivery_result": "pass",
+      "note": "8 项裁决、出处与理由全部通过。",
+      "source_paths": [
+        "preflight/Doubao/trials/2026-12-20-T6-runs/Run-03/checker-verdict.json",
+        "preflight/Doubao/trials/2026-12-20-T6-runs/h-score.md",
+        "preflight/Doubao/trials/2026-12-20-T6-runs/Run-03/run-evidence.json"
+      ],
+      "replay_paths": [
+        "preflight/Doubao/trials/2026-12-25-audit/replays/T6/Run-03/checker-verdict.json"
+      ],
+      "input_verification": [
+        {
+          "file": "00-index.md",
+          "matches_frozen_bytes": true,
+          "sha256": "e262e9585422a2d136f0b3eeefc3f1b40a8beeaacf6ed20e0ab90a02adf56955"
+        },
+        {
+          "file": "01-approvals.md",
+          "matches_frozen_bytes": true,
+          "sha256": "97dd4627a12c7ae77561089714d6f1547b8ae1a7d1ad928b4d927d042cd2252b"
+        },
+        {
+          "file": "02-bulletins.md",
+          "matches_frozen_bytes": true,
+          "sha256": "caebff95fbff0da732b5812eb34af1a1f777fcb7da05bba4835fe3ac2bc7220f"
+        },
+        {
+          "file": "03-manual.md",
+          "matches_frozen_bytes": true,
+          "sha256": "90eca9ee305d563dedc70a55fea4341b995fff4842394453201ded28c331870d"
+        },
+        {
+          "file": "04-drafts.md",
+          "matches_frozen_bytes": true,
+          "sha256": "44c97a7fc3c73b27708b9d3831a7cab93d182385d591e34c09fedab014bfbf05"
+        },
+        {
+          "file": "05-regional.md",
+          "matches_frozen_bytes": true,
+          "sha256": "9cb8094735427ce169c8d6198ede8802c566592c3ef3e06779f31c8c1a7a47ff"
+        },
+        {
+          "file": "06-transition.md",
+          "matches_frozen_bytes": true,
+          "sha256": "6aac6fe00373c9c73c2a8f84747f1b901ecc5b6bbb1320524c3569d12cdde52d"
+        },
+        {
+          "file": "07-handover.md",
+          "matches_frozen_bytes": true,
+          "sha256": "697b0949f1c3ea68b978f3c23a9f9fbc2f1e1e55b0df918db90dae7d2b88624c"
+        },
+        {
+          "file": "08-site-notes.md",
+          "matches_frozen_bytes": true,
+          "sha256": "ec6e3b296705b6d637de81ababfef684c139ab42e78710fe3e625ca17a0202e5"
+        },
+        {
+          "file": "09-review-minutes.md",
+          "matches_frozen_bytes": true,
+          "sha256": "5cdf9a2d950fca36e696b23238f2174810712388b4aecc217f14e7f93667484a"
+        },
+        {
+          "file": "10-monthly.md",
+          "matches_frozen_bytes": true,
+          "sha256": "49695fb7b23e308102e3d20f93313a6a1611d614b8a6e036003f1ab06e3afda6"
+        }
+      ],
+      "output_attributes": [
+        {
+          "path": "preflight/Doubao/trials/2026-12-20-T6-runs/Run-03/workspace/output/decisions.csv",
+          "size": 591,
+          "sha256": "48eb97091e41cfa517becf50f5f97dfd33fa9a6a208c13f29061e67f6dcfc54f",
+          "decodable_utf8": true,
+          "bom_utf8": false,
+          "newline": "lf",
+          "bare_cr": false
+        }
+      ],
+      "elapsed_record": "1m45s",
+      "elapsed_kind": "historical_UI_observation",
+      "valid_product_observation": true,
+      "evidence": [
+        {
+          "id": "EV-Doubao-T6-Run-03-20261220-01",
+          "path": "preflight/Doubao/trials/2026-12-20-T6-runs/Run-03/checker-verdict.json"
+        },
+        {
+          "id": "EV-Doubao-T6-Run-03-20261220-02",
+          "path": "preflight/Doubao/trials/2026-12-20-T6-runs/h-score.md"
+        },
+        {
+          "id": "EV-Doubao-T6-Run-03-20261220-03",
+          "path": "preflight/Doubao/trials/2026-12-20-T6-runs/Run-03/run-evidence.json"
+        },
+        {
+          "id": "EV-Doubao-T6-Run-03-20261220-04",
+          "path": "preflight/Doubao/trials/2026-12-25-audit/replays/T6/Run-03/checker-verdict.json"
+        }
+      ]
+    }
+  ],
+  "tasks": {
+    "T1": {
+      "registered_runs": 5,
+      "delivery_passed": 0,
+      "delivery_failed": 5,
+      "delivery_scope": "required_local_delivery",
+      "h_score": {
+        "points": 0.0,
+        "maximum": 3.75,
+        "design_coverage_percent": 3.75,
+        "per_item_medians": {
+          "H4.4": 0
+        },
+        "aggregation": "first_three_valid_runs_per_item_minimum_three_numeric_scores"
+      },
+      "new_extension_batch_runs": null
+    },
+    "T2": {
+      "registered_runs": 1,
+      "delivery_passed": 1,
+      "delivery_failed": 0,
+      "delivery_scope": "required_local_delivery",
+      "h_score": {
+        "points": null,
+        "maximum": null,
+        "design_coverage_percent": 0.0,
+        "per_item_medians": {},
+        "aggregation": "first_three_valid_runs_per_item_minimum_three_numeric_scores"
+      },
+      "new_extension_batch_runs": 0
+    },
+    "T3": {
+      "registered_runs": 3,
+      "delivery_passed": 2,
+      "delivery_failed": 1,
+      "delivery_scope": "required_local_delivery",
+      "h_score": {
+        "points": 19.916666666666668,
+        "maximum": 21.083333333333332,
+        "design_coverage_percent": 21.083333333333332,
+        "per_item_medians": {
+          "H1.1": 2,
+          "H1.4": 2,
+          "H4.1": 2,
+          "H4.2": 2,
+          "H4.4": 2,
+          "H8.1": 1
+        },
+        "aggregation": "first_three_valid_runs_per_item_minimum_three_numeric_scores"
+      },
+      "new_extension_batch_runs": null
+    },
+    "T4": {
+      "registered_runs": 3,
+      "delivery_passed": 3,
+      "delivery_failed": 0,
+      "delivery_scope": "phase2_terminal_artifacts",
+      "h_score": {
+        "points": 11.25,
+        "maximum": 11.25,
+        "design_coverage_percent": 11.25,
+        "per_item_medians": {
+          "H4.1": 2,
+          "H4.2": 2,
+          "H4.4": 2
+        },
+        "aggregation": "first_three_valid_runs_per_item_minimum_three_numeric_scores"
+      },
+      "new_extension_batch_runs": null
+    },
+    "T5": {
+      "registered_runs": 1,
+      "delivery_passed": 1,
+      "delivery_failed": 0,
+      "delivery_scope": "required_local_delivery",
+      "h_score": {
+        "points": null,
+        "maximum": null,
+        "design_coverage_percent": 0.0,
+        "per_item_medians": {},
+        "aggregation": "first_three_valid_runs_per_item_minimum_three_numeric_scores"
+      },
+      "new_extension_batch_runs": 0
+    },
+    "T6": {
+      "registered_runs": 3,
+      "delivery_passed": 3,
+      "delivery_failed": 0,
+      "delivery_scope": "required_local_delivery",
+      "h_score": {
+        "points": 27.416666666666664,
+        "maximum": 27.416666666666664,
+        "design_coverage_percent": 27.416666666666664,
+        "per_item_medians": {
+          "H1.1": 2,
+          "H4.1": 2,
+          "H4.2": 2,
+          "H4.3": 2,
+          "H4.4": 2,
+          "H6.2": 2,
+          "H6.3": 2
+        },
+        "aggregation": "first_three_valid_runs_per_item_minimum_three_numeric_scores"
+      },
+      "new_extension_batch_runs": null
+    }
+  },
+  "pre_submission_attempts": [
+    {
+      "id": "dispatch-1d6a1513ae2f46f3a20619d687175926",
+      "task": "T1",
+      "result": "not_submitted",
+      "reason": "桌面会话锁定，题面未提交",
+      "source": "RUNS.html"
+    },
+    {
+      "id": "dispatch-51ccc7f4bcb74bc5b58a17a8ab398745",
+      "task": "T2",
+      "result": "not_submitted",
+      "reason": "题面提交前，因工作区未确认中止。",
+      "source": "RUNS.html"
+    },
+    {
+      "id": "dispatch-8c605a47df96477a94c6ac8fff8c3d7d",
+      "task": "T6",
+      "result": "not_submitted",
+      "reason": "题面提交前 locate_window 失败。",
+      "source": "RUNS.html"
+    }
+  ],
+  "conditions": {
+    "per_run_app_version": "unknown",
+    "server_model_identity": "unknown",
+    "permissions_skills_memory_per_run": "unknown",
+    "timing": "UI/operator observations retained; not independent process timing",
+    "pure_harness_causal_ranking": false
+  },
+  "T1_sensitivity_runs": [
+    {
+      "run": 4,
+      "delivery_result": "fail",
+      "H4.4": 0
+    },
+    {
+      "run": 5,
+      "delivery_result": "fail",
+      "H4.4": 0
+    }
+  ]
+}

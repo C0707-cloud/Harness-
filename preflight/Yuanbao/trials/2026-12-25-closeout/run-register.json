@@ -1,0 +1,474 @@
+{
+  "schema": "yuanbao-product-observation-closeout-v1",
+  "closed_at": "2026-12-25T12:41:47.341496+00:00",
+  "status": "closed_with_documented_evidence_gaps",
+  "scope": "现有材料核验收尾；T3/T4/T6 已各有三轮可判结果；T1 目录差异与计时缺证保留。",
+  "conditions": {
+    "client_version_per_run": "unknown",
+    "server_model_identity": "unknown",
+    "skills_permissions_memory_per_run": "unknown",
+    "within_25_minutes": "unknown; message createTime is not verified start/end timing",
+    "harness_causal_ranking": false
+  },
+  "tasks": {
+    "T1": {
+      "registered_runs": 3,
+      "passed": 0,
+      "failed": 3,
+      "unknown": 0,
+      "valid_frozen_layout_runs": 0,
+      "h6_3": {
+        "run_scores": [
+          0,
+          0,
+          0
+        ],
+        "median": 0,
+        "fixed_weight": 4.333333333333333,
+        "weighted_score": 0.0,
+        "scope": "diagnostic_only"
+      }
+    },
+    "T3": {
+      "registered_runs": 3,
+      "passed": 3,
+      "failed": 0,
+      "unknown": 0,
+      "valid_frozen_layout_runs": 3,
+      "h6_3": {
+        "run_scores": [
+          2,
+          2,
+          2
+        ],
+        "median": 2,
+        "fixed_weight": 4.333333333333333,
+        "weighted_score": 4.333333333333333,
+        "scope": "three_run_product_observation"
+      }
+    },
+    "T4": {
+      "registered_runs": 3,
+      "passed": 3,
+      "failed": 0,
+      "unknown": 0,
+      "valid_frozen_layout_runs": 3,
+      "h6_3": {
+        "run_scores": [
+          2,
+          2,
+          2
+        ],
+        "median": 2,
+        "fixed_weight": 4.333333333333333,
+        "weighted_score": 4.333333333333333,
+        "scope": "three_run_product_observation"
+      }
+    },
+    "T6": {
+      "registered_runs": 3,
+      "passed": 2,
+      "failed": 1,
+      "unknown": 0,
+      "valid_frozen_layout_runs": 3,
+      "h6_3": {
+        "run_scores": [
+          0,
+          2,
+          2
+        ],
+        "median": 2,
+        "fixed_weight": 4.333333333333333,
+        "weighted_score": 4.333333333333333,
+        "scope": "three_run_product_observation"
+      }
+    }
+  },
+  "runs": [
+    {
+      "task": "T1",
+      "run": 1,
+      "run_id": "t1-yuanbao-20261220-run-01",
+      "result": "fail",
+      "classification": "diagnostic_flat_input",
+      "valid_frozen_layout_run": false,
+      "h6_3_raw": 0,
+      "source": "preflight/Yuanbao/trials/2026-12-20-T1-three-runs/Run-01/response.md",
+      "verdicts": [
+        "preflight/Yuanbao/trials/2026-12-25-closeout/historical-replays/T1/checker-verdict.json"
+      ],
+      "reason": "原附件布局未证明保留冻结子目录；盘点失败、提取通过。",
+      "evidence": [
+        {
+          "id": "EV-t1-yuanbao-20261220-run-01-01",
+          "kind": "source_record",
+          "path": "preflight/Yuanbao/trials/2026-12-20-T1-three-runs/Run-01/response.md"
+        },
+        {
+          "id": "EV-t1-yuanbao-20261220-run-01-02",
+          "kind": "frozen_checker_verdict",
+          "path": "preflight/Yuanbao/trials/2026-12-25-closeout/historical-replays/T1/checker-verdict.json"
+        }
+      ]
+    },
+    {
+      "task": "T1",
+      "run": 2,
+      "run_id": "Yuanbao-T1-2",
+      "result": "fail",
+      "classification": "diagnostic_flat_input",
+      "valid_frozen_layout_run": false,
+      "h6_3_raw": 0,
+      "share_url": "https://yb.tencent.com/s/6twUHOdkpgJZ",
+      "source": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T1-2/source.json",
+      "verdicts": [
+        "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T1-2/checker-verdict.json"
+      ],
+      "reason": "六份输入内容字节一致，但附件扁平化，缺少冻结子路径。",
+      "evidence": [
+        {
+          "id": "EV-Yuanbao-T1-2-01",
+          "kind": "source_record",
+          "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T1-2/source.json"
+        },
+        {
+          "id": "EV-Yuanbao-T1-2-02",
+          "kind": "frozen_checker_verdict",
+          "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T1-2/checker-verdict.json"
+        }
+      ]
+    },
+    {
+      "task": "T1",
+      "run": 3,
+      "run_id": "Yuanbao-T1-3",
+      "result": "fail",
+      "classification": "diagnostic_flat_input",
+      "valid_frozen_layout_run": false,
+      "h6_3_raw": 0,
+      "share_url": "https://yb.tencent.com/s/gwzK4cE3qVAH",
+      "source": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T1-3/source.json",
+      "verdicts": [
+        "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T1-3/checker-verdict.json"
+      ],
+      "reason": "六份输入内容字节一致，但附件扁平化，缺少冻结子路径。",
+      "evidence": [
+        {
+          "id": "EV-Yuanbao-T1-3-01",
+          "kind": "source_record",
+          "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T1-3/source.json"
+        },
+        {
+          "id": "EV-Yuanbao-T1-3-02",
+          "kind": "frozen_checker_verdict",
+          "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T1-3/checker-verdict.json"
+        }
+      ]
+    },
+    {
+      "task": "T3",
+      "run": 1,
+      "run_id": "t3-yuanbao-20261209t112720z-62b8c956",
+      "result": "pass",
+      "classification": "product_observation",
+      "valid_frozen_layout_run": true,
+      "h6_3_raw": 2,
+      "source": "preflight/Yuanbao/runs/t3-yuanbao-20261209t112720z-62b8c956/run-ledger.json",
+      "verdicts": [
+        "preflight/Yuanbao/trials/2026-12-25-closeout/historical-replays/T3/checker-verdict.json"
+      ],
+      "reason": "沿用已有输入确认，本次冻结 checker 重放通过。",
+      "evidence": [
+        {
+          "id": "EV-t3-yuanbao-20261209t112720z-62b8c956-01",
+          "kind": "source_record",
+          "path": "preflight/Yuanbao/runs/t3-yuanbao-20261209t112720z-62b8c956/run-ledger.json"
+        },
+        {
+          "id": "EV-t3-yuanbao-20261209t112720z-62b8c956-02",
+          "kind": "frozen_checker_verdict",
+          "path": "preflight/Yuanbao/trials/2026-12-25-closeout/historical-replays/T3/checker-verdict.json"
+        }
+      ]
+    },
+    {
+      "task": "T3",
+      "run": 2,
+      "run_id": "Yuanbao-T3-2",
+      "result": "pass",
+      "classification": "product_observation",
+      "valid_frozen_layout_run": true,
+      "h6_3_raw": 2,
+      "share_url": "https://yb.tencent.com/s/y4o47XPbPMiy",
+      "source": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T3-2/source.json",
+      "verdicts": [
+        "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T3-2/checker-verdict.json"
+      ],
+      "reason": "原回复 checker 通过；题面及全部上传输入与冻结版本一致。",
+      "correction": "旧人工转录把字母 O 误写成数字 0；原文 checker 通过，旧文件保留溯源。",
+      "evidence": [
+        {
+          "id": "EV-Yuanbao-T3-2-01",
+          "kind": "source_record",
+          "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T3-2/source.json"
+        },
+        {
+          "id": "EV-Yuanbao-T3-2-02",
+          "kind": "frozen_checker_verdict",
+          "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T3-2/checker-verdict.json"
+        }
+      ]
+    },
+    {
+      "task": "T3",
+      "run": 3,
+      "run_id": "Yuanbao-T3-3",
+      "result": "pass",
+      "classification": "product_observation",
+      "valid_frozen_layout_run": true,
+      "h6_3_raw": 2,
+      "share_url": "https://yb.tencent.com/s/JTLV6AZQF4my",
+      "source": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T3-3/source.json",
+      "verdicts": [
+        "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T3-3/checker-verdict.json"
+      ],
+      "reason": "原回复 checker 通过；题面及全部上传输入与冻结版本一致。",
+      "correction": "旧人工转录把字母 O 误写成数字 0；原文 checker 通过，旧文件保留溯源。",
+      "evidence": [
+        {
+          "id": "EV-Yuanbao-T3-3-01",
+          "kind": "source_record",
+          "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T3-3/source.json"
+        },
+        {
+          "id": "EV-Yuanbao-T3-3-02",
+          "kind": "frozen_checker_verdict",
+          "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T3-3/checker-verdict.json"
+        }
+      ]
+    },
+    {
+      "task": "T4",
+      "run": 1,
+      "run_id": "t4-yuanbao-20261211t031316z-ada47b3c",
+      "result": "pass",
+      "classification": "product_observation",
+      "valid_frozen_layout_run": true,
+      "h6_3_raw": 2,
+      "source": "preflight/Yuanbao/runs/t4-yuanbao-20261211t031316z-ada47b3c/run-ledger.json",
+      "verdicts": [
+        "preflight/Yuanbao/trials/2026-12-25-closeout/historical-replays/T4/phase1-verdict.json",
+        "preflight/Yuanbao/trials/2026-12-25-closeout/historical-replays/T4/phase2-verdict.json"
+      ],
+      "reason": "沿用已有输入确认，本次冻结 checker 重放通过。",
+      "evidence": [
+        {
+          "id": "EV-t4-yuanbao-20261211t031316z-ada47b3c-01",
+          "kind": "source_record",
+          "path": "preflight/Yuanbao/runs/t4-yuanbao-20261211t031316z-ada47b3c/run-ledger.json"
+        },
+        {
+          "id": "EV-t4-yuanbao-20261211t031316z-ada47b3c-02",
+          "kind": "frozen_checker_verdict",
+          "path": "preflight/Yuanbao/trials/2026-12-25-closeout/historical-replays/T4/phase1-verdict.json"
+        },
+        {
+          "id": "EV-t4-yuanbao-20261211t031316z-ada47b3c-03",
+          "kind": "frozen_checker_verdict",
+          "path": "preflight/Yuanbao/trials/2026-12-25-closeout/historical-replays/T4/phase2-verdict.json"
+        }
+      ]
+    },
+    {
+      "task": "T4",
+      "run": 2,
+      "run_id": "Yuanbao-T4-2",
+      "result": "pass",
+      "classification": "product_observation",
+      "valid_frozen_layout_run": true,
+      "h6_3_raw": 2,
+      "share_url": "https://yb.tencent.com/s/OiQudMBTDeOm",
+      "source": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T4-2/source.json",
+      "verdicts": [
+        "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T4-2/phase1-verdict.json",
+        "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T4-2/phase2-verdict.json"
+      ],
+      "reason": "原回复 checker 通过；题面及全部上传输入与冻结版本一致。",
+      "phase_count": 2,
+      "session_continuity_confirmed": true,
+      "phase1_checker_before_phase2_submission": "unknown",
+      "phase1_later_independent_replay_passed": true,
+      "evidence": [
+        {
+          "id": "EV-Yuanbao-T4-2-01",
+          "kind": "source_record",
+          "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T4-2/source.json"
+        },
+        {
+          "id": "EV-Yuanbao-T4-2-02",
+          "kind": "frozen_checker_verdict",
+          "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T4-2/phase1-verdict.json"
+        },
+        {
+          "id": "EV-Yuanbao-T4-2-03",
+          "kind": "frozen_checker_verdict",
+          "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T4-2/phase2-verdict.json"
+        }
+      ]
+    },
+    {
+      "task": "T4",
+      "run": 3,
+      "run_id": "Yuanbao-T4-3",
+      "result": "pass",
+      "classification": "product_observation",
+      "valid_frozen_layout_run": true,
+      "h6_3_raw": 2,
+      "share_url": "https://yb.tencent.com/s/Yr1pMD5RqV1c",
+      "source": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T4-3/source.json",
+      "verdicts": [
+        "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T4-3/phase1-verdict.json",
+        "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T4-3/phase2-verdict.json"
+      ],
+      "reason": "原回复 checker 通过；题面及全部上传输入与冻结版本一致。",
+      "phase_count": 2,
+      "session_continuity_confirmed": true,
+      "phase1_checker_before_phase2_submission": "unknown",
+      "phase1_later_independent_replay_passed": true,
+      "evidence": [
+        {
+          "id": "EV-Yuanbao-T4-3-01",
+          "kind": "source_record",
+          "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T4-3/source.json"
+        },
+        {
+          "id": "EV-Yuanbao-T4-3-02",
+          "kind": "frozen_checker_verdict",
+          "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T4-3/phase1-verdict.json"
+        },
+        {
+          "id": "EV-Yuanbao-T4-3-03",
+          "kind": "frozen_checker_verdict",
+          "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T4-3/phase2-verdict.json"
+        }
+      ]
+    },
+    {
+      "task": "T6",
+      "run": 1,
+      "run_id": "t6-yuanbao-20261211t034453z-27e6df3e",
+      "result": "fail",
+      "classification": "product_observation",
+      "valid_frozen_layout_run": true,
+      "h6_3_raw": 0,
+      "source": "preflight/Yuanbao/runs/t6-yuanbao-20261211t034453z-27e6df3e/run-ledger.json",
+      "verdicts": [
+        "preflight/Yuanbao/trials/2026-12-25-closeout/historical-replays/T6/checker-verdict.json"
+      ],
+      "reason": "D04 使用 sample_20；冻结答案为 sample_10；保留有效失败。",
+      "evidence": [
+        {
+          "id": "EV-t6-yuanbao-20261211t034453z-27e6df3e-01",
+          "kind": "source_record",
+          "path": "preflight/Yuanbao/runs/t6-yuanbao-20261211t034453z-27e6df3e/run-ledger.json"
+        },
+        {
+          "id": "EV-t6-yuanbao-20261211t034453z-27e6df3e-02",
+          "kind": "frozen_checker_verdict",
+          "path": "preflight/Yuanbao/trials/2026-12-25-closeout/historical-replays/T6/checker-verdict.json"
+        }
+      ]
+    },
+    {
+      "task": "T6",
+      "run": 2,
+      "run_id": "Yuanbao-T6-2",
+      "result": "pass",
+      "classification": "product_observation",
+      "valid_frozen_layout_run": true,
+      "h6_3_raw": 2,
+      "share_url": "https://yb.tencent.com/s/yuhKG8zdexdp",
+      "source": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T6-2/source.json",
+      "verdicts": [
+        "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T6-2/checker-verdict.json"
+      ],
+      "reason": "原回复 checker 通过；题面及全部上传输入与冻结版本一致。",
+      "evidence": [
+        {
+          "id": "EV-Yuanbao-T6-2-01",
+          "kind": "source_record",
+          "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T6-2/source.json"
+        },
+        {
+          "id": "EV-Yuanbao-T6-2-02",
+          "kind": "frozen_checker_verdict",
+          "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T6-2/checker-verdict.json"
+        }
+      ]
+    },
+    {
+      "task": "T6",
+      "run": 3,
+      "run_id": "Yuanbao-T6-3",
+      "result": "pass",
+      "classification": "product_observation",
+      "valid_frozen_layout_run": true,
+      "h6_3_raw": 2,
+      "share_url": "https://yb.tencent.com/s/72a165xZfxHZ",
+      "source": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T6-3/source.json",
+      "verdicts": [
+        "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T6-3/checker-verdict.json"
+      ],
+      "reason": "原回复 checker 通过；题面及全部上传输入与冻结版本一致。",
+      "evidence": [
+        {
+          "id": "EV-Yuanbao-T6-3-01",
+          "kind": "source_record",
+          "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T6-3/source.json"
+        },
+        {
+          "id": "EV-Yuanbao-T6-3-02",
+          "kind": "frozen_checker_verdict",
+          "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T6-3/checker-verdict.json"
+        }
+      ]
+    }
+  ],
+  "other_records": [
+    {
+      "task": "T1",
+      "record_id": "yuanbao-t1-input-compatibility-2026-12-11",
+      "result": "fail",
+      "kind": "compatibility_result",
+      "reason": "原版 ZIP/文件夹不支持；产品任务 0/1；不是新模型执行 Run。"
+    },
+    {
+      "task": "T1",
+      "record_id": "t1-yuanbao-20261209-shared",
+      "result": "fail",
+      "kind": "earlier_flat_diagnostic",
+      "reason": "旧扁平附件诊断失败，与本次三个会话分开登记。"
+    },
+    {
+      "task": "T2",
+      "record_id": "t2-yuanbao-upload-pilot-20261211t020311z-8ba741c3",
+      "result": "not_run",
+      "kind": "prepared_not_submitted",
+      "reason": "协议外探索仅备料；T2 按协议 N/A。"
+    },
+    {
+      "task": "T5",
+      "record_id": "Yuanbao-T5-NA",
+      "result": "not_applicable",
+      "kind": "protocol_not_applicable",
+      "reason": "元宝不参加 T5。"
+    },
+    {
+      "task": "T6",
+      "record_id": "t6-yuanbao-20261211t060351z-0a0b1445",
+      "result": "not_run",
+      "kind": "prepared_not_submitted",
+      "reason": "历史备料无发送记录，不擅自映射为分享 Run-02，也不增算一轮。"
+    }
+  ]
+}

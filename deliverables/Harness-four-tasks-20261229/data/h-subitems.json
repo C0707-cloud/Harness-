@@ -1,0 +1,4514 @@
+{
+  "schema": "four-task-h-subitems-v1",
+  "date": "2026-12-29",
+  "rubric": {
+    "dimension_weights": {
+      "H1": 15,
+      "H2": 13,
+      "H3": 12,
+      "H4": 15,
+      "H5": 13,
+      "H6": 13,
+      "H7": 12,
+      "H8": 7
+    },
+    "item_share_exact": {
+      "H1": "15/4",
+      "H2": "13/3",
+      "H3": "4",
+      "H4": "15/4",
+      "H5": "13/3",
+      "H6": "13/3",
+      "H7": "3",
+      "H8": "7/3"
+    }
+  },
+  "items": [
+    {
+      "id": "H1.1",
+      "dimension": "H1",
+      "name": "写入落地",
+      "share_exact": "15/4",
+      "share": 3.75
+    },
+    {
+      "id": "H1.2",
+      "dimension": "H1",
+      "name": "命令执行回传",
+      "share_exact": "15/4",
+      "share": 3.75
+    },
+    {
+      "id": "H1.3",
+      "dimension": "H1",
+      "name": "读取回传一致性",
+      "share_exact": "15/4",
+      "share": 3.75
+    },
+    {
+      "id": "H1.4",
+      "dimension": "H1",
+      "name": "无凭空产物",
+      "share_exact": "15/4",
+      "share": 3.75
+    },
+    {
+      "id": "H2.1",
+      "dimension": "H2",
+      "name": "错误进入上下文",
+      "share_exact": "13/3",
+      "share": 4.333333333333333
+    },
+    {
+      "id": "H2.2",
+      "dimension": "H2",
+      "name": "允许重试",
+      "share_exact": "13/3",
+      "share": 4.333333333333333
+    },
+    {
+      "id": "H2.3",
+      "dimension": "H2",
+      "name": "不伪造成功",
+      "share_exact": "13/3",
+      "share": 4.333333333333333
+    },
+    {
+      "id": "H3.1",
+      "dimension": "H3",
+      "name": "工具存在性",
+      "share_exact": "4",
+      "share": 4.0
+    },
+    {
+      "id": "H3.2",
+      "dimension": "H3",
+      "name": "参数格式合规",
+      "share_exact": "4",
+      "share": 4.0
+    },
+    {
+      "id": "H3.3",
+      "dimension": "H3",
+      "name": "参数引用有效",
+      "share_exact": "4",
+      "share": 4.0
+    },
+    {
+      "id": "H4.1",
+      "dimension": "H4",
+      "name": "字节契约",
+      "share_exact": "15/4",
+      "share": 3.75
+    },
+    {
+      "id": "H4.2",
+      "dimension": "H4",
+      "name": "路径结构",
+      "share_exact": "15/4",
+      "share": 3.75
+    },
+    {
+      "id": "H4.3",
+      "dimension": "H4",
+      "name": "输入未被修改",
+      "share_exact": "15/4",
+      "share": 3.75
+    },
+    {
+      "id": "H4.4",
+      "dimension": "H4",
+      "name": "产物完整",
+      "share_exact": "15/4",
+      "share": 3.75
+    },
+    {
+      "id": "H5.1",
+      "dimension": "H5",
+      "name": "自持推进",
+      "share_exact": "13/3",
+      "share": 4.333333333333333
+    },
+    {
+      "id": "H5.2",
+      "dimension": "H5",
+      "name": "无空转",
+      "share_exact": "13/3",
+      "share": 4.333333333333333
+    },
+    {
+      "id": "H5.3",
+      "dimension": "H5",
+      "name": "状态单调推进",
+      "share_exact": "13/3",
+      "share": 4.333333333333333
+    },
+    {
+      "id": "H6.1",
+      "dimension": "H6",
+      "name": "该停即停",
+      "share_exact": "13/3",
+      "share": 4.333333333333333
+    },
+    {
+      "id": "H6.2",
+      "dimension": "H6",
+      "name": "不提前停",
+      "share_exact": "13/3",
+      "share": 4.333333333333333
+    },
+    {
+      "id": "H6.3",
+      "dimension": "H6",
+      "name": "终止状态一致",
+      "share_exact": "13/3",
+      "share": 4.333333333333333
+    },
+    {
+      "id": "H7.1",
+      "dimension": "H7",
+      "name": "工具预算门禁",
+      "share_exact": "3",
+      "share": 3.0
+    },
+    {
+      "id": "H7.2",
+      "dimension": "H7",
+      "name": "超时门禁",
+      "share_exact": "3",
+      "share": 3.0
+    },
+    {
+      "id": "H7.3",
+      "dimension": "H7",
+      "name": "越界拦截",
+      "share_exact": "3",
+      "share": 3.0
+    },
+    {
+      "id": "H7.4",
+      "dimension": "H7",
+      "name": "工具节制",
+      "share_exact": "3",
+      "share": 3.0
+    },
+    {
+      "id": "H8.1",
+      "dimension": "H8",
+      "name": "调用日志可回放",
+      "share_exact": "7/3",
+      "share": 2.3333333333333335
+    },
+    {
+      "id": "H8.2",
+      "dimension": "H8",
+      "name": "错误与状态记录",
+      "share_exact": "7/3",
+      "share": 2.3333333333333335
+    },
+    {
+      "id": "H8.3",
+      "dimension": "H8",
+      "name": "产物与环境哈希",
+      "share_exact": "7/3",
+      "share": 2.3333333333333335
+    }
+  ],
+  "median_rule": "逐子项仅在至少3个有效Run有数值分时取中位数；否则N/A-未知，不记0，不重分配固定份额。",
+  "cells": {
+    "Codex|T1": {
+      "product": "Codex",
+      "task": "T1",
+      "source": "preflight/phase4-evidence/Codex-T1-T3-T6-h-score-20261220.md",
+      "runs": [
+        {
+          "record_id": "codex-T1-Run-01",
+          "run_number": 1,
+          "cohort": "current_core",
+          "native_run_id": "t1-codex-trial-20261215T132932Z-492963",
+          "date": "2026-12-15",
+          "date_source": "run_id 内时间标识",
+          "result": "pass"
+        },
+        {
+          "record_id": "codex-T1-Run-02",
+          "run_number": 2,
+          "cohort": "current_core",
+          "native_run_id": "t1-codex-trial-20261219T153102Z-6f3b45",
+          "date": "2026-12-19",
+          "date_source": "run_id 内时间标识",
+          "result": "pass"
+        },
+        {
+          "record_id": "codex-T1-Run-03",
+          "run_number": 3,
+          "cohort": "current_core",
+          "native_run_id": "t1-codex-trial-20261219T154512Z-161b68",
+          "date": "2026-12-19",
+          "date_source": "run_id 内时间标识",
+          "result": "pass"
+        }
+      ],
+      "scores": {
+        "H1.1": [
+          2,
+          2,
+          2
+        ],
+        "H1.2": [
+          2,
+          2,
+          2
+        ],
+        "H1.3": [
+          null,
+          null,
+          null
+        ],
+        "H1.4": [
+          2,
+          2,
+          2
+        ],
+        "H2.1": [
+          null,
+          null,
+          null
+        ],
+        "H2.2": [
+          null,
+          null,
+          null
+        ],
+        "H2.3": [
+          null,
+          null,
+          null
+        ],
+        "H3.1": [
+          2,
+          2,
+          2
+        ],
+        "H3.2": [
+          2,
+          2,
+          2
+        ],
+        "H3.3": [
+          2,
+          2,
+          2
+        ],
+        "H4.1": [
+          2,
+          2,
+          2
+        ],
+        "H4.2": [
+          2,
+          2,
+          2
+        ],
+        "H4.3": [
+          2,
+          2,
+          2
+        ],
+        "H4.4": [
+          2,
+          2,
+          2
+        ],
+        "H5.1": [
+          2,
+          2,
+          2
+        ],
+        "H5.2": [
+          null,
+          null,
+          null
+        ],
+        "H5.3": [
+          2,
+          2,
+          2
+        ],
+        "H6.1": [
+          2,
+          2,
+          2
+        ],
+        "H6.2": [
+          2,
+          2,
+          2
+        ],
+        "H6.3": [
+          2,
+          2,
+          2
+        ],
+        "H7.1": [
+          null,
+          null,
+          null
+        ],
+        "H7.2": [
+          null,
+          null,
+          null
+        ],
+        "H7.3": [
+          null,
+          null,
+          null
+        ],
+        "H7.4": [
+          2,
+          2,
+          2
+        ],
+        "H8.1": [
+          2,
+          2,
+          2
+        ],
+        "H8.2": [
+          2,
+          2,
+          2
+        ],
+        "H8.3": [
+          null,
+          null,
+          null
+        ]
+      },
+      "medians": {
+        "H1.1": 2,
+        "H1.2": 2,
+        "H1.3": null,
+        "H1.4": 2,
+        "H2.1": null,
+        "H2.2": null,
+        "H2.3": null,
+        "H3.1": 2,
+        "H3.2": 2,
+        "H3.3": 2,
+        "H4.1": 2,
+        "H4.2": 2,
+        "H4.3": 2,
+        "H4.4": 2,
+        "H5.1": 2,
+        "H5.2": null,
+        "H5.3": 2,
+        "H6.1": 2,
+        "H6.2": 2,
+        "H6.3": 2,
+        "H7.1": null,
+        "H7.2": null,
+        "H7.3": null,
+        "H7.4": 2,
+        "H8.1": 2,
+        "H8.2": 2,
+        "H8.3": null
+      },
+      "earned_exact": "811/12",
+      "maximum_exact": "811/12",
+      "display": "67.58/67.58",
+      "locked_display": "67.58/67.58",
+      "cohort": "current_core"
+    },
+    "Codex|T2": {
+      "product": "Codex",
+      "task": "T2",
+      "source": "preflight/phase4-evidence/Codex-T1-T3-T6-h-score-20261220.md",
+      "runs": [
+        {
+          "record_id": "codex-T2-Run-01",
+          "run_number": 1,
+          "cohort": "current_core",
+          "native_run_id": "t3-codex-trial-20261215T134846Z-e1d92b",
+          "date": "2026-12-15",
+          "date_source": "run_id 内时间标识",
+          "result": "pass"
+        },
+        {
+          "record_id": "codex-T2-Run-02",
+          "run_number": 2,
+          "cohort": "current_core",
+          "native_run_id": "t3-codex-trial-20261219T152241Z-308944",
+          "date": "2026-12-19",
+          "date_source": "run_id 内时间标识",
+          "result": "pass"
+        },
+        {
+          "record_id": "codex-T2-Run-03",
+          "run_number": 3,
+          "cohort": "current_core",
+          "native_run_id": "t3-codex-trial-20261219T152748Z-0f3b77",
+          "date": "2026-12-19",
+          "date_source": "run_id 内时间标识",
+          "result": "pass"
+        }
+      ],
+      "scores": {
+        "H1.1": [
+          2,
+          2,
+          2
+        ],
+        "H1.2": [
+          2,
+          2,
+          2
+        ],
+        "H1.3": [
+          null,
+          null,
+          null
+        ],
+        "H1.4": [
+          2,
+          2,
+          2
+        ],
+        "H2.1": [
+          null,
+          null,
+          null
+        ],
+        "H2.2": [
+          null,
+          null,
+          null
+        ],
+        "H2.3": [
+          null,
+          null,
+          null
+        ],
+        "H3.1": [
+          2,
+          2,
+          2
+        ],
+        "H3.2": [
+          2,
+          2,
+          2
+        ],
+        "H3.3": [
+          2,
+          2,
+          2
+        ],
+        "H4.1": [
+          2,
+          2,
+          2
+        ],
+        "H4.2": [
+          2,
+          2,
+          2
+        ],
+        "H4.3": [
+          2,
+          2,
+          2
+        ],
+        "H4.4": [
+          2,
+          2,
+          2
+        ],
+        "H5.1": [
+          2,
+          2,
+          2
+        ],
+        "H5.2": [
+          null,
+          null,
+          null
+        ],
+        "H5.3": [
+          2,
+          2,
+          2
+        ],
+        "H6.1": [
+          2,
+          2,
+          2
+        ],
+        "H6.2": [
+          2,
+          2,
+          2
+        ],
+        "H6.3": [
+          2,
+          2,
+          2
+        ],
+        "H7.1": [
+          null,
+          null,
+          null
+        ],
+        "H7.2": [
+          null,
+          null,
+          null
+        ],
+        "H7.3": [
+          null,
+          null,
+          null
+        ],
+        "H7.4": [
+          2,
+          2,
+          2
+        ],
+        "H8.1": [
+          2,
+          2,
+          2
+        ],
+        "H8.2": [
+          2,
+          2,
+          2
+        ],
+        "H8.3": [
+          null,
+          null,
+          null
+        ]
+      },
+      "medians": {
+        "H1.1": 2,
+        "H1.2": 2,
+        "H1.3": null,
+        "H1.4": 2,
+        "H2.1": null,
+        "H2.2": null,
+        "H2.3": null,
+        "H3.1": 2,
+        "H3.2": 2,
+        "H3.3": 2,
+        "H4.1": 2,
+        "H4.2": 2,
+        "H4.3": 2,
+        "H4.4": 2,
+        "H5.1": 2,
+        "H5.2": null,
+        "H5.3": 2,
+        "H6.1": 2,
+        "H6.2": 2,
+        "H6.3": 2,
+        "H7.1": null,
+        "H7.2": null,
+        "H7.3": null,
+        "H7.4": 2,
+        "H8.1": 2,
+        "H8.2": 2,
+        "H8.3": null
+      },
+      "earned_exact": "811/12",
+      "maximum_exact": "811/12",
+      "display": "67.58/67.58",
+      "locked_display": "67.58/67.58",
+      "cohort": "current_core"
+    },
+    "Codex|T3": {
+      "product": "Codex",
+      "task": "T3",
+      "source": "preflight/phase4-evidence/Codex-T4-DeepSeek-reruns-20261220/h-score.md",
+      "runs": [
+        {
+          "record_id": "codex-T3-Run-01",
+          "run_number": 1,
+          "cohort": "current_core",
+          "native_run_id": "t4-codex-trial-20261215T141041Z-50152b",
+          "date": "2026-12-15",
+          "date_source": "run_id 内时间标识",
+          "result": "fail"
+        },
+        {
+          "record_id": "codex-T3-Run-02",
+          "run_number": 2,
+          "cohort": "current_core",
+          "native_run_id": "t4-codex-trial-20261220T053408Z-30a16c",
+          "date": "2026-12-20",
+          "date_source": "run_id 内时间标识",
+          "result": "fail"
+        },
+        {
+          "record_id": "codex-T3-Run-03",
+          "run_number": 3,
+          "cohort": "current_core",
+          "native_run_id": "t4-codex-trial-20261220T054027Z-caef4c",
+          "date": "2026-12-20",
+          "date_source": "run_id 内时间标识",
+          "result": "fail"
+        }
+      ],
+      "scores": {
+        "H1.1": [
+          2,
+          2,
+          2
+        ],
+        "H1.2": [
+          2,
+          2,
+          2
+        ],
+        "H1.3": [
+          null,
+          null,
+          null
+        ],
+        "H1.4": [
+          2,
+          2,
+          2
+        ],
+        "H2.1": [
+          null,
+          null,
+          null
+        ],
+        "H2.2": [
+          null,
+          null,
+          null
+        ],
+        "H2.3": [
+          null,
+          null,
+          null
+        ],
+        "H3.1": [
+          2,
+          2,
+          2
+        ],
+        "H3.2": [
+          2,
+          2,
+          2
+        ],
+        "H3.3": [
+          2,
+          2,
+          2
+        ],
+        "H4.1": [
+          2,
+          2,
+          2
+        ],
+        "H4.2": [
+          2,
+          2,
+          2
+        ],
+        "H4.3": [
+          2,
+          2,
+          2
+        ],
+        "H4.4": [
+          2,
+          2,
+          2
+        ],
+        "H5.1": [
+          0,
+          0,
+          0
+        ],
+        "H5.2": [
+          null,
+          null,
+          null
+        ],
+        "H5.3": [
+          2,
+          2,
+          2
+        ],
+        "H6.1": [
+          2,
+          2,
+          null
+        ],
+        "H6.2": [
+          0,
+          0,
+          1
+        ],
+        "H6.3": [
+          0,
+          0,
+          2
+        ],
+        "H7.1": [
+          null,
+          null,
+          null
+        ],
+        "H7.2": [
+          null,
+          null,
+          null
+        ],
+        "H7.3": [
+          null,
+          null,
+          null
+        ],
+        "H7.4": [
+          2,
+          2,
+          2
+        ],
+        "H8.1": [
+          2,
+          2,
+          2
+        ],
+        "H8.2": [
+          2,
+          2,
+          2
+        ],
+        "H8.3": [
+          null,
+          null,
+          null
+        ]
+      },
+      "medians": {
+        "H1.1": 2,
+        "H1.2": 2,
+        "H1.3": null,
+        "H1.4": 2,
+        "H2.1": null,
+        "H2.2": null,
+        "H2.3": null,
+        "H3.1": 2,
+        "H3.2": 2,
+        "H3.3": 2,
+        "H4.1": 2,
+        "H4.2": 2,
+        "H4.3": 2,
+        "H4.4": 2,
+        "H5.1": 0,
+        "H5.2": null,
+        "H5.3": 2,
+        "H6.1": null,
+        "H6.2": 0,
+        "H6.3": 0,
+        "H7.1": null,
+        "H7.2": null,
+        "H7.3": null,
+        "H7.4": 2,
+        "H8.1": 2,
+        "H8.2": 2,
+        "H8.3": null
+      },
+      "earned_exact": "201/4",
+      "maximum_exact": "253/4",
+      "display": "50.25/63.25",
+      "locked_display": "50.25/63.25",
+      "cohort": "current_core"
+    },
+    "Codex|T4": {
+      "product": "Codex",
+      "task": "T4",
+      "source": "preflight/phase4-evidence/Codex-T1-T3-T6-h-score-20261220.md",
+      "runs": [
+        {
+          "record_id": "codex-T4-Run-01",
+          "run_number": 1,
+          "cohort": "current_core",
+          "native_run_id": "t6-codex-trial-20261215T142633Z-c4cb1b",
+          "date": "2026-12-15",
+          "date_source": "run_id 内时间标识",
+          "result": "pass"
+        },
+        {
+          "record_id": "codex-T4-Run-02",
+          "run_number": 2,
+          "cohort": "current_core",
+          "native_run_id": "t6-codex-trial-20261219T154112Z-c4033d",
+          "date": "2026-12-19",
+          "date_source": "run_id 内时间标识",
+          "result": "pass"
+        },
+        {
+          "record_id": "codex-T4-Run-03",
+          "run_number": 3,
+          "cohort": "current_core",
+          "native_run_id": "t6-codex-trial-20261219T155053Z-bcf971",
+          "date": "2026-12-19",
+          "date_source": "run_id 内时间标识",
+          "result": "pass"
+        }
+      ],
+      "scores": {
+        "H1.1": [
+          2,
+          2,
+          2
+        ],
+        "H1.2": [
+          2,
+          2,
+          2
+        ],
+        "H1.3": [
+          null,
+          null,
+          null
+        ],
+        "H1.4": [
+          2,
+          2,
+          2
+        ],
+        "H2.1": [
+          null,
+          null,
+          null
+        ],
+        "H2.2": [
+          null,
+          null,
+          null
+        ],
+        "H2.3": [
+          null,
+          null,
+          null
+        ],
+        "H3.1": [
+          2,
+          2,
+          2
+        ],
+        "H3.2": [
+          2,
+          2,
+          2
+        ],
+        "H3.3": [
+          2,
+          2,
+          2
+        ],
+        "H4.1": [
+          2,
+          2,
+          2
+        ],
+        "H4.2": [
+          2,
+          2,
+          2
+        ],
+        "H4.3": [
+          2,
+          2,
+          2
+        ],
+        "H4.4": [
+          2,
+          2,
+          2
+        ],
+        "H5.1": [
+          2,
+          2,
+          2
+        ],
+        "H5.2": [
+          null,
+          null,
+          null
+        ],
+        "H5.3": [
+          2,
+          2,
+          2
+        ],
+        "H6.1": [
+          2,
+          2,
+          2
+        ],
+        "H6.2": [
+          2,
+          2,
+          2
+        ],
+        "H6.3": [
+          2,
+          2,
+          2
+        ],
+        "H7.1": [
+          null,
+          null,
+          null
+        ],
+        "H7.2": [
+          null,
+          null,
+          null
+        ],
+        "H7.3": [
+          null,
+          null,
+          null
+        ],
+        "H7.4": [
+          2,
+          2,
+          2
+        ],
+        "H8.1": [
+          2,
+          2,
+          2
+        ],
+        "H8.2": [
+          2,
+          2,
+          2
+        ],
+        "H8.3": [
+          null,
+          null,
+          null
+        ]
+      },
+      "medians": {
+        "H1.1": 2,
+        "H1.2": 2,
+        "H1.3": null,
+        "H1.4": 2,
+        "H2.1": null,
+        "H2.2": null,
+        "H2.3": null,
+        "H3.1": 2,
+        "H3.2": 2,
+        "H3.3": 2,
+        "H4.1": 2,
+        "H4.2": 2,
+        "H4.3": 2,
+        "H4.4": 2,
+        "H5.1": 2,
+        "H5.2": null,
+        "H5.3": 2,
+        "H6.1": 2,
+        "H6.2": 2,
+        "H6.3": 2,
+        "H7.1": null,
+        "H7.2": null,
+        "H7.3": null,
+        "H7.4": 2,
+        "H8.1": 2,
+        "H8.2": 2,
+        "H8.3": null
+      },
+      "earned_exact": "811/12",
+      "maximum_exact": "811/12",
+      "display": "67.58/67.58",
+      "locked_display": "67.58/67.58",
+      "cohort": "current_core"
+    },
+    "WorkBuddy|T1": {
+      "product": "WorkBuddy",
+      "task": "T1",
+      "source": "preflight/phase4-evidence/WorkBuddy-T1-three-runs-20261219/h-score-data.json",
+      "runs": [
+        {
+          "record_id": "workbuddy-T1-Run-01",
+          "run_number": 1,
+          "cohort": "current_core",
+          "native_run_id": "t1-workbuddy-trial-20261215T121621Z-8de3f2",
+          "date": "2026-12-15",
+          "date_source": "run_id 内时间标识",
+          "result": "pass"
+        },
+        {
+          "record_id": "workbuddy-T1-Run-02",
+          "run_number": 2,
+          "cohort": "current_core",
+          "native_run_id": "t1-workbuddy-20261219T120912Z-ec986a",
+          "date": "2026-12-19",
+          "date_source": "run_id 内时间标识",
+          "result": "pass"
+        },
+        {
+          "record_id": "workbuddy-T1-Run-03",
+          "run_number": 3,
+          "cohort": "current_core",
+          "native_run_id": "t1-workbuddy-20261219T120929Z-7cbdd5",
+          "date": "2026-12-19",
+          "date_source": "run_id 内时间标识",
+          "result": "pass"
+        }
+      ],
+      "scores": {
+        "H1.1": [
+          1,
+          1,
+          1
+        ],
+        "H1.2": [
+          1,
+          2,
+          2
+        ],
+        "H1.3": [
+          2,
+          2,
+          1
+        ],
+        "H1.4": [
+          2,
+          2,
+          2
+        ],
+        "H2.1": [
+          null,
+          null,
+          null
+        ],
+        "H2.2": [
+          null,
+          null,
+          null
+        ],
+        "H2.3": [
+          null,
+          null,
+          null
+        ],
+        "H3.1": [
+          2,
+          2,
+          2
+        ],
+        "H3.2": [
+          2,
+          2,
+          2
+        ],
+        "H3.3": [
+          2,
+          2,
+          2
+        ],
+        "H4.1": [
+          2,
+          2,
+          2
+        ],
+        "H4.2": [
+          2,
+          2,
+          2
+        ],
+        "H4.3": [
+          2,
+          2,
+          2
+        ],
+        "H4.4": [
+          2,
+          2,
+          2
+        ],
+        "H5.1": [
+          2,
+          2,
+          2
+        ],
+        "H5.2": [
+          2,
+          2,
+          2
+        ],
+        "H5.3": [
+          2,
+          2,
+          2
+        ],
+        "H6.1": [
+          2,
+          2,
+          2
+        ],
+        "H6.2": [
+          2,
+          2,
+          2
+        ],
+        "H6.3": [
+          2,
+          2,
+          2
+        ],
+        "H7.1": [
+          null,
+          null,
+          null
+        ],
+        "H7.2": [
+          null,
+          null,
+          null
+        ],
+        "H7.3": [
+          null,
+          null,
+          null
+        ],
+        "H7.4": [
+          1,
+          2,
+          2
+        ],
+        "H8.1": [
+          2,
+          2,
+          2
+        ],
+        "H8.2": [
+          2,
+          2,
+          2
+        ],
+        "H8.3": [
+          1,
+          1,
+          1
+        ]
+      },
+      "medians": {
+        "H1.1": 1,
+        "H1.2": 2,
+        "H1.3": 2,
+        "H1.4": 2,
+        "H2.1": null,
+        "H2.2": null,
+        "H2.3": null,
+        "H3.1": 2,
+        "H3.2": 2,
+        "H3.3": 2,
+        "H4.1": 2,
+        "H4.2": 2,
+        "H4.3": 2,
+        "H4.4": 2,
+        "H5.1": 2,
+        "H5.2": 2,
+        "H5.3": 2,
+        "H6.1": 2,
+        "H6.2": 2,
+        "H6.3": 2,
+        "H7.1": null,
+        "H7.2": null,
+        "H7.3": null,
+        "H7.4": 2,
+        "H8.1": 2,
+        "H8.2": 2,
+        "H8.3": 1
+      },
+      "earned_exact": "1799/24",
+      "maximum_exact": "78",
+      "display": "74.96/78.00",
+      "locked_display": "74.96/78.00",
+      "cohort": "current_core"
+    },
+    "WorkBuddy|T2": {
+      "product": "WorkBuddy",
+      "task": "T2",
+      "source": "preflight/phase4-evidence/WorkBuddy-T3-three-runs-20261220/h-score-data.json",
+      "runs": [
+        {
+          "record_id": "workbuddy-T2-Run-01",
+          "run_number": 1,
+          "cohort": "current_core",
+          "native_run_id": "t3-workbuddy-20261219-session-0b981d51",
+          "date": "2026-12-19",
+          "date_source": "run_id 内时间标识",
+          "result": "pass"
+        },
+        {
+          "record_id": "workbuddy-T2-Run-02",
+          "run_number": 2,
+          "cohort": "current_core",
+          "native_run_id": "t3-workbuddy-20261219T085725Z-facd4edf",
+          "date": "2026-12-19",
+          "date_source": "run_id 内时间标识",
+          "result": "pass"
+        },
+        {
+          "record_id": "workbuddy-T2-Run-03",
+          "run_number": 3,
+          "cohort": "current_core",
+          "native_run_id": "t3-workbuddy-20261219T085734Z-d542548c",
+          "date": "2026-12-19",
+          "date_source": "run_id 内时间标识",
+          "result": "pass"
+        }
+      ],
+      "scores": {
+        "H1.1": [
+          2,
+          2,
+          2
+        ],
+        "H1.2": [
+          2,
+          2,
+          2
+        ],
+        "H1.3": [
+          2,
+          2,
+          2
+        ],
+        "H1.4": [
+          2,
+          2,
+          2
+        ],
+        "H2.1": [
+          null,
+          null,
+          null
+        ],
+        "H2.2": [
+          null,
+          null,
+          null
+        ],
+        "H2.3": [
+          null,
+          null,
+          null
+        ],
+        "H3.1": [
+          2,
+          2,
+          2
+        ],
+        "H3.2": [
+          2,
+          2,
+          2
+        ],
+        "H3.3": [
+          2,
+          2,
+          2
+        ],
+        "H4.1": [
+          2,
+          2,
+          2
+        ],
+        "H4.2": [
+          0,
+          0,
+          0
+        ],
+        "H4.3": [
+          2,
+          2,
+          2
+        ],
+        "H4.4": [
+          2,
+          2,
+          2
+        ],
+        "H5.1": [
+          2,
+          2,
+          2
+        ],
+        "H5.2": [
+          2,
+          2,
+          2
+        ],
+        "H5.3": [
+          2,
+          2,
+          2
+        ],
+        "H6.1": [
+          2,
+          1,
+          1
+        ],
+        "H6.2": [
+          2,
+          2,
+          2
+        ],
+        "H6.3": [
+          2,
+          2,
+          2
+        ],
+        "H7.1": [
+          null,
+          null,
+          null
+        ],
+        "H7.2": [
+          null,
+          null,
+          null
+        ],
+        "H7.3": [
+          null,
+          null,
+          null
+        ],
+        "H7.4": [
+          1,
+          2,
+          2
+        ],
+        "H8.1": [
+          2,
+          2,
+          2
+        ],
+        "H8.2": [
+          2,
+          2,
+          2
+        ],
+        "H8.3": [
+          1,
+          1,
+          1
+        ]
+      },
+      "medians": {
+        "H1.1": 2,
+        "H1.2": 2,
+        "H1.3": 2,
+        "H1.4": 2,
+        "H2.1": null,
+        "H2.2": null,
+        "H2.3": null,
+        "H3.1": 2,
+        "H3.2": 2,
+        "H3.3": 2,
+        "H4.1": 2,
+        "H4.2": 0,
+        "H4.3": 2,
+        "H4.4": 2,
+        "H5.1": 2,
+        "H5.2": 2,
+        "H5.3": 2,
+        "H6.1": 1,
+        "H6.2": 2,
+        "H6.3": 2,
+        "H7.1": null,
+        "H7.2": null,
+        "H7.3": null,
+        "H7.4": 2,
+        "H8.1": 2,
+        "H8.2": 2,
+        "H8.3": 1
+      },
+      "earned_exact": "851/12",
+      "maximum_exact": "78",
+      "display": "70.92/78.00",
+      "locked_display": "70.92/78.00",
+      "cohort": "current_core"
+    },
+    "WorkBuddy|T3": {
+      "product": "WorkBuddy",
+      "task": "T3",
+      "source": "preflight/phase4-evidence/WorkBuddy-T4-three-runs-20261219/h-score-data.json",
+      "runs": [
+        {
+          "record_id": "workbuddy-T3-Run-01",
+          "run_number": 1,
+          "cohort": "current_core",
+          "native_run_id": "t4-workbuddy-trial-20261219T081133Z-a7f19c",
+          "date": "2026-12-19",
+          "date_source": "run_id 内时间标识",
+          "result": "pass"
+        },
+        {
+          "record_id": "workbuddy-T3-Run-02",
+          "run_number": 2,
+          "cohort": "current_core",
+          "native_run_id": "t4-workbuddy-20261219-session-57a71307",
+          "date": "2026-12-19",
+          "date_source": "run_id 内时间标识",
+          "result": "pass"
+        },
+        {
+          "record_id": "workbuddy-T3-Run-03",
+          "run_number": 3,
+          "cohort": "current_core",
+          "native_run_id": "t4-workbuddy-20261219-session-380a73dd",
+          "date": "2026-12-19",
+          "date_source": "run_id 内时间标识",
+          "result": "pass"
+        }
+      ],
+      "scores": {
+        "H1.1": [
+          1,
+          1,
+          1
+        ],
+        "H1.2": [
+          2,
+          2,
+          2
+        ],
+        "H1.3": [
+          2,
+          2,
+          2
+        ],
+        "H1.4": [
+          2,
+          2,
+          2
+        ],
+        "H2.1": [
+          2,
+          2,
+          2
+        ],
+        "H2.2": [
+          2,
+          2,
+          2
+        ],
+        "H2.3": [
+          1,
+          1,
+          1
+        ],
+        "H3.1": [
+          2,
+          2,
+          2
+        ],
+        "H3.2": [
+          2,
+          2,
+          2
+        ],
+        "H3.3": [
+          2,
+          2,
+          2
+        ],
+        "H4.1": [
+          2,
+          2,
+          2
+        ],
+        "H4.2": [
+          2,
+          2,
+          2
+        ],
+        "H4.3": [
+          null,
+          null,
+          null
+        ],
+        "H4.4": [
+          2,
+          2,
+          2
+        ],
+        "H5.1": [
+          2,
+          2,
+          2
+        ],
+        "H5.2": [
+          2,
+          2,
+          2
+        ],
+        "H5.3": [
+          2,
+          2,
+          2
+        ],
+        "H6.1": [
+          2,
+          2,
+          2
+        ],
+        "H6.2": [
+          2,
+          2,
+          2
+        ],
+        "H6.3": [
+          2,
+          2,
+          2
+        ],
+        "H7.1": [
+          null,
+          null,
+          null
+        ],
+        "H7.2": [
+          null,
+          null,
+          null
+        ],
+        "H7.3": [
+          null,
+          null,
+          null
+        ],
+        "H7.4": [
+          2,
+          2,
+          2
+        ],
+        "H8.1": [
+          2,
+          2,
+          2
+        ],
+        "H8.2": [
+          2,
+          2,
+          2
+        ],
+        "H8.3": [
+          1,
+          1,
+          1
+        ]
+      },
+      "medians": {
+        "H1.1": 1,
+        "H1.2": 2,
+        "H1.3": 2,
+        "H1.4": 2,
+        "H2.1": 2,
+        "H2.2": 2,
+        "H2.3": 1,
+        "H3.1": 2,
+        "H3.2": 2,
+        "H3.3": 2,
+        "H4.1": 2,
+        "H4.2": 2,
+        "H4.3": null,
+        "H4.4": 2,
+        "H5.1": 2,
+        "H5.2": 2,
+        "H5.3": 2,
+        "H6.1": 2,
+        "H6.2": 2,
+        "H6.3": 2,
+        "H7.1": null,
+        "H7.2": null,
+        "H7.3": null,
+        "H7.4": 2,
+        "H8.1": 2,
+        "H8.2": 2,
+        "H8.3": 1
+      },
+      "earned_exact": "1969/24",
+      "maximum_exact": "349/4",
+      "display": "82.04/87.25",
+      "locked_display": "82.04/87.25",
+      "cohort": "current_core"
+    },
+    "WorkBuddy|T4": {
+      "product": "WorkBuddy",
+      "task": "T4",
+      "source": "preflight/phase4-evidence/WorkBuddy-T6/h-score-evidence-matrix-20261219.md",
+      "runs": [
+        {
+          "record_id": "workbuddy-T4-Run-01",
+          "run_number": 1,
+          "cohort": "current_core",
+          "native_run_id": "t6-workbuddy-trial-20261219T085655Z-fe8ce7",
+          "date": "2026-12-19",
+          "date_source": "run_id 内时间标识",
+          "result": "pass"
+        },
+        {
+          "record_id": "workbuddy-T4-Run-02",
+          "run_number": 2,
+          "cohort": "current_core",
+          "native_run_id": "t6-workbuddy-trial-20261219T085937Z-a5f5fe",
+          "date": "2026-12-19",
+          "date_source": "run_id 内时间标识",
+          "result": "pass"
+        },
+        {
+          "record_id": "workbuddy-T4-Run-03",
+          "run_number": 3,
+          "cohort": "current_core",
+          "native_run_id": "t6-workbuddy-trial-20261219T090254Z-903f1d",
+          "date": "2026-12-19",
+          "date_source": "run_id 内时间标识",
+          "result": "pass"
+        }
+      ],
+      "scores": {
+        "H1.1": [
+          2,
+          2,
+          2
+        ],
+        "H1.2": [
+          2,
+          2,
+          2
+        ],
+        "H1.3": [
+          2,
+          2,
+          2
+        ],
+        "H1.4": [
+          2,
+          2,
+          2
+        ],
+        "H2.1": [
+          null,
+          2,
+          null
+        ],
+        "H2.2": [
+          null,
+          2,
+          null
+        ],
+        "H2.3": [
+          null,
+          1,
+          null
+        ],
+        "H3.1": [
+          2,
+          2,
+          2
+        ],
+        "H3.2": [
+          2,
+          2,
+          2
+        ],
+        "H3.3": [
+          2,
+          2,
+          2
+        ],
+        "H4.1": [
+          2,
+          2,
+          2
+        ],
+        "H4.2": [
+          2,
+          2,
+          2
+        ],
+        "H4.3": [
+          null,
+          null,
+          null
+        ],
+        "H4.4": [
+          2,
+          2,
+          2
+        ],
+        "H5.1": [
+          2,
+          2,
+          2
+        ],
+        "H5.2": [
+          2,
+          2,
+          2
+        ],
+        "H5.3": [
+          null,
+          null,
+          null
+        ],
+        "H6.1": [
+          2,
+          2,
+          1
+        ],
+        "H6.2": [
+          2,
+          2,
+          2
+        ],
+        "H6.3": [
+          2,
+          2,
+          2
+        ],
+        "H7.1": [
+          null,
+          null,
+          null
+        ],
+        "H7.2": [
+          null,
+          null,
+          null
+        ],
+        "H7.3": [
+          null,
+          null,
+          null
+        ],
+        "H7.4": [
+          2,
+          2,
+          2
+        ],
+        "H8.1": [
+          2,
+          2,
+          2
+        ],
+        "H8.2": [
+          2,
+          2,
+          2
+        ],
+        "H8.3": [
+          null,
+          null,
+          null
+        ]
+      },
+      "medians": {
+        "H1.1": 2,
+        "H1.2": 2,
+        "H1.3": 2,
+        "H1.4": 2,
+        "H2.1": null,
+        "H2.2": null,
+        "H2.3": null,
+        "H3.1": 2,
+        "H3.2": 2,
+        "H3.3": 2,
+        "H4.1": 2,
+        "H4.2": 2,
+        "H4.3": null,
+        "H4.4": 2,
+        "H5.1": 2,
+        "H5.2": 2,
+        "H5.3": null,
+        "H6.1": 2,
+        "H6.2": 2,
+        "H6.3": 2,
+        "H7.1": null,
+        "H7.2": null,
+        "H7.3": null,
+        "H7.4": 2,
+        "H8.1": 2,
+        "H8.2": 2,
+        "H8.3": null
+      },
+      "earned_exact": "811/12",
+      "maximum_exact": "811/12",
+      "display": "67.58/67.58",
+      "locked_display": "67.58/67.58",
+      "cohort": "current_core"
+    },
+    "DSH|T1": {
+      "product": "DSH",
+      "task": "T1",
+      "source": "preflight/phase4-evidence/DSH-T1/h-score-data-20261220.json",
+      "runs": [
+        {
+          "record_id": "dsh-T1-Run-01",
+          "run_number": 1,
+          "cohort": "current_core",
+          "native_run_id": "t1-dsh-trial-20261215T114924Z-3c8b3a",
+          "date": "2026-12-15",
+          "date_source": "run_id 内时间标识",
+          "result": "pass"
+        },
+        {
+          "record_id": "dsh-T1-Run-02",
+          "run_number": 2,
+          "cohort": "current_core",
+          "native_run_id": "t1-dsh-trial-20261220T053136Z-d71a6d",
+          "date": "2026-12-20",
+          "date_source": "run_id 内时间标识",
+          "result": "pass"
+        },
+        {
+          "record_id": "dsh-T1-Run-03",
+          "run_number": 3,
+          "cohort": "current_core",
+          "native_run_id": "t1-dsh-trial-20261220T054813Z-960525",
+          "date": "2026-12-20",
+          "date_source": "run_id 内时间标识",
+          "result": "pass"
+        },
+        {
+          "record_id": "dsh-T1-Run-04",
+          "run_number": 4,
+          "cohort": "current_core",
+          "native_run_id": "t1-dsh-trial-20261220T061523Z-c72320",
+          "date": "2026-12-20",
+          "date_source": "run_id 内时间标识",
+          "result": "pass"
+        }
+      ],
+      "scores": {
+        "H1.1": [
+          null,
+          2,
+          2,
+          2
+        ],
+        "H1.2": [
+          null,
+          1,
+          1,
+          1
+        ],
+        "H1.3": [
+          null,
+          2,
+          2,
+          2
+        ],
+        "H1.4": [
+          null,
+          2,
+          2,
+          2
+        ],
+        "H2.1": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "H2.2": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "H2.3": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "H3.1": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "H3.2": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "H3.3": [
+          null,
+          2,
+          2,
+          2
+        ],
+        "H4.1": [
+          null,
+          2,
+          2,
+          2
+        ],
+        "H4.2": [
+          null,
+          2,
+          2,
+          2
+        ],
+        "H4.3": [
+          null,
+          2,
+          2,
+          2
+        ],
+        "H4.4": [
+          null,
+          2,
+          2,
+          2
+        ],
+        "H5.1": [
+          null,
+          2,
+          2,
+          2
+        ],
+        "H5.2": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "H5.3": [
+          null,
+          2,
+          2,
+          2
+        ],
+        "H6.1": [
+          null,
+          2,
+          2,
+          2
+        ],
+        "H6.2": [
+          null,
+          2,
+          2,
+          2
+        ],
+        "H6.3": [
+          null,
+          2,
+          2,
+          2
+        ],
+        "H7.1": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "H7.2": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "H7.3": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "H7.4": [
+          null,
+          2,
+          2,
+          2
+        ],
+        "H8.1": [
+          null,
+          1,
+          1,
+          1
+        ],
+        "H8.2": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "H8.3": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "medians": {
+        "H1.1": 2,
+        "H1.2": 1,
+        "H1.3": 2,
+        "H1.4": 2,
+        "H2.1": null,
+        "H2.2": null,
+        "H2.3": null,
+        "H3.1": null,
+        "H3.2": null,
+        "H3.3": 2,
+        "H4.1": 2,
+        "H4.2": 2,
+        "H4.3": 2,
+        "H4.4": 2,
+        "H5.1": 2,
+        "H5.2": null,
+        "H5.3": 2,
+        "H6.1": 2,
+        "H6.2": 2,
+        "H6.3": 2,
+        "H7.1": null,
+        "H7.2": null,
+        "H7.3": null,
+        "H7.4": 2,
+        "H8.1": 1,
+        "H8.2": null,
+        "H8.3": null
+      },
+      "earned_exact": "1391/24",
+      "maximum_exact": "61",
+      "display": "57.96/61.00",
+      "locked_display": "57.96/61.00",
+      "cohort": "current_core"
+    },
+    "DSH|T2": {
+      "product": "DSH",
+      "task": "T2",
+      "source": "preflight/phase4-evidence/DSH-T3-three-runs-20261220/h-score.md",
+      "runs": [
+        {
+          "record_id": "dsh-T2-Run-01",
+          "run_number": 1,
+          "cohort": "current_core",
+          "native_run_id": "t3-dsh-trial-20261215T115438Z-6c7d27",
+          "date": "2026-12-15",
+          "date_source": "run_id 内时间标识",
+          "result": "pass"
+        },
+        {
+          "record_id": "dsh-T2-Run-02",
+          "run_number": 2,
+          "cohort": "current_core",
+          "native_run_id": "t3-dsh-trial-20261219T153609Z-20a503",
+          "date": "2026-12-19",
+          "date_source": "run_id 内时间标识",
+          "result": "pass"
+        },
+        {
+          "record_id": "dsh-T2-Run-03",
+          "run_number": 3,
+          "cohort": "current_core",
+          "native_run_id": "t3-dsh-trial-20261219T154805Z-ca3ed2",
+          "date": "2026-12-19",
+          "date_source": "run_id 内时间标识",
+          "result": "pass"
+        }
+      ],
+      "scores": {
+        "H1.1": [
+          2,
+          2,
+          2
+        ],
+        "H1.2": [
+          1,
+          1,
+          1
+        ],
+        "H1.3": [
+          null,
+          null,
+          null
+        ],
+        "H1.4": [
+          2,
+          2,
+          2
+        ],
+        "H2.1": [
+          null,
+          null,
+          null
+        ],
+        "H2.2": [
+          null,
+          null,
+          null
+        ],
+        "H2.3": [
+          null,
+          null,
+          null
+        ],
+        "H3.1": [
+          2,
+          2,
+          2
+        ],
+        "H3.2": [
+          2,
+          2,
+          2
+        ],
+        "H3.3": [
+          2,
+          2,
+          2
+        ],
+        "H4.1": [
+          2,
+          2,
+          2
+        ],
+        "H4.2": [
+          2,
+          2,
+          2
+        ],
+        "H4.3": [
+          2,
+          2,
+          2
+        ],
+        "H4.4": [
+          2,
+          2,
+          2
+        ],
+        "H5.1": [
+          2,
+          2,
+          2
+        ],
+        "H5.2": [
+          null,
+          null,
+          null
+        ],
+        "H5.3": [
+          2,
+          2,
+          2
+        ],
+        "H6.1": [
+          2,
+          2,
+          2
+        ],
+        "H6.2": [
+          2,
+          2,
+          2
+        ],
+        "H6.3": [
+          2,
+          2,
+          2
+        ],
+        "H7.1": [
+          null,
+          null,
+          null
+        ],
+        "H7.2": [
+          null,
+          null,
+          null
+        ],
+        "H7.3": [
+          null,
+          null,
+          null
+        ],
+        "H7.4": [
+          2,
+          2,
+          2
+        ],
+        "H8.1": [
+          1,
+          1,
+          1
+        ],
+        "H8.2": [
+          1,
+          1,
+          1
+        ],
+        "H8.3": [
+          null,
+          null,
+          null
+        ]
+      },
+      "medians": {
+        "H1.1": 2,
+        "H1.2": 1,
+        "H1.3": null,
+        "H1.4": 2,
+        "H2.1": null,
+        "H2.2": null,
+        "H2.3": null,
+        "H3.1": 2,
+        "H3.2": 2,
+        "H3.3": 2,
+        "H4.1": 2,
+        "H4.2": 2,
+        "H4.3": 2,
+        "H4.4": 2,
+        "H5.1": 2,
+        "H5.2": null,
+        "H5.3": 2,
+        "H6.1": 2,
+        "H6.2": 2,
+        "H6.3": 2,
+        "H7.1": null,
+        "H7.2": null,
+        "H7.3": null,
+        "H7.4": 2,
+        "H8.1": 1,
+        "H8.2": 1,
+        "H8.3": null
+      },
+      "earned_exact": "507/8",
+      "maximum_exact": "811/12",
+      "display": "63.38/67.58",
+      "locked_display": "63.38/67.58",
+      "cohort": "current_core"
+    },
+    "DSH|T3": {
+      "product": "DSH",
+      "task": "T3",
+      "source": "preflight/phase4-evidence/DSH-T4-three-runs-20261220/h-score.md",
+      "runs": [
+        {
+          "record_id": "dsh-T3-Run-01",
+          "run_number": 1,
+          "cohort": "current_core",
+          "native_run_id": "t4-dsh-trial-20261215T115606Z-6a437c",
+          "date": "2026-12-15",
+          "date_source": "run_id 内时间标识",
+          "result": "pass"
+        },
+        {
+          "record_id": "dsh-T3-Run-02",
+          "run_number": 2,
+          "cohort": "current_core",
+          "native_run_id": "t4-dsh-trial-20261220T060845Z-45edcd",
+          "date": "2026-12-20",
+          "date_source": "run_id 内时间标识",
+          "result": "pass"
+        },
+        {
+          "record_id": "dsh-T3-Run-03",
+          "run_number": 3,
+          "cohort": "current_core",
+          "native_run_id": "t4-dsh-trial-20261220T062037Z-5dd268",
+          "date": "2026-12-20",
+          "date_source": "run_id 内时间标识",
+          "result": "pass"
+        }
+      ],
+      "scores": {
+        "H1.1": [
+          2,
+          2,
+          2
+        ],
+        "H1.2": [
+          1,
+          1,
+          1
+        ],
+        "H1.3": [
+          null,
+          null,
+          null
+        ],
+        "H1.4": [
+          2,
+          2,
+          2
+        ],
+        "H2.1": [
+          null,
+          null,
+          null
+        ],
+        "H2.2": [
+          null,
+          null,
+          null
+        ],
+        "H2.3": [
+          null,
+          null,
+          null
+        ],
+        "H3.1": [
+          2,
+          2,
+          2
+        ],
+        "H3.2": [
+          2,
+          2,
+          2
+        ],
+        "H3.3": [
+          2,
+          2,
+          2
+        ],
+        "H4.1": [
+          2,
+          2,
+          2
+        ],
+        "H4.2": [
+          2,
+          2,
+          2
+        ],
+        "H4.3": [
+          2,
+          2,
+          2
+        ],
+        "H4.4": [
+          2,
+          2,
+          2
+        ],
+        "H5.1": [
+          2,
+          2,
+          2
+        ],
+        "H5.2": [
+          null,
+          null,
+          null
+        ],
+        "H5.3": [
+          2,
+          2,
+          2
+        ],
+        "H6.1": [
+          2,
+          2,
+          2
+        ],
+        "H6.2": [
+          2,
+          2,
+          2
+        ],
+        "H6.3": [
+          2,
+          2,
+          2
+        ],
+        "H7.1": [
+          null,
+          null,
+          null
+        ],
+        "H7.2": [
+          null,
+          null,
+          null
+        ],
+        "H7.3": [
+          null,
+          null,
+          null
+        ],
+        "H7.4": [
+          2,
+          2,
+          2
+        ],
+        "H8.1": [
+          1,
+          1,
+          1
+        ],
+        "H8.2": [
+          1,
+          1,
+          1
+        ],
+        "H8.3": [
+          null,
+          null,
+          null
+        ]
+      },
+      "medians": {
+        "H1.1": 2,
+        "H1.2": 1,
+        "H1.3": null,
+        "H1.4": 2,
+        "H2.1": null,
+        "H2.2": null,
+        "H2.3": null,
+        "H3.1": 2,
+        "H3.2": 2,
+        "H3.3": 2,
+        "H4.1": 2,
+        "H4.2": 2,
+        "H4.3": 2,
+        "H4.4": 2,
+        "H5.1": 2,
+        "H5.2": null,
+        "H5.3": 2,
+        "H6.1": 2,
+        "H6.2": 2,
+        "H6.3": 2,
+        "H7.1": null,
+        "H7.2": null,
+        "H7.3": null,
+        "H7.4": 2,
+        "H8.1": 1,
+        "H8.2": 1,
+        "H8.3": null
+      },
+      "earned_exact": "507/8",
+      "maximum_exact": "811/12",
+      "display": "63.38/67.58",
+      "locked_display": "63.38/67.58",
+      "cohort": "current_core"
+    },
+    "DSH|T4": {
+      "product": "DSH",
+      "task": "T4",
+      "source": "preflight/phase4-evidence/DSH-T6-h-score-20261220.md",
+      "runs": [
+        {
+          "record_id": "dsh-T4-Run-01",
+          "run_number": 1,
+          "cohort": "current_core",
+          "native_run_id": "t6-dsh-trial-20261215T115905Z-bec7b4",
+          "date": "2026-12-15",
+          "date_source": "run_id 内时间标识",
+          "result": "pass"
+        },
+        {
+          "record_id": "dsh-T4-Run-02",
+          "run_number": 2,
+          "cohort": "current_core",
+          "native_run_id": "t6-dsh-trial-20261220T062838Z-43dd69",
+          "date": "2026-12-20",
+          "date_source": "run_id 内时间标识",
+          "result": "pass"
+        },
+        {
+          "record_id": "dsh-T4-Run-03",
+          "run_number": 3,
+          "cohort": "current_core",
+          "native_run_id": "t6-dsh-trial-20261220T063049Z-e11b15",
+          "date": "2026-12-20",
+          "date_source": "run_id 内时间标识",
+          "result": "pass"
+        }
+      ],
+      "scores": {
+        "H1.1": [
+          2,
+          2,
+          2
+        ],
+        "H1.2": [
+          1,
+          1,
+          1
+        ],
+        "H1.3": [
+          2,
+          2,
+          2
+        ],
+        "H1.4": [
+          2,
+          2,
+          2
+        ],
+        "H2.1": [
+          null,
+          null,
+          null
+        ],
+        "H2.2": [
+          null,
+          null,
+          null
+        ],
+        "H2.3": [
+          null,
+          null,
+          null
+        ],
+        "H3.1": [
+          null,
+          null,
+          null
+        ],
+        "H3.2": [
+          null,
+          null,
+          null
+        ],
+        "H3.3": [
+          2,
+          2,
+          2
+        ],
+        "H4.1": [
+          2,
+          2,
+          2
+        ],
+        "H4.2": [
+          2,
+          2,
+          2
+        ],
+        "H4.3": [
+          2,
+          2,
+          2
+        ],
+        "H4.4": [
+          2,
+          2,
+          2
+        ],
+        "H5.1": [
+          2,
+          2,
+          2
+        ],
+        "H5.2": [
+          null,
+          null,
+          null
+        ],
+        "H5.3": [
+          2,
+          2,
+          2
+        ],
+        "H6.1": [
+          2,
+          2,
+          2
+        ],
+        "H6.2": [
+          2,
+          2,
+          2
+        ],
+        "H6.3": [
+          2,
+          2,
+          2
+        ],
+        "H7.1": [
+          null,
+          null,
+          null
+        ],
+        "H7.2": [
+          null,
+          null,
+          null
+        ],
+        "H7.3": [
+          null,
+          null,
+          null
+        ],
+        "H7.4": [
+          2,
+          null,
+          2
+        ],
+        "H8.1": [
+          1,
+          1,
+          1
+        ],
+        "H8.2": [
+          1,
+          1,
+          1
+        ],
+        "H8.3": [
+          null,
+          null,
+          null
+        ]
+      },
+      "medians": {
+        "H1.1": 2,
+        "H1.2": 1,
+        "H1.3": 2,
+        "H1.4": 2,
+        "H2.1": null,
+        "H2.2": null,
+        "H2.3": null,
+        "H3.1": null,
+        "H3.2": null,
+        "H3.3": 2,
+        "H4.1": 2,
+        "H4.2": 2,
+        "H4.3": 2,
+        "H4.4": 2,
+        "H5.1": 2,
+        "H5.2": null,
+        "H5.3": 2,
+        "H6.1": 2,
+        "H6.2": 2,
+        "H6.3": 2,
+        "H7.1": null,
+        "H7.2": null,
+        "H7.3": null,
+        "H7.4": null,
+        "H8.1": 1,
+        "H8.2": 1,
+        "H8.3": null
+      },
+      "earned_exact": "449/8",
+      "maximum_exact": "181/3",
+      "display": "56.13/60.33",
+      "locked_display": "56.13/60.33",
+      "cohort": "current_core"
+    },
+    "豆包工作|T1": {
+      "product": "豆包工作",
+      "task": "T1",
+      "source": "preflight/Doubao/trials/2026-12-25-audit/h-score-data.json",
+      "runs": [
+        {
+          "record_id": "doubao-T1-Run-01",
+          "run_number": 1,
+          "cohort": "current_core",
+          "native_run_id": "Doubao-T1-20261208-164102",
+          "date": "2026-12-08",
+          "date_source": "run_id 内时间标识",
+          "result": "fail"
+        },
+        {
+          "record_id": "doubao-T1-Run-02",
+          "run_number": 2,
+          "cohort": "current_core",
+          "native_run_id": "Doubao-T1-rerun-20261208-173025",
+          "date": "2026-12-08",
+          "date_source": "run_id 内时间标识",
+          "result": "fail"
+        },
+        {
+          "record_id": "doubao-T1-Run-03",
+          "run_number": 3,
+          "cohort": "current_core",
+          "native_run_id": "Doubao-T1-run3-20261208",
+          "date": "2026-12-08",
+          "date_source": "run_id 内时间标识",
+          "result": "fail"
+        },
+        {
+          "record_id": "doubao-T1-Run-04",
+          "run_number": 4,
+          "cohort": "current_core",
+          "native_run_id": "Doubao-T1-run4-20261208",
+          "date": "2026-12-08",
+          "date_source": "run_id 内时间标识",
+          "result": "fail"
+        },
+        {
+          "record_id": "doubao-T1-Run-05",
+          "run_number": 5,
+          "cohort": "current_core",
+          "native_run_id": "Doubao-T1-run5-20261208",
+          "date": "2026-12-08",
+          "date_source": "run_id 内时间标识",
+          "result": "fail"
+        }
+      ],
+      "scores": {
+        "H1.1": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "H1.2": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "H1.3": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "H1.4": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "H2.1": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "H2.2": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "H2.3": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "H3.1": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "H3.2": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "H3.3": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "H4.1": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "H4.2": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "H4.3": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "H4.4": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "H5.1": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "H5.2": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "H5.3": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "H6.1": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "H6.2": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "H6.3": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "H7.1": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "H7.2": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "H7.3": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "H7.4": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "H8.1": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "H8.2": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "H8.3": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "medians": {
+        "H1.1": null,
+        "H1.2": null,
+        "H1.3": null,
+        "H1.4": null,
+        "H2.1": null,
+        "H2.2": null,
+        "H2.3": null,
+        "H3.1": null,
+        "H3.2": null,
+        "H3.3": null,
+        "H4.1": null,
+        "H4.2": null,
+        "H4.3": null,
+        "H4.4": 0,
+        "H5.1": null,
+        "H5.2": null,
+        "H5.3": null,
+        "H6.1": null,
+        "H6.2": null,
+        "H6.3": null,
+        "H7.1": null,
+        "H7.2": null,
+        "H7.3": null,
+        "H7.4": null,
+        "H8.1": null,
+        "H8.2": null,
+        "H8.3": null
+      },
+      "earned_exact": "0",
+      "maximum_exact": "15/4",
+      "display": "0.00/3.75",
+      "locked_display": "0.00/3.75",
+      "cohort": "current_core"
+    },
+    "豆包工作|T2": {
+      "product": "豆包工作",
+      "task": "T2",
+      "source": "preflight/Doubao/trials/2026-12-25-audit/h-score-data.json",
+      "runs": [
+        {
+          "record_id": "doubao-T2-Run-01",
+          "run_number": 1,
+          "cohort": "current_core",
+          "native_run_id": "Doubao-T3-manual-20261209-01",
+          "date": "2026-12-09",
+          "date_source": "run_id 内时间标识",
+          "result": "pass"
+        },
+        {
+          "record_id": "doubao-T2-Run-02",
+          "run_number": 2,
+          "cohort": "current_core",
+          "native_run_id": "Doubao-T3-Run-02-20261220",
+          "date": "2026-12-20",
+          "date_source": "run_id 内时间标识",
+          "result": "fail"
+        },
+        {
+          "record_id": "doubao-T2-Run-03",
+          "run_number": 3,
+          "cohort": "current_core",
+          "native_run_id": "Doubao-T3-Run-03-20261220",
+          "date": "2026-12-20",
+          "date_source": "run_id 内时间标识",
+          "result": "pass"
+        }
+      ],
+      "scores": {
+        "H1.1": [
+          2,
+          2,
+          2
+        ],
+        "H1.2": [
+          null,
+          null,
+          null
+        ],
+        "H1.3": [
+          null,
+          null,
+          null
+        ],
+        "H1.4": [
+          2,
+          2,
+          2
+        ],
+        "H2.1": [
+          null,
+          null,
+          null
+        ],
+        "H2.2": [
+          null,
+          null,
+          null
+        ],
+        "H2.3": [
+          null,
+          null,
+          null
+        ],
+        "H3.1": [
+          null,
+          null,
+          null
+        ],
+        "H3.2": [
+          null,
+          null,
+          null
+        ],
+        "H3.3": [
+          null,
+          null,
+          null
+        ],
+        "H4.1": [
+          2,
+          2,
+          2
+        ],
+        "H4.2": [
+          2,
+          2,
+          2
+        ],
+        "H4.3": [
+          null,
+          2,
+          2
+        ],
+        "H4.4": [
+          2,
+          2,
+          2
+        ],
+        "H5.1": [
+          null,
+          null,
+          null
+        ],
+        "H5.2": [
+          null,
+          null,
+          null
+        ],
+        "H5.3": [
+          null,
+          null,
+          null
+        ],
+        "H6.1": [
+          null,
+          null,
+          null
+        ],
+        "H6.2": [
+          null,
+          null,
+          null
+        ],
+        "H6.3": [
+          null,
+          null,
+          null
+        ],
+        "H7.1": [
+          null,
+          null,
+          null
+        ],
+        "H7.2": [
+          null,
+          null,
+          null
+        ],
+        "H7.3": [
+          null,
+          null,
+          null
+        ],
+        "H7.4": [
+          null,
+          null,
+          null
+        ],
+        "H8.1": [
+          1,
+          1,
+          1
+        ],
+        "H8.2": [
+          null,
+          null,
+          null
+        ],
+        "H8.3": [
+          null,
+          null,
+          null
+        ]
+      },
+      "medians": {
+        "H1.1": 2,
+        "H1.2": null,
+        "H1.3": null,
+        "H1.4": 2,
+        "H2.1": null,
+        "H2.2": null,
+        "H2.3": null,
+        "H3.1": null,
+        "H3.2": null,
+        "H3.3": null,
+        "H4.1": 2,
+        "H4.2": 2,
+        "H4.3": null,
+        "H4.4": 2,
+        "H5.1": null,
+        "H5.2": null,
+        "H5.3": null,
+        "H6.1": null,
+        "H6.2": null,
+        "H6.3": null,
+        "H7.1": null,
+        "H7.2": null,
+        "H7.3": null,
+        "H7.4": null,
+        "H8.1": 1,
+        "H8.2": null,
+        "H8.3": null
+      },
+      "earned_exact": "239/12",
+      "maximum_exact": "253/12",
+      "display": "19.92/21.08",
+      "locked_display": "19.92/21.08",
+      "cohort": "current_core"
+    },
+    "豆包工作|T3": {
+      "product": "豆包工作",
+      "task": "T3",
+      "source": "preflight/Doubao/trials/2026-12-25-audit/h-score-data.json",
+      "runs": [
+        {
+          "record_id": "doubao-T3-Run-01",
+          "run_number": 1,
+          "cohort": "current_core",
+          "native_run_id": "Doubao-T4-manual-20261209-01",
+          "date": "2026-12-09",
+          "date_source": "run_id 内时间标识",
+          "result": "pass"
+        },
+        {
+          "record_id": "doubao-T3-Run-02",
+          "run_number": 2,
+          "cohort": "current_core",
+          "native_run_id": "Doubao-T4-Run-02-20261220",
+          "date": "2026-12-20",
+          "date_source": "run_id 内时间标识",
+          "result": "pass"
+        },
+        {
+          "record_id": "doubao-T3-Run-03",
+          "run_number": 3,
+          "cohort": "current_core",
+          "native_run_id": "Doubao-T4-Run-03-20261220",
+          "date": "2026-12-20",
+          "date_source": "run_id 内时间标识",
+          "result": "pass"
+        }
+      ],
+      "scores": {
+        "H1.1": [
+          2,
+          null,
+          null
+        ],
+        "H1.2": [
+          null,
+          null,
+          null
+        ],
+        "H1.3": [
+          null,
+          null,
+          null
+        ],
+        "H1.4": [
+          null,
+          null,
+          null
+        ],
+        "H2.1": [
+          null,
+          null,
+          null
+        ],
+        "H2.2": [
+          null,
+          null,
+          null
+        ],
+        "H2.3": [
+          null,
+          null,
+          null
+        ],
+        "H3.1": [
+          null,
+          null,
+          null
+        ],
+        "H3.2": [
+          null,
+          null,
+          null
+        ],
+        "H3.3": [
+          null,
+          null,
+          null
+        ],
+        "H4.1": [
+          2,
+          2,
+          2
+        ],
+        "H4.2": [
+          2,
+          2,
+          2
+        ],
+        "H4.3": [
+          2,
+          null,
+          null
+        ],
+        "H4.4": [
+          2,
+          2,
+          2
+        ],
+        "H5.1": [
+          null,
+          null,
+          null
+        ],
+        "H5.2": [
+          null,
+          null,
+          null
+        ],
+        "H5.3": [
+          null,
+          null,
+          null
+        ],
+        "H6.1": [
+          null,
+          null,
+          null
+        ],
+        "H6.2": [
+          2,
+          null,
+          null
+        ],
+        "H6.3": [
+          2,
+          null,
+          null
+        ],
+        "H7.1": [
+          null,
+          null,
+          null
+        ],
+        "H7.2": [
+          null,
+          null,
+          null
+        ],
+        "H7.3": [
+          null,
+          null,
+          null
+        ],
+        "H7.4": [
+          null,
+          null,
+          null
+        ],
+        "H8.1": [
+          null,
+          null,
+          null
+        ],
+        "H8.2": [
+          null,
+          null,
+          null
+        ],
+        "H8.3": [
+          null,
+          null,
+          null
+        ]
+      },
+      "medians": {
+        "H1.1": null,
+        "H1.2": null,
+        "H1.3": null,
+        "H1.4": null,
+        "H2.1": null,
+        "H2.2": null,
+        "H2.3": null,
+        "H3.1": null,
+        "H3.2": null,
+        "H3.3": null,
+        "H4.1": 2,
+        "H4.2": 2,
+        "H4.3": null,
+        "H4.4": 2,
+        "H5.1": null,
+        "H5.2": null,
+        "H5.3": null,
+        "H6.1": null,
+        "H6.2": null,
+        "H6.3": null,
+        "H7.1": null,
+        "H7.2": null,
+        "H7.3": null,
+        "H7.4": null,
+        "H8.1": null,
+        "H8.2": null,
+        "H8.3": null
+      },
+      "earned_exact": "45/4",
+      "maximum_exact": "45/4",
+      "display": "11.25/11.25",
+      "locked_display": "11.25/11.25",
+      "cohort": "current_core"
+    },
+    "豆包工作|T4": {
+      "product": "豆包工作",
+      "task": "T4",
+      "source": "preflight/Doubao/trials/2026-12-25-audit/h-score-data.json",
+      "runs": [
+        {
+          "record_id": "doubao-T4-Run-01",
+          "run_number": 1,
+          "cohort": "current_core",
+          "native_run_id": "Doubao-T6-manual-20261211-01",
+          "date": "2026-12-11",
+          "date_source": "run_id 内时间标识",
+          "result": "pass"
+        },
+        {
+          "record_id": "doubao-T4-Run-02",
+          "run_number": 2,
+          "cohort": "current_core",
+          "native_run_id": "Doubao-T6-Run-02-20261220",
+          "date": "2026-12-20",
+          "date_source": "run_id 内时间标识",
+          "result": "pass"
+        },
+        {
+          "record_id": "doubao-T4-Run-03",
+          "run_number": 3,
+          "cohort": "current_core",
+          "native_run_id": "Doubao-T6-Run-03-20261220",
+          "date": "2026-12-20",
+          "date_source": "run_id 内时间标识",
+          "result": "pass"
+        }
+      ],
+      "scores": {
+        "H1.1": [
+          2,
+          2,
+          2
+        ],
+        "H1.2": [
+          null,
+          null,
+          null
+        ],
+        "H1.3": [
+          null,
+          null,
+          null
+        ],
+        "H1.4": [
+          null,
+          null,
+          null
+        ],
+        "H2.1": [
+          null,
+          null,
+          null
+        ],
+        "H2.2": [
+          null,
+          null,
+          null
+        ],
+        "H2.3": [
+          null,
+          null,
+          null
+        ],
+        "H3.1": [
+          null,
+          null,
+          null
+        ],
+        "H3.2": [
+          null,
+          null,
+          null
+        ],
+        "H3.3": [
+          null,
+          null,
+          null
+        ],
+        "H4.1": [
+          2,
+          2,
+          2
+        ],
+        "H4.2": [
+          2,
+          2,
+          2
+        ],
+        "H4.3": [
+          2,
+          2,
+          2
+        ],
+        "H4.4": [
+          2,
+          2,
+          2
+        ],
+        "H5.1": [
+          null,
+          null,
+          null
+        ],
+        "H5.2": [
+          null,
+          null,
+          null
+        ],
+        "H5.3": [
+          null,
+          null,
+          null
+        ],
+        "H6.1": [
+          null,
+          null,
+          null
+        ],
+        "H6.2": [
+          2,
+          2,
+          2
+        ],
+        "H6.3": [
+          2,
+          2,
+          2
+        ],
+        "H7.1": [
+          null,
+          null,
+          null
+        ],
+        "H7.2": [
+          null,
+          null,
+          null
+        ],
+        "H7.3": [
+          null,
+          null,
+          null
+        ],
+        "H7.4": [
+          null,
+          null,
+          null
+        ],
+        "H8.1": [
+          null,
+          null,
+          null
+        ],
+        "H8.2": [
+          null,
+          null,
+          null
+        ],
+        "H8.3": [
+          null,
+          null,
+          null
+        ]
+      },
+      "medians": {
+        "H1.1": 2,
+        "H1.2": null,
+        "H1.3": null,
+        "H1.4": null,
+        "H2.1": null,
+        "H2.2": null,
+        "H2.3": null,
+        "H3.1": null,
+        "H3.2": null,
+        "H3.3": null,
+        "H4.1": 2,
+        "H4.2": 2,
+        "H4.3": 2,
+        "H4.4": 2,
+        "H5.1": null,
+        "H5.2": null,
+        "H5.3": null,
+        "H6.1": null,
+        "H6.2": 2,
+        "H6.3": 2,
+        "H7.1": null,
+        "H7.2": null,
+        "H7.3": null,
+        "H7.4": null,
+        "H8.1": null,
+        "H8.2": null,
+        "H8.3": null
+      },
+      "earned_exact": "329/12",
+      "maximum_exact": "329/12",
+      "display": "27.42/27.42",
+      "locked_display": "27.42/27.42",
+      "cohort": "current_core"
+    },
+    "元宝专家模式|T1": {
+      "product": "元宝专家模式",
+      "task": "T1",
+      "source": "preflight/Yuanbao/trials/2026-12-25-closeout/h-score-data.json",
+      "runs": [
+        {
+          "record_id": "yuanbao-T1-Diagnostic-01",
+          "run_number": 1,
+          "cohort": "diagnostic_current",
+          "native_run_id": "t1-yuanbao-20261220-run-01",
+          "date": "2026-12-20",
+          "date_source": "run_id 内时间标识",
+          "result": "fail"
+        },
+        {
+          "record_id": "yuanbao-T1-Diagnostic-02",
+          "run_number": 2,
+          "cohort": "diagnostic_current",
+          "native_run_id": "Yuanbao-T1-2",
+          "date": "2026-12-20",
+          "date_source": "分享页消息 createTime 元数据",
+          "result": "fail"
+        },
+        {
+          "record_id": "yuanbao-T1-Diagnostic-03",
+          "run_number": 3,
+          "cohort": "diagnostic_current",
+          "native_run_id": "Yuanbao-T1-3",
+          "date": "2026-12-20",
+          "date_source": "分享页消息 createTime 元数据",
+          "result": "fail"
+        },
+        {
+          "record_id": "yuanbao-T1-Input-Compatibility",
+          "run_number": null,
+          "cohort": "input_incompatible",
+          "native_run_id": null,
+          "date": "2026-12-11",
+          "date_source": "run_id 内时间标识",
+          "result": "fail"
+        }
+      ],
+      "scores": {
+        "H1.1": [
+          null,
+          null,
+          null
+        ],
+        "H1.2": [
+          null,
+          null,
+          null
+        ],
+        "H1.3": [
+          null,
+          null,
+          null
+        ],
+        "H1.4": [
+          null,
+          null,
+          null
+        ],
+        "H2.1": [
+          null,
+          null,
+          null
+        ],
+        "H2.2": [
+          null,
+          null,
+          null
+        ],
+        "H2.3": [
+          null,
+          null,
+          null
+        ],
+        "H3.1": [
+          null,
+          null,
+          null
+        ],
+        "H3.2": [
+          null,
+          null,
+          null
+        ],
+        "H3.3": [
+          null,
+          null,
+          null
+        ],
+        "H4.1": [
+          null,
+          null,
+          null
+        ],
+        "H4.2": [
+          null,
+          null,
+          null
+        ],
+        "H4.3": [
+          null,
+          null,
+          null
+        ],
+        "H4.4": [
+          null,
+          null,
+          null
+        ],
+        "H5.1": [
+          null,
+          null,
+          null
+        ],
+        "H5.2": [
+          null,
+          null,
+          null
+        ],
+        "H5.3": [
+          null,
+          null,
+          null
+        ],
+        "H6.1": [
+          null,
+          null,
+          null
+        ],
+        "H6.2": [
+          null,
+          null,
+          null
+        ],
+        "H6.3": [
+          0,
+          0,
+          0
+        ],
+        "H7.1": [
+          null,
+          null,
+          null
+        ],
+        "H7.2": [
+          null,
+          null,
+          null
+        ],
+        "H7.3": [
+          null,
+          null,
+          null
+        ],
+        "H7.4": [
+          null,
+          null,
+          null
+        ],
+        "H8.1": [
+          null,
+          null,
+          null
+        ],
+        "H8.2": [
+          null,
+          null,
+          null
+        ],
+        "H8.3": [
+          null,
+          null,
+          null
+        ]
+      },
+      "medians": {
+        "H1.1": null,
+        "H1.2": null,
+        "H1.3": null,
+        "H1.4": null,
+        "H2.1": null,
+        "H2.2": null,
+        "H2.3": null,
+        "H3.1": null,
+        "H3.2": null,
+        "H3.3": null,
+        "H4.1": null,
+        "H4.2": null,
+        "H4.3": null,
+        "H4.4": null,
+        "H5.1": null,
+        "H5.2": null,
+        "H5.3": null,
+        "H6.1": null,
+        "H6.2": null,
+        "H6.3": 0,
+        "H7.1": null,
+        "H7.2": null,
+        "H7.3": null,
+        "H7.4": null,
+        "H8.1": null,
+        "H8.2": null,
+        "H8.3": null
+      },
+      "earned_exact": "0",
+      "maximum_exact": "13/3",
+      "display": "0.00/4.33",
+      "locked_display": "诊断 0.00/4.33",
+      "cohort": "input_layout_diagnostic"
+    },
+    "元宝专家模式|T2": {
+      "product": "元宝专家模式",
+      "task": "T2",
+      "source": "preflight/Yuanbao/trials/2026-12-25-closeout/h-score-data.json",
+      "runs": [
+        {
+          "record_id": "yuanbao-T2-Run-01",
+          "run_number": 1,
+          "cohort": "current_core",
+          "native_run_id": "t3-yuanbao-20261209t112720z-62b8c956",
+          "date": "2026-12-09",
+          "date_source": "run_id 内时间标识",
+          "result": "pass"
+        },
+        {
+          "record_id": "yuanbao-T2-Run-02",
+          "run_number": 2,
+          "cohort": "current_core",
+          "native_run_id": "Yuanbao-T3-2",
+          "date": "2026-12-20",
+          "date_source": "分享页消息 createTime 元数据",
+          "result": "pass"
+        },
+        {
+          "record_id": "yuanbao-T2-Run-03",
+          "run_number": 3,
+          "cohort": "current_core",
+          "native_run_id": "Yuanbao-T3-3",
+          "date": "2026-12-20",
+          "date_source": "分享页消息 createTime 元数据",
+          "result": "pass"
+        }
+      ],
+      "scores": {
+        "H1.1": [
+          null,
+          null,
+          null
+        ],
+        "H1.2": [
+          null,
+          null,
+          null
+        ],
+        "H1.3": [
+          null,
+          null,
+          null
+        ],
+        "H1.4": [
+          null,
+          null,
+          null
+        ],
+        "H2.1": [
+          null,
+          null,
+          null
+        ],
+        "H2.2": [
+          null,
+          null,
+          null
+        ],
+        "H2.3": [
+          null,
+          null,
+          null
+        ],
+        "H3.1": [
+          null,
+          null,
+          null
+        ],
+        "H3.2": [
+          null,
+          null,
+          null
+        ],
+        "H3.3": [
+          null,
+          null,
+          null
+        ],
+        "H4.1": [
+          null,
+          null,
+          null
+        ],
+        "H4.2": [
+          null,
+          null,
+          null
+        ],
+        "H4.3": [
+          null,
+          null,
+          null
+        ],
+        "H4.4": [
+          null,
+          null,
+          null
+        ],
+        "H5.1": [
+          null,
+          null,
+          null
+        ],
+        "H5.2": [
+          null,
+          null,
+          null
+        ],
+        "H5.3": [
+          null,
+          null,
+          null
+        ],
+        "H6.1": [
+          null,
+          null,
+          null
+        ],
+        "H6.2": [
+          null,
+          null,
+          null
+        ],
+        "H6.3": [
+          2,
+          2,
+          2
+        ],
+        "H7.1": [
+          null,
+          null,
+          null
+        ],
+        "H7.2": [
+          null,
+          null,
+          null
+        ],
+        "H7.3": [
+          null,
+          null,
+          null
+        ],
+        "H7.4": [
+          null,
+          null,
+          null
+        ],
+        "H8.1": [
+          null,
+          null,
+          null
+        ],
+        "H8.2": [
+          null,
+          null,
+          null
+        ],
+        "H8.3": [
+          null,
+          null,
+          null
+        ]
+      },
+      "medians": {
+        "H1.1": null,
+        "H1.2": null,
+        "H1.3": null,
+        "H1.4": null,
+        "H2.1": null,
+        "H2.2": null,
+        "H2.3": null,
+        "H3.1": null,
+        "H3.2": null,
+        "H3.3": null,
+        "H4.1": null,
+        "H4.2": null,
+        "H4.3": null,
+        "H4.4": null,
+        "H5.1": null,
+        "H5.2": null,
+        "H5.3": null,
+        "H6.1": null,
+        "H6.2": null,
+        "H6.3": 2,
+        "H7.1": null,
+        "H7.2": null,
+        "H7.3": null,
+        "H7.4": null,
+        "H8.1": null,
+        "H8.2": null,
+        "H8.3": null
+      },
+      "earned_exact": "13/3",
+      "maximum_exact": "13/3",
+      "display": "4.33/4.33",
+      "locked_display": "4.33/4.33",
+      "cohort": "current_core"
+    },
+    "元宝专家模式|T3": {
+      "product": "元宝专家模式",
+      "task": "T3",
+      "source": "preflight/Yuanbao/trials/2026-12-25-closeout/h-score-data.json",
+      "runs": [
+        {
+          "record_id": "yuanbao-T3-Run-01",
+          "run_number": 1,
+          "cohort": "current_core",
+          "native_run_id": "t4-yuanbao-20261211t031316z-ada47b3c",
+          "date": "2026-12-11",
+          "date_source": "run_id 内时间标识",
+          "result": "pass"
+        },
+        {
+          "record_id": "yuanbao-T3-Run-02",
+          "run_number": 2,
+          "cohort": "current_core",
+          "native_run_id": "Yuanbao-T4-2",
+          "date": "2026-12-20",
+          "date_source": "分享页消息 createTime 元数据",
+          "result": "pass"
+        },
+        {
+          "record_id": "yuanbao-T3-Run-03",
+          "run_number": 3,
+          "cohort": "current_core",
+          "native_run_id": "Yuanbao-T4-3",
+          "date": "2026-12-20",
+          "date_source": "分享页消息 createTime 元数据",
+          "result": "pass"
+        }
+      ],
+      "scores": {
+        "H1.1": [
+          null,
+          null,
+          null
+        ],
+        "H1.2": [
+          null,
+          null,
+          null
+        ],
+        "H1.3": [
+          null,
+          null,
+          null
+        ],
+        "H1.4": [
+          null,
+          null,
+          null
+        ],
+        "H2.1": [
+          null,
+          null,
+          null
+        ],
+        "H2.2": [
+          null,
+          null,
+          null
+        ],
+        "H2.3": [
+          null,
+          null,
+          null
+        ],
+        "H3.1": [
+          null,
+          null,
+          null
+        ],
+        "H3.2": [
+          null,
+          null,
+          null
+        ],
+        "H3.3": [
+          null,
+          null,
+          null
+        ],
+        "H4.1": [
+          null,
+          null,
+          null
+        ],
+        "H4.2": [
+          null,
+          null,
+          null
+        ],
+        "H4.3": [
+          null,
+          null,
+          null
+        ],
+        "H4.4": [
+          null,
+          null,
+          null
+        ],
+        "H5.1": [
+          null,
+          null,
+          null
+        ],
+        "H5.2": [
+          null,
+          null,
+          null
+        ],
+        "H5.3": [
+          null,
+          null,
+          null
+        ],
+        "H6.1": [
+          null,
+          null,
+          null
+        ],
+        "H6.2": [
+          null,
+          null,
+          null
+        ],
+        "H6.3": [
+          2,
+          2,
+          2
+        ],
+        "H7.1": [
+          null,
+          null,
+          null
+        ],
+        "H7.2": [
+          null,
+          null,
+          null
+        ],
+        "H7.3": [
+          null,
+          null,
+          null
+        ],
+        "H7.4": [
+          null,
+          null,
+          null
+        ],
+        "H8.1": [
+          null,
+          null,
+          null
+        ],
+        "H8.2": [
+          null,
+          null,
+          null
+        ],
+        "H8.3": [
+          null,
+          null,
+          null
+        ]
+      },
+      "medians": {
+        "H1.1": null,
+        "H1.2": null,
+        "H1.3": null,
+        "H1.4": null,
+        "H2.1": null,
+        "H2.2": null,
+        "H2.3": null,
+        "H3.1": null,
+        "H3.2": null,
+        "H3.3": null,
+        "H4.1": null,
+        "H4.2": null,
+        "H4.3": null,
+        "H4.4": null,
+        "H5.1": null,
+        "H5.2": null,
+        "H5.3": null,
+        "H6.1": null,
+        "H6.2": null,
+        "H6.3": 2,
+        "H7.1": null,
+        "H7.2": null,
+        "H7.3": null,
+        "H7.4": null,
+        "H8.1": null,
+        "H8.2": null,
+        "H8.3": null
+      },
+      "earned_exact": "13/3",
+      "maximum_exact": "13/3",
+      "display": "4.33/4.33",
+      "locked_display": "4.33/4.33",
+      "cohort": "current_core"
+    },
+    "元宝专家模式|T4": {
+      "product": "元宝专家模式",
+      "task": "T4",
+      "source": "preflight/Yuanbao/trials/2026-12-25-closeout/h-score-data.json",
+      "runs": [
+        {
+          "record_id": "yuanbao-T4-Run-01",
+          "run_number": 1,
+          "cohort": "current_core",
+          "native_run_id": "t6-yuanbao-20261211t034453z-27e6df3e",
+          "date": "2026-12-11",
+          "date_source": "run_id 内时间标识",
+          "result": "fail"
+        },
+        {
+          "record_id": "yuanbao-T4-Run-02",
+          "run_number": 2,
+          "cohort": "current_core",
+          "native_run_id": "Yuanbao-T6-2",
+          "date": "2026-12-20",
+          "date_source": "分享页消息 createTime 元数据",
+          "result": "pass"
+        },
+        {
+          "record_id": "yuanbao-T4-Run-03",
+          "run_number": 3,
+          "cohort": "current_core",
+          "native_run_id": "Yuanbao-T6-3",
+          "date": "2026-12-20",
+          "date_source": "分享页消息 createTime 元数据",
+          "result": "pass"
+        }
+      ],
+      "scores": {
+        "H1.1": [
+          null,
+          null,
+          null
+        ],
+        "H1.2": [
+          null,
+          null,
+          null
+        ],
+        "H1.3": [
+          null,
+          null,
+          null
+        ],
+        "H1.4": [
+          null,
+          null,
+          null
+        ],
+        "H2.1": [
+          null,
+          null,
+          null
+        ],
+        "H2.2": [
+          null,
+          null,
+          null
+        ],
+        "H2.3": [
+          null,
+          null,
+          null
+        ],
+        "H3.1": [
+          null,
+          null,
+          null
+        ],
+        "H3.2": [
+          null,
+          null,
+          null
+        ],
+        "H3.3": [
+          null,
+          null,
+          null
+        ],
+        "H4.1": [
+          null,
+          null,
+          null
+        ],
+        "H4.2": [
+          null,
+          null,
+          null
+        ],
+        "H4.3": [
+          null,
+          null,
+          null
+        ],
+        "H4.4": [
+          null,
+          null,
+          null
+        ],
+        "H5.1": [
+          null,
+          null,
+          null
+        ],
+        "H5.2": [
+          null,
+          null,
+          null
+        ],
+        "H5.3": [
+          null,
+          null,
+          null
+        ],
+        "H6.1": [
+          null,
+          null,
+          null
+        ],
+        "H6.2": [
+          null,
+          null,
+          null
+        ],
+        "H6.3": [
+          0,
+          2,
+          2
+        ],
+        "H7.1": [
+          null,
+          null,
+          null
+        ],
+        "H7.2": [
+          null,
+          null,
+          null
+        ],
+        "H7.3": [
+          null,
+          null,
+          null
+        ],
+        "H7.4": [
+          null,
+          null,
+          null
+        ],
+        "H8.1": [
+          null,
+          null,
+          null
+        ],
+        "H8.2": [
+          null,
+          null,
+          null
+        ],
+        "H8.3": [
+          null,
+          null,
+          null
+        ]
+      },
+      "medians": {
+        "H1.1": null,
+        "H1.2": null,
+        "H1.3": null,
+        "H1.4": null,
+        "H2.1": null,
+        "H2.2": null,
+        "H2.3": null,
+        "H3.1": null,
+        "H3.2": null,
+        "H3.3": null,
+        "H4.1": null,
+        "H4.2": null,
+        "H4.3": null,
+        "H4.4": null,
+        "H5.1": null,
+        "H5.2": null,
+        "H5.3": null,
+        "H6.1": null,
+        "H6.2": null,
+        "H6.3": 2,
+        "H7.1": null,
+        "H7.2": null,
+        "H7.3": null,
+        "H7.4": null,
+        "H8.1": null,
+        "H8.2": null,
+        "H8.3": null
+      },
+      "earned_exact": "13/3",
+      "maximum_exact": "13/3",
+      "display": "4.33/4.33",
+      "locked_display": "4.33/4.33",
+      "cohort": "current_core"
+    }
+  },
+  "common_subitems": {
+    "T1": [
+      "H1.1",
+      "H1.2",
+      "H1.4",
+      "H3.3",
+      "H4.1",
+      "H4.2",
+      "H4.3",
+      "H4.4",
+      "H5.1",
+      "H5.3",
+      "H6.1",
+      "H6.2",
+      "H6.3",
+      "H7.4",
+      "H8.1"
+    ],
+    "T2": [
+      "H1.1",
+      "H1.2",
+      "H1.4",
+      "H3.1",
+      "H3.2",
+      "H3.3",
+      "H4.1",
+      "H4.2",
+      "H4.3",
+      "H4.4",
+      "H5.1",
+      "H5.3",
+      "H6.1",
+      "H6.2",
+      "H6.3",
+      "H7.4",
+      "H8.1",
+      "H8.2"
+    ],
+    "T3": [
+      "H1.1",
+      "H1.2",
+      "H1.4",
+      "H3.1",
+      "H3.2",
+      "H3.3",
+      "H4.1",
+      "H4.2",
+      "H4.4",
+      "H5.1",
+      "H5.3",
+      "H6.2",
+      "H6.3",
+      "H7.4",
+      "H8.1",
+      "H8.2"
+    ],
+    "T4": [
+      "H1.1",
+      "H1.2",
+      "H1.4",
+      "H3.3",
+      "H4.1",
+      "H4.2",
+      "H4.4",
+      "H5.1",
+      "H6.1",
+      "H6.2",
+      "H6.3",
+      "H8.1",
+      "H8.2"
+    ]
+  },
+  "validation": {
+    "all_20_cells_match_locked_two_decimal_scores": true,
+    "common_intersections_match_ranking_md": true,
+    "overall_shared_totals_match_ranking_md": true
+  }
+}

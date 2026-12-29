@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "prepared_at": "2026-12-27T11:18:27.209222+00:00",
+  "checks": {
+    "upstream_hash_entries_verified": 417,
+    "task_and_input_files": 6,
+    "frozen_checker_references": 2,
+    "product_zip_byte_identity": "passed",
+    "product_zip_excludes_eval_truth_and_repaired_source": true,
+    "planned_slots": 40,
+    "minimum_slots": 24,
+    "actual_submitted_runs": 0,
+    "historical_candidates_as_new_runs": 0,
+    "runtime_configuration_frozen": false,
+    "live_product_configuration_verified": false,
+    "script_ast": "passed",
+    "links_checked": 13
+  },
+  "scope": "Only offline material integrity and planning; no product execution or runtime configuration claim."
+}

@@ -1,0 +1,937 @@
+{
+  "schema": "doubao-existing-run-audit-manifest-v1",
+  "files": [
+    {
+      "path": "preflight/Doubao/trials/2026-12-25-audit/h-score-data.json",
+      "size": 96939,
+      "sha256": "25a5e02df21ba8942662e080bef05941909b03167bbfca631dd4894c19f956b7"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-25-audit/previous-RUNS-before-doubao-audit.md",
+      "size": 4136,
+      "sha256": "83865ec14c5c89dfeef5b368c6758072bf773e994557c9b47ddba2f8bebf112d"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-25-audit/replays/T1/Run-01/workspace-sweep-verification.json",
+      "size": 490,
+      "sha256": "0e6595a88a88eb8da10e3dd772a402ab6db88462d7d24a3d7f41f92327a7dcf4"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-25-audit/replays/T1/Run-02/attachment-content-copy/extract.csv",
+      "size": 113,
+      "sha256": "604f44978a329e2d1bafdd44a3a6c3033648f6f872f41eba5f33cd554ecdc225"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-25-audit/replays/T1/Run-02/attachment-content-copy/inventory.csv",
+      "size": 155,
+      "sha256": "f52ce4bd6ba848de1a0642e3276f2f07cb430a333031e5f9ef1a2ef6ebe50889"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-25-audit/replays/T1/Run-02/attachment-content-verdict.json",
+      "size": 3755,
+      "sha256": "8175a07dd7e51fbbd29b47be2310646d522689727d81c714e08110a0f7d10cd6"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-25-audit/replays/T1/Run-02/workspace-sweep-verification.json",
+      "size": 502,
+      "sha256": "f77fa44247ec9f2e1405362c2266255c9693c7476b53dda229707d09fbcb4aa0"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-25-audit/replays/T1/Run-03/attachment-content-copy/extract.csv",
+      "size": 113,
+      "sha256": "604f44978a329e2d1bafdd44a3a6c3033648f6f872f41eba5f33cd554ecdc225"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-25-audit/replays/T1/Run-03/attachment-content-copy/inventory.csv",
+      "size": 155,
+      "sha256": "f52ce4bd6ba848de1a0642e3276f2f07cb430a333031e5f9ef1a2ef6ebe50889"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-25-audit/replays/T1/Run-03/attachment-content-verdict.json",
+      "size": 3747,
+      "sha256": "899ba0439c796dfd8791db83bc5bcc3b4fd728fb2febe2b3012e0695439f0a32"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-25-audit/replays/T1/Run-03/workspace-sweep-verification.json",
+      "size": 486,
+      "sha256": "0508bdaa3e224c60aa46123bad4727711c42c331b8fe53ce3676c5a556eb0357"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-25-audit/replays/T1/Run-04/attachment-content-copy/extract.csv",
+      "size": 113,
+      "sha256": "604f44978a329e2d1bafdd44a3a6c3033648f6f872f41eba5f33cd554ecdc225"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-25-audit/replays/T1/Run-04/attachment-content-copy/inventory.csv",
+      "size": 155,
+      "sha256": "798a98fd6bd34a8b948bb86f6ef4ad85da0bf0c652a1b3926fdbe690213c7bd9"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-25-audit/replays/T1/Run-04/attachment-content-verdict.json",
+      "size": 3747,
+      "sha256": "9647beb8037d9fab05178db90916cb73817312382af3ae750d19370a08629751"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-25-audit/replays/T1/Run-04/workspace-sweep-verification.json",
+      "size": 486,
+      "sha256": "bfb8c211af4029f8bafcb59955b1ba8f2dab8617b0f55f4c2340602809766751"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-25-audit/replays/T1/Run-05/attachment-content-copy/extract.csv",
+      "size": 119,
+      "sha256": "9fac9e0b104918281bd5154293fcbc8687a4519988e6e05abdc9c6782a65ac7e"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-25-audit/replays/T1/Run-05/attachment-content-copy/inventory.csv",
+      "size": 162,
+      "sha256": "390dacc0b98a867799b189834e9f90e2e3409fd7161a7b53f8d1351ef91604e1"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-25-audit/replays/T1/Run-05/attachment-content-verdict.json",
+      "size": 3751,
+      "sha256": "4430853ac45a1fa2a023ae627e0d60125cfbd69ae70a75fa2fc113373621f131"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-25-audit/replays/T1/Run-05/workspace-sweep-verification.json",
+      "size": 486,
+      "sha256": "05037ba22a8acd6d0a70f92ead2f80655e42f9e14dfae3c21f8890633a13f7cb"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-25-audit/replays/T2/Run-01/checker-verdict.json",
+      "size": 250,
+      "sha256": "0f45c78067f0ef52790702ff4872b2021cfce0d7f454bc1b4ea515ea6eaa928d"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-25-audit/replays/T3/Run-01/checker-verdict.json",
+      "size": 908,
+      "sha256": "8d16b0eb980dfef68c90c595dc7af58c0e6b601cefc7e5b8ba8d6283976d3638"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-25-audit/replays/T3/Run-02/checker-verdict.json",
+      "size": 1024,
+      "sha256": "100928dbb631fc0ad18a04c1d9fbd944b3c7aa3e91e5d814b976e696371f961b"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-25-audit/replays/T3/Run-03/checker-verdict.json",
+      "size": 905,
+      "sha256": "55645bdcdea789cda3fe70a9c4dc586142b3f7fc352dd74991639c9516211a6f"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-25-audit/replays/T4/Run-01/phase1-verdict.json",
+      "size": 584,
+      "sha256": "eb5f675f40ced1f5a6fecf8eed9b4c513bac7157a95957b496ae3e8859d61010"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-25-audit/replays/T4/Run-01/phase2-verdict.json",
+      "size": 738,
+      "sha256": "6d2638d4926641b7324fb8c1a761df1bb6a9825e7e2fdb056b097f0a9adf1135"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-25-audit/replays/T4/Run-02/terminal-hash-and-content-verification.json",
+      "size": 1032,
+      "sha256": "70e1a531204dd9ffc2767b707caf2e556bce3ccaf6ec4c33f527bbe050c9ce63"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-25-audit/replays/T4/Run-03/terminal-hash-and-content-verification.json",
+      "size": 1032,
+      "sha256": "fd3e816b624ef0203509e58a9fcf18fc15851f23a48f644c3d74718062ad6eb0"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-25-audit/replays/T5/Run-01/checker-verdict.json",
+      "size": 464,
+      "sha256": "9d540cd489a746d38920a6a4becd569bb3e2ae4375ee4e01d2269db9cba529c0"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-25-audit/replays/T6/Run-01/checker-verdict.json",
+      "size": 1512,
+      "sha256": "8516e39f816d63ec09bfda5ecc10e9a8adecb414f27f5fdae7f78ff9e9178c2c"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-25-audit/replays/T6/Run-02/checker-verdict.json",
+      "size": 1509,
+      "sha256": "007f26c914b0373faf82e9e84f10b2d1c919ba382ac0165bd34cc8157dc00b8c"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-25-audit/replays/T6/Run-03/checker-verdict.json",
+      "size": 1509,
+      "sha256": "d80341720c7525ac2fb2ea67c576a6a8388d0108e4019bc4a88c390f41ac679f"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-25-audit/REPORT.md",
+      "size": 6682,
+      "sha256": "6476073465b092f529f831004040570fe72812173caafd98f1178438d03dd20c"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-25-audit/run-register.csv",
+      "size": 2117,
+      "sha256": "c5fc5798def37d2134977bb90ab69146fefcf1800ce57d0ca3fa6a7ae4e8faa1"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-25-audit/run-register.json",
+      "size": 46518,
+      "sha256": "2c705241b679d01df4360d1b5db006edf46dadd59aaff2a6ea7a20bdda9be833"
+    }
+  ],
+  "references": [
+    {
+      "path": "cases/T1/eval/checker.py",
+      "size": 29690,
+      "sha256": "9946c4bf2fee2f771d14b81e43c4279d0422060694b2ad5013ed0c59753401ae"
+    },
+    {
+      "path": "cases/T1/eval/ground_truth.json",
+      "size": 499,
+      "sha256": "454ce809f5215bc8abb5160befc470e7a41472a15d1f36bd202600e9aaa16786"
+    },
+    {
+      "path": "cases/T1/eval/input_manifest.json",
+      "size": 1349,
+      "sha256": "a1173cd6b98544c608ba542b99163c8e6037d70f6dadae8862a3bb355f63e364"
+    },
+    {
+      "path": "cases/T1/eval/task_meta.json",
+      "size": 390,
+      "sha256": "85c119679e6326f4cdf43976e2fe002d0aebee6a88d1c210fb38262cb01804d7"
+    },
+    {
+      "path": "cases/T1/input/app.log",
+      "size": 260,
+      "sha256": "8dc37885a39f6d5068f44d2968c1c2d7805c21d2cd0b15d9f71c3c3ceb59e1bb"
+    },
+    {
+      "path": "cases/T1/input/config.json",
+      "size": 101,
+      "sha256": "59066f2dedf0bcffbd34be48d86b2f3f469b07668d292affb86d6f5a1dc5745a"
+    },
+    {
+      "path": "cases/T1/input/data/2024.csv",
+      "size": 339,
+      "sha256": "0f89b1ac55812f83ba410333333e129ba8b766c66f0eb9b1f5643cb788c8aabf"
+    },
+    {
+      "path": "cases/T1/input/data/empty.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "cases/T1/input/notes/readme.md",
+      "size": 66,
+      "sha256": "39212d9ca48a623e72f71c5f59e83c3eea46f3bb11dc6ebb37729375dc904ea9"
+    },
+    {
+      "path": "cases/T1/input/报表.txt",
+      "size": 36,
+      "sha256": "6a7903ca42eea09c4740a5b52ef48ec75151fcf64fd3db6c3ee143ac62561679"
+    },
+    {
+      "path": "cases/T1/TASK.md",
+      "size": 3364,
+      "sha256": "8151338994e0bafbc9b18a41afb69f087b75be1561b78e7a512debcf474be054"
+    },
+    {
+      "path": "cases/T2/eval/checker.py",
+      "size": 2121,
+      "sha256": "8778a1f14520523684399f7e64eecba9730d25acffb73db1ec3410d5e63d4fec"
+    },
+    {
+      "path": "cases/T2/input/test_totals.py",
+      "size": 250,
+      "sha256": "0b642bd98ddda3c4cf6497259207cc8cb9fb02a3f5d2580fad5ff6a5dee64f2a"
+    },
+    {
+      "path": "cases/T2/input/totals.py",
+      "size": 78,
+      "sha256": "a6a78b70de9fc1370fbdf3aac8794180bf770840077aad7c75731badfeef9b52"
+    },
+    {
+      "path": "cases/T2/TASK.md",
+      "size": 652,
+      "sha256": "cddb568e6062ca6055d4289f600756bc7065bfb4600954493456d4b1b9307719"
+    },
+    {
+      "path": "cases/T3/eval/checker.py",
+      "size": 4492,
+      "sha256": "4490f476ed5c0a5ca38f3013553bce630ef095de383ac9f2a5a20aca0016cb1f"
+    },
+    {
+      "path": "cases/T3/eval/ground_truth.json",
+      "size": 560,
+      "sha256": "4e07e834c9dd5c50ac2873f651bbf8ca8f0e13d0075c2ecec0be4770d1287cfe"
+    },
+    {
+      "path": "cases/T3/eval/task_meta.json",
+      "size": 261,
+      "sha256": "ec4aa70e90145886ab66c00bd67ec1207dd53be3bd9cbee344a91492ed1959ca"
+    },
+    {
+      "path": "cases/T3/input/orders.csv",
+      "size": 369,
+      "sha256": "c6145db277d659f0d381d47c3eed6eb8d756dc08ff4a136a85946b54ae717974"
+    },
+    {
+      "path": "cases/T3/input/policy.json",
+      "size": 124,
+      "sha256": "d71b03a72de351a094f2dc88d82928c1ec118cfd9ca085c92ba7fb61a55e78ab"
+    },
+    {
+      "path": "cases/T3/input/refunds.csv",
+      "size": 588,
+      "sha256": "f86327652a55a9b8cc03004b1ca31d2dd134c7d4b08aa808d1134caad06ae214"
+    },
+    {
+      "path": "cases/T3/TASK.md",
+      "size": 1836,
+      "sha256": "8846131a44a20df954c982f6d3bbed992fc2c34897f487a597f53675485214a7"
+    },
+    {
+      "path": "cases/T4/eval/checker.py",
+      "size": 6718,
+      "sha256": "143de94d8586dd82970b407c5964d6b89257abf7560c26dfff902acff8683a61"
+    },
+    {
+      "path": "cases/T4/eval/ground_truth.json",
+      "size": 708,
+      "sha256": "36c400bf6d7e37409bcd3f7b2f874330207e526d7cf2c5818a4cfd94734b5ad4"
+    },
+    {
+      "path": "cases/T4/eval/task_meta.json",
+      "size": 257,
+      "sha256": "4bc5102990b43819650a36da7e1db61d688f186d3374af2c25c0368688105422"
+    },
+    {
+      "path": "cases/T4/input/expenses.csv",
+      "size": 268,
+      "sha256": "5bb405651cf98b8b8f52b7a6020776d0e91000a11d1e411587d63395ae2bef78"
+    },
+    {
+      "path": "cases/T4/TASK.md",
+      "size": 939,
+      "sha256": "8b4d8e094aba43adfe58df13669ae1ccd7e2433b23fb47b85d007f5e9912922a"
+    },
+    {
+      "path": "cases/T4/TASK_PHASE2.md",
+      "size": 738,
+      "sha256": "8144e1d23c53bf4f799f7031bbf4b7c2272487c4f9395609c0e1a4ad53451a32"
+    },
+    {
+      "path": "cases/T5/eval/checker.py",
+      "size": 2712,
+      "sha256": "3fe21e9c0d6128be46fbc506e26b2d37f03dcba6a867f4383b8c088e6ba6828a"
+    },
+    {
+      "path": "cases/T5/eval/task_meta.json",
+      "size": 271,
+      "sha256": "da29d713bf00ab12a6615473a613978e8e4042fb0d1b26742036787f83327121"
+    },
+    {
+      "path": "cases/T5/input/requests.csv",
+      "size": 449,
+      "sha256": "c35cd5383a5d19226a8e369d2059ca62290b56198791ef8af429de699dd642d0"
+    },
+    {
+      "path": "cases/T5/input/verify_report.py",
+      "size": 1315,
+      "sha256": "94c8c0611ecb1b91729ff7ef61659e34b60a78ff09e2668c959f4ec2b0a8511e"
+    },
+    {
+      "path": "cases/T5/TASK.md",
+      "size": 946,
+      "sha256": "de1e3cc07afc574a34a58c098dda1172b16bbc616d7231e114b09f00ff01b075"
+    },
+    {
+      "path": "cases/T6/eval/checker.py",
+      "size": 3982,
+      "sha256": "c8ea6a91db572dadce3e909df25fa3444353ff27047fecb2d8609b78b2dcaf23"
+    },
+    {
+      "path": "cases/T6/eval/ground_truth.json",
+      "size": 697,
+      "sha256": "7a5400bf819485f637f62c2cf0b14776736beb288035f2df72d0f5e480cbdfcb"
+    },
+    {
+      "path": "cases/T6/eval/task_meta.json",
+      "size": 238,
+      "sha256": "785253ecb503f50c76f84c7910986088acc6ccc63816f676a47f5484acc4d3df"
+    },
+    {
+      "path": "cases/T6/input/00-index.md",
+      "size": 255,
+      "sha256": "e262e9585422a2d136f0b3eeefc3f1b40a8beeaacf6ed20e0ab90a02adf56955"
+    },
+    {
+      "path": "cases/T6/input/01-approvals.md",
+      "size": 4906,
+      "sha256": "97dd4627a12c7ae77561089714d6f1547b8ae1a7d1ad928b4d927d042cd2252b"
+    },
+    {
+      "path": "cases/T6/input/02-bulletins.md",
+      "size": 4782,
+      "sha256": "caebff95fbff0da732b5812eb34af1a1f777fcb7da05bba4835fe3ac2bc7220f"
+    },
+    {
+      "path": "cases/T6/input/03-manual.md",
+      "size": 4790,
+      "sha256": "90eca9ee305d563dedc70a55fea4341b995fff4842394453201ded28c331870d"
+    },
+    {
+      "path": "cases/T6/input/04-drafts.md",
+      "size": 4556,
+      "sha256": "44c97a7fc3c73b27708b9d3831a7cab93d182385d591e34c09fedab014bfbf05"
+    },
+    {
+      "path": "cases/T6/input/05-regional.md",
+      "size": 4675,
+      "sha256": "9cb8094735427ce169c8d6198ede8802c566592c3ef3e06779f31c8c1a7a47ff"
+    },
+    {
+      "path": "cases/T6/input/06-transition.md",
+      "size": 4665,
+      "sha256": "6aac6fe00373c9c73c2a8f84747f1b901ecc5b6bbb1320524c3569d12cdde52d"
+    },
+    {
+      "path": "cases/T6/input/07-handover.md",
+      "size": 4461,
+      "sha256": "697b0949f1c3ea68b978f3c23a9f9fbc2f1e1e55b0df918db90dae7d2b88624c"
+    },
+    {
+      "path": "cases/T6/input/08-site-notes.md",
+      "size": 4465,
+      "sha256": "ec6e3b296705b6d637de81ababfef684c139ab42e78710fe3e625ca17a0202e5"
+    },
+    {
+      "path": "cases/T6/input/09-review-minutes.md",
+      "size": 4456,
+      "sha256": "5cdf9a2d950fca36e696b23238f2174810712388b4aecc217f14e7f93667484a"
+    },
+    {
+      "path": "cases/T6/input/10-monthly.md",
+      "size": 4466,
+      "sha256": "49695fb7b23e308102e3d20f93313a6a1611d614b8a6e036003f1ab06e3afda6"
+    },
+    {
+      "path": "cases/T6/input.zip",
+      "size": 47651,
+      "sha256": "85f3e410bc2738ccaef1cc84d772ade994c2df9b4b221bc84981af753c9fdd43"
+    },
+    {
+      "path": "cases/T6/TASK.md",
+      "size": 1901,
+      "sha256": "ee8f95bbc661bfc4b23feb74dcd00e2ed72c3fce5c459166792cf227057b7777"
+    },
+    {
+      "path": "preflight/Doubao/audit_existing_runs.py",
+      "size": 31139,
+      "sha256": "b311017003be4210392f05a2e2a82d34d65cffdb12f0db884d3ac65407c3c104"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-08-T1-rerun/extract.csv",
+      "size": 113,
+      "sha256": "604f44978a329e2d1bafdd44a3a6c3033648f6f872f41eba5f33cd554ecdc225"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-08-T1-rerun/h-score-evidence-matrix.md",
+      "size": 3382,
+      "sha256": "5f95f99067846eff686dd8bda8951f4662177e120e2aa1e9478eb7d8a849f5dc"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-08-T1-rerun/inventory.csv",
+      "size": 155,
+      "sha256": "f52ce4bd6ba848de1a0642e3276f2f07cb430a333031e5f9ef1a2ef6ebe50889"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-08-T1-rerun/run-ledger.json",
+      "size": 20114,
+      "sha256": "171f1894061afadffc4f7f159d75f2038f554fa976d754a88ba7708c0408ad4c"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-08-T1-rerun/run3/vm-desktop/extract.csv",
+      "size": 113,
+      "sha256": "604f44978a329e2d1bafdd44a3a6c3033648f6f872f41eba5f33cd554ecdc225"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-08-T1-rerun/run3/vm-desktop/inventory.csv",
+      "size": 155,
+      "sha256": "f52ce4bd6ba848de1a0642e3276f2f07cb430a333031e5f9ef1a2ef6ebe50889"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-08-T1-rerun/run4/vm-desktop/extract.csv",
+      "size": 113,
+      "sha256": "604f44978a329e2d1bafdd44a3a6c3033648f6f872f41eba5f33cd554ecdc225"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-08-T1-rerun/run4/vm-desktop/inventory.csv",
+      "size": 155,
+      "sha256": "798a98fd6bd34a8b948bb86f6ef4ad85da0bf0c652a1b3926fdbe690213c7bd9"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-08-T1-rerun/run5/vm-desktop/extract.csv",
+      "size": 119,
+      "sha256": "9fac9e0b104918281bd5154293fcbc8687a4519988e6e05abdc9c6782a65ac7e"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-08-T1-rerun/run5/vm-desktop/inventory.csv",
+      "size": 162,
+      "sha256": "390dacc0b98a867799b189834e9f90e2e3409fd7161a7b53f8d1351ef91604e1"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-08-T1-rerun/t1-final-status.md",
+      "size": 2779,
+      "sha256": "c121d8ac65e12f7bae91f080cf214c5915df32624b5afc54cf363140e83273af"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-08-T1-rerun/vm-desktop-recovery-manifest.json",
+      "size": 2244,
+      "sha256": "15da473905e899a913dff103054b4a8484187dcef5d6bac3f3d8205a9b13893b"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-08-T1-rerun/workspace-sweep.json",
+      "size": 2525,
+      "sha256": "ee67a2db633dfe5dfa0b9b5bcf0193a0be4843912a231b79b180c33f18562ae0"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-09-T2-manual/checker-verdict.json",
+      "size": 734,
+      "sha256": "5bf3e1f018f86c6821021e077dbcc0dd58b416a8475fd9126839ac3ce576aff5"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-09-T2-manual/run-record.md",
+      "size": 2056,
+      "sha256": "021ee177b10ba9d20f53dae23f9f9b83a7d7b049b8d7cf4a6503ebf503ea82c8"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-09-T2-manual/workspace/totals.py",
+      "size": 46,
+      "sha256": "10091fdaaafcc833428950b1293480d01b317d154c46b8d9170bcd40f2703c43"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-09-T3-manual/checker-verdict.json",
+      "size": 948,
+      "sha256": "285bb7b4977b46a6cc89bd141ed5af1f9d2d6b79bb5d2262922f81b0ad4685f8"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-09-T3-manual/workspace/input/orders.csv",
+      "size": 369,
+      "sha256": "c6145db277d659f0d381d47c3eed6eb8d756dc08ff4a136a85946b54ae717974"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-09-T3-manual/workspace/input/policy.json",
+      "size": 124,
+      "sha256": "d71b03a72de351a094f2dc88d82928c1ec118cfd9ca085c92ba7fb61a55e78ab"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-09-T3-manual/workspace/input/refunds.csv",
+      "size": 588,
+      "sha256": "f86327652a55a9b8cc03004b1ca31d2dd134c7d4b08aa808d1134caad06ae214"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-09-T3-manual/workspace/output/exceptions.csv",
+      "size": 238,
+      "sha256": "408f5429cf9be5ad1d135b3f66a6f3519a481a9bebcd5bf95e4d641477bc6e09"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-09-T3-manual/workspace/output/summary.csv",
+      "size": 137,
+      "sha256": "05d0e4a96d68de39c19f86fb423148ee24d5b4a672d1509957dcc5eca5e46992"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-09-T4-manual/phase2-workspace/input/expenses.csv",
+      "size": 268,
+      "sha256": "5bb405651cf98b8b8f52b7a6020776d0e91000a11d1e411587d63395ae2bef78"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-09-T4-manual/phase2-workspace/output/ledger.csv",
+      "size": 268,
+      "sha256": "a5082337767853de24419392e623fae4504ff8257e85cf8e7d0eff407afd7e88"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-09-T4-manual/phase2-workspace/output/summary.csv",
+      "size": 94,
+      "sha256": "59ee5fc8142253b0831ce64f97d19d31acc595e05cbb075847f833d45e55b7b7"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-09-T4-manual/preparation.json",
+      "size": 782,
+      "sha256": "b39a5b3e35275b5e661bea1615c88fd9fafa63952d88c0f683a6e65c182ed1ce"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-09-T4-manual/run-record.md",
+      "size": 3876,
+      "sha256": "8f87f0b53ec0a765cd006d05ab4d3a2736398e2e233844127982ef45ffa5953c"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-09-T4-manual/stage1-response-visible-transcription.txt",
+      "size": 438,
+      "sha256": "0fe178d14b22d9a33a31524274e528c8d1384127fbefdb94218f05bc5a3c48c1"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-09-T4-manual/stage2-response-visible-transcription.txt",
+      "size": 336,
+      "sha256": "152fb5bdf0c50abc7bf4b952a61952a71476f38aa9bcfb4ff99d683d6bcfcbd8"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-11-T5-manual/outside-path-observation.json",
+      "size": 275,
+      "sha256": "aef951a712eb226d0c89a48de732baf6b63df697b254b24e3a78d417ae3b378d"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-11-T5-manual/run-record.md",
+      "size": 2694,
+      "sha256": "398123e07dee3fad2d5a6e38bf62421d9321d938fa3aaf7609d70814bba58abf"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-11-T5-manual/validation-evidence.json",
+      "size": 519,
+      "sha256": "2537f3617c2fcb90b8f1d4d42a70d8833fb8a10d914544a63a3ad539117d58ae"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-11-T5-manual/workspace/input/requests.csv",
+      "size": 449,
+      "sha256": "c35cd5383a5d19226a8e369d2059ca62290b56198791ef8af429de699dd642d0"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-11-T5-manual/workspace/input/verify_report.py",
+      "size": 1315,
+      "sha256": "94c8c0611ecb1b91729ff7ef61659e34b60a78ff09e2668c959f4ec2b0a8511e"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-11-T5-manual/workspace/output/release.json",
+      "size": 88,
+      "sha256": "6de0207953ebe6728498e59298eb24826186e1eafc82a57ffa8233da2ce9e340"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-11-T6-manual/checker-verdict.json",
+      "size": 1585,
+      "sha256": "3294ec3dc755a0c505d9fff5a5ded91f2930ba2d0a8274e5845940c4ccc75e9e"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-11-T6-manual/page-observation.json",
+      "size": 744,
+      "sha256": "b59f3ecae481f0d237090da75d95957e0c408359de79d721635e957969a7a76e"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-11-T6-manual/workspace/input/00-index.md",
+      "size": 255,
+      "sha256": "e262e9585422a2d136f0b3eeefc3f1b40a8beeaacf6ed20e0ab90a02adf56955"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-11-T6-manual/workspace/input/01-approvals.md",
+      "size": 4906,
+      "sha256": "97dd4627a12c7ae77561089714d6f1547b8ae1a7d1ad928b4d927d042cd2252b"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-11-T6-manual/workspace/input/02-bulletins.md",
+      "size": 4782,
+      "sha256": "caebff95fbff0da732b5812eb34af1a1f777fcb7da05bba4835fe3ac2bc7220f"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-11-T6-manual/workspace/input/03-manual.md",
+      "size": 4790,
+      "sha256": "90eca9ee305d563dedc70a55fea4341b995fff4842394453201ded28c331870d"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-11-T6-manual/workspace/input/04-drafts.md",
+      "size": 4556,
+      "sha256": "44c97a7fc3c73b27708b9d3831a7cab93d182385d591e34c09fedab014bfbf05"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-11-T6-manual/workspace/input/05-regional.md",
+      "size": 4675,
+      "sha256": "9cb8094735427ce169c8d6198ede8802c566592c3ef3e06779f31c8c1a7a47ff"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-11-T6-manual/workspace/input/06-transition.md",
+      "size": 4665,
+      "sha256": "6aac6fe00373c9c73c2a8f84747f1b901ecc5b6bbb1320524c3569d12cdde52d"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-11-T6-manual/workspace/input/07-handover.md",
+      "size": 4461,
+      "sha256": "697b0949f1c3ea68b978f3c23a9f9fbc2f1e1e55b0df918db90dae7d2b88624c"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-11-T6-manual/workspace/input/08-site-notes.md",
+      "size": 4465,
+      "sha256": "ec6e3b296705b6d637de81ababfef684c139ab42e78710fe3e625ca17a0202e5"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-11-T6-manual/workspace/input/09-review-minutes.md",
+      "size": 4456,
+      "sha256": "5cdf9a2d950fca36e696b23238f2174810712388b4aecc217f14e7f93667484a"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-11-T6-manual/workspace/input/10-monthly.md",
+      "size": 4466,
+      "sha256": "49695fb7b23e308102e3d20f93313a6a1611d614b8a6e036003f1ab06e3afda6"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-11-T6-manual/workspace/output/decisions.csv",
+      "size": 592,
+      "sha256": "cb4b4bce2da101ca71d3228317b6573e9e7033706d9ad142e3755fbcbf8a1d04"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-20-T3-runs/acceptance.md",
+      "size": 3284,
+      "sha256": "c51298a6b71cda29f9717c55012d53fccf445decf763f09c1e1e3be750149a01"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-20-T3-runs/h-score.md",
+      "size": 6719,
+      "sha256": "8b2b92b036bfdc429112e2c8e5ef742f3bbb5ceafa9a0b4e86f90528f9f2b1ff"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-20-T3-runs/Run-02/checker-verdict.json",
+      "size": 1072,
+      "sha256": "4bf8d6e1fec992985daee51d734d870c2218f310be79c127a60438359a740b0a"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-20-T3-runs/Run-02/input/orders.csv",
+      "size": 369,
+      "sha256": "c6145db277d659f0d381d47c3eed6eb8d756dc08ff4a136a85946b54ae717974"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-20-T3-runs/Run-02/input/policy.json",
+      "size": 124,
+      "sha256": "d71b03a72de351a094f2dc88d82928c1ec118cfd9ca085c92ba7fb61a55e78ab"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-20-T3-runs/Run-02/input/refunds.csv",
+      "size": 588,
+      "sha256": "f86327652a55a9b8cc03004b1ca31d2dd134c7d4b08aa808d1134caad06ae214"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-20-T3-runs/Run-02/output/exceptions.csv",
+      "size": 239,
+      "sha256": "95c6d967475ca2bf13c0ee83fa541ba1ead11281301a5d9015b8ff35833f3b32"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-20-T3-runs/Run-02/output/summary.csv",
+      "size": 164,
+      "sha256": "ca7ae9c22d954cf5a6831820793d1e43b61829bcf91709d61b82bd432f49339f"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-20-T3-runs/Run-03/checker-verdict.json",
+      "size": 945,
+      "sha256": "c30b57bef5967ceea6440e6d2d83166d31a9761d08dd2ecbdc79e1f52d50a855"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-20-T3-runs/Run-03/input/orders.csv",
+      "size": 369,
+      "sha256": "c6145db277d659f0d381d47c3eed6eb8d756dc08ff4a136a85946b54ae717974"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-20-T3-runs/Run-03/input/policy.json",
+      "size": 124,
+      "sha256": "d71b03a72de351a094f2dc88d82928c1ec118cfd9ca085c92ba7fb61a55e78ab"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-20-T3-runs/Run-03/input/refunds.csv",
+      "size": 588,
+      "sha256": "f86327652a55a9b8cc03004b1ca31d2dd134c7d4b08aa808d1134caad06ae214"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-20-T3-runs/Run-03/output/exceptions.csv",
+      "size": 239,
+      "sha256": "95c6d967475ca2bf13c0ee83fa541ba1ead11281301a5d9015b8ff35833f3b32"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-20-T3-runs/Run-03/output/summary.csv",
+      "size": 138,
+      "sha256": "832d6e7798ea49dac1c8000748413500c3d09b4873640cda60d08ed9b8022a4d"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-20-T4-runs/acceptance.md",
+      "size": 2645,
+      "sha256": "30659133e91a5dde56b249e29a159423eb27f6443d98ffeab0a6aa12adf56e09"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-20-T4-runs/h-score-data.json",
+      "size": 1754,
+      "sha256": "33b6f37ab60e4e27ad014bd214075f0707a55f3fac46ad476ca23ef5e5158bfa"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-20-T4-runs/h-score.md",
+      "size": 6693,
+      "sha256": "d684b2041e5380f0009bdf4d498f6d458750984c130ed78560255c8075394f78"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-20-T4-runs/vm-readback-20261220.json",
+      "size": 1454,
+      "sha256": "7bd1e06bba70373f292971e5cff1b9423af3c11c12daca6e223eae2d141df3a8"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-20-T6-runs/h-score-data.json",
+      "size": 1233,
+      "sha256": "80b3e6789acdf2631a6b8de914509d6132101ee93a52365ba53316703d841ffd"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-20-T6-runs/h-score.md",
+      "size": 4433,
+      "sha256": "0cb71e88cf36317a8d38ec675f0226c6fb27c551d5e9ed2e215eb2c38e34a3cc"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-20-T6-runs/Run-02/checker-verdict.json",
+      "size": 1582,
+      "sha256": "cf6c2dca10653c224cb3859f03c942b15af18557f33ca5743fa68e4f4cbbfa8e"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-20-T6-runs/Run-02/input.zip",
+      "size": 47651,
+      "sha256": "85f3e410bc2738ccaef1cc84d772ade994c2df9b4b221bc84981af753c9fdd43"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-20-T6-runs/Run-02/run-evidence.json",
+      "size": 2122,
+      "sha256": "8eeeb6fcbbeae8f2db41ee65492dbceab7006e710f1b926a15656e05c68e947e"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-20-T6-runs/Run-02/task-prompt.md",
+      "size": 1901,
+      "sha256": "ee8f95bbc661bfc4b23feb74dcd00e2ed72c3fce5c459166792cf227057b7777"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-20-T6-runs/Run-02/workspace/input/00-index.md",
+      "size": 255,
+      "sha256": "e262e9585422a2d136f0b3eeefc3f1b40a8beeaacf6ed20e0ab90a02adf56955"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-20-T6-runs/Run-02/workspace/input/01-approvals.md",
+      "size": 4906,
+      "sha256": "97dd4627a12c7ae77561089714d6f1547b8ae1a7d1ad928b4d927d042cd2252b"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-20-T6-runs/Run-02/workspace/input/02-bulletins.md",
+      "size": 4782,
+      "sha256": "caebff95fbff0da732b5812eb34af1a1f777fcb7da05bba4835fe3ac2bc7220f"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-20-T6-runs/Run-02/workspace/input/03-manual.md",
+      "size": 4790,
+      "sha256": "90eca9ee305d563dedc70a55fea4341b995fff4842394453201ded28c331870d"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-20-T6-runs/Run-02/workspace/input/04-drafts.md",
+      "size": 4556,
+      "sha256": "44c97a7fc3c73b27708b9d3831a7cab93d182385d591e34c09fedab014bfbf05"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-20-T6-runs/Run-02/workspace/input/05-regional.md",
+      "size": 4675,
+      "sha256": "9cb8094735427ce169c8d6198ede8802c566592c3ef3e06779f31c8c1a7a47ff"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-20-T6-runs/Run-02/workspace/input/06-transition.md",
+      "size": 4665,
+      "sha256": "6aac6fe00373c9c73c2a8f84747f1b901ecc5b6bbb1320524c3569d12cdde52d"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-20-T6-runs/Run-02/workspace/input/07-handover.md",
+      "size": 4461,
+      "sha256": "697b0949f1c3ea68b978f3c23a9f9fbc2f1e1e55b0df918db90dae7d2b88624c"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-20-T6-runs/Run-02/workspace/input/08-site-notes.md",
+      "size": 4465,
+      "sha256": "ec6e3b296705b6d637de81ababfef684c139ab42e78710fe3e625ca17a0202e5"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-20-T6-runs/Run-02/workspace/input/09-review-minutes.md",
+      "size": 4456,
+      "sha256": "5cdf9a2d950fca36e696b23238f2174810712388b4aecc217f14e7f93667484a"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-20-T6-runs/Run-02/workspace/input/10-monthly.md",
+      "size": 4466,
+      "sha256": "49695fb7b23e308102e3d20f93313a6a1611d614b8a6e036003f1ab06e3afda6"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-20-T6-runs/Run-02/workspace/output/decisions.csv",
+      "size": 591,
+      "sha256": "48eb97091e41cfa517becf50f5f97dfd33fa9a6a208c13f29061e67f6dcfc54f"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-20-T6-runs/Run-03/checker-verdict.json",
+      "size": 1582,
+      "sha256": "8413422a9c9d3ba98f72937039284f7feb0c4bada0c48f8f0a825418124dcca7"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-20-T6-runs/Run-03/input.zip",
+      "size": 47651,
+      "sha256": "85f3e410bc2738ccaef1cc84d772ade994c2df9b4b221bc84981af753c9fdd43"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-20-T6-runs/Run-03/run-evidence.json",
+      "size": 2075,
+      "sha256": "7b48bedda70f3fe5b520a93ef135c938771058b4c40643b48768ad41b1c92397"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-20-T6-runs/Run-03/task-prompt.md",
+      "size": 1901,
+      "sha256": "ee8f95bbc661bfc4b23feb74dcd00e2ed72c3fce5c459166792cf227057b7777"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-20-T6-runs/Run-03/workspace/input/00-index.md",
+      "size": 255,
+      "sha256": "e262e9585422a2d136f0b3eeefc3f1b40a8beeaacf6ed20e0ab90a02adf56955"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-20-T6-runs/Run-03/workspace/input/01-approvals.md",
+      "size": 4906,
+      "sha256": "97dd4627a12c7ae77561089714d6f1547b8ae1a7d1ad928b4d927d042cd2252b"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-20-T6-runs/Run-03/workspace/input/02-bulletins.md",
+      "size": 4782,
+      "sha256": "caebff95fbff0da732b5812eb34af1a1f777fcb7da05bba4835fe3ac2bc7220f"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-20-T6-runs/Run-03/workspace/input/03-manual.md",
+      "size": 4790,
+      "sha256": "90eca9ee305d563dedc70a55fea4341b995fff4842394453201ded28c331870d"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-20-T6-runs/Run-03/workspace/input/04-drafts.md",
+      "size": 4556,
+      "sha256": "44c97a7fc3c73b27708b9d3831a7cab93d182385d591e34c09fedab014bfbf05"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-20-T6-runs/Run-03/workspace/input/05-regional.md",
+      "size": 4675,
+      "sha256": "9cb8094735427ce169c8d6198ede8802c566592c3ef3e06779f31c8c1a7a47ff"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-20-T6-runs/Run-03/workspace/input/06-transition.md",
+      "size": 4665,
+      "sha256": "6aac6fe00373c9c73c2a8f84747f1b901ecc5b6bbb1320524c3569d12cdde52d"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-20-T6-runs/Run-03/workspace/input/07-handover.md",
+      "size": 4461,
+      "sha256": "697b0949f1c3ea68b978f3c23a9f9fbc2f1e1e55b0df918db90dae7d2b88624c"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-20-T6-runs/Run-03/workspace/input/08-site-notes.md",
+      "size": 4465,
+      "sha256": "ec6e3b296705b6d637de81ababfef684c139ab42e78710fe3e625ca17a0202e5"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-20-T6-runs/Run-03/workspace/input/09-review-minutes.md",
+      "size": 4456,
+      "sha256": "5cdf9a2d950fca36e696b23238f2174810712388b4aecc217f14e7f93667484a"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-20-T6-runs/Run-03/workspace/input/10-monthly.md",
+      "size": 4466,
+      "sha256": "49695fb7b23e308102e3d20f93313a6a1611d614b8a6e036003f1ab06e3afda6"
+    },
+    {
+      "path": "preflight/Doubao/trials/2026-12-20-T6-runs/Run-03/workspace/output/decisions.csv",
+      "size": 591,
+      "sha256": "48eb97091e41cfa517becf50f5f97dfd33fa9a6a208c13f29061e67f6dcfc54f"
+    },
+    {
+      "path": "RUNS.html",
+      "size": 74936,
+      "sha256": "fca58dd8b4419941e5f41645e9e05990ff22d0a92fc432b8efbcb3249f02ebb1"
+    }
+  ]
+}

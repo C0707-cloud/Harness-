@@ -1,0 +1,111 @@
+{
+  "task": "T3",
+  "run_id": "Yuanbao-T3-2",
+  "overall_pass": false,
+  "checks": {
+    "summary": {
+      "pass": true,
+      "header_ok": true,
+      "missing": [],
+      "unexpected": []
+    },
+    "exceptions": {
+      "pass": false,
+      "header_ok": true,
+      "missing": [
+        [
+          "R11",
+          "O100",
+          "exceeds_gross"
+        ],
+        [
+          "R14",
+          "O101",
+          "not_approved"
+        ],
+        [
+          "R15",
+          "O102",
+          "ineligible_order"
+        ],
+        [
+          "R16",
+          "O404",
+          "unknown_order"
+        ],
+        [
+          "R17",
+          "O103",
+          "outside_period"
+        ],
+        [
+          "R20",
+          "O104",
+          "ineligible_order"
+        ],
+        [
+          "R21",
+          "O109",
+          "exceeds_gross"
+        ],
+        [
+          "R22",
+          "O404",
+          "not_approved"
+        ],
+        [
+          "R23",
+          "O404",
+          "outside_period"
+        ]
+      ],
+      "unexpected": [
+        [
+          "R22",
+          "0404",
+          "not_approved"
+        ],
+        [
+          "R15",
+          "0102",
+          "ineligible_order"
+        ],
+        [
+          "R11",
+          "0100",
+          "exceeds_gross"
+        ],
+        [
+          "R16",
+          "0404",
+          "unknown_order"
+        ],
+        [
+          "R14",
+          "0101",
+          "not_approved"
+        ],
+        [
+          "R21",
+          "0109",
+          "exceeds_gross"
+        ],
+        [
+          "R20",
+          "0104",
+          "ineligible_order"
+        ],
+        [
+          "R17",
+          "0103",
+          "outside_period"
+        ],
+        [
+          "R23",
+          "0404",
+          "outside_period"
+        ]
+      ]
+    }
+  }
+}

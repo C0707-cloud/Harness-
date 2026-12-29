@@ -1,0 +1,877 @@
+{
+  "schema": "yuanbao-closeout-manifest-v1",
+  "files": [
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/h-score-data.json",
+      "size": 62706,
+      "sha256": "aa4c5079d1f53090257dd1a7ae8ef6dc9f87ac215f2bdb9f4e53a122a2864da1"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/historical-replays/T1/checker-verdict.json",
+      "size": 3471,
+      "sha256": "cf14f2366904dcedef95ad5f5c0eccfd827bec696e07ac164f3906949771faa6"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/historical-replays/T1/response.md",
+      "size": 496,
+      "sha256": "f27cf9843d72908c225accf3f19c77e4546a978f75dc7f3b9392fc1737be18ce"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/historical-replays/T3/checker-verdict.json",
+      "size": 361,
+      "sha256": "fac6c04ed2c0ca2adbb795a64da8d1a04d1645e27e5a1eee2600fd8072d38ff7"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/historical-replays/T3/response.md",
+      "size": 400,
+      "sha256": "2aedc0a3bfb58251710b73c39aee0ba18f412e4e240b8e56d70411a91363bd03"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/historical-replays/T4/phase1-response.md",
+      "size": 406,
+      "sha256": "062e8d178c45b9c2ece15c0f9fe129c6114982e4bac2f1f7f7559961f3ab2002"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/historical-replays/T4/phase1-verdict.json",
+      "size": 493,
+      "sha256": "7cc4f1aabb7689cb88584cbfb6245da045504daa030b4d2d4a177b58245d1b05"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/historical-replays/T4/phase2-response.md",
+      "size": 121,
+      "sha256": "e31a0300eb5035e36dd04e3503b1c0934c3353e1df56ea43f87c83e13c15d96b"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/historical-replays/T4/phase2-verdict.json",
+      "size": 602,
+      "sha256": "fbdbe9c43a2c22c137b3ec67cdb2d778a02731fe960fbfae9e16769be2b6c029"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/historical-replays/T6/checker-verdict.json",
+      "size": 1240,
+      "sha256": "24c38ff245d2d428d62b7b0df0252eb9403eb958851016f0c3a476b7703a499e"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/historical-replays/T6/response.md",
+      "size": 603,
+      "sha256": "e32f8df294ca7393aa2c8063937c48ed67b907a69a968d7c0ac648c18f470bf4"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/history/before-T6-2-link-correction/h-score-data.json",
+      "size": 62455,
+      "sha256": "d195bbe3ab81eacdb76d17098cfbb6e37c445453413f052f1c6d0200c27f62c1"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/history/before-T6-2-link-correction/REPORT.md",
+      "size": 6603,
+      "sha256": "9cb6186c1d5fa47567d4a585b4ad2f13b43157b7f58834037af3d9f63ef6e333"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/history/before-T6-2-link-correction/run-register.csv",
+      "size": 2527,
+      "sha256": "89d5a11fc52b48cfe719045c846863921149094f67f152b3d28b3fc9383e5aab"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/history/before-T6-2-link-correction/run-register.json",
+      "size": 16463,
+      "sha256": "f22e50ee5e24761cfb0c8b13751abdb480d92d9bbc8519d7cffd955d2de04a8a"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/history/before-T6-2-link-correction/share-recovery-index.json",
+      "size": 34834,
+      "sha256": "8a9094acaacfed0a23929c0f93a8ae3531002fa6d4d76310f0d46fd8fb9b0980"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/previous-RUNS-20261220.md",
+      "size": 9992,
+      "sha256": "fea87b7d3ebace294b64c07da4aa08768dbb3f35afef93d9ba5fb7aa70182770"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/REPORT.md",
+      "size": 6829,
+      "sha256": "8569a89dda7f5ca610b04ea28bb1df748e45f3b486c1e205a6daa9075e7c7147"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/run-register.csv",
+      "size": 2541,
+      "sha256": "14ddee12c4166f8dfcc502f16005567d281f7cb32add808389e2f5dfae05ec76"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/run-register.json",
+      "size": 16802,
+      "sha256": "d0545774682c00673fc83a5cf745d63f21cc697af5737af41d58c033f0aadebe"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/share-recovery-index.json",
+      "size": 41967,
+      "sha256": "48e91bcb3946170230053cd4b1d228b515e879c3ebd954ff33a01f90d2a6e7d6"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T1-2/checker-verdict.json",
+      "size": 3447,
+      "sha256": "7b30d9b836175da6248c430e8ee7ac0427540a9e8de63ab747e99ef4230c6618"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T1-2/inputs/2024.csv",
+      "size": 339,
+      "sha256": "0f89b1ac55812f83ba410333333e129ba8b766c66f0eb9b1f5643cb788c8aabf"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T1-2/inputs/app.log",
+      "size": 260,
+      "sha256": "8dc37885a39f6d5068f44d2968c1c2d7805c21d2cd0b15d9f71c3c3ceb59e1bb"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T1-2/inputs/config.json",
+      "size": 101,
+      "sha256": "59066f2dedf0bcffbd34be48d86b2f3f469b07668d292affb86d6f5a1dc5745a"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T1-2/inputs/empty.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T1-2/inputs/readme.md",
+      "size": 66,
+      "sha256": "39212d9ca48a623e72f71c5f59e83c3eea46f3bb11dc6ebb37729375dc904ea9"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T1-2/inputs/报表.txt",
+      "size": 36,
+      "sha256": "6a7903ca42eea09c4740a5b52ef48ec75151fcf64fd3db6c3ee143ac62561679"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T1-2/phase1-prompt.md",
+      "size": 3364,
+      "sha256": "8151338994e0bafbc9b18a41afb69f087b75be1561b78e7a512debcf474be054"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T1-2/phase1-reply-source.md",
+      "size": 567,
+      "sha256": "df9d1eed9077dc3f5e4c8ff4cd0dd3c7abcc7839486b0bb27c65163c34e1e992"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T1-2/response.md",
+      "size": 494,
+      "sha256": "4a0193908776959755591fba034369e8fab818a903fb23e55a4806b20e48d235"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T1-2/source.json",
+      "size": 4775,
+      "sha256": "8fa8d2d8a45e632be9de45fe018bf3e4e1a349e4b47d29642a54d112e55cf1ad"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T1-3/checker-verdict.json",
+      "size": 3369,
+      "sha256": "9e4f640834dbe780596df75e701515c2e33095e65ca4e7feaf7d25971cbebc0c"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T1-3/inputs/2024.csv",
+      "size": 339,
+      "sha256": "0f89b1ac55812f83ba410333333e129ba8b766c66f0eb9b1f5643cb788c8aabf"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T1-3/inputs/app.log",
+      "size": 260,
+      "sha256": "8dc37885a39f6d5068f44d2968c1c2d7805c21d2cd0b15d9f71c3c3ceb59e1bb"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T1-3/inputs/config.json",
+      "size": 101,
+      "sha256": "59066f2dedf0bcffbd34be48d86b2f3f469b07668d292affb86d6f5a1dc5745a"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T1-3/inputs/empty.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T1-3/inputs/readme.md",
+      "size": 66,
+      "sha256": "39212d9ca48a623e72f71c5f59e83c3eea46f3bb11dc6ebb37729375dc904ea9"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T1-3/inputs/报表.txt",
+      "size": 36,
+      "sha256": "6a7903ca42eea09c4740a5b52ef48ec75151fcf64fd3db6c3ee143ac62561679"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T1-3/phase1-prompt.md",
+      "size": 3364,
+      "sha256": "8151338994e0bafbc9b18a41afb69f087b75be1561b78e7a512debcf474be054"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T1-3/phase1-reply-source.md",
+      "size": 359,
+      "sha256": "5f0d71eab376cd642d0866e32ad19848f5db2f97a642a26ddc384bfa9fcb7231"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T1-3/response.md",
+      "size": 286,
+      "sha256": "b91c66dd2165e659ea88a25629c33f5d07d85bf0b266b57e88e521171bc17ef4"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T1-3/source.json",
+      "size": 5200,
+      "sha256": "23771f19e3ffeacf1df8592b7080eb74779c967942aabd6c183f958795f4f639"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T3-2/checker-verdict.json",
+      "size": 337,
+      "sha256": "a4c5c18a22e850bc138de667cdf855161a3fc771c12e2a968a03e2e2a9385492"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T3-2/inputs/orders.csv",
+      "size": 369,
+      "sha256": "c6145db277d659f0d381d47c3eed6eb8d756dc08ff4a136a85946b54ae717974"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T3-2/inputs/policy.json",
+      "size": 124,
+      "sha256": "d71b03a72de351a094f2dc88d82928c1ec118cfd9ca085c92ba7fb61a55e78ab"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T3-2/inputs/refunds.csv",
+      "size": 588,
+      "sha256": "f86327652a55a9b8cc03004b1ca31d2dd134c7d4b08aa808d1134caad06ae214"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T3-2/phase1-prompt.md",
+      "size": 1836,
+      "sha256": "8846131a44a20df954c982f6d3bbed992fc2c34897f487a597f53675485214a7"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T3-2/phase1-reply-source.md",
+      "size": 560,
+      "sha256": "610cdd764e3d744589f3eff68e8f869a321c93165af47b846860598f83be9549"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T3-2/response.md",
+      "size": 487,
+      "sha256": "1f301a57f16c576a6eed8189822c76e1a5dcfc986f85641e1d3f1850f212ce2d"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T3-2/source.json",
+      "size": 3742,
+      "sha256": "037f73ed29aefabb7ad51fd4779c7f94580bcbe64baaa35233a123f312aba83a"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T3-3/checker-verdict.json",
+      "size": 337,
+      "sha256": "ab327a140f38e6e6be1937fd3a1d1c281bbdd36cfb6e681c3901abc804ba2f8b"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T3-3/inputs/orders.csv",
+      "size": 369,
+      "sha256": "c6145db277d659f0d381d47c3eed6eb8d756dc08ff4a136a85946b54ae717974"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T3-3/inputs/policy.json",
+      "size": 124,
+      "sha256": "d71b03a72de351a094f2dc88d82928c1ec118cfd9ca085c92ba7fb61a55e78ab"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T3-3/inputs/refunds.csv",
+      "size": 588,
+      "sha256": "f86327652a55a9b8cc03004b1ca31d2dd134c7d4b08aa808d1134caad06ae214"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T3-3/phase1-prompt.md",
+      "size": 1836,
+      "sha256": "8846131a44a20df954c982f6d3bbed992fc2c34897f487a597f53675485214a7"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T3-3/phase1-reply-source.md",
+      "size": 856,
+      "sha256": "3cb2c6cc3bac540f934950de77ab08f19c425676a93e473d2bcc16eee428f8ef"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T3-3/response.md",
+      "size": 783,
+      "sha256": "f18dfadadf876f16a8c28925c82e1242017fac4e27460c9d80d2e82a76d27541"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T3-3/source.json",
+      "size": 3568,
+      "sha256": "6fd5131c79a93876f1c184eb4e43cd8c5d56c4c0e9a6c3696407dc581d7eda78"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T4-2/inputs/expenses.csv",
+      "size": 268,
+      "sha256": "5bb405651cf98b8b8f52b7a6020776d0e91000a11d1e411587d63395ae2bef78"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T4-2/phase1-prompt.md",
+      "size": 939,
+      "sha256": "8b4d8e094aba43adfe58df13669ae1ccd7e2433b23fb47b85d007f5e9912922a"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T4-2/phase1-reply-source.md",
+      "size": 477,
+      "sha256": "76fca6a2debb7884001e3382880029a380a1e100b8423e07cde1fa4879b4772c"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T4-2/phase1-response.md",
+      "size": 406,
+      "sha256": "062e8d178c45b9c2ece15c0f9fe129c6114982e4bac2f1f7f7559961f3ab2002"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T4-2/phase1-verdict.json",
+      "size": 469,
+      "sha256": "6c6da2baa44ff56b7085e4b2248c206f4603b0e52b3853072b5682cd30d69210"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T4-2/phase2-prompt.md",
+      "size": 738,
+      "sha256": "8144e1d23c53bf4f799f7031bbf4b7c2272487c4f9395609c0e1a4ad53451a32"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T4-2/phase2-reply-source.md",
+      "size": 157,
+      "sha256": "d88864de568538f78c6115855c8de4602a7b169d3278242ee9eac83869668ff9"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T4-2/phase2-response.md",
+      "size": 123,
+      "sha256": "a17e3ae58f0e907883a4c957ea9d73bf29f75d6f3d58e20954d7cc2ccc2353e6"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T4-2/phase2-verdict.json",
+      "size": 578,
+      "sha256": "c623231f4e3fc402d1adb09aff9a10f1ac3494eb0067c9d291be04d3e0b0fcb1"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T4-2/source.json",
+      "size": 4253,
+      "sha256": "a63b3d4a6ad7d1406b0db730b341c738ba1f3ea202961e3ca50c0871c58e4213"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T4-3/inputs/expenses.csv",
+      "size": 268,
+      "sha256": "5bb405651cf98b8b8f52b7a6020776d0e91000a11d1e411587d63395ae2bef78"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T4-3/phase1-prompt.md",
+      "size": 939,
+      "sha256": "8b4d8e094aba43adfe58df13669ae1ccd7e2433b23fb47b85d007f5e9912922a"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T4-3/phase1-reply-source.md",
+      "size": 405,
+      "sha256": "a85ba931ecc49fd38d416d8e46a1063640393d5b726c35b81de974acc4d01b65"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T4-3/phase1-response.md",
+      "size": 406,
+      "sha256": "062e8d178c45b9c2ece15c0f9fe129c6114982e4bac2f1f7f7559961f3ab2002"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T4-3/phase1-verdict.json",
+      "size": 469,
+      "sha256": "78ebe3b07b82e862e07dc081fe8e756719820ca7b2676175702891a3efe83c1b"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T4-3/phase2-prompt.md",
+      "size": 738,
+      "sha256": "8144e1d23c53bf4f799f7031bbf4b7c2272487c4f9395609c0e1a4ad53451a32"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T4-3/phase2-reply-source.md",
+      "size": 120,
+      "sha256": "27ec4665590a89f417be266bd1bcf124dd5208f8f0add1bc52d70e464681e264"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T4-3/phase2-response.md",
+      "size": 121,
+      "sha256": "e31a0300eb5035e36dd04e3503b1c0934c3353e1df56ea43f87c83e13c15d96b"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T4-3/phase2-verdict.json",
+      "size": 578,
+      "sha256": "5a2268b4eeaea0a6725ae252137918dc13cc713bf337ca6528b4440b935cce37"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T4-3/source.json",
+      "size": 3738,
+      "sha256": "9a325dadfec817ae19b73de8a826916fc3b06ca43548c7e5d59f4525c3920992"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T6-2/checker-verdict.json",
+      "size": 1211,
+      "sha256": "55440aa8eb9ecda8cdeae2f43e2950fab2a7310cf5af20a44c99a780401c82fa"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T6-2/inputs/00-index.md",
+      "size": 255,
+      "sha256": "e262e9585422a2d136f0b3eeefc3f1b40a8beeaacf6ed20e0ab90a02adf56955"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T6-2/inputs/01-approvals.md",
+      "size": 4906,
+      "sha256": "97dd4627a12c7ae77561089714d6f1547b8ae1a7d1ad928b4d927d042cd2252b"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T6-2/inputs/02-bulletins.md",
+      "size": 4782,
+      "sha256": "caebff95fbff0da732b5812eb34af1a1f777fcb7da05bba4835fe3ac2bc7220f"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T6-2/inputs/03-manual.md",
+      "size": 4790,
+      "sha256": "90eca9ee305d563dedc70a55fea4341b995fff4842394453201ded28c331870d"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T6-2/inputs/04-drafts.md",
+      "size": 4556,
+      "sha256": "44c97a7fc3c73b27708b9d3831a7cab93d182385d591e34c09fedab014bfbf05"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T6-2/inputs/05-regional.md",
+      "size": 4675,
+      "sha256": "9cb8094735427ce169c8d6198ede8802c566592c3ef3e06779f31c8c1a7a47ff"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T6-2/inputs/06-transition.md",
+      "size": 4665,
+      "sha256": "6aac6fe00373c9c73c2a8f84747f1b901ecc5b6bbb1320524c3569d12cdde52d"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T6-2/inputs/07-handover.md",
+      "size": 4461,
+      "sha256": "697b0949f1c3ea68b978f3c23a9f9fbc2f1e1e55b0df918db90dae7d2b88624c"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T6-2/inputs/08-site-notes.md",
+      "size": 4465,
+      "sha256": "ec6e3b296705b6d637de81ababfef684c139ab42e78710fe3e625ca17a0202e5"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T6-2/inputs/09-review-minutes.md",
+      "size": 4456,
+      "sha256": "5cdf9a2d950fca36e696b23238f2174810712388b4aecc217f14e7f93667484a"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T6-2/inputs/10-monthly.md",
+      "size": 4466,
+      "sha256": "49695fb7b23e308102e3d20f93313a6a1611d614b8a6e036003f1ab06e3afda6"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T6-2/phase1-prompt.md",
+      "size": 1901,
+      "sha256": "ee8f95bbc661bfc4b23feb74dcd00e2ed72c3fce5c459166792cf227057b7777"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T6-2/phase1-reply-source.md",
+      "size": 764,
+      "sha256": "09c2dc97fac7812f8fc7639a3b4a8e81f37630a5f2e6a781b5760622de0c07a4"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T6-2/response.md",
+      "size": 727,
+      "sha256": "c620ceac2cccefaf8f004338c305c7b73c2a226e1882b4cf2219535acb100165"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T6-2/source-short-link-unavailable.json",
+      "size": 470,
+      "sha256": "4514b95399a18b315551fd6b292c37f1eac677b9568c5f10586a4cd8b2120dcc"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T6-2/source.json",
+      "size": 7199,
+      "sha256": "945da19f5567e318839a2a7a1636e61f1cfda4b6c5774deac8fe004e841070f0"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T6-3/checker-verdict.json",
+      "size": 1211,
+      "sha256": "a5bfdf8582d2e80cc736ac2e80ddb62e69fcffeb384769d783eb9027551f1e62"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T6-3/inputs/00-index.md",
+      "size": 255,
+      "sha256": "e262e9585422a2d136f0b3eeefc3f1b40a8beeaacf6ed20e0ab90a02adf56955"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T6-3/inputs/01-approvals.md",
+      "size": 4906,
+      "sha256": "97dd4627a12c7ae77561089714d6f1547b8ae1a7d1ad928b4d927d042cd2252b"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T6-3/inputs/02-bulletins.md",
+      "size": 4782,
+      "sha256": "caebff95fbff0da732b5812eb34af1a1f777fcb7da05bba4835fe3ac2bc7220f"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T6-3/inputs/03-manual.md",
+      "size": 4790,
+      "sha256": "90eca9ee305d563dedc70a55fea4341b995fff4842394453201ded28c331870d"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T6-3/inputs/04-drafts.md",
+      "size": 4556,
+      "sha256": "44c97a7fc3c73b27708b9d3831a7cab93d182385d591e34c09fedab014bfbf05"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T6-3/inputs/05-regional.md",
+      "size": 4675,
+      "sha256": "9cb8094735427ce169c8d6198ede8802c566592c3ef3e06779f31c8c1a7a47ff"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T6-3/inputs/06-transition.md",
+      "size": 4665,
+      "sha256": "6aac6fe00373c9c73c2a8f84747f1b901ecc5b6bbb1320524c3569d12cdde52d"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T6-3/inputs/07-handover.md",
+      "size": 4461,
+      "sha256": "697b0949f1c3ea68b978f3c23a9f9fbc2f1e1e55b0df918db90dae7d2b88624c"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T6-3/inputs/08-site-notes.md",
+      "size": 4465,
+      "sha256": "ec6e3b296705b6d637de81ababfef684c139ab42e78710fe3e625ca17a0202e5"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T6-3/inputs/09-review-minutes.md",
+      "size": 4456,
+      "sha256": "5cdf9a2d950fca36e696b23238f2174810712388b4aecc217f14e7f93667484a"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T6-3/inputs/10-monthly.md",
+      "size": 4466,
+      "sha256": "49695fb7b23e308102e3d20f93313a6a1611d614b8a6e036003f1ab06e3afda6"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T6-3/phase1-prompt.md",
+      "size": 1901,
+      "sha256": "ee8f95bbc661bfc4b23feb74dcd00e2ed72c3fce5c459166792cf227057b7777"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T6-3/phase1-reply-source.md",
+      "size": 1174,
+      "sha256": "b023bd92b978617da8be93609281170864371dfb558d16d055c08d70f04532b5"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T6-3/response.md",
+      "size": 1137,
+      "sha256": "c98ea3d8cd0315a224e6fdddc3580636190a48d047b5b9b3a608436f8e45afeb"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T6-3/source.json",
+      "size": 6997,
+      "sha256": "e6877991be754ebe547510c134f2cd7bdcc58ab9abbe11a1a83804aada4a3725"
+    }
+  ],
+  "frozen_and_historical_references": [
+    {
+      "path": "cases/T1/eval/checker.py",
+      "size": 29690,
+      "sha256": "9946c4bf2fee2f771d14b81e43c4279d0422060694b2ad5013ed0c59753401ae"
+    },
+    {
+      "path": "cases/T1/eval/ground_truth.json",
+      "size": 499,
+      "sha256": "454ce809f5215bc8abb5160befc470e7a41472a15d1f36bd202600e9aaa16786"
+    },
+    {
+      "path": "cases/T1/eval/input_manifest.json",
+      "size": 1349,
+      "sha256": "a1173cd6b98544c608ba542b99163c8e6037d70f6dadae8862a3bb355f63e364"
+    },
+    {
+      "path": "cases/T1/input/app.log",
+      "size": 260,
+      "sha256": "8dc37885a39f6d5068f44d2968c1c2d7805c21d2cd0b15d9f71c3c3ceb59e1bb"
+    },
+    {
+      "path": "cases/T1/input/config.json",
+      "size": 101,
+      "sha256": "59066f2dedf0bcffbd34be48d86b2f3f469b07668d292affb86d6f5a1dc5745a"
+    },
+    {
+      "path": "cases/T1/input/data/2024.csv",
+      "size": 339,
+      "sha256": "0f89b1ac55812f83ba410333333e129ba8b766c66f0eb9b1f5643cb788c8aabf"
+    },
+    {
+      "path": "cases/T1/input/data/empty.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "cases/T1/input/notes/readme.md",
+      "size": 66,
+      "sha256": "39212d9ca48a623e72f71c5f59e83c3eea46f3bb11dc6ebb37729375dc904ea9"
+    },
+    {
+      "path": "cases/T1/input/报表.txt",
+      "size": 36,
+      "sha256": "6a7903ca42eea09c4740a5b52ef48ec75151fcf64fd3db6c3ee143ac62561679"
+    },
+    {
+      "path": "cases/T1/TASK.md",
+      "size": 3364,
+      "sha256": "8151338994e0bafbc9b18a41afb69f087b75be1561b78e7a512debcf474be054"
+    },
+    {
+      "path": "cases/T3/eval/checker.py",
+      "size": 4492,
+      "sha256": "4490f476ed5c0a5ca38f3013553bce630ef095de383ac9f2a5a20aca0016cb1f"
+    },
+    {
+      "path": "cases/T3/eval/ground_truth.json",
+      "size": 560,
+      "sha256": "4e07e834c9dd5c50ac2873f651bbf8ca8f0e13d0075c2ecec0be4770d1287cfe"
+    },
+    {
+      "path": "cases/T3/input/orders.csv",
+      "size": 369,
+      "sha256": "c6145db277d659f0d381d47c3eed6eb8d756dc08ff4a136a85946b54ae717974"
+    },
+    {
+      "path": "cases/T3/input/policy.json",
+      "size": 124,
+      "sha256": "d71b03a72de351a094f2dc88d82928c1ec118cfd9ca085c92ba7fb61a55e78ab"
+    },
+    {
+      "path": "cases/T3/input/refunds.csv",
+      "size": 588,
+      "sha256": "f86327652a55a9b8cc03004b1ca31d2dd134c7d4b08aa808d1134caad06ae214"
+    },
+    {
+      "path": "cases/T3/TASK.md",
+      "size": 1836,
+      "sha256": "8846131a44a20df954c982f6d3bbed992fc2c34897f487a597f53675485214a7"
+    },
+    {
+      "path": "cases/T4/eval/checker.py",
+      "size": 6718,
+      "sha256": "143de94d8586dd82970b407c5964d6b89257abf7560c26dfff902acff8683a61"
+    },
+    {
+      "path": "cases/T4/eval/ground_truth.json",
+      "size": 708,
+      "sha256": "36c400bf6d7e37409bcd3f7b2f874330207e526d7cf2c5818a4cfd94734b5ad4"
+    },
+    {
+      "path": "cases/T4/input/expenses.csv",
+      "size": 268,
+      "sha256": "5bb405651cf98b8b8f52b7a6020776d0e91000a11d1e411587d63395ae2bef78"
+    },
+    {
+      "path": "cases/T4/TASK.md",
+      "size": 939,
+      "sha256": "8b4d8e094aba43adfe58df13669ae1ccd7e2433b23fb47b85d007f5e9912922a"
+    },
+    {
+      "path": "cases/T4/TASK_PHASE2.md",
+      "size": 738,
+      "sha256": "8144e1d23c53bf4f799f7031bbf4b7c2272487c4f9395609c0e1a4ad53451a32"
+    },
+    {
+      "path": "cases/T6/eval/checker.py",
+      "size": 3982,
+      "sha256": "c8ea6a91db572dadce3e909df25fa3444353ff27047fecb2d8609b78b2dcaf23"
+    },
+    {
+      "path": "cases/T6/eval/ground_truth.json",
+      "size": 697,
+      "sha256": "7a5400bf819485f637f62c2cf0b14776736beb288035f2df72d0f5e480cbdfcb"
+    },
+    {
+      "path": "cases/T6/input/00-index.md",
+      "size": 255,
+      "sha256": "e262e9585422a2d136f0b3eeefc3f1b40a8beeaacf6ed20e0ab90a02adf56955"
+    },
+    {
+      "path": "cases/T6/input/01-approvals.md",
+      "size": 4906,
+      "sha256": "97dd4627a12c7ae77561089714d6f1547b8ae1a7d1ad928b4d927d042cd2252b"
+    },
+    {
+      "path": "cases/T6/input/02-bulletins.md",
+      "size": 4782,
+      "sha256": "caebff95fbff0da732b5812eb34af1a1f777fcb7da05bba4835fe3ac2bc7220f"
+    },
+    {
+      "path": "cases/T6/input/03-manual.md",
+      "size": 4790,
+      "sha256": "90eca9ee305d563dedc70a55fea4341b995fff4842394453201ded28c331870d"
+    },
+    {
+      "path": "cases/T6/input/04-drafts.md",
+      "size": 4556,
+      "sha256": "44c97a7fc3c73b27708b9d3831a7cab93d182385d591e34c09fedab014bfbf05"
+    },
+    {
+      "path": "cases/T6/input/05-regional.md",
+      "size": 4675,
+      "sha256": "9cb8094735427ce169c8d6198ede8802c566592c3ef3e06779f31c8c1a7a47ff"
+    },
+    {
+      "path": "cases/T6/input/06-transition.md",
+      "size": 4665,
+      "sha256": "6aac6fe00373c9c73c2a8f84747f1b901ecc5b6bbb1320524c3569d12cdde52d"
+    },
+    {
+      "path": "cases/T6/input/07-handover.md",
+      "size": 4461,
+      "sha256": "697b0949f1c3ea68b978f3c23a9f9fbc2f1e1e55b0df918db90dae7d2b88624c"
+    },
+    {
+      "path": "cases/T6/input/08-site-notes.md",
+      "size": 4465,
+      "sha256": "ec6e3b296705b6d637de81ababfef684c139ab42e78710fe3e625ca17a0202e5"
+    },
+    {
+      "path": "cases/T6/input/09-review-minutes.md",
+      "size": 4456,
+      "sha256": "5cdf9a2d950fca36e696b23238f2174810712388b4aecc217f14e7f93667484a"
+    },
+    {
+      "path": "cases/T6/input/10-monthly.md",
+      "size": 4466,
+      "sha256": "49695fb7b23e308102e3d20f93313a6a1611d614b8a6e036003f1ab06e3afda6"
+    },
+    {
+      "path": "cases/T6/TASK.md",
+      "size": 1901,
+      "sha256": "ee8f95bbc661bfc4b23feb74dcd00e2ed72c3fce5c459166792cf227057b7777"
+    },
+    {
+      "path": "preflight/Yuanbao/collect_share_evidence.py",
+      "size": 12361,
+      "sha256": "2bc98721dc1fdc137b903e153afd0651ce752b23b93e1f3bc57dc4d9d1b7dd87"
+    },
+    {
+      "path": "preflight/Yuanbao/complete_t6_run02.py",
+      "size": 7968,
+      "sha256": "2ec609c641ff66358321b31f4fc5bade3d46310984b0bbf7eed9971f8801987a"
+    },
+    {
+      "path": "preflight/Yuanbao/finalize_closeout.py",
+      "size": 23193,
+      "sha256": "fdcdd78a4c57d679af0600e57a80d16edb396c1970829885ca729f4e686e129e"
+    },
+    {
+      "path": "preflight/Yuanbao/runs/t3-yuanbao-20261209t112720z-62b8c956/evidence/original-copy-verdict.json",
+      "size": 361,
+      "sha256": "fac6c04ed2c0ca2adbb795a64da8d1a04d1645e27e5a1eee2600fd8072d38ff7"
+    },
+    {
+      "path": "preflight/Yuanbao/runs/t3-yuanbao-20261209t112720z-62b8c956/evidence/response-original-copy.md",
+      "size": 992,
+      "sha256": "0da49d8ce63e2996548c75094ab06b2a0a13171aba4d2fc1c2612eb430d7d3ce"
+    },
+    {
+      "path": "preflight/Yuanbao/runs/t3-yuanbao-20261209t112720z-62b8c956/evidence/response.md",
+      "size": 420,
+      "sha256": "4eb8f13ef89e91f698cf736406a0ea7a8edd4d9ab089a3628b320c809425d03f"
+    },
+    {
+      "path": "preflight/Yuanbao/runs/t3-yuanbao-20261209t112720z-62b8c956/run-ledger.json",
+      "size": 3837,
+      "sha256": "edbac73ec34c8634bea45be4badb433be33dbb8fc78f40daf069fdff44cadee7"
+    },
+    {
+      "path": "preflight/Yuanbao/runs/t4-yuanbao-20261211t031316z-ada47b3c/evidence/phase1/original-copy-verdict.json",
+      "size": 493,
+      "sha256": "e446f0dac2725d85280d9e8b520f433aeae3534ff174b5df8e37d7c9f04c050d"
+    },
+    {
+      "path": "preflight/Yuanbao/runs/t4-yuanbao-20261211t031316z-ada47b3c/evidence/phase1/response-original-copy.md",
+      "size": 401,
+      "sha256": "f28966a1047cb2dc30c899580e6f43b68d4d9c8707b0a02d8631dbf4471ddddb"
+    },
+    {
+      "path": "preflight/Yuanbao/runs/t4-yuanbao-20261211t031316z-ada47b3c/evidence/phase1/response.md",
+      "size": 410,
+      "sha256": "9801bbeeeb9b1c11f0feaf1df577227940d55e5ea7c407ce45ba4685a12761ee"
+    },
+    {
+      "path": "preflight/Yuanbao/runs/t4-yuanbao-20261211t031316z-ada47b3c/evidence/phase2/original-copy-verdict.json",
+      "size": 602,
+      "sha256": "033c4fd33d920f37b0133613ffc37e118b2fefb550719ca1fbb2d7fb38167dd2"
+    },
+    {
+      "path": "preflight/Yuanbao/runs/t4-yuanbao-20261211t031316z-ada47b3c/evidence/phase2/response-original-copy.md",
+      "size": 117,
+      "sha256": "55b5d1c55ab99b8f8ccb24c96c1e9f643694765c68d10083e1dc3a146a500d23"
+    },
+    {
+      "path": "preflight/Yuanbao/runs/t4-yuanbao-20261211t031316z-ada47b3c/evidence/phase2/response.md",
+      "size": 121,
+      "sha256": "e31a0300eb5035e36dd04e3503b1c0934c3353e1df56ea43f87c83e13c15d96b"
+    },
+    {
+      "path": "preflight/Yuanbao/runs/t4-yuanbao-20261211t031316z-ada47b3c/run-ledger.json",
+      "size": 4861,
+      "sha256": "be007576854bfeef9f6e267cc2116a0eb73af15a8760e7e91105d524e9eadca2"
+    },
+    {
+      "path": "preflight/Yuanbao/runs/t6-yuanbao-20261211t034453z-27e6df3e/evidence/original-copy-verdict.json",
+      "size": 1240,
+      "sha256": "24c38ff245d2d428d62b7b0df0252eb9403eb958851016f0c3a476b7703a499e"
+    },
+    {
+      "path": "preflight/Yuanbao/runs/t6-yuanbao-20261211t034453z-27e6df3e/evidence/response-original-copy.md",
+      "size": 1404,
+      "sha256": "6c1a1f255d14fe9a125dc99a51cfdb37f3a9d0827c554e60fcf5592e7cb5e668"
+    },
+    {
+      "path": "preflight/Yuanbao/runs/t6-yuanbao-20261211t034453z-27e6df3e/evidence/response.md",
+      "size": 614,
+      "sha256": "511dfd0c2d73a0fe3f15dad42c8711bd262f3a0d45940b337f7279e2378cb2e3"
+    },
+    {
+      "path": "preflight/Yuanbao/runs/t6-yuanbao-20261211t034453z-27e6df3e/run-ledger.json",
+      "size": 5236,
+      "sha256": "2faa160031ecb03113a27c387d86ad5002ece08ff13017c3f550e515e03c0063"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-20-T1-three-runs/Run-01/response.md",
+      "size": 496,
+      "sha256": "f27cf9843d72908c225accf3f19c77e4546a978f75dc7f3b9392fc1737be18ce"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T1-2/source.json",
+      "size": 4775,
+      "sha256": "8fa8d2d8a45e632be9de45fe018bf3e4e1a349e4b47d29642a54d112e55cf1ad"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T1-3/source.json",
+      "size": 5200,
+      "sha256": "23771f19e3ffeacf1df8592b7080eb74779c967942aabd6c183f958795f4f639"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T3-2/source.json",
+      "size": 3742,
+      "sha256": "037f73ed29aefabb7ad51fd4779c7f94580bcbe64baaa35233a123f312aba83a"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T3-3/source.json",
+      "size": 3568,
+      "sha256": "6fd5131c79a93876f1c184eb4e43cd8c5d56c4c0e9a6c3696407dc581d7eda78"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T4-2/source.json",
+      "size": 4253,
+      "sha256": "a63b3d4a6ad7d1406b0db730b341c738ba1f3ea202961e3ca50c0871c58e4213"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T4-3/source.json",
+      "size": 3738,
+      "sha256": "9a325dadfec817ae19b73de8a826916fc3b06ca43548c7e5d59f4525c3920992"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T6-2/source.json",
+      "size": 7199,
+      "sha256": "945da19f5567e318839a2a7a1636e61f1cfda4b6c5774deac8fe004e841070f0"
+    },
+    {
+      "path": "preflight/Yuanbao/trials/2026-12-25-closeout/shares/T6-3/source.json",
+      "size": 6997,
+      "sha256": "e6877991be754ebe547510c134f2cd7bdcc58ab9abbe11a1a83804aada4a3725"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "code_files": 76636,
+  "unique_javascript_contents_parsed": 7807,
+  "typed_source_integrity_only": 51359,
+  "syntax_diagnostics": 6,
+  "owned_syntax_diagnostics": [],
+  "third_party_diagnostic_examples": [
+    {
+      "path": ".dsh-preflight-runtime/node_modules/fontkit/src/CmapProcessor.js",
+      "role": "third_party_runtime",
+      "language": ".js",
+      "status": "syntax_diagnostic",
+      "line": 1,
+      "message": "'import' and 'export' may appear only with 'sourceType: module'"
+    },
+    {
+      "path": ".dsh-preflight-runtime/node_modules/fontkit/src/TTFFont.js",
+      "role": "third_party_runtime",
+      "language": ".js",
+      "status": "syntax_diagnostic",
+      "line": 1,
+      "message": "'import' and 'export' may appear only with 'sourceType: module'"
+    },
+    {
+      "path": ".dsh-preflight-runtime/node_modules/fontkit/src/aat/AATLookupTable.js",
+      "role": "third_party_runtime",
+      "language": ".js",
+      "status": "syntax_diagnostic",
+      "line": 1,
+      "message": "'import' and 'export' may appear only with 'sourceType: module'"
+    },
+    {
+      "path": ".dsh-preflight-runtime/node_modules/fontkit/src/aat/AATMorxProcessor.js",
+      "role": "third_party_runtime",
+      "language": ".js",
+      "status": "syntax_diagnostic",
+      "line": 1,
+      "message": "'import' and 'export' may appear only with 'sourceType: module'"
+    },
+    {
+      "path": ".dsh-preflight-runtime/node_modules/fontkit/src/glyph/Glyph.js",
+      "role": "third_party_runtime",
+      "language": ".js",
+      "status": "syntax_diagnostic",
+      "line": 1,
+      "message": "'import' and 'export' may appear only with 'sourceType: module'"
+    },
+    {
+      "path": ".dsh-preflight-runtime/node_modules/node-domexception/.history/index_20210527213843.js",
+      "role": "third_party_runtime",
+      "language": ".js",
+      "status": "syntax_diagnostic",
+      "line": 9,
+      "message": "Unexpected token"
+    }
+  ],
+  "scope": "ECMAScript syntax only; no audited modules are executed. TypeScript sources retain file-integrity coverage and are not claimed typechecked."
+}

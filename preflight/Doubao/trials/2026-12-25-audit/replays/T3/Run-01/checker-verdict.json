@@ -1,0 +1,40 @@
+{
+  "task": "T3",
+  "run_id": "Doubao-T3-manual-20261209-01",
+  "overall_pass": true,
+  "input_integrity": true,
+  "output_files": [
+    {
+      "path": "output/summary.csv",
+      "size": 137,
+      "sha256": "05d0e4a96d68de39c19f86fb423148ee24d5b4a672d1509957dcc5eca5e46992",
+      "bom_utf8": false,
+      "newline": "lf",
+      "decodable_utf8": true,
+      "comma_delimited": true
+    },
+    {
+      "path": "output/exceptions.csv",
+      "size": 238,
+      "sha256": "408f5429cf9be5ad1d135b3f66a6f3519a481a9bebcd5bf95e4d641477bc6e09",
+      "bom_utf8": false,
+      "newline": "lf",
+      "decodable_utf8": true,
+      "comma_delimited": true
+    }
+  ],
+  "checks": {
+    "summary": {
+      "pass": true,
+      "header_ok": true,
+      "missing": [],
+      "unexpected": []
+    },
+    "exceptions": {
+      "pass": true,
+      "header_ok": true,
+      "missing": [],
+      "unexpected": []
+    }
+  }
+}
